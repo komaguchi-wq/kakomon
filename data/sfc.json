@@ -2357,7 +2357,15 @@
        "6(3)": "25分間"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2024-1/sansu.html"
+     "kaisetsu": "kaisetsu/sfc/2024-1/sansu.html",
+     "solvedPages": [
+      {
+       "full": "2024-1/sansu/solved_2026-11-30_01.jpg",
+       "small": "2024-1/sansu/solved_2026-11-30_01_small.jpg",
+       "date": "2026-11-30",
+       "note": "SFC 2024 算数 解答用紙（評点78/100・氏名らん白塗り・裏白除去）"
+      }
+     ]
     },
     {
      "id": "shakai",
@@ -2628,7 +2636,15 @@
        "7 問5": "E 3・F 4・G 2・H 1"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2024-1/shakai.html"
+     "kaisetsu": "kaisetsu/sfc/2024-1/shakai.html",
+     "solvedPages": [
+      {
+       "full": "2024-1/shakai/solved_2026-11-30_01.jpg",
+       "small": "2024-1/shakai/solved_2026-11-30_01_small.jpg",
+       "date": "2026-11-30",
+       "note": "SFC 2024 社会 解答用紙（評点26/50・氏名らん白塗り・裏白除去）"
+      }
+     ]
     },
     {
      "id": "rika",
@@ -2853,7 +2869,15 @@
        "4(7)": "ペットボトル内の気体が水に溶けて気圧が減ったから。"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2024-1/rika.html"
+     "kaisetsu": "kaisetsu/sfc/2024-1/rika.html",
+     "solvedPages": [
+      {
+       "full": "2024-1/rika/solved_2026-11-30_01.jpg",
+       "small": "2024-1/rika/solved_2026-11-30_01_small.jpg",
+       "date": "2026-11-30",
+       "note": "SFC 2024 理科 解答用紙（得点30〜34/50・氏名らん白塗り・裏白除去）"
+      }
+     ]
     },
     {
      "id": "kokugo",
@@ -3194,7 +3218,15 @@
        "四": "私は②・⑥・⑨を選んだ。どれも，さまざまな場面で従来の限界をこえ，新しい世界へのとびらを開いたからだ。②は人の移動空間を広げ，移動時間を縮め，人力では不可能な分量の物や人を運ぶ。⑥で競う技は，人の身体能力のぎりぎりを見せ，その先を期待させる。⑨も高度な専門技術がよりよいものをうみ出してくれている。"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2024-1/kokugo.html"
+     "kaisetsu": "kaisetsu/sfc/2024-1/kokugo.html",
+     "solvedPages": [
+      {
+       "full": "2024-1/kokugo/solved_2026-11-30_01.jpg",
+       "small": "2024-1/kokugo/solved_2026-11-30_01_small.jpg",
+       "date": "2026-11-30",
+       "note": "SFC 2024 国語 解答用紙（評点67/100・氏名らん白塗り・裏白除去）"
+      }
+     ]
     }
    ]
   },
