@@ -1,0 +1,410 @@
+{
+ "ichikawa": {
+  "base": "https://komaguchi-wq.github.io/kakomon-booklet-ichikawa",
+  "local": "../kakomon-booklet-ichikawa",
+  "items": {
+   "2022-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2022-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2023-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2023-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2024-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2024-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2025-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2025-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2026-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2026-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ]
+  }
+ },
+ "hiroo": {
+  "base": "https://komaguchi-wq.github.io/kakomon-booklet-hiroo",
+  "local": "../kakomon-booklet-hiroo",
+  "items": {
+   "2021-ms": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2021-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2021-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2022-ms": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2022-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2022-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2023-ms": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2023-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2023-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2024-ms": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2024-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2024-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2025-ms": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2025-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2025-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2026-ms": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2026-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2026-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ]
+  }
+ },
+ "sfc": {
+  "base": "https://komaguchi-wq.github.io/kakomon-booklet-sfc",
+  "local": "../kakomon-booklet-sfc",
+  "items": {
+   "2006-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2007-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2008-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2009-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2010-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2011-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2012-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2013-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2014-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2015-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2017-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2018-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2019-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2020-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2021-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2022-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2023-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2024-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2025-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2026-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ]
+  }
+ },
+ "shibumaku": {
+  "base": "https://komaguchi-wq.github.io/kakomon-booklet-shibumaku",
+  "local": "../kakomon-booklet-shibumaku",
+  "items": {
+   "2018-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2018-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2019-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2019-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2020-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2020-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2021-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2021-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2023-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2023-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2024-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2024-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2025-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2025-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2026-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2026-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ]
+  }
+ }
+}

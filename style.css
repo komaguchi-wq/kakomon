@@ -131,6 +131,8 @@ html, body {
 .tmode-btn.active { background: #007aff; color: #fff; }
 .tmode-btn[hidden] { display: none; }
 .print-btn-target { border-color: #ff3b30; color: #c0392b; font-weight: 700; }
+/* ★2026-12-02 本番形式のA3冊子PDFを開くリンク（ボタンと同じ見た目） */
+.print-btn-booklet { text-decoration: none; color: #1a6fb5; border-color: #1a6fb5; font-weight: 700; display: inline-flex; align-items: center; white-space: nowrap; }
 
 /* ---- ページ画像 ---- */
 .page-stack { display: flex; flex-direction: column; gap: 18px; align-items: center; }

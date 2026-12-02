@@ -34,6 +34,8 @@ async function init() {
     const datas = await Promise.all(state.schools.map((s) =>
       fetch(`data/${s.id}.json`, { cache: 'no-store' }).then((r) => r.json())));
     state.schools.forEach((s, i) => { state.schoolCache[s.id] = datas[i]; });
+    // ★2026-12-02 本番形式のA3冊子PDF（別repo）。無くてもアプリは動く
+    try { state.booklets = await fetch('data/booklets.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : {}); } catch (e) { state.booklets = {}; }
     renderHome();
     openFromHash();   // #school/exam/subject で直接その教科を開く（正誤提案の案内URL用）
   } catch (e) {
@@ -643,6 +645,15 @@ function dismissProposal() {
   renderProposalBanner();
 }
 
+// ★2026-12-02 本番形式のA3冊子PDF（data/booklets.json にある 学校×回×教科 だけ）。PDFを別タブで開き、印刷はブラウザから
+function bookletUrl() {
+  const bk = (state.booklets || {})[state.school.id];
+  if (!bk || !state.exam || !state.subject) return null;
+  if (!(bk.items[state.exam.id] || []).includes(state.subject.id)) return null;
+  const local = ['localhost', '127.0.0.1'].includes(location.hostname);
+  return `${local ? bk.local : bk.base}/${state.exam.id}_${state.subject.id}.pdf`;
+}
+
 function renderPrintButtons() {
   const g = $('#print-group');
   if (state.view === 'question') {
@@ -651,6 +662,14 @@ function renderPrintButtons() {
       <button class="print-btn" id="pr-s">🖨 解答用紙（B4拡大）</button>`;
     $('#pr-q').addEventListener('click', async (e) => { const b = e.currentTarget; await loadQpos(); printDuo(state.subject.questionPages, state.subject.rtl, b, true); });
     $('#pr-s').addEventListener('click', () => printSheets(state.subject.sheetPages));
+    const bu = bookletUrl();
+    if (bu) {
+      const l = document.createElement('a');
+      l.className = 'print-btn print-btn-booklet'; l.id = 'pr-booklet'; l.href = bu; l.target = '_blank'; l.rel = 'noopener';
+      l.textContent = '📖 A3冊子印刷';
+      l.title = '本番の冊子の形のPDFを開きます。A3・両面・短辺とじで印刷して二つ折りにしてください';
+      g.appendChild(l);
+    }
   } else if (state.view === 'kaisetsu') {
     // ★2026-09-24 対象問題（上のモードバー）を選んでいるときは「対象だけ」と「全体」の2本、全ての問題なら「全体」だけ
     const mode = targetMode();
