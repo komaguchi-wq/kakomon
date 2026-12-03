@@ -3774,6 +3774,11 @@
        "full": "2023-1/shakai/solved_2026-09-21_01.jpg",
        "small": "2023-1/shakai/solved_2026-09-21_01_small.jpg",
        "date": "2026-09-21"
+      },
+      {
+       "full": "2023-1/shakai/solved_2026-12-03_01.jpg",
+       "small": "2023-1/shakai/solved_2026-12-03_01_small.jpg",
+       "date": "2026-12-03"
       }
      ]
     },
@@ -7059,7 +7064,14 @@
        "7 問6": "2"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2020-1/shakai.html"
+     "kaisetsu": "kaisetsu/sfc/2020-1/shakai.html",
+     "solvedPages": [
+      {
+       "full": "2020-1/shakai/solved_2026-12-03_01.jpg",
+       "small": "2020-1/shakai/solved_2026-12-03_01_small.jpg",
+       "date": "2026-12-03"
+      }
+     ]
     },
     {
      "id": "rika",
