@@ -4033,7 +4033,46 @@
        "gokakusha": null
       }
      },
-     "kaisetsu": "kaisetsu/ichikawa/2024-2/sansu.html"
+     "kaisetsu": "kaisetsu/ichikawa/2024-2/sansu.html",
+     "solvedPages": [
+      {
+       "full": "2024-2/sansu/solved_2026-12-05_01.jpg",
+       "small": "2024-2/sansu/solved_2026-12-05_01_small.jpg",
+       "date": "2026-12-05"
+      },
+      {
+       "full": "2024-2/sansu/solved_2026-12-05_02.jpg",
+       "small": "2024-2/sansu/solved_2026-12-05_02_small.jpg",
+       "date": "2026-12-05"
+      }
+     ],
+     "memoPages": [
+      {
+       "full": "2024-2/sansu/memo_2026-12-05_01.jpg",
+       "small": "2024-2/sansu/memo_2026-12-05_01_small.jpg",
+       "date": "2026-12-05"
+      },
+      {
+       "full": "2024-2/sansu/memo_2026-12-05_02.jpg",
+       "small": "2024-2/sansu/memo_2026-12-05_02_small.jpg",
+       "date": "2026-12-05"
+      },
+      {
+       "full": "2024-2/sansu/memo_2026-12-05_03.jpg",
+       "small": "2024-2/sansu/memo_2026-12-05_03_small.jpg",
+       "date": "2026-12-05"
+      },
+      {
+       "full": "2024-2/sansu/memo_2026-12-05_04.jpg",
+       "small": "2024-2/sansu/memo_2026-12-05_04_small.jpg",
+       "date": "2026-12-05"
+      },
+      {
+       "full": "2024-2/sansu/memo_2026-12-05_05.jpg",
+       "small": "2024-2/sansu/memo_2026-12-05_05_small.jpg",
+       "date": "2026-12-05"
+      }
+     ]
     },
     {
      "id": "shakai",
