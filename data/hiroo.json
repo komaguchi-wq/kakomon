@@ -11969,7 +11969,15 @@
        "gokakusha": 72.5
       }
      },
-     "kaisetsu": "kaisetsu/hiroo/2022-2/sansu.html"
+     "kaisetsu": "kaisetsu/hiroo/2022-2/sansu.html",
+     "solvedPages": [
+      {
+       "full": "2022-2/sansu/solved_2026-12-08_01.jpg",
+       "small": "2022-2/sansu/solved_2026-12-08_01_small.jpg",
+       "date": "2026-12-08",
+       "note": "解答用紙（評点56）"
+      }
+     ]
     },
     {
      "id": "shakai",
