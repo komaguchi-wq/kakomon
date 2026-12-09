@@ -7851,7 +7851,21 @@
        "6(3)": "37.5分"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2019-1/sansu.html"
+     "kaisetsu": "kaisetsu/sfc/2019-1/sansu.html",
+     "solvedPages": [
+      {
+       "full": "2019-1/sansu/solved_2026-12-09_01.jpg",
+       "small": "2019-1/sansu/solved_2026-12-09_01_small.jpg",
+       "date": "2026-12-09",
+       "note": "正誤フォルダ 12-09（1枚目=1回目 49点 ○9×9・2枚目=ピンクの印つき×の解き直し＝2回目 ○5×1・4(3) 6(3) 未着手・6(2)② は丸だが解答と不一致で未記録・氏名マスク）"
+      },
+      {
+       "full": "2019-1/sansu/solved_2026-12-09_02.jpg",
+       "small": "2019-1/sansu/solved_2026-12-09_02_small.jpg",
+       "date": "2026-12-09",
+       "note": "正誤フォルダ 12-09（1枚目=1回目 49点 ○9×9・2枚目=ピンクの印つき×の解き直し＝2回目 ○5×1・4(3) 6(3) 未着手・6(2)② は丸だが解答と不一致で未記録・氏名マスク）"
+      }
+     ]
     },
     {
      "id": "shakai",
@@ -8399,7 +8413,15 @@
        "4 問5": "水分を蒸発させ固体が残れば食塩水，何も残らなければ水である。"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2019-1/rika.html"
+     "kaisetsu": "kaisetsu/sfc/2019-1/rika.html",
+     "solvedPages": [
+      {
+       "full": "2019-1/rika/solved_2026-12-09_01.jpg",
+       "small": "2019-1/rika/solved_2026-12-09_01_small.jpg",
+       "date": "2026-12-09",
+       "note": "正誤フォルダ 12-09（1回目 45点 ○21×2・氏名マスク）"
+      }
+     ]
     },
     {
      "id": "kokugo",
