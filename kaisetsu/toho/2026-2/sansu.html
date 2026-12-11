@@ -1,0 +1,561 @@
+<!-- generated kakomon toho/2026-2/sansu kaisetsu (scripts/kaisetsu/kakomon/assemble.py) -->
+<nav class="toc"><b>目次</b><ul><li><a href="#1-2-3">大問1〜3（計算3問・小問集合4問・硬貨の比）</a></li>
+<li><a href="#4-5-6">大問4〜6（円形コースの旅人算・ランプの周期・長方形の中の相似と面積）</a></li></ul></nav>
+<div class="daimon" id="1-2-3"><h1 class="dtitle">大問1〜3（計算3問・小問集合4問・硬貨の比）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">1〜3</span> この回の全体像（担当の大問） <span class="type">9問・52点</span></h2>
+  <table>
+    <tr><th>大問</th><th>題材</th><th>配点</th><th>入口の合図</th></tr>
+    <tr><td>1 (1)</td><td>小数のかけ算のたし算</td><td>6</td><td>2.026・10.13・405.2 → どれも 1.013 の何倍か</td></tr>
+    <tr><td>1 (2)</td><td>□をもとめる計算</td><td>6</td><td>「＝3/4」から外側の順にもどす</td></tr>
+    <tr><td>1 (3)</td><td>□をもとめる計算（かっこつき）</td><td>6</td><td>6.06 → 606/100。かっこの中を1つの数と見る</td></tr>
+    <tr><td>2 (1)</td><td>食塩水（2回の混ぜ方）</td><td>6</td><td>重さの比 → てんびんのうでの長さの比</td></tr>
+    <tr><td>2 (2)</td><td>回転体の体積</td><td>6</td><td>「辺ADのまわり」→ 大きい円すい−小さい円すい</td></tr>
+    <tr><td>2 (3)</td><td>最短の道順</td><td>6</td><td>交差点ごとに数をたしていく</td></tr>
+    <tr><td>2 (4)</td><td>約分できない分数の個数</td><td>6</td><td>分子の範囲 → 2でも3でもわれない数</td></tr>
+    <tr><td>3 (1)</td><td>硬貨のわたし方（割合）</td><td>5</td><td>「残りの1/3」「残りの5/8」→ 毎回の残りを書く</td></tr>
+    <tr><td>3 (2)</td><td>100円と10円の枚数（消去算）</td><td>5</td><td>枚数の比 1：3 と 8：3 → 表にしてそろえる</td></tr>
+  </table>
+  <p>配点は 1・2 が各6点、3 が各5点（推定配点）。どの問も<b>問題文の数を1回「直して書く」</b>と式が決まる。大問1〜3でつまずかないことが、後半の大問4〜6に時間を回す土台になる。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (1)</span> 2.026×15＋10.13×3＋405.2×0.1 <span class="type">A・6点｜計算のくふう（分配法則）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>2.026</b>」「10.13」「405.2」。数字の並びがどれも「1013」→ <b>1.013×□</b> の形に直して書く。そろえれば最後は 1.013×100 になる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>同じ数をかけている式は、まとめてよい。たとえば 3×4＋3×6＝3×(4＋6)＝30。</li>
+    <li>2.026 は 1.013 の2倍。10.13 は1.013の10倍。405.2 は1.013の400倍。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>3つのかけ算を、1.013 を使って書き直す。
+<pre class="fig">2.026×15 ＝ 1.013×2×15  ＝ 1.013×30
+10.13×3  ＝ 1.013×10×3  ＝ 1.013×30
+405.2×0.1＝ 1.013×400×0.1＝ 1.013×40</pre></li>
+    <li>1.013 でまとめる。1.013×(30＋30＋40)＝<b>1.013×100</b>。</li>
+    <li>100倍は小数点を右に2つずらす。101.3。</li>
+    <li>落としやすい所は 405.2×0.1。400×0.1＝40 を先に計算すると、ずれにくい。</li>
+  </ol>
+  <div class="ans">答え：101.3</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (2)</span> □×3−13×7/8−3.25×2.5＝3/4 <span class="type">A・6点｜もどして考える計算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>3.25×2.5</b>」と「＝3/4」。小数は 13/4×5/2 に直して書く → 2つのかけ算を先に分数にしてから、ひいた分をたしてもどす。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>□をもとめるときは、最後にした計算から反対の計算でもどす。たとえば □×2−1＝7 なら、1をたして8、2でわって4。</li>
+    <li>3.25＝3 1/4＝13/4。2.5＝2 1/2＝5/2。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>□のない2つのかけ算を先に計算する。13×7/8＝91/8。3.25×2.5＝13/4×5/2＝<b>65/8</b>。</li>
+    <li>式は □×3−91/8−65/8＝3/4。ひいた2つをたしてもどす。3/4＝6/8 だから、6/8＋65/8＋91/8＝162/8＝81/4。</li>
+    <li>□×3＝81/4。3でわる。81/4×1/3＝27/4＝6 3/4。</li>
+    <li>落としやすい所は、3/4 を 6/8 にそろえる所。分母を8にそろえてからたす。</li>
+  </ol>
+  <div class="ans">答え：6 3/4</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (3)</span> 6.06×(7/12−□÷2 7/10÷4 2/3)−29/30＝13/300 <span class="type">A・6点｜もどして考える計算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>6.06×(</b>」と「−29/30」。6.06 は 606/100 に直して書く → かっこの中を1つの数と見て、外から −29/30、×6.06 の順にもどす。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>帯分数のわり算は、仮分数にしてから。2 7/10＝27/10、4 2/3＝14/3。</li>
+    <li>□÷A÷B＝C なら、□＝C×B×A。わった数を、反対にかけてもどす。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>−29/30 をもどす。13/300＋290/300＝303/300＝<b>101/100</b>。これが「6.06×(かっこ)」。</li>
+    <li>6.06 でわる。101/100÷606/100＝101/606＝1/6。これがかっこの中。</li>
+    <li>かっこの中は 7/12−(□÷27/10÷14/3)＝1/6。だから □÷27/10÷14/3＝7/12−2/12＝<b>5/12</b>。</li>
+    <li>わった数をかけてもどす。5/12×14/3×27/10＝21/4＝5 1/4。</li>
+    <li>落としやすい所は 101/606。606 は 101×6 と気づけば、すぐ 1/6 になる。</li>
+  </ol>
+  <div class="ans">答え：5 1/4</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (1)</span> 2回の混ぜ方からBの濃度 <span class="type">A・6点｜食塩水（てんびん）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>120gの食塩水Aと60gの食塩水B</b>」で20%、「40gの食塩水Aと80gの食塩水B」で15%。重さの比 2：1 と 1：2 を、<b>てんびんのうでの長さの比</b>に直して書く。Aを多く入れたほうが濃いので、Aのほうが濃い。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>てんびん図では、重さの比とうでの長さの比が逆になる。重さが 2：1 なら、うでは 1：2。</li>
+    <li>2つのてんびんの両はし（A%とB%）は同じ。だから、うでの全体の長さも同じ。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>2つのてんびんを、両はしをそろえて上下に描く。上は ア：イ＝1：2。下は ウ：エ＝2：1。
+<svg id="q2_1_tenbin" viewBox="0 0 360 245" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block">
+<text x="10" y="20" font-size="13" fill="#222">120gと60gを混ぜる</text>
+<line x1="40" y1="60" x2="320" y2="60" stroke="#222" stroke-width="2.5"/>
+<polygon points="133,60 125,74 141,74" fill="#222"/>
+<line x1="40" y1="60" x2="40" y2="80" stroke="#222"/><rect x="22" y="80" width="36" height="20" fill="#fff" stroke="#222"/><text x="26" y="95" font-size="12">120g</text>
+<line x1="320" y1="60" x2="320" y2="80" stroke="#222"/><rect x="304" y="80" width="32" height="20" fill="#fff" stroke="#222"/><text x="308" y="95" font-size="12">60g</text>
+<text x="30" y="52" font-size="13">A</text><text x="314" y="52" font-size="13">B</text>
+<text x="139" y="92" font-size="13" font-weight="bold">20%</text>
+<text x="70" y="50" font-size="13" fill="#1565c0">ア＝1</text><text x="200" y="50" font-size="13" fill="#1565c0">イ＝2</text>
+<text x="10" y="135" font-size="13" fill="#222">40gと80gを混ぜる</text>
+<line x1="40" y1="175" x2="320" y2="175" stroke="#222" stroke-width="2.5"/>
+<polygon points="227,175 219,189 235,189" fill="#222"/>
+<line x1="40" y1="175" x2="40" y2="195" stroke="#222"/><rect x="24" y="195" width="32" height="20" fill="#fff" stroke="#222"/><text x="28" y="210" font-size="12">40g</text>
+<line x1="320" y1="175" x2="320" y2="195" stroke="#222"/><rect x="304" y="195" width="32" height="20" fill="#fff" stroke="#222"/><text x="308" y="210" font-size="12">80g</text>
+<text x="30" y="167" font-size="13">A</text><text x="314" y="167" font-size="13">B</text>
+<text x="233" y="207" font-size="13" font-weight="bold">15%</text>
+<text x="150" y="165" font-size="13" fill="#1565c0">ウ＝2</text><text x="255" y="165" font-size="13" fill="#1565c0">エ＝1</text>
+<line x1="133" y1="74" x2="133" y2="240" stroke="#1565c0" stroke-dasharray="4 3"/>
+<line x1="227" y1="189" x2="227" y2="240" stroke="#1565c0" stroke-dasharray="4 3"/>
+<line x1="133" y1="232" x2="227" y2="232" stroke="#d32f2f" stroke-width="2.5"/>
+<text x="140" y="226" font-size="12" fill="#d32f2f" font-weight="bold">1目もり＝5%</text>
+</svg></li>
+    <li>どちらも全体は3目もり。全体の長さが同じなので、1目もりの大きさも同じ。</li>
+    <li>20% と 15% の支点のずれは、ウ−ア＝2−1＝1目もり。これが 20−15＝<b>5%</b>。</li>
+    <li>Bの濃度は 15% から エ（1目もり＝5%）だけうすい。15−5＝10(%)。</li>
+    <li>確かめ。Aは 20＋5＝25%。120gのAと60gのBの食塩は 30g＋6g＝36g。36÷180＝0.2 で20%。合っている。</li>
+  </ol>
+  <div class="ans">答え：10%</div>
+  <div class="tip">別の見方：食塩の重さで式を2本作る。120×A＋60×B＝180×20 と 40×A＋80×B＝120×15。わかりやすい数にすると 2A＋B＝60、A＋2B＝45。たすと A＋B＝35 なので、B＝45−35＝10。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (2)</span> 三角形ABDを辺ADのまわりに回転 <span class="type">A・6点｜回転体の体積</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>辺ADのまわりに1回転</b>」と「BC＝CD＝12cm、DA＝5cm」。三角形ABCを回した大きい円すいから、三角形DBCを回した円すいを<b>取りのぞいた形</b>と図に描く。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>円すいの体積＝底面積×高さ÷3。</li>
+    <li>直角三角形を、直角をはさむ辺のまわりに回すと円すいになる。底面の半径はもう1つの直角をはさむ辺。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>回転の軸は直線AC。三角形ABCを回すと、半径12cm・高さ 5＋12＝17cm の円すい。三角形DBCを回すと、半径12cm・高さ12cm の円すい。
+<svg id="q2_2_cone" viewBox="0 0 470 320" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block">
+<polygon points="200,30 32,268 368,268" fill="#dbe9ff" stroke="#222" stroke-width="2"/>
+<polygon points="200,100 32,268 368,268" fill="#ffe0b2" stroke="#d32f2f" stroke-width="2"/>
+<polygon points="200,30 200,100 32,268" fill="none" stroke="#222" stroke-width="3"/>
+<line x1="200" y1="20" x2="200" y2="290" stroke="#1565c0" stroke-dasharray="5 4"/>
+<line x1="32" y1="268" x2="200" y2="268" stroke="#222" stroke-width="2"/>
+<text x="206" y="34" font-size="15">A</text>
+<text x="206" y="104" font-size="15">D</text>
+<text x="206" y="284" font-size="15">C</text>
+<text x="14" y="284" font-size="15">B</text>
+<text x="240" y="62" font-size="13" fill="#222">AD＝5cm</text>
+<text x="208" y="190" font-size="13" fill="#222">12cm</text>
+<text x="96" y="286" font-size="13" fill="#222">12cm</text>
+<text x="300" y="110" font-size="13" fill="#1565c0">大きい円すい</text><text x="300" y="127" font-size="13" fill="#1565c0">（高さ17cm）</text>
+<text x="352" y="225" font-size="13" fill="#d32f2f">取りのぞく円すい</text><text x="352" y="242" font-size="13" fill="#d32f2f">（高さ12cm）</text>
+<text x="10" y="312" font-size="12" fill="#1565c0">点線＝回転の軸（AC）。太線の三角形ABDが回る</text>
+</svg></li>
+    <li>三角形ABDを回した立体は、大きい円すいから小さい円すいを取りのぞいた形。底面が同じなので、<b>高さの差 17−12＝5cm</b> だけで計算できる。</li>
+    <li>12×12×3.14×(17−12)÷3＝240×3.14＝753.6(cm³)。</li>
+    <li>落としやすい所は、高さを5cmの円すい1つと考えて、半径を5cmにしてしまうこと。底面の半径は2つとも12cm。</li>
+  </ol>
+  <div class="ans">答え：753.6cm³</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (3)</span> A地点からB地点までの最短の道順 <span class="type">A・6点｜場合の数（道順）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>最短距離</b>」→ 右と上にしか進まない。道がとぎれている所があるので、<b>交差点ごとに「左から来る数＋下から来る数」</b>を書きこんでいく。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>ある交差点へ行く道順の数は、左のとなりの数と下のとなりの数の和。たとえば左が2、下が3なら5通り。</li>
+    <li>道がつながっていない方向からは、数は来ない。左にしか道がなければ、左の数をそのまま写す。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>Aから右と上にのびる交差点に1を書く。あとは下の段から順に、左と下の数をたす。
+<svg id="q2_3_grid" viewBox="0 20 380 310" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block">
+<line x1="30" y1="300" x2="82" y2="300" stroke="#222" stroke-width="2"/>
+<line x1="82" y1="300" x2="134" y2="300" stroke="#222" stroke-width="2"/>
+<line x1="134" y1="300" x2="186" y2="300" stroke="#222" stroke-width="2"/>
+<line x1="30" y1="248" x2="82" y2="248" stroke="#222" stroke-width="2"/>
+<line x1="82" y1="248" x2="134" y2="248" stroke="#222" stroke-width="2"/>
+<line x1="134" y1="248" x2="186" y2="248" stroke="#222" stroke-width="2"/>
+<line x1="186" y1="248" x2="238" y2="248" stroke="#222" stroke-width="2"/>
+<line x1="82" y1="196" x2="134" y2="196" stroke="#222" stroke-width="2"/>
+<line x1="186" y1="196" x2="238" y2="196" stroke="#222" stroke-width="2"/>
+<line x1="238" y1="196" x2="290" y2="196" stroke="#222" stroke-width="2"/>
+<line x1="134" y1="144" x2="186" y2="144" stroke="#222" stroke-width="2"/>
+<line x1="186" y1="144" x2="238" y2="144" stroke="#222" stroke-width="2"/>
+<line x1="238" y1="144" x2="290" y2="144" stroke="#222" stroke-width="2"/>
+<line x1="290" y1="144" x2="342" y2="144" stroke="#222" stroke-width="2"/>
+<line x1="134" y1="92" x2="186" y2="92" stroke="#222" stroke-width="2"/>
+<line x1="186" y1="92" x2="238" y2="92" stroke="#222" stroke-width="2"/>
+<line x1="238" y1="92" x2="290" y2="92" stroke="#222" stroke-width="2"/>
+<line x1="290" y1="92" x2="342" y2="92" stroke="#222" stroke-width="2"/>
+<line x1="134" y1="40" x2="186" y2="40" stroke="#222" stroke-width="2"/>
+<line x1="186" y1="40" x2="238" y2="40" stroke="#222" stroke-width="2"/>
+<line x1="238" y1="40" x2="290" y2="40" stroke="#222" stroke-width="2"/>
+<line x1="290" y1="40" x2="342" y2="40" stroke="#222" stroke-width="2"/>
+<line x1="30" y1="300" x2="30" y2="248" stroke="#222" stroke-width="2"/>
+<line x1="82" y1="300" x2="82" y2="248" stroke="#222" stroke-width="2"/>
+<line x1="82" y1="248" x2="82" y2="196" stroke="#222" stroke-width="2"/>
+<line x1="134" y1="300" x2="134" y2="248" stroke="#222" stroke-width="2"/>
+<line x1="134" y1="248" x2="134" y2="196" stroke="#222" stroke-width="2"/>
+<line x1="134" y1="196" x2="134" y2="144" stroke="#222" stroke-width="2"/>
+<line x1="134" y1="144" x2="134" y2="92" stroke="#222" stroke-width="2"/>
+<line x1="134" y1="92" x2="134" y2="40" stroke="#222" stroke-width="2"/>
+<line x1="186" y1="300" x2="186" y2="248" stroke="#222" stroke-width="2"/>
+<line x1="186" y1="248" x2="186" y2="196" stroke="#222" stroke-width="2"/>
+<line x1="186" y1="196" x2="186" y2="144" stroke="#222" stroke-width="2"/>
+<line x1="186" y1="144" x2="186" y2="92" stroke="#222" stroke-width="2"/>
+<line x1="186" y1="92" x2="186" y2="40" stroke="#222" stroke-width="2"/>
+<line x1="238" y1="248" x2="238" y2="196" stroke="#222" stroke-width="2"/>
+<line x1="238" y1="196" x2="238" y2="144" stroke="#222" stroke-width="2"/>
+<line x1="238" y1="92" x2="238" y2="40" stroke="#222" stroke-width="2"/>
+<line x1="290" y1="196" x2="290" y2="144" stroke="#222" stroke-width="2"/>
+<line x1="290" y1="144" x2="290" y2="92" stroke="#222" stroke-width="2"/>
+<line x1="290" y1="92" x2="290" y2="40" stroke="#222" stroke-width="2"/>
+<line x1="342" y1="144" x2="342" y2="92" stroke="#222" stroke-width="2"/>
+<line x1="342" y1="92" x2="342" y2="40" stroke="#222" stroke-width="2"/>
+<circle cx="134" cy="40" r="3.5" fill="#222"/>
+<text x="138" y="35" font-size="13" font-weight="bold" fill="#1565c0">5</text>
+<circle cx="186" cy="40" r="3.5" fill="#222"/>
+<text x="190" y="35" font-size="13" font-weight="bold" fill="#1565c0">19</text>
+<circle cx="238" cy="40" r="3.5" fill="#222"/>
+<text x="242" y="35" font-size="13" font-weight="bold" fill="#1565c0">33</text>
+<circle cx="290" cy="40" r="3.5" fill="#222"/>
+<text x="294" y="35" font-size="13" font-weight="bold" fill="#1565c0">72</text>
+<circle cx="342" cy="40" r="3.5" fill="#222"/>
+<text x="346" y="35" font-size="15" font-weight="bold" fill="#d32f2f">136</text>
+<circle cx="134" cy="92" r="3.5" fill="#222"/>
+<text x="138" y="87" font-size="13" font-weight="bold" fill="#1565c0">5</text>
+<circle cx="186" cy="92" r="3.5" fill="#222"/>
+<text x="190" y="87" font-size="13" font-weight="bold" fill="#1565c0">14</text>
+<circle cx="238" cy="92" r="3.5" fill="#222"/>
+<text x="242" y="87" font-size="13" font-weight="bold" fill="#1565c0">14</text>
+<circle cx="290" cy="92" r="3.5" fill="#222"/>
+<text x="294" y="87" font-size="13" font-weight="bold" fill="#1565c0">39</text>
+<circle cx="342" cy="92" r="3.5" fill="#222"/>
+<text x="346" y="87" font-size="13" font-weight="bold" fill="#1565c0">64</text>
+<circle cx="134" cy="144" r="3.5" fill="#222"/>
+<text x="138" y="139" font-size="13" font-weight="bold" fill="#1565c0">5</text>
+<circle cx="186" cy="144" r="3.5" fill="#222"/>
+<text x="190" y="139" font-size="13" font-weight="bold" fill="#1565c0">9</text>
+<circle cx="238" cy="144" r="3.5" fill="#222"/>
+<text x="242" y="139" font-size="13" font-weight="bold" fill="#1565c0">17</text>
+<circle cx="290" cy="144" r="3.5" fill="#222"/>
+<text x="294" y="139" font-size="13" font-weight="bold" fill="#1565c0">25</text>
+<circle cx="342" cy="144" r="3.5" fill="#222"/>
+<text x="346" y="139" font-size="13" font-weight="bold" fill="#1565c0">25</text>
+<circle cx="82" cy="196" r="3.5" fill="#222"/>
+<text x="86" y="191" font-size="13" font-weight="bold" fill="#1565c0">2</text>
+<circle cx="134" cy="196" r="3.5" fill="#222"/>
+<text x="138" y="191" font-size="13" font-weight="bold" fill="#1565c0">5</text>
+<circle cx="186" cy="196" r="3.5" fill="#222"/>
+<text x="190" y="191" font-size="13" font-weight="bold" fill="#1565c0">4</text>
+<circle cx="238" cy="196" r="3.5" fill="#222"/>
+<text x="242" y="191" font-size="13" font-weight="bold" fill="#1565c0">8</text>
+<circle cx="290" cy="196" r="3.5" fill="#222"/>
+<text x="294" y="191" font-size="13" font-weight="bold" fill="#1565c0">8</text>
+<circle cx="30" cy="248" r="3.5" fill="#222"/>
+<text x="34" y="243" font-size="13" font-weight="bold" fill="#1565c0">1</text>
+<circle cx="82" cy="248" r="3.5" fill="#222"/>
+<text x="86" y="243" font-size="13" font-weight="bold" fill="#1565c0">2</text>
+<circle cx="134" cy="248" r="3.5" fill="#222"/>
+<text x="138" y="243" font-size="13" font-weight="bold" fill="#1565c0">3</text>
+<circle cx="186" cy="248" r="3.5" fill="#222"/>
+<text x="190" y="243" font-size="13" font-weight="bold" fill="#1565c0">4</text>
+<circle cx="238" cy="248" r="3.5" fill="#222"/>
+<text x="242" y="243" font-size="13" font-weight="bold" fill="#1565c0">4</text>
+<circle cx="30" cy="300" r="3.5" fill="#222"/>
+<text x="34" y="295" font-size="13" font-weight="bold" fill="#1565c0">1</text>
+<circle cx="82" cy="300" r="3.5" fill="#222"/>
+<text x="86" y="295" font-size="13" font-weight="bold" fill="#1565c0">1</text>
+<circle cx="134" cy="300" r="3.5" fill="#222"/>
+<text x="138" y="295" font-size="13" font-weight="bold" fill="#1565c0">1</text>
+<circle cx="186" cy="300" r="3.5" fill="#222"/>
+<text x="190" y="295" font-size="13" font-weight="bold" fill="#1565c0">1</text>
+<text x="16" y="320" font-size="15" fill="#222">A</text>
+<text x="350" y="58" font-size="15" fill="#222">B</text>
+</svg></li>
+    <li>線がとぎれている所に気をつける。下から3段目の「4」は、左に道がないので下の4だけ。上から2段目のまん中の「14」は、下に道がないので左の14だけ。</li>
+    <li>いちばん右上のBは、左の72＋下の64＝<b>136</b>。</li>
+    <li>落としやすい所は、道のない所からも数をたしてしまうこと。たす前に、その交差点に左と下の線があるかを見る。</li>
+  </ol>
+  <div class="ans">答え：136通り</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (4)</span> 分母24で1/5より大きく5/7より小さい既約分数 <span class="type">A・6点｜分数の性質</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>分母が24</b>」と「約分できない」。まず分子□の範囲を出す。約分できない＝<b>24と1以外に同じ約数がない</b>＝2でも3でもわれない分子、と直して書く。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>24＝2×2×2×3。約分できるのは、分子が2か3でわれるとき。</li>
+    <li>□/24＞1/5 は、両方に24をかけて □＞24/5 と同じ。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>下の境目。□＞24/5＝4.8。だから分子は5以上。</li>
+    <li>上の境目。□＜24×5/7＝120/7＝17.1…。だから分子は17以下。</li>
+    <li>5〜17 から、2でも3でもわれない数をさがす。<b>5、7、11、13、17</b>。</li>
+    <li>5/24、7/24、11/24、13/24、17/24 の5個。</li>
+    <li>落としやすい所は両はし。5 と 17 も条件に入るかを、4.8 と 17.1… で確かめる。</li>
+  </ol>
+  <div class="ans">答え：5個</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (1)</span> AさんとBさんにわたした枚数の比 <span class="type">A・5点｜割合（残りの何分の何）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>残りの枚数の1/3</b>」と「残りの枚数の5/8」。「残り」がそのつど変わる → <b>わたすたびに残りの枚数を1行ずつ書く</b>表にする。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>「残りの1/3」は、その時点で箱にある枚数の1/3。はじめの240枚の1/3ではない。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>わたした枚数と残りを、順に表にする。
+<table>
+<tr><th>できごと</th><th>わたした枚数</th><th>箱の残り</th></tr>
+<tr><td>はじめ</td><td>−</td><td>240枚</td></tr>
+<tr><td>Aさんに6枚</td><td>6枚</td><td>234枚</td></tr>
+<tr><td>Aさんに残りの1/3</td><td>234×1/3＝78枚</td><td>156枚</td></tr>
+<tr><td>Bさんに20枚</td><td>20枚</td><td>136枚</td></tr>
+<tr><td>Bさんに残りの5/8</td><td>136×5/8＝85枚</td><td>51枚</td></tr>
+</table></li>
+    <li>Aさんは 6＋78＝<b>84枚</b>。Bさんは 20＋85＝<b>105枚</b>。</li>
+    <li>84：105。どちらも21でわれる。84÷21＝4、105÷21＝5。4：5。</li>
+    <li>落としやすい所は、Bさんの20枚を「残り」から先にひく順番。20枚をひいた136枚の5/8をわたす。</li>
+  </ol>
+  <div class="ans">答え：4：5</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (2)</span> Aさんにわたした硬貨の合計金額 <span class="type">A・5点｜消去算（比の表）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>100円硬貨の枚数の比は1：3</b>」と「10円硬貨の枚数の比は8：3」。(1)の84枚・105枚とあわせて、100円と10円の<b>2つの記号で表にする</b>。100円の目もりをそろえれば10円だけが残る。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>消去算は、どちらか一方の数をそろえて、ひき算で消す。たとえば ○＋□＝5 と 3○＋□＝9 なら、ひいて 2○＝4。</li>
+    <li>100円の比と10円の比は別々の比。100円は①、10円は□1 のように、ちがう記号で書く。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>100円を①、10円を□1 として表にする。Aさんの行を3倍すると、100円がBさんと同じ③になる。
+<table>
+<tr><th></th><th>100円</th><th>10円</th><th>合計</th></tr>
+<tr><td>Aさん</td><td>①</td><td>□8</td><td>84枚</td></tr>
+<tr><td>Bさん</td><td>③</td><td>□3</td><td>105枚</td></tr>
+<tr><td>Aさん×3</td><td>③</td><td>□24</td><td>252枚</td></tr>
+</table></li>
+    <li>「Aさん×3」とBさんの行をくらべる。100円は同じ③なので、ちがいは10円だけ。□24−□3＝<b>□21</b> が 252−105＝147枚。</li>
+    <li>□1 は 147÷21＝7枚。Aさんの10円は 7×8＝56枚。100円は 84−56＝28枚。</li>
+    <li>金額は 100×28＋10×56＝2800＋560＝3360(円)。</li>
+    <li>確かめ。Bさんの100円は 28×3＝84枚、10円は 7×3＝21枚。合わせて105枚で合っている。</li>
+  </ol>
+  <div class="ans">答え：3360円</div>
+</section>
+</div>
+<div class="daimon" id="4-5-6"><h1 class="dtitle">大問4〜6（円形コースの旅人算・ランプの周期・長方形の中の相似と面積）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">4〜6</span> この回の全体像（担当の大問） <span class="type">9問・48点</span></h2>
+  <table><tr><th>大問</th><th>題材</th><th>配点</th><th>入口の合図</th></tr>
+  <tr><td>4</td><td>円形コースを逆向きに歩く2人</td><td>5点×3</td><td>同じ道のりを2人が歩いた時間「15分」と「9分」→ 時間の比から速さの比</td></tr>
+  <tr><td>5</td><td>点灯・消灯をくり返す4つのランプ</td><td>5点×3</td><td>周期6分・3分・12分 → 最小公倍数の12分を1マス1分の表にする</td></tr>
+  <tr><td>6</td><td>長方形の中の直角と45°</td><td>6点×3</td><td>「90°」で相似な直角三角形、「45°」で直角二等辺三角形を作る</td></tr>
+  </table>
+  <p>取り方: 4と5は<b>図や表を1つ書けば(1)〜(3)が続けて解ける</b>。配点は 4・5 が各5点、6 が各6点（推定配点）。6は(1)が相似ですぐ出る。(2)は45°を使う補助線がいる。(3)は(2)で出したRの位置を使う。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (1)</span> Bさんの速さ <span class="type">A・5点｜速さと比（旅人算）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>15分後に初めて出会い</b>」と「<b>その9分後にBさんはP地点を通過</b>」。出会った地点をRとして、円に「P→R：A 15分、B 9分」と書きこむ（図に置く）→ 同じ道のりの時間の比から速さの比が決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>同じ道のりを歩くとき、時間が短いほうが速い。時間の比が 5：3 なら、速さの比は 3：5（逆の比）。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>円の図を書く。Aさんは時計回り、Bさんは反時計回り。1回目に出会った地点をR、BさんがPを通るときAさんがいる地点をS、2回目に出会う地点をTとする。S→TのAさんの時間と、P→TのBさんの時間は同じなので、どちらも□分と書く。
+<svg viewBox="30 20 300 270" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block"><circle cx="180" cy="150" r="95" fill="none" stroke="#222" stroke-width="1.5"/><path d="M180.0,43.0 A107,107 0 0 1 286.3,162.0" fill="none" stroke="#222" stroke-width="2.2"/><path d="M286.3,162.0 A107,107 0 0 1 226.4,246.4" fill="none" stroke="#1565c0" stroke-width="2.2" stroke-dasharray="5,3"/><path d="M226.4,246.4 A107,107 0 0 1 96.3,216.7" fill="none" stroke="#d32f2f" stroke-width="2.2"/><path d="M96.3,216.7 A107,107 0 0 1 180.0,43.0" fill="none" stroke="#222" stroke-width="2.2"/><circle cx="180.0" cy="55.0" r="3.5" fill="#222"/><text x="180.0" y="78.0" font-size="15" text-anchor="middle" font-weight="bold">P</text><circle cx="274.4" cy="160.6" r="3.5" fill="#222"/><text x="256.5" y="163.6" font-size="15" text-anchor="middle" font-weight="bold">R</text><circle cx="221.2" cy="235.6" r="3.5" fill="#222"/><text x="213.4" y="224.4" font-size="15" text-anchor="middle" font-weight="bold">S</text><circle cx="105.7" cy="209.2" r="3.5" fill="#222"/><text x="119.8" y="203.0" font-size="15" text-anchor="middle" font-weight="bold">T</text><circle cx="87.4" cy="171.1" r="3" fill="#777"/><text x="104.9" y="172.1" font-size="13" text-anchor="middle" fill="#777">Q</text><text x="273.2" y="66.7" font-size="13" text-anchor="middle" fill="#222">A 15分</text><text x="219.5" y="114.7" font-size="13" text-anchor="middle" fill="#d32f2f">B 9分</text><text x="285.2" y="224.6" font-size="13" text-anchor="middle" fill="#1565c0">A 9分</text><text x="151.3" y="275.8" font-size="13" text-anchor="middle" fill="#d32f2f">A □分</text><text x="65.6" y="94.9" font-size="13" text-anchor="middle" fill="#222">A 20分</text><text x="132.2" y="127.0" font-size="13" text-anchor="middle" fill="#d32f2f">B □分</text><text x="180" y="172" font-size="12" text-anchor="middle" fill="#555">Aは時計回り</text><text x="180" y="190" font-size="12" text-anchor="middle" fill="#555">Bは反時計回り</text></svg></li>
+    <li>P→Rの道のりを、Aさんは15分、Bさんは9分で歩いた。時間の比は 15：9＝5：3。</li>
+    <li>速さの比は逆になって、A：B＝<b>3：5</b>。</li>
+    <li>Aさんは分速30m。Bさんは 30×5/3＝50 で分速50m。</li>
+  </ol>
+  <div class="ans">答え：分速50m</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (2)</span> 2回目に出会う時刻 <span class="type">B・5点｜速さと比（旅人算）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>2回目に出会ってからその20分後にAさんは初めてP地点に</b>」。T→PをAさんは20分。同じ道をBさんはP→Tと逆に歩いている（図に置く）→ <b>時間の比 5：3</b> でBさんの時間が出る。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>(1)から、同じ道のりにかかる時間は A：B＝5：3。Aさんが5分かかる道を、Bさんは3分で歩く。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>BさんがPを通ってからTで出会うまでを□分とする。Bさんが歩いたのはP→T。</li>
+    <li>同じP〜Tの道を、Aさんは2回目に出会ったあと20分で歩いた。</li>
+    <li>時間の比は A：B＝5：3。だから □＝20×3/5＝<b>12</b>（分）。</li>
+    <li>出発からは 15＋9＋12＝36（分後）。</li>
+    <li>落としやすい所: 「その20分後」はAさんの時間。Bさんの時間とまちがえて 15＋9＋20 としない。</li>
+  </ol>
+  <div class="ans">答え：36分後</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (3)</span> Bさんが1周する時間 <span class="type">B・5点｜速さと比（旅人算）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>初めてP地点に戻って</b>」。AさんはPから出てPに戻ったので、ここまでの時間が<b>Aさんの1周</b>になる → 1周の時間を 3/5 倍すればBさんの1周。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>1周の道のりは同じなので、1周にかかる時間も A：B＝5：3。</li>
+    <li>0.6分は 60×0.6＝36秒。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>図のAさんの時間をたす。P→R 15分、R→S 9分、S→T 12分、T→P 20分。<br>15＋9＋12＋20＝<b>56分</b>がAさんの1周。</li>
+    <li>Bさんの1周は 56×3/5＝33.6（分）。</li>
+    <li>0.6分を秒に直す。60×0.6＝36（秒）。だから33分36秒。</li>
+    <li>確かめ。コースは 30×56＝1680m。1680÷50＝33.6分で合う。</li>
+  </ol>
+  <div class="ans">答え：33分36秒</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (1)</span> A・B・Cが全て消灯している時間 <span class="type">A・5点｜周期算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>5分点灯した後に1分消灯</b>」などの周期と、「<b>ランプDの点灯と消灯については考えない</b>」。周期をA 6分・B 3分・C 12分に直して書く → 最小公倍数の<b>12分を表にすれば</b>あとはくり返し。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>くり返しの長さがちがうものを合わせると、最小公倍数ごとに同じ並びにもどる。6と3と12の最小公倍数は12。</li>
+    <li>表の「3」は、点灯してから2〜3分後の1分間のこと。このように1マス＝1分で書くと、数えまちがいが減る。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>周期を書く。A＝5＋1＝6分、B＝2＋1＝3分、C＝10＋2＝12分。</li>
+    <li>はじめの12分を表にする（○点灯・×消灯）。
+<table><tr><th>何分目</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr>
+<tr><th>A</th><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>×</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>×</td></tr>
+<tr><th>B</th><td>○</td><td>○</td><td>×</td><td>○</td><td>○</td><td>×</td><td>○</td><td>○</td><td>×</td><td>○</td><td>○</td><td>×</td></tr>
+<tr><th>C</th><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>×</td><td>×</td></tr></table></li>
+    <li>3つとも×なのは<b>12分目の1分間だけ</b>。</li>
+    <li>2時間＝120分。120÷12＝10で、12分のかたまりが10回ある。だから 1×10＝10（分間）。</li>
+  </ol>
+  <div class="ans">答え：10分間</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (2)</span> CとDだけが点灯している時間 <span class="type">B・5点｜周期算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>2つのランプC，Dだけが点灯</b>」。「だけ」はAとBが消灯という意味に直して書く → 表で「A×・B×・C○」の時刻をさがし、そこからDが消えている時刻を引く。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>Dの周期は 4＋1＝5分。消灯は5分目、10分目、15分目…＝5の倍数の分目。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>(1)の表で「A×・B×・C○」は<b>6分目だけ</b>。</li>
+    <li>12分ごとにくり返すので、2時間では 6, 18, 30, 42, 54, 66, 78, 90, 102, 114 分目の10回。</li>
+    <li>この中で5の倍数は 30 と 90。そのときDは消灯している。</li>
+    <li>CとDだけが点灯しているのは 10−2＝8（分間）。</li>
+    <li>確かめ。6分目から12分おきの時刻が5の倍数になるのは、60分に1回。30分目と90分目の2回で合う。</li>
+  </ol>
+  <div class="ans">答え：8分間</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (3)</span> 1つだけが点灯している時間 <span class="type">B・5点｜周期算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>1つだけが点灯</b>」。「Aだけ」「Bだけ」「Cだけ」「Dだけ」の<b>4つに分けて書く</b> → (1)(2)の表と結果がそのまま使える。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>「1つだけ」は、ほかの3つが全部消灯していること。場合を分けて、重ならずに足す。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>Aだけ・Bだけ: 表を見ると、Aだけ○、Bだけ○の分目は無い。0分間。</li>
+    <li>Cだけ: (2)で、A×・B×・C○なのにDが消灯していた30分目と90分目。2分間。</li>
+    <li>Dだけ: A・B・Cが全部×の分目（(1)の12, 24, …, 120 分目の10回）のうち、Dが点灯している回。5の倍数の60と120ではDも消灯。10−2＝8（分間）。</li>
+    <li>まとめて書く。
+<table><tr><th>点灯しているのが</th><th>Aだけ</th><th>Bだけ</th><th>Cだけ</th><th>Dだけ</th><th>合計</th></tr>
+<tr><th>分間</th><td>0</td><td>0</td><td>2</td><td>8</td><td><b>10</b></td></tr></table></li>
+  </ol>
+  <div class="ans">答え：10分間</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">6 (1)</span> BQの長さ <span class="type">A・6点｜相似（直角三角形）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>AP：PB＝1：1</b>」「AT：TD＝4：3」と「<b>角いの大きさは90°</b>」。比を cm に直して図に書く（AP＝PB＝6、AT＝12）→ 直角の両側にできる三角形APTとBQPが<b>相似</b>と決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>1つの直線の上で、まん中に90°があると、両側の2つの角の和も90°。だから長方形のかどの直角三角形どうしは、角が同じになって相似。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>長さを書く。AB＝12なので AP＝PB＝6。AD＝21を4：3に分けて AT＝12、TD＝9。CD＝12を3：1に分けて CS＝9、SD＝3。
+<svg viewBox="0 0 340 215" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block"><polygon points="40,30 40,102 184,30" fill="#dbe9ff" stroke="none"/><polygon points="40,174 76,174 40,102" fill="#ffe0b2" stroke="none"/><rect x="40" y="30" width="252" height="144" fill="none" stroke="#222" stroke-width="1.8"/><line x1="40" y1="102" x2="184" y2="30" stroke="#222" stroke-width="1.8"/><line x1="40" y1="102" x2="76" y2="174" stroke="#222" stroke-width="1.8"/><line x1="184" y1="30" x2="136" y2="174" stroke="#222" stroke-width="1.8"/><line x1="184" y1="30" x2="292" y2="66" stroke="#222" stroke-width="1.8"/><polyline points="46.26099033699941,98.8695048315003 49.39148550549912,105.1304951684997 43.130495168499706,108.26099033699941" fill="none" stroke="#222" stroke-width="1.2"/><text x="28" y="26" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">A</text><text x="28" y="188" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">B</text><text x="302" y="188" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">C</text><text x="302" y="26" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">D</text><text x="26" y="107" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">P</text><text x="184" y="22" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">T</text><text x="304" y="71" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">S</text><text x="76" y="190" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">Q</text><text x="136" y="190" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">R</text><text x="112" y="22" font-size="12" text-anchor="middle" fill="#222">12cm</text><text x="238.0" y="22" font-size="12" text-anchor="middle" fill="#222">9cm</text><text x="54" y="70" font-size="12" text-anchor="start" fill="#222">6</text><text x="46" y="142" font-size="12" text-anchor="start" fill="#222">6</text><text x="286" y="52.0" font-size="12" text-anchor="end" fill="#222">3</text><text x="286" y="124.0" font-size="12" text-anchor="end" fill="#222">9</text><text x="54" y="189" font-size="13" text-anchor="middle" fill="#d32f2f" font-weight="bold">3</text><text x="166.0" y="59.199999999999996" font-size="11" text-anchor="middle" fill="#d32f2f">45°</text><circle cx="46" cy="89" r="2.6" fill="#222"/><circle cx="65" cy="168" r="2.6" fill="#222"/></svg></li>
+    <li>Pのまわりを見る。角APTと角BPQをたすと90°。三角形BQPの中で、角BPQと角BQPをたしても90°。だから角APTと角BQPは同じ（図の●）。</li>
+    <li>三角形APT（青）と三角形BQP（だいだい）は、直角と●が同じなので相似。対応するのは AT と BP、AP と BQ。</li>
+    <li>相似比は AT：BP＝12：6＝<b>2：1</b>。</li>
+    <li>BQ は AP の半分。6×1/2＝3（cm）。</li>
+    <li>落としやすい所: 対応する辺をまちがえると BQ＝12 になる。●の角の向かいにある辺どうし（ATとBP）を先に合わせる。</li>
+  </ol>
+  <div class="ans">答え：3cm</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">6 (2)</span> QRの長さ <span class="type">B・6点｜相似（45°と補助線）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>角あの大きさは45°</b>」と「<b>角いの大きさは90°</b>」。90°と45°がそろうので、PQとTRをのばして<b>直角二等辺三角形PXT</b>を作る（図に置く）→ Xの位置が決まり、相似でRWが出る。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>直角二等辺三角形は、直角をはさむ2辺の長さが同じ。PT＝PX。</li>
+    <li>辺の長さが同じで角も同じ直角三角形は、ぴったり重なる（合同）。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>PQとTRをBCの下までのばし、交わる点をXとする。三角形PXTは、Pが90°、Tが45°なので直角二等辺三角形。PT＝PX。</li>
+    <li>三角形PXTを囲むように長方形AYZTを作る。Tから下ろした線がBCと交わる点をWとする。
+<svg viewBox="0 0 340 280" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block"><polygon points="40,102 112,246 184,30" fill="#c8e6c9" stroke="none"/><polygon points="40,30 40,102 184,30" fill="#dbe9ff" stroke="none"/><polygon points="40,246 112,246 40,102" fill="#dbe9ff" stroke="none"/><rect x="40" y="30" width="252" height="144" fill="none" stroke="#222" stroke-width="1.8"/><line x1="40" y1="102" x2="184" y2="30" stroke="#222" stroke-width="1.8"/><line x1="184" y1="30" x2="292" y2="66" stroke="#222" stroke-width="1.8"/><line x1="40" y1="102" x2="76" y2="174" stroke="#222" stroke-width="1.8"/><line x1="184" y1="30" x2="136" y2="174" stroke="#222" stroke-width="1.8"/><line x1="76" y1="174" x2="112" y2="246" stroke="#1565c0" stroke-width="1.6" stroke-dasharray="5,3"/><line x1="136" y1="174" x2="112" y2="246" stroke="#1565c0" stroke-width="1.6" stroke-dasharray="5,3"/><line x1="40" y1="174" x2="40" y2="246" stroke="#1565c0" stroke-width="1.4" stroke-dasharray="5,3"/><line x1="40" y1="246" x2="184" y2="246" stroke="#1565c0" stroke-width="1.4" stroke-dasharray="5,3"/><line x1="184" y1="30" x2="184" y2="246" stroke="#1565c0" stroke-width="1.4" stroke-dasharray="5,3"/><polyline points="46.26099033699941,98.8695048315003 49.39148550549912,105.1304951684997 43.130495168499706,108.26099033699941" fill="none" stroke="#222" stroke-width="1.2"/><text x="28" y="26" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">A</text><text x="28" y="188" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">B</text><text x="302" y="188" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">C</text><text x="302" y="26" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">D</text><text x="26" y="107" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">P</text><text x="184" y="22" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">T</text><text x="304" y="71" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">S</text><text x="64" y="190" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">Q</text><text x="147" y="190" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">R</text><text x="192" y="190" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">W</text><text x="112" y="264" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">X</text><text x="28" y="252" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">Y</text><text x="196" y="252" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">Z</text><text x="76" y="262" font-size="12" text-anchor="middle" fill="#1565c0">6</text><text x="148" y="262" font-size="12" text-anchor="middle" fill="#1565c0">6</text><text x="160" y="169" font-size="13" text-anchor="middle" fill="#d32f2f" font-weight="bold">4</text><text x="106.0" y="169" font-size="13" text-anchor="middle" fill="#d32f2f" font-weight="bold">5</text><text x="58.0" y="169" font-size="12" text-anchor="middle" fill="#222">3</text><text x="18.4" y="214" font-size="12" text-anchor="middle" fill="#1565c0">6</text></svg></li>
+    <li>三角形APTと三角形YXPは合同。だから YP＝AT＝12、YX＝AP＝6。BY＝12−6＝6。</li>
+    <li>YZ＝AT＝12 なので XZ＝12−6＝6。TW＝12、TZ＝12＋6＝18。</li>
+    <li>三角形TRWと三角形TXZは相似で、相似比は TW：TZ＝12：18＝<b>2：3</b>。RW＝6×2/3＝4（cm）。</li>
+    <li>BW＝AT＝12。QR＝12−（3＋4）＝5（cm）。</li>
+  </ol>
+  <div class="ans">答え：5cm</div>
+  <div class="tip">コツ：図の中に「45°」と「90°」が並んでいたら、のばして直角二等辺三角形を作る。外側に長方形をかぶせると、合同な直角三角形で長さが移せる。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">6 (3)</span> 三角形RSTの面積は長方形の何倍か <span class="type">B・6点｜面積（引き算）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>三角形RSTの面積</b>」と「<b>長方形ABCDの面積の何倍</b>」。RSTはななめの辺ばかりなので、(2)のR（RC＝13cm）を使う。台形TRCDから、まわりの直角三角形2つを引き算する。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>ななめの三角形の面積は、外側の四角形から、まわりの直角三角形を引くと出しやすい。</li>
+    <li>RC＝21−8＝13。Rの位置は BQ＋QR＝3＋5＝8。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>台形TRCD（上底TD＝9、下底RC＝13、高さ12）を考える。
+<svg viewBox="0 0 340 215" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block"><polygon points="184,30 136,174 292,174 292,30" fill="#ffe0b2" stroke="none"/><polygon points="136,174 292,66 184,30" fill="#ffcdd2" stroke="none"/><rect x="40" y="30" width="252" height="144" fill="none" stroke="#222" stroke-width="1.8"/><line x1="40" y1="102" x2="184" y2="30" stroke="#999" stroke-width="1.2"/><line x1="40" y1="102" x2="76" y2="174" stroke="#999" stroke-width="1.2"/><line x1="184" y1="30" x2="136" y2="174" stroke="#222" stroke-width="1.8"/><line x1="184" y1="30" x2="292" y2="66" stroke="#222" stroke-width="1.8"/><line x1="136" y1="174" x2="292" y2="66" stroke="#d32f2f" stroke-width="2.2"/><line x1="184" y1="30" x2="136" y2="174" stroke="#d32f2f" stroke-width="2.2"/><line x1="184" y1="30" x2="292" y2="66" stroke="#d32f2f" stroke-width="2.2"/><text x="28" y="26" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">A</text><text x="28" y="188" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">B</text><text x="302" y="188" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">C</text><text x="302" y="26" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">D</text><text x="184" y="22" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">T</text><text x="304" y="71" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">S</text><text x="136" y="190" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">R</text><text x="238.0" y="22" font-size="12" text-anchor="middle" fill="#222">9cm</text><text x="214.0" y="190" font-size="12" text-anchor="middle" fill="#222">13cm</text><text x="308" y="52.0" font-size="12" text-anchor="middle" fill="#222">3</text><text x="308" y="124.0" font-size="12" text-anchor="middle" fill="#222">9</text><text x="268" y="44" font-size="12" text-anchor="middle" fill="#555">ア</text><text x="256" y="144.0" font-size="12" text-anchor="middle" fill="#555">イ</text><text x="203.2" y="96.0" font-size="12" text-anchor="middle" fill="#d32f2f" font-weight="bold">RST</text></svg></li>
+    <li>台形TRCD＝（9＋13）×12÷2＝132（cm²）。下底の13は、(2)の RW＝4 と WC＝9 をたした長さ。</li>
+    <li>引く三角形。ア＝三角形TSD＝9×3÷2＝13.5（cm²）。イ＝三角形SRC＝13×9÷2＝58.5（cm²）。</li>
+    <li>三角形RST＝132−（13.5＋58.5）＝<b>60</b>（cm²）。</li>
+    <li>長方形ABCD＝12×21＝252（cm²）。60÷252＝60/252＝5/21（倍）。</li>
+  </ol>
+  <div class="ans">答え：5/21倍</div>
+</section>
+
+<section class="card card-summary">
+  <h2><span class="qid">4〜6</span> まとめ</h2>
+  <ul>
+    <li>同じ道のりを歩いた2人の時間が書いてあったら、時間の比を逆にして速さの比にする（4）。</li>
+    <li>くり返しがいくつも重なるときは、最小公倍数の長さだけ1マス1分の表にする（5）。</li>
+    <li>90°と45°が並んだら、のばして直角二等辺三角形を作り、合同・相似で長さを移す（6）。</li>
+  </ul>
+</section>
+</div>
