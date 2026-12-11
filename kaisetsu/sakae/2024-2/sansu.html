@@ -1,0 +1,659 @@
+<!-- generated kakomon sakae/2024-2/sansu kaisetsu (scripts/kaisetsu/kakomon/assemble.py) -->
+<nav class="toc"><b>目次</b><ul><li><a href="#1">大問1（計算・逆算・数の列・食塩水・速さ・角度・直角三角形の面積・円柱の影）</a></li>
+<li><a href="#2-3-4">大問2〜4（L字形を点が動くグラフ・約数の個数の記号・角の二等分線と相似）</a></li>
+<li><a href="#5">大問5（★が入ったマス目の数の規則性）</a></li></ul></nav>
+<div class="daimon" id="1"><h1 class="dtitle">大問1（計算・逆算・数の列・食塩水・速さ・角度・直角三角形の面積・円柱の影）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">1</span> この回の全体像（大問1） <span class="type">A 25点／B 15点／C 0点</span></h2>
+  <table>
+    <tr><th>小問</th><th>題材</th><th>難易度・配点</th><th>入口の合図</th></tr>
+    <tr><td>(1)</td><td>分数と小数の計算</td><td>A 5</td><td>÷11.5 と ÷0.1 を先に小数で片づける</td></tr>
+    <tr><td>(2)</td><td>逆算</td><td>A 5</td><td>「3＋6×」を外側から順にもどす</td></tr>
+    <tr><td>(3)</td><td>同じ数でわった分数の和</td><td>A 5</td><td>分子だけ先にたす＝1から2024までの和</td></tr>
+    <tr><td>(4)</td><td>食塩水と水</td><td>A 5</td><td>水を加えた後半から面積図で重さを出す</td></tr>
+    <tr><td>(5)</td><td>走る時間と歩く時間が同じ</td><td>A 5</td><td>同じ時間ずつ＝平均の分速80m</td></tr>
+    <tr><td>(6)</td><td>二等辺三角形の角度</td><td>B 5</td><td>角Dをウとおいて、アとイをウで書く</td></tr>
+    <tr><td>(7)</td><td>2つの直角三角形の面積</td><td>B 5</td><td>図1を4枚ならべて1辺7cmの正方形</td></tr>
+    <tr><td>(8)</td><td>円柱の影</td><td>B 5</td><td>電球を通る断面で相似を使う</td></tr>
+  </table>
+  <p>取り方: <b>(1)〜(5)のA 5問を先に確実に</b>。B の3問は図を描けば短い計算で終わる。(6)はウとおく、(7)は4枚ならべる、(8)は断面図と、入口が見えた問から手を付ける。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (1)</span> 分数と小数がまざった計算 <span class="type">A・5点｜四則計算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>÷11.5</b>」と「<b>÷0.1</b>」。2/5×0.75 は小数 0.3 に直して書く → 2.3÷11.5＝0.2 で前のかっこが小数で終わる。後ろのかっこは ÷0.1 で10倍になる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>2/125 は小数にすると 0.016。分母が125（5×5×5）の分数は、小数でわり切れる。</li>
+    <li>÷0.1 は ×10 と同じ。たとえば 11÷0.1＝110。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>前のかっこを出す。
+<pre class="fig">2＋2/5×0.75 ＝ 2＋0.3 ＝ 2.3
+2.3÷11.5 ＝ 0.2
+0.2−2/125 ＝ 0.2−0.016 ＝ 0.184</pre></li>
+    <li>後ろのかっこを出す。2 1/3−5/6＝14/6−5/6＝9/6＝1.5。だから 9.5＋1.5＝11。÷0.1 で <b>110</b>。</li>
+    <li>かける。0.184×110＝<b>20.24</b>。東京学参の解説は、110 を分けてかけて 22−1.76＝20.24 としている。</li>
+    <li>落としやすいのは、2/125 を 0.16 と読みまちがえること。125×0.016＝2 で確かめる。</li>
+  </ol>
+  <div class="ans">答え：20.24</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (2)</span> □をふくむ式の逆算 <span class="type">A・5点｜逆算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>3＋6</b>」と「<b>＝24</b>」。6 は中かっこにかかるかけ算と直して書く → 中かっこ全体は (24−3)÷6＝3.5。そこから □ を引き算でもどす。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>数と中かっこの間に記号がないときは、かけ算。「6{…}」は 6×{…}。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>中かっこ全体を出す。24−3＝21。21÷6＝3.5＝7/2。</li>
+    <li>小かっこの中を計算する。1/6×1 3/5＝1/6×8/5＝4/15。1−4/15＝11/15。</li>
+    <li>÷0.2 は ×5。11/15×5＝11/3。</li>
+    <li>□は 11/3−7/2。分母を6にそろえると 22/6−21/6＝<b>1/6</b>。東京学参の解説の 11/3−21/6 と同じ。</li>
+    <li>確かめ。11/3−1/6＝21/6＝3.5。3＋6×3.5＝24。合っている。</li>
+  </ol>
+  <div class="ans">答え：1/6</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (3)</span> 同じ数でわった分数の和 <span class="type">A・5点｜数列（等差数列の和）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>すべて同じ数</b>」と「<b>＝2025</b>」。分母が全部同じ → 分子だけ先にたす。分子の和は 1から2024までの和で、それを □ でわると 2025。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>分母が同じ分数は、分子どうしをたせばよい。1/□＋2/□＝3/□。</li>
+    <li>1から10までの和は (1＋10)×10÷2＝55。（はじめ＋おわり）×個数÷2 で出せる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>分子の和を出す。
+<pre class="fig">1＋2＋…＋2024 ＝ (1＋2024)×2024÷2
+               ＝ 2025×1012</pre></li>
+    <li>2025×1012÷□＝2025。だから □＝<b>1012</b>。</li>
+    <li>落としやすいのは、2025×1012 を先にかけてしまうこと。2025 がそのまま残る形を見れば、かけ算はいらない。</li>
+  </ol>
+  <div class="ans">答え：1012</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (4)</span> 食塩水を加えて、水を加える <span class="type">A・5点｜食塩水・面積図</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>水を30g</b>」と「<b>6％</b>→4.2％」。水は 0％の食塩水に直して書く → 後半の面積図で6％の食塩水の重さが出る。そこから前半にもどる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>水を加えるのは、0％の食塩水をまぜるのと同じ。食塩の重さは変わらない。</li>
+    <li>まぜる面積図では、重さ×（濃さの差）が左右で同じになる。</li>
+    <li>食塩の重さ＝食塩水の重さ×濃さ。200gの5％なら 200×0.05＝10g。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>後半（6％に水30g → 4.2％）の面積図を描く。
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 215" style="max-width:360px;width:100%;height:auto;display:block" font-size="13" font-family="sans-serif">
+<rect x="50" y="38" width="210" height="40" fill="#ffe0b2"/>
+<rect x="260" y="78" width="90" height="92" fill="#dbe9ff"/>
+<rect x="50" y="38" width="210" height="132" fill="none" stroke="#222" stroke-width="1.5"/>
+<line x1="50" y1="170" x2="350" y2="170" stroke="#222" stroke-width="1.5"/>
+<line x1="50" y1="78" x2="350" y2="78" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="350" y1="78" x2="350" y2="170" stroke="#222" stroke-width="1"/>
+<text x="44" y="43" text-anchor="end">6%</text>
+<text x="44" y="83" text-anchor="end" fill="#1565c0">4.2%</text>
+<text x="44" y="174" text-anchor="end">0%</text>
+<text x="155" y="63" text-anchor="middle">差 1.8%</text>
+<text x="305" y="120" text-anchor="middle">差 4.2%</text>
+<text x="155" y="190" text-anchor="middle" fill="#d32f2f">6%の食塩水 ？g</text>
+<text x="305" y="190" text-anchor="middle">水 30g</text>
+<text x="200" y="208" text-anchor="middle">色の2つの長方形は面積が同じ</text>
+      </svg></li>
+    <li>色の長方形の面積が同じ。30×4.2＝126。これを 6−4.2＝1.8 でわる。6％の食塩水は 126÷1.8＝<b>70g</b>。</li>
+    <li>前半にもどる。70g のうち 20g は加えた2％の食塩水。はじめの食塩水は 70−20＝50g。</li>
+    <li>食塩の重さで式を作る（％のまま計算する）。
+<pre class="fig">はじめ   50×□
+加えた   20×2 ＝ 40
+合わせて 70×6 ＝ 420
+50×□ ＝ 420−40 ＝ 380 → □ ＝ 7.6</pre></li>
+    <li>落としやすいのは、前半から考えて手が止まること。重さが分かっている後半から始める。</li>
+  </ol>
+  <div class="ans">答え：7.6%</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (5)</span> 走った時間と歩いた時間が同じ <span class="type">A・5点｜速さと比・平均の速さ</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>走った時間と歩いた時間が同じ</b>」と「<b>10分遅れ</b>」。同じ時間ずつなら平均の分速 (100＋60)÷2＝80m に直して書く → いつもより何分短くすんだかを出し、分速60mと80mの比べになる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>同じ時間ずつ2つの速さで進むと、平均の速さは2つの速さのまん中。分速100mと60mなら分速80m。</li>
+    <li>同じ道のりなら、かかる時間の比は速さの逆の比。分速60m：80m＝3：4 なら、時間は 4：3。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>この日は、いつもより何分短くすんだかを出す。
+      <table>
+        <tr><th></th><th>家を出る</th><th>学校に着く</th></tr>
+        <tr><td>いつも</td><td>同じ時刻</td><td>始業の5分前</td></tr>
+        <tr><td>この日</td><td>10分おそい</td><td>始業の1分前（4分おそい）</td></tr>
+      </table>
+      出るのが10分おそく、着くのは4分おそいだけ。10＋1−5＝<b>6分</b>短くすんだ。</li>
+    <li>速さの比は 60：80＝3：4。時間の比は 4：3。この差の 1 が6分。</li>
+    <li>分速80mで進んだ時間は 3 にあたるので、6×3＝18分。道のりは 80×18＝<b>1440m</b>。東京学参の解説の式は 80×6×3。</li>
+    <li>確かめ。いつもは 1440÷60＝24分。この日は 18分（走る9分＋歩く9分）。24−18＝6分。合っている。</li>
+  </ol>
+  <div class="ans">答え：1440m</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (6)</span> 二等辺三角形が2つある角度 <span class="type">B・5点｜角度と比</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>BC＝CD</b>」と「<b>4：5</b>」。三角形BCDも二等辺 → 角Dと角CBDを同じウとおいて図に置く。アとイをウで書けば、4：5 の式でウが決まる。手を付けるかは、ウとおけるかで決める。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>二等辺三角形は、底の2つの角が等しい。AB＝AC で角Aが36°なら、角B＝角C＝(180−36)÷2＝72°。</li>
+    <li>三角形の3つの角の和は180°。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>図に 72° とウを書きこむ。
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 305" style="max-width:340px;width:100%;height:auto;display:block" font-size="13" font-family="sans-serif">
+<polygon points="110,45 40,260 180,260" fill="none" stroke="#222" stroke-width="1.5"/>
+<line x1="40" y1="260" x2="274" y2="156" stroke="#222" stroke-width="1.5"/>
+<line x1="180" y1="260" x2="274" y2="156" stroke="#222" stroke-width="1.5"/>
+<text x="110" y="38" text-anchor="middle">A</text>
+<text x="30" y="275">B</text><text x="182" y="278">C</text><text x="280" y="155">D</text>
+<text x="110" y="88" text-anchor="middle">36°</text>
+<text x="64" y="236" fill="#222">ア</text>
+<text x="80" y="256" fill="#d32f2f">ウ</text>
+<text x="226" y="189" fill="#d32f2f" font-size="12">ウ</text>
+<text x="190" y="226" fill="#222">イ</text>
+<text x="152" y="254" fill="#1565c0">72°</text>
+<text x="160" y="300" text-anchor="middle" font-size="12">BC＝CD → 角CBD＝角D＝ウ</text>
+<line x1="110" y1="254" x2="110" y2="266" stroke="#222" stroke-width="1.5"/>
+<line x1="222" y1="204" x2="232" y2="213" stroke="#222" stroke-width="1.5"/>
+      </svg></li>
+    <li>アをウで書く。角Bの72°からウを引いて、ア＝72−ウ。</li>
+    <li>イをウで書く。三角形BCDで、角BCD＝180−ウ×2。そこから角ACBの72°を引いて、イ＝108−ウ×2。</li>
+    <li>ア：イ＝4：5 なので、アの 5/4 倍がイ。
+<pre class="fig">(72−ウ)×5/4 ＝ 90−ウ×5/4
+90−ウ×5/4 ＝ 108−ウ×2
+ウ×(2−5/4) ＝ 108−90 ＝ 18
+ウ ＝ 18÷3/4 ＝ 24</pre></li>
+    <li>確かめ。ア＝72−24＝48°、イ＝108−48＝60°。48：60＝4：5。合っている。角Dは <b>24度</b>。</li>
+  </ol>
+  <div class="ans">答え：24度</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (7)</span> 斜辺が同じ2つの直角三角形 <span class="type">B・5点｜平面図形・面積</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>アとイの長さの合計が7cm</b>」と「<b>ウの長さが等しい</b>」。アとイは別々には分からない → 図1を4枚ならべて1辺7cmの正方形を作る。まん中にできる正方形は、図2が4枚分。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>直角二等辺三角形を4枚、直角を中心に集めると正方形になる。正方形の1辺は、もとの三角形の斜辺。</li>
+    <li>正方形の面積は 1辺×1辺。7cmなら 49cm²。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>図1を4枚、アとイが1辺に続くようにならべる。外側は1辺 ア＋イ＝7cm の正方形。まん中は1辺ウの正方形。
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 290" style="max-width:320px;width:100%;height:auto;display:block" font-size="13" font-family="sans-serif">
+<rect x="40" y="30" width="210" height="210" fill="#dbe9ff" stroke="#222" stroke-width="1.5"/>
+<polygon points="130,30 250,120 160,240 40,150" fill="#ffe0b2" stroke="#222" stroke-width="1.5"/>
+<line x1="130" y1="30" x2="160" y2="240" stroke="#1565c0" stroke-dasharray="5,4" stroke-width="1.5"/>
+<line x1="250" y1="120" x2="40" y2="150" stroke="#1565c0" stroke-dasharray="5,4" stroke-width="1.5"/>
+<text x="85" y="22" text-anchor="middle">ア</text><text x="190" y="22" text-anchor="middle">イ</text>
+<text x="262" y="78">ア</text><text x="262" y="185">イ</text>
+<text x="80" y="64" text-anchor="middle" font-size="12">図1</text>
+<text x="215" y="64" text-anchor="middle" font-size="12">図1</text>
+<text x="215" y="210" text-anchor="middle" font-size="12">図1</text>
+<text x="76" y="210" text-anchor="middle" font-size="12">図1</text>
+<text x="196" y="106" fill="#222">ウ</text>
+<text x="166" y="116" text-anchor="middle" font-size="12" fill="#1565c0">図2</text>
+<text x="185" y="169" text-anchor="middle" font-size="12" fill="#1565c0">図2</text>
+<text x="115" y="179" text-anchor="middle" font-size="12" fill="#1565c0">図2</text>
+<text x="105" y="112" text-anchor="middle" font-size="12" fill="#1565c0">図2</text>
+<text x="145" y="270" text-anchor="middle" fill="#d32f2f">1辺 ア＋イ＝7cm の正方形</text>
+      </svg></li>
+    <li>まん中の正方形に対角線を2本ひく。斜辺がウの直角二等辺三角形が4つできる。これは図2と同じ形・同じ大きさ。</li>
+    <li>大きな正方形は、図1が4枚と図2が4枚。7×7＝49 を4でわる。図1と図2の面積の合計は 49÷4＝<b>12.25cm²</b>。</li>
+    <li>東京学参の解説は、図1を3cm・4cm・5cmの三角形として確かめている。図1は 3×4÷2＝6、図2は 2.5×2.5＝6.25（ウの半分×ウの半分）。6＋6.25＝12.25 で、上の答えと同じ。</li>
+  </ol>
+  <div class="ans">答え：12.25cm²</div>
+  <div class="tip">コツ：アとイが別々に決まらないのに答えが出る問題は、「合計」がそのまま使える形をさがす。4枚ならべる正方形はその代表。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (8)</span> 円柱が地面につくる影 <span class="type">B・5点｜立体図形・相似</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>1つの円周上の点から2m真上</b>」と「<b>円柱の底面は影の面積にふくめません</b>」。電球とその真下を通る断面図に直して書く → 相似で影のはしまでの長さが出る。最後に底面の円を引く。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>光がまっすぐ進むので、電球・円柱の上のはし・影のはしは一直線にならぶ。この線が作る三角形どうしは相似。</li>
+    <li>上の面の円の影は、ひとまわり大きい円になる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>電球Pと円柱の直径を通る断面を描く。
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 175" style="max-width:360px;width:100%;height:auto;display:block" font-size="13" font-family="sans-serif">
+<rect x="30" y="64" width="102" height="68" fill="#dbe9ff" stroke="#222" stroke-width="1.5"/>
+<line x1="30" y1="30" x2="30" y2="64" stroke="#222" stroke-width="1.5"/>
+<line x1="30" y1="132" x2="340" y2="132" stroke="#222" stroke-width="1.5"/>
+<line x1="30" y1="30" x2="336" y2="132" stroke="#d32f2f" stroke-width="1.5"/>
+<circle cx="30" cy="30" r="3" fill="#222"/>
+<text x="38" y="26">P（電球）</text>
+<text x="20" y="68" text-anchor="end">A</text><text x="20" y="136" text-anchor="end">C</text>
+<text x="134" y="60">B</text><text x="128" y="148">D</text><text x="336" y="148">E</text>
+<text x="10" y="50" font-size="12">2m</text><text x="36" y="104" font-size="12">4m</text>
+<text x="81" y="78" text-anchor="middle" font-size="12">6m</text>
+<text x="185" y="172" text-anchor="middle" fill="#d32f2f">CE＝18m</text>
+<line x1="30" y1="155" x2="336" y2="155" stroke="#d32f2f" stroke-width="1"/>
+      </svg></li>
+    <li>三角形PABと三角形PCEは相似。PA：PC＝2：6＝1：3。AB は直径の6m なので、CE＝6×3＝<b>18m</b>。</li>
+    <li>上から見ると、影は直径18m（半径9m）の円。底面の円（半径3m）は、その中で電球の真下Cに接している。
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 210" style="max-width:240px;width:100%;height:auto;display:block" font-size="13" font-family="sans-serif">
+<circle cx="110" cy="105" r="90" fill="#ffe0b2" stroke="#222" stroke-width="1.5"/>
+<circle cx="110" cy="45" r="30" fill="#ffffff" stroke="#222" stroke-width="1.5"/>
+<line x1="110" y1="105" x2="200" y2="105" stroke="#d32f2f" stroke-dasharray="5,4"/>
+<text x="155" y="100" text-anchor="middle" fill="#d32f2f">9m</text>
+<line x1="110" y1="45" x2="140" y2="45" stroke="#1565c0" stroke-dasharray="4,3"/>
+<text x="125" y="40" text-anchor="middle" fill="#1565c0" font-size="12">3m</text>
+<text x="110" y="62" text-anchor="middle" font-size="11">底面</text>
+<text x="110" y="10" text-anchor="middle" font-size="11">C（電球の真下）</text>
+<text x="110" y="160" text-anchor="middle">影</text>
+      </svg></li>
+    <li>影の面積は、大きい円から底面を引く。(9×9−3×3)×3.14＝72×3.14＝<b>226.08m²</b>。</li>
+  </ol>
+  <div class="ans">答え：226.08m²</div>
+</section>
+</div>
+<div class="daimon" id="2-3-4"><h1 class="dtitle">大問2〜4（L字形を点が動くグラフ・約数の個数の記号・角の二等分線と相似）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">2〜4</span> この回の全体像（担当の大問） <span class="type">A 25点／B 20点／C 0点</span></h2>
+  <table><tr><th>大問</th><th>題材</th><th>難易度・配点</th><th>入口の合図</th></tr>
+  <tr><td>2</td><td>L字形の辺上を動く点Pと、面積のグラフ</td><td>A 5+5 / B 5</td><td>グラフの折れ目「4秒」「6秒」「12秒」「15秒」→ 辺の長さに直す</td></tr>
+  <tr><td>3</td><td>約数の個数を数える記号「x△y」</td><td>A 5 / B 5+5</td><td>約数が6個・8個・12個 → 素数のかけ算の形で書き出す</td></tr>
+  <tr><td>4</td><td>角の二等分線と平行線でできる相似</td><td>A 5+5 / B 5</td><td>「ADに平行」「真ん中の点」→ 同じ角と辺の比を図に書きこむ</td></tr></table>
+  <p>取り方: <b>2(1)(2)・3(1)・4(1)(2)の5問はAで、全部取りたい</b>。2(3)は「グラフのいちばん高い所＝半分の面積」と気づけば手を付けてよい。3(2)(3)と4(3)は書き出しや比の積み重ねが長いので、時間を見て決める。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (1)</span> 図形LのEFの長さ <span class="type">A・5点｜点の移動とグラフ</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>毎秒2cm</b>」と、グラフの折れ目「<b>4・6・12・15</b>」。折れ目はPが角を曲がった時刻 → 辺ごとの時間×2で、AB・BC・CD・DEの長さに直して書く。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>面積のグラフが折れるのは、Pが角を曲がって進む向きが変わったとき。だから折れ目の時刻で、Pがどの頂点にいるかが分かる。</li>
+    <li>図1のL字形は、たての辺どうし・横の辺どうしが合う。たとえば、右のEFは、左のABとCDをたした長さ。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>折れ目の時刻と頂点を表にする。辺の長さは「かかった秒数×2」。
+      <table><tr><th>Pが進む辺</th><th>AB</th><th>BC</th><th>CD</th><th>DE</th></tr>
+      <tr><td>時刻</td><td>0→4秒</td><td>4→6秒</td><td>6→12秒</td><td>12→15秒</td></tr>
+      <tr><td>長さ</td><td>2×4＝8cm</td><td>2×2＝4cm</td><td><b>2×6＝12cm</b></td><td>2×3＝6cm</td></tr></table></li>
+    <li>問題の文と合うか見る。CDの12cmはABの8cmより長い。DEの6cmはBCの4cmより長い。合っている。</li>
+    <li>EFは、ABとCDをたした長さ。8＋12＝<b>20cm</b>。
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 270" style="max-width:300px;width:100%;height:auto;display:block" font-family="sans-serif" font-size="13">
+  <polygon points="40,30 140,30 140,230 80,230 80,110 40,110" fill="none" stroke="#222" stroke-width="2"/>
+  <text x="26" y="28">A</text><text x="146" y="28">F</text><text x="26" y="118">B</text><text x="84" y="106">C</text><text x="66" y="246">D</text><text x="146" y="246">E</text>
+  <text x="6" y="74" fill="#222">8cm</text>
+  <text x="44" y="126" fill="#222">4cm</text>
+  <text x="44" y="175" fill="#222">12cm</text>
+  <text x="92" y="250" fill="#222">6cm</text>
+  <text x="150" y="134" fill="#d32f2f" font-weight="bold">20cm</text>
+  <text x="76" y="22" fill="#222">10cm</text>
+</svg></li>
+    <li>落としやすい所: 4秒の折れ目をBではなくCと読むと、全部の辺がずれる。0秒のAから順に、頂点を1つずつ当てる。</li>
+  </ol>
+  <div class="ans">答え：20cm</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (2)</span> グラフのXの面積 <span class="type">A・5点｜点の移動とグラフ</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は、Xの点線が出ている「<b>12秒</b>」。12秒はPがDに着いた時刻 → 線PFは<b>DとFを結ぶ線</b>と直して図に引く。小さい方は三角形DEF。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>直角三角形の面積は「直角をはさむ2辺×2辺÷2」。たて4、横3なら 4×3÷2＝6。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>12秒のPはD。図にDFを引く。分かれた2つのうち、右下の三角形DEFが小さい方。
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 270" style="max-width:300px;width:100%;height:auto;display:block" font-family="sans-serif" font-size="13">
+  <polygon points="80,230 140,230 140,30" fill="#ffe0b2" stroke="none"/>
+  <polygon points="40,30 140,30 140,230 80,230 80,110 40,110" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="80" y1="230" x2="140" y2="30" stroke="#d32f2f" stroke-width="2"/>
+  <text x="26" y="28">A</text><text x="146" y="28">F</text><text x="26" y="118">B</text><text x="84" y="106">C</text><text x="66" y="246">D</text><text x="146" y="246">E</text>
+  <text x="92" y="250" fill="#222">6cm</text>
+  <text x="150" y="134" fill="#222">20cm</text>
+  <text x="96" y="210" fill="#d32f2f" font-size="12">60cm²</text>
+</svg></li>
+    <li>三角形DEFは、DEとEFが直角をはさむ。6×20÷2＝<b>60</b>（cm²）。</li>
+    <li>本当に小さい方か確かめる。L字形全体は 8×4＋20×6＝152（cm²）。半分は76。60は76より小さい。</li>
+    <li>落としやすい所: 大きい方（152−60＝92）を答えない。グラフは「小さい方の面積」。</li>
+  </ol>
+  <div class="ans">答え：60</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (3)</span> グラフのYの時刻 <span class="type">B・5点｜点の移動とグラフ（面積の2等分）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>小さい方の面積</b>」と、Yでグラフがいちばん高いこと。小さい方がいちばん大きくなるのは、<b>2つがちょうど半分ずつ</b>のとき → 「Yは面積が76になる時刻」と直して書く。(1)(2)が出たなら手を付けてよい。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>2つに分けた面積は、片方がふえるともう片方がへる。半分をこえると、小さい方は入れかわる。だから「小さい方」は、ちょうど半分のときに最大になる。</li>
+    <li>台形の面積は（上底＋下底）×高さ÷2。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>全体は152cm²。半分は76cm²。Yは6秒と12秒の間なので、PはCDの上にいる。</li>
+    <li>線PFより右下は、台形PDEF。上底PD、下底EF＝20cm、高さDE＝6cm。この面積が76になればよい。
+<pre class="fig">（PD＋20）×6÷2＝76
+ PD＋20＝152÷6＝76/3
+ PD＝76/3−20＝16/3（cm）</pre></li>
+    <li>CPの長さは 12−16/3＝<b>20/3</b>（cm）。
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 270" style="max-width:300px;width:100%;height:auto;display:block" font-family="sans-serif" font-size="13">
+  <polygon points="80,176.7 80,230 140,230 140,30" fill="#c8e6c9" stroke="none"/>
+  <polygon points="40,30 140,30 140,230 80,230 80,110 40,110" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="80" y1="176.7" x2="140" y2="30" stroke="#d32f2f" stroke-width="2"/>
+  <circle cx="80" cy="176.7" r="3.5" fill="#d32f2f"/>
+  <text x="26" y="28">A</text><text x="146" y="28">F</text><text x="26" y="118">B</text><text x="84" y="106">C</text><text x="66" y="246">D</text><text x="146" y="246">E</text>
+  <text x="64" y="181" fill="#d32f2f">P</text>
+  <text x="8" y="148" fill="#1565c0">CP 20/3</text>
+  <text x="8" y="208" fill="#d32f2f" font-weight="bold">PD 16/3</text>
+  <text x="92" y="250">6cm</text>
+  <text x="150" y="134">20cm</text>
+  <text x="100" y="208" fill="#2e7d32" font-size="12">76cm²</text>
+</svg></li>
+    <li>PはCを6秒に出発し、毎秒2cmで進む。20/3cm進むのに 20/3÷2＝10/3（秒）。Yは 6＋10/3＝<b>28/3</b>（秒）。帯分数なら9 1/3秒。</li>
+    <li>確かめ。28/3秒は9秒すこしで、グラフのYの位置（6と12の間）と合う。</li>
+  </ol>
+  <div class="ans">答え：28/3［9 1/3］</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (1)</span> 30△6（30以下で約数が6個の数） <span class="type">A・5点｜約数の個数</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>30以下</b>」と「<b>約数の個数が6個</b>」。6＝2×3 → 約数が6個の数は「□×□×○」（素数を2個と1個かける）の形と直して書く。1から30を全部調べるより早い。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>約数の個数は、素数のかけ算の形から出せる。12＝2×2×3 なら、2の使い方が0〜2個の3通り、3の使い方が0〜1個の2通り。3×2＝6個。</li>
+    <li>約数が6個になるのは、「2×2×3」のように同じ素数2個と別の素数1個の形か、「2×2×2×2×2」のように同じ素数5個の形。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>同じ素数5個の形は 2×2×2×2×2＝32。30をこえるので使えない。</li>
+    <li>「□×□×○」の形を、小さい素数から書き出す。30をこえたら終わり。
+<pre class="fig">2×2×3＝12　2×2×5＝20　2×2×7＝28　（2×2×11＝44 はこえる）
+3×3×2＝18　（3×3×5＝45 はこえる）</pre></li>
+    <li>当てはまるのは 12，18，20，28 の<b>4個</b>。</li>
+    <li>落としやすい所: 「3×3×2＝18」を書き忘れやすい。2を2個使う形のあと、3を2個使う形も書く。</li>
+  </ol>
+  <div class="ans">答え：4</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (2)</span> 100△8（100以下で約数が8個の数） <span class="type">B・5点｜約数の個数</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>100以下</b>」と「<b>約数の個数が8個</b>」。8＝2×2×2＝4×2 → 「○×△×◇（ちがう素数3個）」と「□×□×□×○」の2つの形に分けて書き出す。形を決めずに数えると、数え落としやすい。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>約数が8個になる形は3つ。ちがう素数3個（2×3×5＝30なら2×2×2＝8個）／同じ素数3個と別の素数1個（2×2×2×3＝24なら4×2＝8個）／同じ素数7個（2を7個で128）。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>同じ素数7個の形は 128。100をこえるので使えない。</li>
+    <li>形ごとに書き出す。100をこえたら次の行へ。
+      <table><tr><th>形</th><th>100以下の数</th><th>個数</th></tr>
+      <tr><td>ちがう素数3個</td><td>2×3×5＝30、2×3×7＝42、2×3×11＝66、2×3×13＝78、2×5×7＝70<br>（2×3×17＝102、2×5×11＝110、3×5×7＝105 はこえる）</td><td>5個</td></tr>
+      <tr><td>同じ素数3個×別の素数</td><td>2×2×2×3＝24、2×2×2×5＝40、2×2×2×7＝56、2×2×2×11＝88、3×3×3×2＝54<br>（2×2×2×13＝104、3×3×3×5＝135 はこえる）</td><td>5個</td></tr></table></li>
+    <li>合わせて 5＋5＝<b>10個</b>。</li>
+  </ol>
+  <div class="ans">答え：10</div>
+  <div class="tip">コツ：東京学参の解説は10個（24，30，40，42，54，56，66，70，78，88）を小さい順に並べている。自分で書き出したあと、小さい順に並べ直すと、同じ数の重なりにも気づける。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (3)</span> x△12＝2となる最も小さいx <span class="type">B・5点｜約数の個数</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>△12＝2</b>」と「<b>最も小さい</b>」。x以下に約数12個の数がちょうど2個 → 「<b>約数が12個の数で、小さい方から2番目</b>」と直して書く。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>xを1ずつ大きくすると、約数12個の数に出会うたびに x△12 が1ふえる。だから、2番目の数に出会った所が、最も小さいx。</li>
+    <li>約数が12個になる形の例。2×2×3×5＝60 は 3×2×2＝12個。2×2×2×3×3＝72 は 4×3＝12個。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>12＝3×2×2＝4×3＝6×2 などに分けて、それぞれの形のいちばん小さい数を書く。
+<pre class="fig">□×□×○×◇　　2×2×3×5　＝60
+□×□×□×○×○　2×2×2×3×3＝72
+□×□×○×○×○　2×2×3×3×3＝108
+□を5個×○　　 2×2×2×2×2×3＝96</pre></li>
+    <li>小さい順にならべると 60，72，84（2×2×3×7），90（2×3×3×5），96，…。1番目は60、2番目は72。</li>
+    <li>x＝72 なら、72以下の約数12個の数は 60と72 の2個。71なら1個しかない。答えは<b>72</b>。</li>
+  </ol>
+  <div class="ans">答え：72</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (1)</span> AEの長さ <span class="type">A・5点｜平行線と角（二等辺三角形）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>角BADと角CADが等しく</b>」と「<b>ADに平行</b>」。平行線の同位角・錯角で、等しい角を図に印で置く → 三角形ABEの2つの角が同じ＝二等辺三角形。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>平行な2本の線に1本の線が交わると、同位角（同じ位置の角）と錯角（Z字の角）が等しい。</li>
+    <li>2つの角が等しい三角形は二等辺三角形。等しい角の向かいにある2辺の長さが同じ。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>角BADと角CADに黒い点を打つ。</li>
+    <li>BEとADは平行。線ABで見ると、角ABEと角BADは錯角。角ABEにも同じ印を打つ。</li>
+    <li>線ECで見ると、角AEBと角CADは同位角。角AEBにも同じ印を打つ。
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 200" style="max-width:420px;width:100%;height:auto;display:block" font-family="sans-serif" font-size="14">
+  <polygon points="100.6,38.6 215,75 138.1,167.1" fill="#dbe9ff" stroke="none"/>
+  <polygon points="215,75 138.1,167.1 500.9,165.9" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="215" y1="75" x2="100.6" y2="38.6" stroke="#1565c0" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <line x1="215" y1="75" x2="241.7" y2="166.8" stroke="#222" stroke-width="2"/>
+  <line x1="138.1" y1="167.1" x2="100.6" y2="38.6" stroke="#d32f2f" stroke-width="2"/>
+  <text x="210" y="66">A</text><text x="124" y="186">B</text><text x="504" y="182">C</text><text x="236" y="186">D</text><text x="90" y="32">E</text>
+  <text x="150" y="44" fill="#d32f2f" font-weight="bold">2cm</text>
+  <text x="182" y="132">2cm</text>
+  <text x="370" y="108">5cm</text>
+  <circle cx="210.5" cy="96.5" r="3" fill="#222"/><circle cx="230.5" cy="91" r="3" fill="#222"/>
+  <circle cx="128" cy="68" r="3" fill="#d32f2f"/>
+  <circle cx="142" cy="148" r="3" fill="#d32f2f"/>
+  <text x="300" y="30" fill="#1565c0" font-size="13">BE と AD は平行</text>
+  <text x="300" y="48" fill="#d32f2f" font-size="13">黒い点と赤い点の角は同じ大きさ</text>
+</svg></li>
+    <li>三角形ABEは、角ABEと角AEBが同じ。だから二等辺三角形で、AE＝AB＝<b>2cm</b>。</li>
+    <li>落としやすい所: Eは辺ACを、Aの側にのばした先にある。CからではなくAから測る。</li>
+  </ol>
+  <div class="ans">答え：2cm</div>
+  <div class="tip">コツ：東京学参の解説は、BとCからADに垂直な線を引く方法を先に書き、この二等辺三角形の見方を【別解】にしている。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (2)</span> DI：IC <span class="type">A・5点｜相似（平行線と辺の比）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は(1)の「<b>AE＝2cm</b>」と「<b>辺ABの真ん中の点</b>」。ピラミッド形の相似で BD：DC を出し、FDとAIが平行なので BD＝DI → BCを<b>②②③</b>に分けて書く。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>平行な線があると、形が同じで大きさのちがう三角形（相似）ができる。辺の比も同じになる。</li>
+    <li>三角形の1辺の真ん中から、別の辺に平行な線を引くと、残りの辺も真ん中で切れる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>三角形CADと三角形CEBを見る。ADとEBは平行なので、この2つは相似。CA：CE＝5：（5＋2）＝5：7。</li>
+    <li>だから CD：CB も 5：7。BD：DC＝2：5。BDを②、DCを⑤と書く。</li>
+    <li>三角形BIAで、FはABの真ん中。FDとAIは平行（問題文の「点Aを通りHDに平行な直線」）。だからDはBIの真ん中で、DI＝BD＝②。
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 210" style="max-width:420px;width:100%;height:auto;display:block" font-family="sans-serif" font-size="14">
+  <polygon points="215,75 138.1,167.1 500.9,165.9" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="215" y1="75" x2="241.7" y2="166.8" stroke="#222" stroke-width="2"/>
+  <line x1="215" y1="75" x2="345.4" y2="166.4" stroke="#222" stroke-width="2"/>
+  <line x1="176.5" y1="121" x2="241.7" y2="166.8" stroke="#d32f2f" stroke-width="2"/>
+  <text x="210" y="66">A</text><text x="124" y="186">B</text><text x="504" y="182">C</text><text x="236" y="186">D</text><text x="340" y="186">I</text><text x="160" y="118">F</text>
+  <text x="180" y="204" fill="#d32f2f" font-weight="bold">②</text>
+  <text x="285" y="204" fill="#d32f2f" font-weight="bold">②</text>
+  <text x="415" y="204" fill="#d32f2f" font-weight="bold">③</text>
+  <text x="380" y="108">5cm</text>
+  <text x="182" y="96" font-size="12">1</text><text x="142" y="148" font-size="12">1</text>
+  <text x="300" y="30" fill="#1565c0" font-size="13">FD と AI は平行</text>
+  <text x="300" y="48" fill="#1565c0" font-size="13">BD：DC＝2：5 を ② と ⑤ に</text>
+</svg></li>
+    <li>ICは ⑤−②＝③。BD：DI：IC＝2：2：3。DI：IC＝<b>2：3</b>。</li>
+    <li>落としやすい所: DIを⑤の中から取ることを忘れて、IC＝⑤としない。</li>
+  </ol>
+  <div class="ans">答え：2：3</div>
+  <div class="tip">コツ：BD：DC＝AB：AC（2：5）は「角の二等分線と比」として覚えている人も多い。東京学参の解説は、BとCからADに垂直な線を引いた直角三角形の相似（2：5）で出している。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (3)</span> 三角形ABCと三角形EHGの面積の比 <span class="type">B・5点｜相似と面積比</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>DFの延長線と辺CAの延長線が交わる点をH</b>」と、(2)の「<b>DI：IC＝2：3</b>」。まずHAの長さを出して直線HC上に書く → 三角形HGEとHDAの相似で、ABCまで面積の比をつなぐ。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>相似な三角形で、辺の比が2：5なら、面積の比は（2×2）：（5×5）＝4：25。</li>
+    <li>高さが同じ三角形の面積の比は、底辺の比と同じ。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>HAを出す。三角形CHDと三角形CAIは相似（HDとAIが平行）。HA：AC＝DI：IC＝2：3。HA＝5÷3×2＝10/3（cm）。</li>
+    <li>HE＝HA−AE＝10/3−2＝<b>4/3</b>（cm）。</li>
+    <li>三角形HGEと三角形HDAは相似（GEとDAが平行）。辺の比は 4/3：10/3＝2：5。面積の比は 4：25。
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 200" style="max-width:420px;width:100%;height:auto;display:block" font-family="sans-serif" font-size="14">
+  <polygon points="24.4,14.4 215,75 241.7,166.8" fill="#dbe9ff" stroke="none"/>
+  <polygon points="24.4,14.4 100.6,38.6 111.3,75.3" fill="#ffe0b2" stroke="#d32f2f" stroke-width="2"/>
+  <polygon points="215,75 138.1,167.1 500.9,165.9" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="24.4" y1="14.4" x2="215" y2="75" stroke="#222" stroke-width="2"/>
+  <line x1="24.4" y1="14.4" x2="241.7" y2="166.8" stroke="#222" stroke-width="2"/>
+  <line x1="215" y1="75" x2="241.7" y2="166.8" stroke="#222" stroke-width="2"/>
+  <line x1="138.1" y1="167.1" x2="100.6" y2="38.6" stroke="#222" stroke-width="2"/>
+  <text x="12" y="12">H</text><text x="96" y="30">E</text><text x="92" y="82">G</text><text x="210" y="66">A</text><text x="124" y="186">B</text><text x="504" y="182">C</text><text x="236" y="186">D</text>
+  <text x="54" y="14" fill="#d32f2f" font-size="12">4/3</text>
+  <text x="150" y="44" font-size="12">2</text>
+  <text x="370" y="108">5cm</text>
+  <text x="300" y="28" fill="#d32f2f" font-size="13">オレンジ＝三角形HGE</text>
+  <text x="300" y="46" fill="#1565c0" font-size="13">青＝三角形HDA</text>
+</svg></li>
+    <li>三角形HDAと三角形ADCは、Dからの高さが同じ。面積の比は底辺の比 HA：AC＝2：3。</li>
+    <li>三角形ADCと三角形ABCは、Aからの高さが同じ。面積の比は DC：BC＝5：7。</li>
+    <li>ADCを75とおいて、つなぐ。
+      <table><tr><th>三角形</th><th>ADC</th><th>HDA</th><th>HGE</th><th>ABC</th></tr>
+      <tr><td>面積</td><td>75</td><td>75×2/3＝50</td><td>50×4/25＝<b>8</b></td><td>75×7/5＝<b>105</b></td></tr></table></li>
+    <li>三角形ABC：三角形EHG＝<b>105：8</b>。</li>
+  </ol>
+  <div class="ans">答え：105：8</div>
+  <div class="tip">コツ：この解き方は、東京学参の解説の【別解】と同じ道すじ。本解は、EAの上に点Nをとって三角形HGNとHFAの相似を使う方法で、比の式が長くなる。</div>
+</section>
+
+<section class="card card-summary">
+  <h2><span class="qid">2〜4</span> まとめ <span class="type">この回の入口</span></h2>
+  <ul>
+    <li>グラフの折れ目は「Pが角を曲がった時刻」。時刻×速さで、辺の長さに直す。</li>
+    <li>「小さい方の面積」のグラフのいちばん高い所は、ちょうど半分ずつに分かれた時刻。</li>
+    <li>平行線を見たら、等しい角に印を打ち、相似の三角形の辺の比を図に書きこむ。</li>
+  </ul>
+</section>
+</div>
+<div class="daimon" id="5"><h1 class="dtitle">大問5（★が入ったマス目の数の規則性）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">5</span> この回の全体像（大問5） <span class="type">A 5点／B 10点／C 0点</span></h2>
+  <table>
+    <tr><th>小問</th><th>題材</th><th>難易度・配点</th><th>入口の合図</th></tr>
+    <tr><td>(1)</td><td>5×5の表で★の場所</td><td>A 5</td><td>★の行は数が1個少ない → 行ごとの和を表にする</td></tr>
+    <tr><td>(2)</td><td>45×45の表で★の行</td><td>B 5</td><td>1行下がると和が2025増える</td></tr>
+    <tr><td>(3)</td><td>45×45の表で★の列</td><td>B 5</td><td>1列右へずれると差が18減る</td></tr>
+  </table>
+  <p>取り方: <b>(1)は表を書けば決まる</b>。先に確実に取る。(2)(3)は、1行目の和や1列目の和を式で出せそうなら手を付ける。数が大きいので、5×5で見つけた「★より後ろは1つずれる」をそのまま使う。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (1)</span> 5×5の表で、行の和70・列の和46 <span class="type">A・5点｜規則性（表）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>★をふくむ横1行の数の和は70</b>」と「縦1列の数の和は46」。★の行は数が4個に減る → <b>行ごとに「★が入ったら和はいくつか」を表に書く</b>。先に行を決め、そのあと列を決める。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>★より前のマスには、★が無いときと同じ数が入る。★より後ろのマスは、★が無いときより1小さい数になる。図2では、★の右に6が入っている。★が無ければ7が入る所。</li>
+    <li>★のある行には、数が4個しか入らない。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>★が無い表では、4行目は16〜20で、和は90。★が4行目に入ると、20が5行目へ追い出される。4行目は16〜19で、和は70。ほかの行も同じように書いてみよう。
+      <table>
+        <tr><th>★がある行</th><th>その行の数</th><th>和</th></tr>
+        <tr><td>1行目</td><td>1〜4</td><td>10</td></tr>
+        <tr><td>2行目</td><td>6〜9</td><td>30</td></tr>
+        <tr><td>3行目</td><td>11〜14</td><td>50</td></tr>
+        <tr><td>4行目</td><td>16〜19</td><td><b>70</b></td></tr>
+        <tr><td>5行目</td><td>21〜24</td><td>90</td></tr>
+      </table>
+      和が70になるのは<b>4行目</b>だけ。</li>
+    <li>★を4行目に置いた表を書く。5行目は20から始まる。
+      <table>
+        <tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
+        <tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr>
+        <tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr>
+        <tr><td>16</td><td>17</td><td>★</td><td>18</td><td>19</td></tr>
+        <tr><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td></tr>
+      </table></li>
+    <li>★の列は、4行目をぬいた4個の数をたす。★が1列目なら 1＋6＋11＋20＝38。2列目なら42。1列右へずれると、4個の数がどれも1ずつ大きくなる。だから和は4ずつ増える。</li>
+    <li>38、42、46 と増えるので、46になるのは3列目。確かめ。3＋8＋13＋22＝46。</li>
+    <li>落としやすい所: 5行目を21から書くと、列の和が1ずつずれる。★より後ろは1つ前にずれる。</li>
+  </ol>
+  <div class="ans">答え：4行3列目</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (2)</span> 45×45の表で、★の行の和が62370 <span class="type">B・5点｜規則性（行の和）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>縦45個，横45個</b>」と「1から2024まで」。2024＝45×45−1 → ★以外のマスは全部うまる。1行下がると和が一定ずつ増えるので、<b>ふつうの行の和と62370を比べる</b>。1行目の和が出せれば手を付けてよい。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>★が無い表では、1行下がると、45個の数がどれも45ずつ大きくなる。だから行の和は 45×45＝2025 ずつ増える。</li>
+    <li>★のある行は、数が1個少ない。ふつうの行の和から、追い出された数を1個引いた和になる。5×5なら、4行目は90から20を引いて70。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>1行目の和を出す。1から45までの和。
+<pre class="fig">(1＋45)×45÷2＝1035</pre></li>
+    <li>★が無いときの行の和を、62370の近くまで出す。1行下がるごとに2025たす。
+      <table>
+        <tr><th>行</th><th>ふつうの行の和</th></tr>
+        <tr><td>31行目</td><td>1035＋2025×30＝61785</td></tr>
+        <tr><td>32行目</td><td>1035＋2025×31＝63810</td></tr>
+      </table></li>
+    <li>31行目は、ふつうでも61785で62370より小さい。★が入ると数が1個ぬけて、さらに小さくなる。だから31行目より上ではない。</li>
+    <li>32行目なら、ぬけた数は 63810−62370＝1440。1440＝45×32 は、ふつうの32行目の最後の数。★が32行目に入ると、この数が33行目へ追い出される。話が合う。</li>
+    <li>33行目より下は、ふつうの和がもっと大きい。1個ぬけても62370まで下がらない。だから<b>32行目</b>。</li>
+  </ol>
+  <div class="ans">答え：32行目</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (3)</span> ★の下の和と上の和の差が608 <span class="type">B・5点｜規則性（列の和の差）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>★より下の数の和</b>」と「★より上の数の和」の「差が608」。★は32行目なので、上＝1〜31行目、下＝33〜45行目 → <b>まず1列目で差を出し、1列右へずれると差がいくつ変わるかを見る</b>。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>★より上（1〜31行目）の数は、★が無いときと同じ。★より下（33行目から）の数は、★が無いときより1小さい。</li>
+    <li>同じ行で1列右へ行くと、数は1大きい。上の31個はどれも1ずつ増えて、和は31増える。下の13個の和は13増える。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>1列目の上の和。1行目は1、31行目は 45×30＋1＝1351。31個の和を出す。
+<pre class="fig">(1＋1351)×31÷2＝20956</pre></li>
+    <li>1列目の下の和。33行目は1つずれて 45×32＝1440。45行目は 45×44＝1980。33〜45行目の13個の和を出す。
+<pre class="fig">(1440＋1980)×13÷2＝22230</pre></li>
+    <li>1列目の差は 22230−20956＝1274。</li>
+    <li>1列右へずれると、下は13増え、上は31増える。差は 31−13＝18 ずつ減る。
+      <table>
+        <tr><th>列</th><th>1列目</th><th>2列目</th><th>3列目</th><th>…</th></tr>
+        <tr><td>下の和−上の和</td><td>1274</td><td>1256</td><td>1238</td><td>18ずつ減る</td></tr>
+      </table></li>
+    <li>608まで減らすには (1274−608)÷18＝37。1列目から37列右へずれるので、1＋37＝<b>38列目</b>。</li>
+    <li>確かめ。38列目の上の和は 20956＋31×37＝22103。下の和は 22230＋13×37＝22711。差は608。</li>
+  </ol>
+  <div class="ans">答え：38列目</div>
+</section>
+</div>
