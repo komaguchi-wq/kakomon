@@ -264,7 +264,8 @@
        "5(2)": "5勝3敗2引き分け",
        "5(3)": "31・32段目"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2026-3/sansu.html"
     },
     {
      "id": "shakai",
@@ -522,7 +523,8 @@
        "2 問12": "ウ",
        "2 問13": "ウ"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2026-3/shakai.html"
     },
     {
      "id": "rika",
@@ -762,7 +764,8 @@
        "4 問2": "ウ",
        "4 問3": "オ"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2026-3/rika.html"
     },
     {
      "id": "kokugo",
@@ -1265,7 +1268,8 @@
        "5(2)": "12通り",
        "5(3)": "94通り"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2026-2/sansu.html"
     },
     {
      "id": "shakai",
@@ -1513,7 +1517,8 @@
        "2 問12": "エ",
        "2 問13": "ア"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2026-2/shakai.html"
     },
     {
      "id": "rika",
@@ -1769,7 +1774,8 @@
        "4 問3": "ア",
        "4 問4": "ウ"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2026-2/rika.html"
     },
     {
      "id": "kokugo",
@@ -2060,7 +2066,8 @@
        "三 問6": "ウ",
        "三 問7": "海を一頭で泳ぐクジラのさびしげな姿に孤独を抱える自分が重なり，愛着がわいたから。"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2026-2/kokugo.html"
     }
    ]
   },
@@ -2252,7 +2259,8 @@
        "5(2)": "120分後",
        "5(3)": "170分後"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2026-1/sansu.html"
     },
     {
      "id": "shakai",
@@ -2500,7 +2508,8 @@
        "2 問12": "ウ",
        "2 問13": "2番目…ア・4番目…エ"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2026-1/shakai.html"
     },
     {
      "id": "rika",
@@ -2752,7 +2761,8 @@
        "4 問3": "エ",
        "4 問4": "南の空・83.6度"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2026-1/rika.html"
     },
     {
      "id": "kokugo",
@@ -3265,7 +3275,8 @@
        "5(2)": "16{4/7}［{116/7}］秒",
        "5(3)": "3{2/3}［{11/3}］cm"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2025-3/sansu.html"
     },
     {
      "id": "shakai",
@@ -3511,7 +3522,8 @@
        "2 問12": "ア",
        "2 問13": "エ"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2025-3/shakai.html"
     },
     {
      "id": "rika",
@@ -3747,7 +3759,8 @@
        "4 問3": "ウ",
        "4 問4": "オ"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2025-3/rika.html"
     },
     {
      "id": "kokugo",
@@ -4288,7 +4301,8 @@
        "5(2)": "36",
        "5(3)": "12：7"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2025-2/sansu.html"
     },
     {
      "id": "shakai",
@@ -4534,7 +4548,8 @@
        "2 問12": "イ",
        "2 問13": "全体"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2025-2/shakai.html"
     },
     {
      "id": "rika",
@@ -4782,7 +4797,8 @@
        "4 問3(1)": "133",
        "4 問3(2)": "イ・エ"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2025-2/rika.html"
     },
     {
      "id": "kokugo",
@@ -5529,7 +5545,8 @@
        "2 問12": "エ",
        "2 問13": "永久"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2025-1/shakai.html"
     },
     {
      "id": "rika",

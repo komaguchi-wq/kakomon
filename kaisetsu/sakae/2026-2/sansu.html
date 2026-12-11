@@ -1,0 +1,613 @@
+<!-- generated kakomon sakae/2026-2/sansu kaisetsu (scripts/kaisetsu/kakomon/assemble.py) -->
+<nav class="toc"><b>目次</b><ul><li><a href="#1">大問1（計算・逆算・濃度・水とうの容積の比・流水算・3けたの数・図形の面積・回転体）</a></li>
+<li><a href="#2-3-4">大問2〜4（電池残量のグラフ・長方形の中の相似・0〜7だけの数の列）</a></li>
+<li><a href="#5">大問5（コイン投げの勝ち方・場合の数）</a></li></ul></nav>
+<div class="daimon" id="1"><h1 class="dtitle">大問1（計算・逆算・濃度・水とうの容積の比・流水算・3けたの数・図形の面積・回転体）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">1</span> この回の全体像（大問1） <span class="type">A 30点／B 10点／C 0点</span></h2>
+  <table><tr><th>小問</th><th>題材</th><th>難易度・配点</th><th>入口の合図</th></tr>
+  <tr><td>(1)(2)</td><td>小数と分数の計算・□の逆算</td><td>A 5+5</td><td>帯分数は小数に直す／外側からもどす</td></tr>
+  <tr><td>(3)</td><td>くみ出して水を入れる食塩水</td><td>A 5</td><td>全体の重さは変わらない</td></tr>
+  <tr><td>(4)</td><td>2つの水とうの容積の比</td><td>A 5</td><td>移した水を2通りに表す</td></tr>
+  <tr><td>(5)</td><td>上りと下りの速さの比（流水算）</td><td>A 5</td><td>静水時は上りと下りのまん中</td></tr>
+  <tr><td>(6)</td><td>[ABC]＋[BCA]＋[CAB]＝1776</td><td>A 5</td><td>どの位にもA・B・Cが1回ずつ</td></tr>
+  <tr><td>(7)</td><td>正方形の中の円と半円の面積</td><td>B 5</td><td>色の部分を3つに分ける</td></tr>
+  <tr><td>(8)</td><td>平行四辺形を回した立体</td><td>B 5</td><td>BDで2つの直角三角形に分ける</td></tr></table>
+  <p>取り方: (1)〜(6)はどれも数行で終わる。<b>A の30点は全部取る</b>つもりで進める。(7)(8)は図に書きこめば形が見えるが、時間がかかる。大問2以降を進めてから、<b>形が見えたほうから</b>手を付ける。配点は各5点（東京学参の推定）。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (1)</span> 小数と帯分数のまじった計算 <span class="type">A・5点｜四則計算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>5.1−4 1/5</b>」と「÷0.36」。4 1/5＝4.2 と小数に直して書く → かっこの中は <b>0.9</b>。あとは 0.9÷0.36 をして 4 からひくだけ。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>1/5＝0.2。だから 4 1/5＝4.2。5でわる分数は、小数に直すとすっきりする。</li>
+    <li>小数のわり算は、両方を100倍しても答えは同じ。0.9÷0.36＝90÷36。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>かっこの中。5.1−4.2＝<b>0.9</b>。</li>
+    <li>わり算。0.9÷0.36＝90÷36＝2.5。</li>
+    <li>最後にひく。4−2.5＝1.5。</li>
+    <li>落としやすい所: 4−0.9 を先に計算してしまう。わり算が先。</li>
+  </ol>
+  <div class="ans">答え：1.5</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (2)</span> □をふくむ逆算 <span class="type">A・5点｜逆算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は答えの「<b>20.26</b>」と「2.5＋」「×3/10」。外側から順にもどして書く → かっこの中は <b>59.2</b>。1 13/35÷1 5/7 は別に計算しておく。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>「2.5＋○＝20.26」なら ○＝20.26−2.5。「△×3/10＝17.76」なら △＝17.76÷0.3。</li>
+    <li>帯分数のわり算は、仮分数に直してから逆数をかける。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>外側からもどす。20.26−2.5＝17.76。17.76÷0.3＝<b>59.2</b>。これが「□−1 13/35÷1 5/7」。</li>
+    <li>わり算を先に計算する。1 13/35＝48/35、1 5/7＝12/7。48/35×7/12＝4/5＝0.8。</li>
+    <li>□−0.8＝59.2 だから、□＝59.2＋0.8＝60。</li>
+    <li>落としやすい所: 17.76÷0.3。両方を10倍して 177.6÷3 にすると、ずれにくい。</li>
+  </ol>
+  <div class="ans">答え：60</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (3)</span> くみ出して同じ量の水を入れる食塩水 <span class="type">A・5点｜濃度</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>それと同じ量の水を加える</b>」と「8％」「5％」。全体は 640g のままと書く → 食塩は <b>8：5</b> に減る。くみ出したのは全体の 3/8。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>食塩水の重さが同じなら、食塩の量は濃さに比例する。640gの8％は51.2g、5％は32g。51.2：32＝8：5。</li>
+    <li>くみ出した食塩水にも8％の食塩が入っている。くみ出した割合だけ、食塩も減る。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>くみ出して同じ量の水を入れるので、最後も640g。</li>
+    <li>濃さが8％から5％になった。食塩は 8 のうち 5 が残り、<b>3 が出ていった</b>。</li>
+    <li>くみ出したのは全体の 3/8。640÷8×(8−5)＝240(g)。</li>
+    <li>確かめ。残りの 400g に食塩 400×0.08＝32g。水を入れて640gにすると 32÷640＝0.05＝5％。合っている。</li>
+    <li>落としやすい所: 水を加えた後の重さを 640＋□ にしてしまう。くみ出した分と入れた分は同じ。</li>
+  </ol>
+  <div class="ans">答え：240g</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (4)</span> 2つの水とうの容積の比 <span class="type">A・5点｜割合と比</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>Aの水をBの水とうに入れて</b>」と4つの分数（3/4→1/5、1/5→1/2）。移した水の量を、Aの容積の何倍・Bの容積の何倍の2通りに直して書く → <b>2つが等しい</b>式から比が出る。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>ア×0.55＝イ×0.3 のとき、ア：イ＝0.3：0.55。かけた数は逆の比になる。たとえば 2×3＝3×2 なら、2：3 の逆。</li>
+    <li>3/4＝0.75、1/5＝0.2、1/2＝0.5。小数にそろえるとひき算がしやすい。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>Aの容積をア、Bの容積をイとする。</li>
+    <li>Aから出た水。ア×(0.75−0.2)＝ア×0.55。</li>
+    <li>Bに入った水。イ×(0.5−0.2)＝イ×0.3。</li>
+    <li>出た水と入った水は同じ。ア×0.55＝<b>イ×0.3</b>。</li>
+    <li>ア：イ＝0.3：0.55＝30：55＝6：11。</li>
+    <li>落としやすい所: 0.55：0.3 と逆に書く。かけた数が大きいほうが、容積は小さい。</li>
+  </ol>
+  <div class="ans">答え：6：11</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (5)</span> 上りと下りの速さの比 <span class="type">A・5点｜流水算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>静水時の速さが時速9km</b>」と「上りと下りの速さの比は2：3」。比を 4：6 に直して書く → 静水時はまん中の <b>5</b> にあたる。1目もりの速さが出る。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>上り＝静水時−川の流れ、下り＝静水時＋川の流れ。だから静水時は、上りと下りのちょうどまん中。</li>
+    <li>2と3のまん中は2.5で、整数にならない。比を2倍して4：6にすると、まん中は5になる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>上り：下り＝2：3＝4：6。静水時は (4＋6)÷2＝<b>5</b>。</li>
+    <li>5 が時速9km。1 は 9÷5＝1.8km。</li>
+    <li>上りは 4 だから、時速 1.8×4＝7.2km。</li>
+    <li>A地点（下流）からB地点（上流）へは上り。2時間かかるので、7.2×2＝14.4(km)。</li>
+    <li>確かめ。下りは 1.8×6＝10.8km。7.2：10.8＝2：3。合っている。</li>
+    <li>落としやすい所: 下流のAから上流のBへ行くのは上り。下りの時速10.8kmで計算しない。</li>
+  </ol>
+  <div class="ans">答え：14.4km</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (6)</span> [ABC]＋[BCA]＋[CAB]＝1776 <span class="type">A・5点｜場合の数</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>[ABC]，[BCA]，[CAB]の和が1776</b>」と「A＜B＜C」。どの位にもA・B・Cが1回ずつ入るので、和を <b>111×(A＋B＋C)</b> に直して書く → A＋B＋C＝16。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>3つの数をたてにならべると、百の位も十の位も一の位も、A・B・Cが1回ずつ。だから和＝100×(A＋B＋C)＋10×(A＋B＋C)＋1×(A＋B＋C)＝111×(A＋B＋C)。</li>
+    <li>A＜B＜C なので、3つはちがう数。小さい順に1組ずつ数えればよい。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>1776÷111＝<b>16</b>。A＋B＋C＝16。</li>
+    <li>Aを1から順に決めて、たして16になるB・Cを書き出す。BがCをこえたら次のAへ。
+      <table><tr><th>A</th><th>（B，C）</th><th>組の数</th></tr>
+      <tr><td>1</td><td>（6，9）（7，8）</td><td>2</td></tr>
+      <tr><td>2</td><td>（5，9）（6，8）</td><td>2</td></tr>
+      <tr><td>3</td><td>（4，9）（5，8）（6，7）</td><td>3</td></tr>
+      <tr><td>4</td><td>（5，7）</td><td>1</td></tr>
+      <tr><td>5</td><td>B＞5 だと 6＋7＝13 で、5＋13＝18 が16をこえる</td><td>0</td></tr></table></li>
+    <li>2＋2＋3＋1＝<b>8</b>通り。</li>
+    <li>落としやすい所: Cは9まで。A＝1 のとき（7，8）を落とさない。</li>
+  </ol>
+  <div class="ans">答え：8通り</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (7)</span> 正方形の中の円と半円 <span class="type">B・5点｜平面図形（面積）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>点Cを中心とする円の一部</b>」と「CDを直径とする半円」。色の部分をア・イ・ウの3つに分けて図に書く → 対角線ACで<b>四分円が同じ大きさに2等分</b>されるのが決め手。3つに分けて形が見えたら手を付ける。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>中心Cの四分円（半径8cm）は、対角線ACで2等分される。半分は 8×8×3.14÷8＝25.12cm²。</li>
+    <li>半径4cmの四分円は 4×4×3.14÷4＝12.56cm²。直角をはさむ2辺が4cmの直角二等辺三角形は 4×4÷2＝8cm²。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>色の部分を3つに分ける。アはAのそば、イはまん中、ウは右下の葉っぱの形。
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" style="max-width:360px;width:100%;height:auto;display:block">
+  <path d="M40,40 L40,280 A240,240 0 0,1 110.3,110.3 Z" fill="#ffe0b2"/>
+  <path d="M110.3,110.3 A240,240 0 0,1 280,40 A120,120 0 0,0 160,160 Z" fill="#dbe9ff"/>
+  <path d="M160,160 A120,120 0 0,1 280,280 A120,120 0 0,1 160,160 Z" fill="#c8e6c9"/>
+  <rect x="40" y="40" width="240" height="240" fill="none" stroke="#222" stroke-width="2"/>
+  <path d="M40,280 A240,240 0 0,1 280,40" fill="none" stroke="#222" stroke-width="1.6"/>
+  <path d="M40,280 A120,120 0 0,1 280,280" fill="none" stroke="#222" stroke-width="1.6"/>
+  <path d="M280,40 A120,120 0 0,0 280,280" fill="none" stroke="#222" stroke-width="1.6"/>
+  <line x1="40" y1="40" x2="280" y2="280" stroke="#222" stroke-width="1.6"/>
+  <text x="22" y="36" font-size="18" fill="#222">A</text>
+  <text x="286" y="36" font-size="18" fill="#222">D</text>
+  <text x="20" y="298" font-size="18" fill="#222">B</text>
+  <text x="286" y="298" font-size="18" fill="#222">C</text>
+  <text x="140" y="306" font-size="16" fill="#222">8cm</text>
+  <text x="50" y="150" font-size="22" fill="#d32f2f" font-weight="bold">ア</text>
+  <text x="172" y="100" font-size="22" fill="#d32f2f" font-weight="bold">イ</text>
+  <text x="222" y="226" font-size="22" fill="#d32f2f" font-weight="bold">ウ</text>
+</svg></li>
+    <li>ア＝三角形ABC−四分円の下の半分。8×8÷2−25.12＝32−25.12＝6.88(cm²)。</li>
+    <li>イ＝四分円の上の半分−CDの半円のうち対角線より上の部分。対角線より上の部分は、半径4cmの四分円と直角二等辺三角形に分かれる。12.56＋8＝20.56。だからイ＝25.12−20.56＝4.56(cm²)。この 20.56 は途中の数で、まだ答えではない。
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" style="max-width:360px;width:100%;height:auto;display:block">
+  <path d="M280,280 L40,280 A240,240 0 0,1 110.3,110.3 Z" fill="#ffe0b2"/>
+  <path d="M280,280 L110.3,110.3 A240,240 0 0,1 280,40 Z" fill="#dbe9ff"/>
+  <path d="M280,40 A120,120 0 0,0 160,160 L280,160 Z" fill="#c8e6c9" stroke="#d32f2f" stroke-width="2"/>
+  <path d="M160,160 L280,160 L280,280 Z" fill="#c8e6c9" stroke="#d32f2f" stroke-width="2"/>
+  <rect x="40" y="40" width="240" height="240" fill="none" stroke="#222" stroke-width="2"/>
+  <path d="M40,280 A240,240 0 0,1 280,40" fill="none" stroke="#222" stroke-width="1.6"/>
+  <path d="M280,40 A120,120 0 0,0 280,280" fill="none" stroke="#222" stroke-width="1.6"/>
+  <line x1="40" y1="40" x2="280" y2="280" stroke="#222" stroke-width="1.6"/>
+  <line x1="160" y1="160" x2="280" y2="160" stroke="#1565c0" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <text x="22" y="36" font-size="18" fill="#222">A</text>
+  <text x="286" y="36" font-size="18" fill="#222">D</text>
+  <text x="20" y="298" font-size="18" fill="#222">B</text>
+  <text x="286" y="298" font-size="18" fill="#222">C</text>
+  <text x="80" y="262" font-size="14" fill="#222">下の半分 25.12</text>
+  <text x="70" y="30" font-size="14" fill="#222">上の半分 25.12</text>
+  <line x1="150" y1="34" x2="178" y2="92" stroke="#222" stroke-width="1"/>
+  <text x="222" y="130" font-size="14" fill="#d32f2f">12.56</text>
+  <text x="236" y="200" font-size="14" fill="#d32f2f">8</text>
+</svg></li>
+    <li>ウ＝2つの半円が重なった葉っぱの形。対角線で2つに分けると、どちらも「半径4cmの四分円−直角二等辺三角形」。(12.56−8)×2＝9.12(cm²)。</li>
+    <li>合計。6.88＋4.56＋9.12＝<b>20.56</b>(cm²)。</li>
+    <li>東京学参の解説は、部分を動かして 4×4＋4×4×3.14÷4−4×4÷2＝8＋12.56＝20.56 とまとめている。上の計算も、25.12 の分が消えて 8＋12.56 になる。</li>
+  </ol>
+  <div class="ans">答え：20.56cm²</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (8)</span> 平行四辺形を回した立体 <span class="type">B・5点｜回転体（相似）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>直線BDを回転の軸</b>」と「BDとABが垂直」。平行四辺形をBDで2つの直角三角形に分けて図に置く → <b>同じ円すいが上下逆に重なった形</b>。重なりを2回数えないことが決め手。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>直角三角形を、直角をはさむ1辺のまわりに回すと円すいになる。体積は 底面積×高さ÷3。</li>
+    <li>相似な立体は、長さが2倍なら体積は 2×2×2＝8倍。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>平行四辺形をBDで2つに分ける。三角形ABD（Bが直角）を回すと、半径2cm・高さ3cmの円すい（頂点D）。三角形BCD（Dが直角）を回すと、同じ大きさで上下逆の円すい（頂点B）。</li>
+    <li>回した反対側も書きこむ。2つの円すいは、BDのまん中の高さで交わる。交わる点をE、軸の上の点をFとする。
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" style="max-width:360px;width:100%;height:auto;display:block">
+  <polygon points="60,250 300,250 240,160 180,70 120,160" fill="#dbe9ff"/>
+  <polygon points="60,70 300,70 240,160 180,250 120,160" fill="#ffe0b2" opacity="0.85"/>
+  <polygon points="120,160 180,70 240,160 180,250" fill="#c8e6c9"/>
+  <polygon points="60,250 180,250 180,70" fill="none" stroke="#222" stroke-width="2"/>
+  <polygon points="180,250 180,70 300,70" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="300" y1="250" x2="180" y2="70" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <line x1="300" y1="250" x2="180" y2="250" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <line x1="60" y1="70" x2="180" y2="250" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <line x1="60" y1="70" x2="180" y2="70" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <line x1="180" y1="40" x2="180" y2="280" stroke="#222" stroke-width="1" stroke-dasharray="2,3"/>
+  <line x1="120" y1="160" x2="180" y2="160" stroke="#d32f2f" stroke-width="2.5"/>
+  <circle cx="120" cy="160" r="3.5" fill="#d32f2f"/>
+  <text x="44" y="268" font-size="16" fill="#222">A</text>
+  <text x="186" y="270" font-size="16" fill="#222">B</text>
+  <text x="186" y="64" font-size="16" fill="#222">D</text>
+  <text x="304" y="66" font-size="16" fill="#222">C</text>
+  <text x="100" y="156" font-size="16" fill="#d32f2f">E</text>
+  <text x="186" y="157" font-size="16" fill="#d32f2f">F</text>
+  <text x="140" y="154" font-size="13" fill="#d32f2f">1cm</text>
+  <text x="104" y="268" font-size="13" fill="#222">2cm</text>
+  <text x="10" y="290" font-size="13" fill="#222">BD＝3cm（Fはまん中）</text>
+  <text x="244" y="290" font-size="12" fill="#1565c0">破線＝回した反対側</text>
+</svg></li>
+    <li>三角形DEFと三角形DABは相似で、相似比は 1.5：3＝<b>1：2</b>。だから EF＝1cm。</li>
+    <li>立体は、下半分が大きい円すいの下の部分（円すい台）、上半分が上下逆の円すいの上の部分（円すい台）。この2つでできている。</li>
+    <li>円すい台1つ。大きい円すいと、とりのぞく小さい円すいの体積比は 8：1。2×2×3.14×3÷3÷8×7＝3.5×3.14(cm³)。</li>
+    <li>2つ分。3.5×3.14×2＝7×3.14＝<b>21.98</b>(cm³)。</li>
+    <li>落としやすい所: 円すい2つをそのまま足して 8×3.14＝25.12 にする。まん中の重なりを2回数えている。</li>
+  </ol>
+  <div class="ans">答え：21.98cm³</div>
+</section>
+</div>
+<div class="daimon" id="2-3-4"><h1 class="dtitle">大問2〜4（電池残量のグラフ・長方形の中の相似・0〜7だけの数の列）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">2〜4</span> この回の全体像（大問2・3・4） <span class="type">A 25点／B 20点／C 0点</span></h2>
+  <table>
+    <tr><th>大問</th><th>題材</th><th>難易度・配点</th><th>入口の合図</th></tr>
+    <tr><td>2</td><td>スマホの電池残量のグラフ</td><td>A 5+5+5</td><td>「2分あたり1％」「5分あたり1％」→ 時間と％を行き来する</td></tr>
+    <tr><td>3</td><td>長方形の中の相似</td><td>A 5 / B 5+5</td><td>平行な2本の辺（BCとGD、EBとCH）にはさまれた相似</td></tr>
+    <tr><td>4</td><td>0〜7だけを使う数の列</td><td>A 5 / B 5+5</td><td>「8種類の数字」→ 一の位は8個ごとにひとまわり</td></tr>
+  </table>
+  <p>取り方: <b>2の3問と3(1)・4(1)の計25点を先に確実に</b>。3(2)(3)は(1)で出たCHを使う続きもの。4(2)(3)は8個ずつの行に分けて足せば手が止まらない。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (1)</span> 充電なしで120分、そのあと充電しながら <span class="type">A・5点｜グラフ（増える・減る）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>2分あたり1％減少</b>」と「<b>5分あたり1％増加</b>」。「減る％＝分÷2」「かかる分＝増える％×5」に直して書く → 120分後の残量と、17％までの時間が決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>2分で1％減るなら、1分では1/2％減る。120分なら 120÷2＝60％減る。</li>
+    <li>5分で1％増えるなら、7％増やすには 7×5＝35分かかる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>グラフの区切りごとに、時間と％の動きを表にする。
+      <table>
+        <tr><th>区間</th><th>時間</th><th>動き</th><th>残量</th></tr>
+        <tr><td>0〜120分（充電なし）</td><td>120分</td><td>120÷2＝60％減る</td><td>70→10％</td></tr>
+        <tr><td>120分〜ア（充電あり）</td><td>□分</td><td>17−10＝7％増える</td><td>10→17％</td></tr>
+      </table></li>
+    <li>7％増やすのにかかる時間は 5×7＝35分。</li>
+    <li>アは 120＋35＝<b>155</b>。</li>
+    <li>落としやすい所: グラフの120分の残量には数が書いていない。10％は自分で出して書きこむ。</li>
+  </ol>
+  <div class="ans">答え：155</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (2)</span> 音楽をきいていた時間 <span class="type">A・5点｜グラフ（時刻のもどし算）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>117分の動画</b>」と、終わりの時刻「<b>280</b>」。280分から117分をもどして書く → 2本目の動画が始まった時刻＝音楽が終わった時刻が決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>終わりの時刻と長さが分かれば、始まりの時刻は「終わり−長さ」で出る。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>2本目の動画は280分に終わる。長さは117分。始まりは 280−117＝163分。</li>
+    <li>音楽は、(1)のアの155分から163分まで。163−155＝<b>8分間</b>。</li>
+    <li>落としやすい所: 途中の充電の速さや41％は、この問いでは使わない。時刻だけで決まる。</li>
+  </ol>
+  <div class="ans">答え：8分間</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (3)</span> 充電が止まった時刻イ <span class="type">A・5点｜グラフ（つるかめ算・消去算）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>途中から充電ができていない</b>」と「<b>ちょうど電池残量が0％</b>」。117分を「充電あり□分＋充電なし△分」と図に置く → 41％からちょうど0％になる□が決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>充電ありの動画は1分で1/5％増える。充電なしの動画は1分で1/2％減る。</li>
+    <li>2種類の動きの合計時間と、全体の変化が分かっているときは、つるかめ算で分けられる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>2本目の動画は163分に41％から始まる（グラフの41の点）。充電ありを□分、充電なしを△分とする。
+      <svg viewBox="0 0 430 250" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+        <line x1="40" y1="210" x2="410" y2="210" stroke="#222" stroke-width="1.5"/>
+        <line x1="40" y1="20" x2="40" y2="210" stroke="#222" stroke-width="1.5"/>
+        <polyline points="40,62 115,44 391,210" fill="none" stroke="#222" stroke-width="2.5"/>
+        <line x1="115" y1="44" x2="115" y2="210" stroke="#1565c0" stroke-width="1.2" stroke-dasharray="5,4"/>
+        <line x1="40" y1="44" x2="115" y2="44" stroke="#1565c0" stroke-width="1.2" stroke-dasharray="5,4"/>
+        <text x="34" y="66" font-size="14" text-anchor="end" fill="#222">41</text>
+        <text x="34" y="48" font-size="14" text-anchor="end" fill="#d32f2f">?</text>
+        <text x="34" y="214" font-size="14" text-anchor="end" fill="#222">0</text>
+        <text x="40" y="230" font-size="14" text-anchor="middle" fill="#222">163</text>
+        <text x="115" y="230" font-size="15" text-anchor="middle" fill="#d32f2f" font-weight="bold">イ</text>
+        <text x="391" y="230" font-size="14" text-anchor="middle" fill="#222">280</text>
+        <text x="415" y="245" font-size="12" text-anchor="end" fill="#222">（分）</text>
+        <text x="78" y="105" font-size="13" text-anchor="middle" fill="#222">充電あり</text>
+        <text x="78" y="122" font-size="13" text-anchor="middle" fill="#d32f2f">□分</text>
+        <text x="270" y="100" font-size="13" text-anchor="middle" fill="#222">充電なし</text>
+        <text x="270" y="117" font-size="13" text-anchor="middle" fill="#222">△分</text>
+        <text x="215" y="160" font-size="13" text-anchor="middle" fill="#1565c0">□＋△＝117分</text>
+      </svg></li>
+    <li>117分ぜんぶを充電なしとする。117÷2＝58.5％減る。41％から58.5％は引けない。58.5−41＝17.5％ 足りない。</li>
+    <li>充電なし1分を充電あり1分に取りかえる。減る1/2％が、増える1/5％に変わる。1分あたり 1/2＋1/5＝7/10％ 多く残る。</li>
+    <li>17.5％をうめるには 17.5÷7/10＝25分。充電ありの□は<b>25分</b>。充電なしの△は 117−25＝92分。</li>
+    <li>イは 280−92＝<b>188</b>（163＋25 でも同じ）。</li>
+    <li>たしかめ。イの残量は 41＋25÷5＝46％。そこから 92÷2＝46％減って、ちょうど0％。</li>
+  </ol>
+  <div class="ans">答え：188</div>
+  <div class="tip">東京学参の解説は、□をA、△をBとおいた消去算（A＋B＝117 と 41＋A/5−B/2＝0）で B＝92 を出している。つるかめ算でも同じ 92分 になる。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (1)</span> BGとCDが交わる点H <span class="type">A・5点｜相似（ちょうちょ形）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>AD＝6cm</b>」と「<b>DG＝4cm</b>」。数を図に置くと、BCとDGが平行でHをはさむちょうちょ形が見える → 6：4 でCDが分けられる。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>平行な2本の線を、交わる2本の線でつなぐと、ちょうちょ形の相似ができる。平行な辺が 6：4 なら、ほかの辺も 6：4。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>BC＝AD＝6cm。BCとGDはどちらも横の線で平行。三角形BCHと三角形GDHは相似（ちょうちょ形）。
+      <svg viewBox="0 0 380 290" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="40,260 220,260 220,116" fill="#dbe9ff"/>
+        <polygon points="340,20 220,20 220,116" fill="#ffe0b2"/>
+        <rect x="40" y="20" width="180" height="240" fill="none" stroke="#222" stroke-width="2"/>
+        <line x1="220" y1="20" x2="340" y2="20" stroke="#222" stroke-width="2"/>
+        <line x1="40" y1="260" x2="340" y2="20" stroke="#222" stroke-width="2"/>
+        <line x1="40" y1="80" x2="220" y2="260" stroke="#222" stroke-width="1.2"/>
+        <text x="30" y="18" font-size="15" fill="#222">A</text>
+        <text x="214" y="14" font-size="15" fill="#222">D</text>
+        <text x="345" y="25" font-size="15" fill="#222">G</text>
+        <text x="25" y="275" font-size="15" fill="#222">B</text>
+        <text x="225" y="278" font-size="15" fill="#222">C</text>
+        <text x="27" y="85" font-size="15" fill="#222">E</text>
+        <text x="226" y="120" font-size="15" fill="#d32f2f" font-weight="bold">H</text>
+        <text x="130" y="278" font-size="14" text-anchor="middle" fill="#222">6cm</text>
+        <text x="280" y="14" font-size="14" text-anchor="middle" fill="#222">4cm</text>
+        <text x="230" y="195" font-size="14" fill="#d32f2f">③</text>
+        <text x="230" y="72" font-size="14" fill="#222">②</text>
+      </svg></li>
+    <li>相似比は BC：GD＝6：4＝3：2。だから CH：HD＝3：2。</li>
+    <li>CD＝AB＝8cm を 3＋2＝5 に分ける。CH は 8÷5×3＝<b>4.8cm</b>。</li>
+    <li>落としやすい所: DGはADの外側にのびた部分。AGの10cmを使うとずれる。</li>
+  </ol>
+  <div class="ans">答え：4.8［4 4/5，24/5］cm</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (2)</span> CEを3つに分ける比 EF：FI：IC <span class="type">B・5点｜相似・直角二等辺三角形</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>AE＝2cm</b>」と「垂直に交わる線」。EB＝6cm＝BC を図に置く → 三角形EBCは直角二等辺で、<b>CEは45°の線</b>と決まる。IはEBとCHのちょうちょ形、Fは直角二等辺三角形の斜辺のまん中で決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>直角二等辺三角形で、直角のかどから斜辺に垂直な線を引くと、斜辺のちょうどまん中に当たる。</li>
+    <li>同じ線の上の長さの比は、相似を2回使って「③：⑤：④」のように1本の目もりにそろえる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>EIとICの比。EBとCHはどちらもたての線で平行。三角形EBIと三角形CHIはちょうちょ形。EB：CH＝6：4.8＝5：4。だから EI：IC＝5：4。</li>
+    <li>CEをEの先へのばし、DAをAの先へのばした線と交わる点をJとする。三角形CEBと三角形JEAは相似で、EB：EA＝6：2＝3：1。EC が ⑨（5＋4）なら JE は ③。
+      <svg viewBox="0 0 430 290" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+        <rect x="100" y="20" width="180" height="240" fill="none" stroke="#222" stroke-width="2"/>
+        <line x1="280" y1="20" x2="400" y2="20" stroke="#222" stroke-width="2"/>
+        <line x1="100" y1="260" x2="400" y2="20" stroke="#222" stroke-width="1.5"/>
+        <line x1="40" y1="20" x2="100" y2="20" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5,4"/>
+        <line x1="40" y1="20" x2="100" y2="80" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5,4"/>
+        <line x1="100" y1="80" x2="280" y2="260" stroke="#d32f2f" stroke-width="2.5"/>
+        <line x1="280" y1="20" x2="160" y2="140" stroke="#222" stroke-width="1.5"/>
+        <polyline points="152,132 160,124 168,132" fill="none" stroke="#222" stroke-width="1"/>
+        <circle cx="160" cy="140" r="3.5" fill="#d32f2f"/>
+        <circle cx="200" cy="180" r="3.5" fill="#d32f2f"/>
+        <text x="32" y="16" font-size="15" fill="#1565c0">J</text>
+        <text x="94" y="14" font-size="15" fill="#222">A</text>
+        <text x="274" y="14" font-size="15" fill="#222">D</text>
+        <text x="405" y="25" font-size="15" fill="#222">G</text>
+        <text x="85" y="275" font-size="15" fill="#222">B</text>
+        <text x="285" y="278" font-size="15" fill="#222">C</text>
+        <text x="84" y="90" font-size="15" fill="#222">E</text>
+        <text x="140" y="155" font-size="15" fill="#222">F</text>
+        <text x="190" y="200" font-size="15" fill="#222">I</text>
+        <text x="286" y="120" font-size="15" fill="#222">H</text>
+        <text x="20" y="66" font-size="13" fill="#1565c0">JE＝③</text>
+        <text x="140" y="96" font-size="13" fill="#d32f2f">EI＝⑤</text>
+        <text x="228" y="196" font-size="13" fill="#d32f2f">IC＝④</text>
+        <text x="70" y="14" font-size="12" text-anchor="middle" fill="#1565c0">2cm</text>
+        <text x="190" y="14" font-size="12" text-anchor="middle" fill="#222">6cm</text>
+        <text x="340" y="14" font-size="12" text-anchor="middle" fill="#222">4cm</text>
+      </svg></li>
+    <li>JE：EI：IC＝③：⑤：④。JCは全部で ⑫。</li>
+    <li>JA＝AE＝2cm。だから JD＝2＋6＝8cm で、DC＝8cm と同じ。三角形JDCは直角二等辺三角形。DFは直角のかどDから斜辺JCへの垂線なので、Fは JC のまん中。JF＝FC＝⑫÷2＝⑥。</li>
+    <li>EF＝⑥−③＝③。FI＝⑥−④＝②。IC＝④。EF：FI：IC＝<b>3：2：4</b>。</li>
+  </ol>
+  <div class="ans">答え：3：2：4</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (3)</span> 四角形FIHDの面積 <span class="type">B・5点｜面積比（三角形から引く）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は求める形「<b>四角形FIHD</b>」と、(1)(2)で出た「CH＝4.8cm」「FI：IC＝2：4」。四角形を「三角形FCD−三角形ICH」と直して書く → 2つの辺の比のかけ算で小さい三角形が決まる。(2)の比をそのまま使う続きの問い。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>かどを共有する2つの三角形の面積比は、そのかどをはさむ2辺の比のかけ算。CIがCFの4/6、CHがCDの3/5なら、面積は 4/6×3/5 倍。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>三角形FCDは直角二等辺三角形。CD＝8cmを底辺にすると、高さ（FからCDまで）は4cm。面積は 8×4÷2＝16cm²。
+      <svg viewBox="0 0 380 290" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="100,140 140,180 220,116 220,20" fill="#ffe0b2"/>
+        <polygon points="140,180 220,260 220,116" fill="#dbe9ff"/>
+        <rect x="40" y="20" width="180" height="240" fill="none" stroke="#222" stroke-width="2"/>
+        <line x1="220" y1="20" x2="340" y2="20" stroke="#222" stroke-width="1.2"/>
+        <line x1="40" y1="260" x2="340" y2="20" stroke="#222" stroke-width="1.2"/>
+        <line x1="40" y1="80" x2="220" y2="260" stroke="#222" stroke-width="1.5"/>
+        <line x1="220" y1="20" x2="100" y2="140" stroke="#222" stroke-width="1.5"/>
+        <polygon points="100,140 140,180 220,116 220,20" fill="none" stroke="#d32f2f" stroke-width="2.5"/>
+        <line x1="100" y1="140" x2="220" y2="140" stroke="#1565c0" stroke-width="1.2" stroke-dasharray="5,4"/>
+        <text x="30" y="18" font-size="15" fill="#222">A</text>
+        <text x="214" y="14" font-size="15" fill="#222">D</text>
+        <text x="345" y="25" font-size="15" fill="#222">G</text>
+        <text x="25" y="275" font-size="15" fill="#222">B</text>
+        <text x="225" y="278" font-size="15" fill="#222">C</text>
+        <text x="27" y="85" font-size="15" fill="#222">E</text>
+        <text x="80" y="150" font-size="15" fill="#222">F</text>
+        <text x="128" y="200" font-size="15" fill="#222">I</text>
+        <text x="226" y="120" font-size="15" fill="#222">H</text>
+        <text x="160" y="134" font-size="13" text-anchor="middle" fill="#1565c0">4cm</text>
+        <text x="230" y="200" font-size="13" fill="#222">4.8cm</text>
+        <text x="180" y="105" font-size="13" text-anchor="middle" fill="#d32f2f">FIHD</text>
+        <text x="200" y="215" font-size="13" text-anchor="middle" fill="#1565c0">ICH</text>
+      </svg></li>
+    <li>三角形ICHは、三角形FCDとかどCを共有している。CI：CF＝4：6、CH：CD＝4.8：8＝3：5。</li>
+    <li>三角形ICHの面積は 16×4/6×3/5＝<b>6.4cm²</b>。</li>
+    <li>四角形FIHDは 16−6.4＝<b>9.6cm²</b>。</li>
+  </ol>
+  <div class="ans">答え：9.6［9 3/5，48/5］cm²</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (1)</span> 100は何番目 <span class="type">A・5点｜数の列（8個でひとまわり）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>8種類の数字</b>」と、列の終わりの「<b>77, 100</b>」。8と9が飛ばされる → 1けた・2けたの個数を数えて書く。100の前までに何個あるかが決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>0〜7だけを使うと、十の位も一の位も8通り。10〜17、20〜27、…のように、一の位は8個ごとにひとまわりする。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>1けたは 1〜7 の7個。</li>
+    <li>2けたは、十の位が1〜7の7通り、一の位が0〜7の8通り。7×8＝56個。</li>
+    <li>77までで 7＋56＝63個。100はその次なので<b>64番目</b>。</li>
+    <li>別の見方: 0〜77 の「0」も入れると 8×8＝64個。0を除くと77は63番目。東京学参の解説は 8×8×1＝64 の形。</li>
+    <li>落としやすい所: 2けたの十の位に0は使えない。7×8 を 8×8 にすると1個ずれる。</li>
+  </ol>
+  <div class="ans">答え：64番目</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (2)</span> 1から77までの和 <span class="type">B・5点｜数の列（行ごとの和）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>1から順に77まで</b>」。一の位が0〜7でひとまわりするので、8個ずつの行に直して書く → 1行ごとの和が80ずつ増えると決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>10＋11＋…＋17 と 20＋21＋…＋27 をくらべると、8個どれも10ずつ大きい。行の和は 10×8＝80 ずつ増える。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>十の位ごとに1行にならべ、行の和を書く。
+      <table>
+        <tr><th>行</th><th>ならぶ数</th><th>行の和</th></tr>
+        <tr><td>1けた</td><td>1〜7</td><td>28</td></tr>
+        <tr><td>10の行</td><td>10〜17</td><td>108</td></tr>
+        <tr><td>20の行</td><td>20〜27</td><td>188</td></tr>
+        <tr><td>…</td><td>…</td><td>80ずつ増える</td></tr>
+        <tr><td>60の行</td><td>60〜67</td><td>508</td></tr>
+        <tr><td>70の行</td><td>70〜77</td><td>588</td></tr>
+      </table></li>
+    <li>行の和をたす。28＋108＋188＋268＋348＋428＋508＋588＝<b>2464</b>。</li>
+    <li>別の見方（東京学参の別解）: どの行にも一の位の 0〜7 の和 28 がある。8行で 28×8。十の位の分は 10×8＋20×8＋…＋70×8＝280×8。合わせて 28×8＋280×8＝28×88＝2464。</li>
+  </ol>
+  <div class="ans">答え：2464</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (3)</span> はじめて2026を超えるのは何番目 <span class="type">B・5点｜数の列（和を引いてもどる）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>はじめて2026を超え</b>」と、(2)の「<b>2464</b>」。2464は2026より大きい → 77から行をもどして書く。70の行を引いた残りから、1個ずつたし直す。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>「はじめて超える」は、たした結果がその数より大きくなる最初の1個。ちょうど同じなら、まだ超えていない。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>70の行（588）を引くと、67までの和は 2464−588＝1876。67は 7＋8×6＝55番目。</li>
+    <li>70の行を1個ずつたす。
+      <table>
+        <tr><th>たす数</th><th>何番目</th><th>ここまでの和</th><th>2026を超えた？</th></tr>
+        <tr><td>70</td><td>56</td><td>1946</td><td>まだ</td></tr>
+        <tr><td>71</td><td>57</td><td>2017</td><td>まだ</td></tr>
+        <tr><td>72</td><td>58</td><td><b>2089</b></td><td>超えた</td></tr>
+      </table></li>
+    <li>はじめて超えるのは72をたしたとき。<b>58番目</b>。</li>
+  </ol>
+  <div class="ans">答え：58番目</div>
+</section>
+
+<section class="card card-summary">
+  <h2><span class="qid">2〜4</span> まとめ</h2>
+  <ul>
+    <li>「○分あたり1％」は、「％＝分÷○」「分＝％×○」に直して表に書く。</li>
+    <li>平行な2本の辺を見つけたら、ちょうちょ形の相似で比を出す。比が2つ出たら1本の目もりにそろえる。</li>
+    <li>使える数字が8種類なら、8個ずつの行にならべて数える・たす。</li>
+  </ul>
+</section>
+</div>
+<div class="daimon" id="5"><h1 class="dtitle">大問5（コイン投げの勝ち方・場合の数）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">5</span> この回の全体像（大問5） <span class="type">A 5点／B 10点／C 0点</span></h2>
+  <table><tr><th>小問</th><th>聞かれていること</th><th>難易度・配点</th><th>入口の合図</th></tr>
+  <tr><td>5 (1)</td><td>3点で勝つ出方</td><td>A 5</td><td>最後の1回は表に決まる。その前を数える</td></tr>
+  <tr><td>5 (2)</td><td>5点で勝つ出方</td><td>B 5</td><td>「2点ずつ」の6通りが土台になる</td></tr>
+  <tr><td>5 (3)</td><td>勝つ出方の全部</td><td>B 5</td><td>勝つときの点数（3・4・5・6点）で分けて足す</td></tr></table>
+  <p>取り方: <b>(1)は確実に取る</b>。(2)(3)は「2点ずつになる6通り」が書けたら同じ形のくり返しなので、そこまで進める価値がある。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (1)</span> 栄くんが3点取って勝つ出方 <span class="type">A・5点｜場合の数（書き出し）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>3点先に取った方の勝ち</b>」と「ただし、得点が2点ずつになった場合は」。2対2になると3点では勝てない → 3対0と<b>3対1だけ</b>を書き出す。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>勝負が決まった瞬間に、コイン投げは終わる。だから最後の1回は、勝った人の点になる。3対1で栄くんが勝つなら、4回目は表に決まる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>表を○、裏を×と書く。栄くんの点は○の数。</li>
+    <li>3対0のとき。○○○の1通り。</li>
+    <li>3対1のとき。4回目は○。前の3回は○2つと×1つ。×の場所は3か所ある。
+<pre class="fig">×○○○　○×○○　○○×○</pre></li>
+    <li>3対2は数えない。2対2になった時点で「2点差をつけた方の勝ち」に変わるから。合わせて 1＋3＝4通り。</li>
+  </ol>
+  <div class="ans">答え：4通り</div>
+  <div class="tip">コツ：落としやすいのは、○○○×のように「もう勝っているのに続けた」形を数えること。最後の1回は勝った人の点、と先に決めておく。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (2)</span> 栄くんが5点取って勝つ出方 <span class="type">B・5点｜場合の数（積の法則）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>得点が2点ずつになった場合</b>」と「<b>2点差をつけた方の勝ち</b>」。5点で勝つのは5対3だけ → <b>2対2→3対3→5対3</b>の順に、かけ算でつなぐ。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>「Aのしかたが6通り、そのあとBのしかたが2通り」なら、全部で 6×2＝12通り。順に起こることは、かけ算でつなげる。</li>
+    <li>2対2から2点差がつく前に5点になるには、いったん3対3を通る。2対2から○○なら4対2で、もう勝負が終わっている。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>2対2になる出方を書く。4回で○2つ×2つ。
+<pre class="fig">○○××　○×○×　○××○
+×○○×　×○×○　××○○　→ 6通り</pre></li>
+    <li>2対2から3対3へ。次の2回が○×か×○の<b>2通り</b>（○○や××だと、そこで勝負が終わる）。</li>
+    <li>3対3から5対3へ。次の2回が○○の1通り。</li>
+    <li>かけ算でつなぐ。6×2×1＝12通り。</li>
+  </ol>
+  <div class="ans">答え：12通り</div>
+  <div class="tip">コツ：手を付けるかどうかの合図は「2対2になる6通り」が書けるかどうか。書けたら、あとは「1点ずつ取り合う2通り」をかけるだけ。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (3)</span> 栄くんが勝つ出方の全部 <span class="type">B・5点｜場合の数（場合分け）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>6点先に取った方を勝ち</b>」。勝ちの終わり方は3点・4点・5点・6点のどれか → <b>勝つ点数で分けた表</b>を作り、(1)(2)の答えをそのまま使う。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>2対2のあとは「○×か×○で1点ずつ（2通り）」をくり返す。1回くり返すごとに、通り数が2倍になる。</li>
+    <li>6点で勝つのは2つの形がある。4対4から○○で6対4（2点差）と、5対5から○で6対5（6点先取）。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>勝つ点数で分けて表にする。終わりは「6点を先に取った」ところ。
+<table>
+<tr><th>栄くんの勝ち方</th><th>通る道すじ</th><th>通り数</th></tr>
+<tr><td>3対0・3対1</td><td>(1)</td><td>4</td></tr>
+<tr><td>4対2</td><td>2対2 → ○○</td><td>6×1＝6</td></tr>
+<tr><td>5対3</td><td>2対2 → 3対3 → ○○</td><td>6×2＝12</td></tr>
+<tr><td>6対4</td><td>2対2 → 3対3 → 4対4 → ○○</td><td>6×2×2＝24</td></tr>
+<tr><td>6対5</td><td>2対2 → 3対3 → 4対4 → 5対5 → ○</td><td>6×2×2×2＝48</td></tr>
+</table></li>
+    <li>5対5から先は「2点差」まで待たない。次に○が出れば6点で栄くんの勝ち。だから最後は○の1回だけ。</li>
+    <li>全部たす。4＋6＋12＋24＋48＝<b>94</b>通り。</li>
+  </ol>
+  <div class="ans">答え：94通り</div>
+  <div class="tip">コツ：6対5の形を落としやすい。3つ目のルール「6点先に取った方」が、5対5のときだけ効いてくる。表の最後の行で終わりの条件を確かめる。</div>
+</section>
+</div>

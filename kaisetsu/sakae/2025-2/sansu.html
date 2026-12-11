@@ -1,0 +1,606 @@
+<!-- generated kakomon sakae/2025-2/sansu kaisetsu (scripts/kaisetsu/kakomon/assemble.py) -->
+<nav class="toc"><b>目次</b><ul><li><a href="#1">大問1（計算・逆算・食塩水・通過算・売買損益・分数の列・おうぎ形・回転体の体積）</a></li>
+<li><a href="#2-3-4">大問2〜4（ます目の数の並び・三角形の相似と面積比・7枚のカードで4けたの整数）</a></li>
+<li><a href="#5">大問5（水そうとおもり・グラフ）</a></li></ul></nav>
+<div class="daimon" id="1"><h1 class="dtitle">大問1（計算・逆算・食塩水・通過算・売買損益・分数の列・おうぎ形・回転体の体積）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">1</span> この回の全体像（大問1） <span class="type">A 40点／B 0点／C 0点</span></h2>
+  <table>
+    <tr><th>小問</th><th>題材</th><th>難易度・配点</th><th>入口の合図</th></tr>
+    <tr><td>(1)</td><td>分数と小数の計算</td><td>A 5</td><td>6/5 をかっこの中に分けてかける</td></tr>
+    <tr><td>(2)</td><td>逆算</td><td>A 5</td><td>「＝9」から外側の順にもどす</td></tr>
+    <tr><td>(3)</td><td>食塩水に食塩を入れる</td><td>A 5</td><td>食塩＝100％の食塩水と見て面積図</td></tr>
+    <tr><td>(4)</td><td>列車の追いこし</td><td>A 5</td><td>2本の長さの和 240m を速さの差で進む</td></tr>
+    <tr><td>(5)</td><td>値引きと売れ残り</td><td>A 5</td><td>はじめの60個だけで利益60000円</td></tr>
+    <tr><td>(6)</td><td>分子と分母が変わる分数の列</td><td>A 5</td><td>□番目の分子と分母を式にする</td></tr>
+    <tr><td>(7)</td><td>おうぎ形から三角形を引く</td><td>A 5</td><td>150度の外側は30度＝正三角形の半分</td></tr>
+    <tr><td>(8)</td><td>回転体の体積</td><td>A 5</td><td>半径1・2・3の円柱に分ける</td></tr>
+  </table>
+  <p>取り方: <b>8問すべてA</b>。計算の(1)(2)を手早く終え、(5)(7)(8)の図を描く時間を残す。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (1)</span> 分数と小数がまざった計算 <span class="type">A・5点｜四則計算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>6/5×(3.25−11/4×0.5)</b>」と「<b>4÷(7/6＋1.25×1.2)</b>」。前半は 6/5 をかっこの中の2つに分けてかける → 3.9−1.65 に直して書く。後半はかっこの中を分数にそろえる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>かっこの外のかけ算は、中の1つずつに分けてかけてよい。6/5×(3−1) は 6/5×3−6/5×1 と同じ。</li>
+    <li>1.25×1.2 は 1.5。7/6 は小数にするとわり切れないので、分数のまま進める。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>前半を分けてかける。
+<pre class="fig">6/5×3.25 ＝ 3.9
+6/5×11/4×0.5 ＝ 1.65
+前半 ＝ 3.9−1.65 ＝ 2.25</pre></li>
+    <li>後半のかっこの中を出す。7/6＋1.5＝7/6＋9/6＝16/6＝8/3。だから 4÷8/3＝4×3/8＝1.5。</li>
+    <li>引く。2.25−1.5＝<b>0.75</b>。分数なら 3/4。</li>
+    <li>落としやすいのは、7/6 を 1.16… と小数にしてしまうこと。わり切れない数は分数のまま計算する。</li>
+  </ol>
+  <div class="ans">答え：3/4［0.75］</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (2)</span> □をふくむ式の逆算 <span class="type">A・5点｜逆算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>20.25÷</b>」と「<b>＝9</b>」。かっこの中全体は 20.25÷9 に直して書く → 2.25。そこから＋2、×5/3 の順にもどす。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>「20.25÷（かたまり）＝9」なら、かたまり＝20.25÷9。たとえば「12÷□＝3」なら □＝12÷3＝4。わる数をもどすときは、かけ算でなく、わり算になる。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>かっこの中全体を出す。20.25÷9＝2.25。</li>
+    <li>＋2 をもどす。2.25−2＝0.25。これが □×5/3。</li>
+    <li>×5/3 をもどす。0.25÷5/3＝0.25×3/5＝<b>0.15</b>。分数なら 3/20。</li>
+    <li>確かめ。0.15×5/3＝0.25。0.25＋2＝2.25。20.25÷2.25＝9。合っている。落としやすいのは、最後を ×5/3 にしてしまうこと。</li>
+  </ol>
+  <div class="ans">答え：3/20［0.15］</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (3)</span> 食塩を入れすぎた食塩水 <span class="type">A・5点｜食塩水・面積図</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>食塩を6g入れて</b>」と「<b>5％の食塩水にする予定</b>」。食塩は 100％の食塩水に直して書く → 4％と100％をまぜる面積図で、はじめの食塩水の重さが出る。2回目は同じ図で 8.8％にする。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>食塩だけを入れるのは、「100％の食塩水」をまぜるのと同じ。</li>
+    <li>2つの食塩水をまぜる面積図では、重さ×（濃さの差）が左右で同じになる。たとえば 4％と100％を 5％にするなら、差は 1％と 95％。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>予定の図を書く。4％の食塩水□gと、100％の食塩6gをまぜて5％。差は 5−4＝1 と 100−5＝95。
+<pre class="fig">4％ の食塩水 □g  … 差 1％
+100％ の食塩 6g  … 差 95％
+□×1 ＝ 6×95 → □ ＝ 570（g）</pre></li>
+    <li>はじめの食塩水は <b>570g</b>。</li>
+    <li>実際の図を書く。570gの4％に、100％の食塩□gを入れて8.8％。差は 8.8−4＝4.8 と 100−8.8＝91.2。
+<pre class="fig">570×4.8 ＝ □×91.2
+□ ＝ 570×4.8÷91.2 ＝ 30（g）</pre></li>
+    <li>確かめ。食塩は 570×0.04＋30＝52.8g。全体は 600g。52.8÷600＝0.088。8.8％で合っている。落としやすいのは、2回目も 6g を使ってしまうこと。入れたのは□gだけ。</li>
+  </ol>
+  <div class="ans">答え：30g</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (4)</span> 特急列車が普通列車を追いこす <span class="type">A・5点｜通過算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>追いついてから追い抜くのに40秒</b>」と2本の長さ「110m」「130m」。追いこしは長さの和 240m を<b>速さの差</b>で進むと直して書く → 速さの差が出る。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>追いこすときは、2本の列車の長さの和だけ、速いほうが前に出る。進む速さは「速さの差」。</li>
+    <li>秒速を時速に直すときは ×3.6。秒速1mは、1時間で 3600m＝3.6km。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>速さの差を出す。(110＋130)÷40＝240÷40＝秒速6m。</li>
+    <li>普通列車の秒速を出す。時速60km は 60000÷3600＝50/3（m）。</li>
+    <li>特急列車の秒速は 50/3＋6＝68/3（m）。時速に直すと 68/3×3.6＝<b>81.6</b>（km）。</li>
+    <li>確かめ。秒速6mの差は時速21.6km。60＋21.6＝81.6 で同じ。落としやすいのは、長さの和でなく 130m だけを使うこと。</li>
+  </ol>
+  <div class="ans">答え：時速81.6km</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (5)</span> 値引きして売った品物の売れ残り <span class="type">A・5点｜売買損益・面積図</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>60個売れました</b>」と「<b>全体で60000円の利益</b>」。はじめの60個の利益は 1000×60＝60000円。だから残り40個は「もうけ0」と直して書く → 値引きの利益と売れ残りの損が同じになる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>売れ残りは、仕入れ値の分だけ損になる。1個2000円で仕入れたなら、1個売れ残るごとに2000円の損。</li>
+    <li>500円値引きすると、売り値は2500円。1個の利益は 2500−2000＝500円。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>はじめの60個の利益を出す。(3000−2000)×60＝60000円。これで全体の利益とちょうど同じ。</li>
+    <li>残りの40個は、もうけが0。売れた分の利益（上）と、売れ残りの損（下）の面積が同じになる。
+<svg viewBox="0 20 440 190" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block">
+  <rect id="q1_5_up" x="40" y="55" width="256" height="25" fill="#dbe9ff" stroke="#222" stroke-width="1.5"/>
+  <rect id="q1_5_dn" x="296" y="80" width="64" height="100" fill="#ffe0b2" stroke="#222" stroke-width="1.5"/>
+  <line x1="30" y1="80" x2="380" y2="80" stroke="#222" stroke-width="1.5"/>
+  <text x="168" y="72" font-size="13" text-anchor="middle" fill="#222">値引きして売れた分</text>
+  <text x="20" y="72" font-size="12" text-anchor="middle" fill="#222">500円</text>
+  <text x="328" y="120" font-size="12" text-anchor="middle" fill="#222">売れ</text>
+  <text x="328" y="136" font-size="12" text-anchor="middle" fill="#222">残り</text>
+  <text x="385" y="135" font-size="12" text-anchor="start" fill="#222">2000円</text>
+  <text x="168" y="100" font-size="12" text-anchor="middle" fill="#1565c0">利益（上）</text>
+  <text x="290" y="160" font-size="12" text-anchor="end" fill="#d32f2f">損（下）</text>
+  <text x="168" y="36" font-size="13" text-anchor="middle" fill="#222">40−□ 個</text>
+  <text x="328" y="200" font-size="13" text-anchor="middle" fill="#d32f2f" font-weight="bold">□ 個</text>
+  <line x1="40" y1="42" x2="296" y2="42" stroke="#222" stroke-width="1"/>
+  <line x1="296" y1="188" x2="360" y2="188" stroke="#d32f2f" stroke-width="1"/>
+</svg></li>
+    <li>たての長さは 500円：2000円＝1：4。面積が同じなので、横の長さ（個数）は反対の <b>4：1</b>。</li>
+    <li>40個を4：1に分ける。売れ残りは 40÷5＝<b>8</b>個。</li>
+    <li>確かめ。売れたのは32個で、利益は 500×32＝16000円。売れ残りの損は 2000×8＝16000円。差し引き0で合っている。落としやすいのは、売れ残りを「損0円」として計算すること。</li>
+  </ol>
+  <div class="ans">答え：8個</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (6)</span> 分子が増え分母が減る分数の列 <span class="type">A・5点｜規則性</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>分子が10ずつ増え、分母が10ずつ減って</b>」と「<b>1より大きい</b>」。□番目の分子と分母を式に直して書く → 「分子＞分母」になる最初の□をさがす。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>分数が1より大きいのは、分子が分母より大きいとき。たとえば 11/10 は1より大きく、9/10 は1より小さい。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>□番目の分子と分母を表にする。
+<table>
+  <tr><th>何番目</th><th>1</th><th>2</th><th>3</th><th>□</th></tr>
+  <tr><td>分子</td><td>1</td><td>11</td><td>21</td><td>10×□−9</td></tr>
+  <tr><td>分母</td><td>2025</td><td>2015</td><td>2005</td><td>2035−10×□</td></tr>
+</table></li>
+    <li>分子と分母が同じになる□をさがす。10×□−9＝2035−10×□。両方に 10×□ と 9 をたすと、20×□＝2044。</li>
+    <li>□＝2044÷20＝102.2。102番目はまだ分子が小さい。だから <b>103番目</b>から1より大きい。</li>
+    <li>確かめ。102番目は 1011/1015 で1より小さい。103番目は 1021/1005 で1より大きい。落としやすいのは、102.2 を切り捨てて102と答えること。</li>
+  </ol>
+  <div class="ans">答え：103番目</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (7)</span> おうぎ形から三角形を引いた部分 <span class="type">A・5点｜平面図形・おうぎ形</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>角AOBが150度</b>」と「<b>半径6cm</b>」。色の部分は おうぎ形−三角形OAB に直して書く。三角形の高さは、150度の外側の30度から出す → <b>正三角形の半分</b>で高さ3cm。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>30度・60度・90度の三角形は、正三角形を半分にした形。いちばん短い辺は、いちばん長い辺の半分になる。</li>
+    <li>おうぎ形の面積＝半径×半径×3.14×（中心角÷360）。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>AOを左にのばし、Bからまっすぐ下ろした線（高さ）をかく。のばした線とOBのあいだの角は 180−150＝30度。
+<svg viewBox="30 10 400 220" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block">
+  <path id="q1_7_sec" d="M220,200 L400,200 A180,180 0 0 0 64.1,110 Z" fill="#ffe0b2" stroke="none"/>
+  <polygon id="q1_7_tri" points="220,200 400,200 64.1,110" fill="#dbe9ff" stroke="none"/>
+  <path d="M220,200 L400,200 A180,180 0 0 0 64.1,110 Z" fill="none" stroke="#222" stroke-width="1.8"/>
+  <line x1="400" y1="200" x2="64.1" y2="110" stroke="#222" stroke-width="1.8"/>
+  <line x1="64.1" y1="110" x2="64.1" y2="200" stroke="#d32f2f" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <line x1="64.1" y1="200" x2="220" y2="200" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <polyline points="64.1,190 74.1,190 74.1,200" fill="none" stroke="#d32f2f" stroke-width="1.2"/>
+  <path d="M235,200 A15,15 0 0 0 207,192.5" fill="none" stroke="#222" stroke-width="1.2"/>
+  <text x="228" y="180" font-size="13" fill="#222">150°</text>
+  <path d="M190,200 A30,30 0 0 1 194,185" fill="none" stroke="#1565c0" stroke-width="1.2"/>
+  <text x="160" y="194" font-size="13" fill="#1565c0">30°</text>
+  <text x="44" y="108" font-size="15" fill="#222">B</text>
+  <text x="212" y="220" font-size="15" fill="#222">O</text>
+  <text x="404" y="212" font-size="15" fill="#222">A</text>
+  <text x="300" y="220" font-size="13" text-anchor="middle" fill="#222">6cm</text>
+  <text x="112" y="172" font-size="13" fill="#222">6cm</text>
+  <text x="38" y="160" font-size="13" fill="#d32f2f" font-weight="bold">3cm</text>
+  <text x="250" y="80" font-size="13" text-anchor="middle" fill="#222">色の部分</text>
+</svg></li>
+    <li>Bの下の三角形は、30度・60度・90度の正三角形の半分。OB＝6cm なので、高さは 6÷2＝<b>3cm</b>。</li>
+    <li>三角形OABは、底辺OA＝6cm、高さ3cm。面積は 6×3÷2＝9（cm²）。</li>
+    <li>おうぎ形は 6×6×3.14÷360×150＝47.1（cm²）。色の部分は 47.1−9＝<b>38.1</b>（cm²）。</li>
+    <li>落としやすいのは、高さを OB の6cmにしてしまうこと。高さは底辺OAの線に直角な長さ。</li>
+  </ol>
+  <div class="ans">答え：38.1cm²</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (8)</span> H形の図形を回転させた立体 <span class="type">A・5点｜回転体の体積</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>直線ℓを軸に1回転</b>」と「<b>1辺の長さが1cmの正方形</b>」。軸からの距離 1cm・2cm・3cm を図に置く → 半径1・2・3の円柱の足し引きで体積が出る。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>長方形を、1辺を軸にして回すと円柱になる。軸からはなれた長方形を回すと、まん中に穴があいた円柱（ドーナツ形）になる。</li>
+    <li>3.14 のかけ算は最後に1回だけにする。「半径×半径×高さ」の数を先にまとめる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>軸からの距離を書きこむ。ℓに接する列は 0〜1cm、まん中の1個は 1〜2cm、いちばん左の列は 2〜3cm。右側は回したときの切り口（左右対称）。
+<svg viewBox="40 10 340 215" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block">
+  <rect x="80" y="40" width="40" height="120" fill="#dbe9ff" stroke="#222" stroke-width="1.5"/>
+  <rect x="120" y="80" width="40" height="40" fill="#dbe9ff" stroke="#222" stroke-width="1.5"/>
+  <rect x="160" y="40" width="40" height="120" fill="#dbe9ff" stroke="#222" stroke-width="1.5"/>
+  <line x1="80" y1="80" x2="200" y2="80" stroke="#222" stroke-width="1"/>
+  <line x1="80" y1="120" x2="200" y2="120" stroke="#222" stroke-width="1"/>
+  <rect x="200" y="40" width="40" height="120" fill="none" stroke="#888" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <rect x="240" y="80" width="40" height="40" fill="none" stroke="#888" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <rect x="280" y="40" width="40" height="120" fill="none" stroke="#888" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <rect id="q1_8_hole1" x="120" y="40" width="40" height="40" fill="#ffe0b2" stroke="#d32f2f" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <rect id="q1_8_hole2" x="120" y="120" width="40" height="40" fill="#ffe0b2" stroke="#d32f2f" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <line x1="200" y1="20" x2="200" y2="185" stroke="#222" stroke-width="2"/>
+  <text x="205" y="24" font-size="14" fill="#222">ℓ</text>
+  <text x="140" y="65" font-size="12" text-anchor="middle" fill="#d32f2f">空き</text>
+  <text x="140" y="145" font-size="12" text-anchor="middle" fill="#d32f2f">空き</text>
+  <line x1="80" y1="175" x2="200" y2="175" stroke="#222" stroke-width="1"/>
+  <line x1="80" y1="170" x2="80" y2="180" stroke="#222" stroke-width="1"/>
+  <line x1="120" y1="170" x2="120" y2="180" stroke="#222" stroke-width="1"/>
+  <line x1="160" y1="170" x2="160" y2="180" stroke="#222" stroke-width="1"/>
+  <text x="80" y="198" font-size="12" text-anchor="middle" fill="#222">3</text>
+  <text x="120" y="198" font-size="12" text-anchor="middle" fill="#222">2</text>
+  <text x="160" y="198" font-size="12" text-anchor="middle" fill="#222">1</text>
+  <text x="200" y="198" font-size="12" text-anchor="middle" fill="#222">0</text>
+  <text x="140" y="218" font-size="12" text-anchor="middle" fill="#222">軸からの距離（cm）</text>
+  <text x="340" y="104" font-size="12" fill="#888">切り口</text>
+</svg></li>
+    <li>まず、全部うまった形と考える。半径3cm・高さ3cm の円柱で、3×3×3＝27（×3.14）。</li>
+    <li>上の段と下の段には、軸から1〜2cmのところに空きがある。半径2cm・高さ1cmの円柱2つ分を引く。2×2×2＝8（×3.14）。</li>
+    <li>引きすぎた分をもどす。軸から0〜1cmの部分はうまっている。半径1cm・高さ1cmの円柱2つ分をたす。1×1×2＝2（×3.14）。</li>
+    <li>27−8＋2＝21。体積は 21×3.14＝<b>65.94</b>（cm³）。</li>
+    <li>落としやすいのは、半径2cmの円柱を引いたあと、ℓに接する列の分をもどし忘れること。</li>
+  </ol>
+  <div class="ans">答え：65.94cm³</div>
+</section>
+</div>
+<div class="daimon" id="2-3-4"><h1 class="dtitle">大問2〜4（ます目の数の並び・三角形の相似と面積比・7枚のカードで4けたの整数）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">2〜4</span> この回の全体像（担当の大問） <span class="type">A 35点／B 10点／C 0点</span></h2>
+  <table><tr><th>大問</th><th>題材</th><th>難易度・配点</th><th>入口の合図</th></tr>
+  <tr><td>2</td><td>ます目に入れた整数の並び（図1はななめ、図2は正方形のかぎ形）</td><td>A 5+5+5</td><td>図1は1行目の数、図2は1列目・1行目の平方数（1，4，9，16，25）</td></tr>
+  <tr><td>3</td><td>三角形の中の相似と面積の比</td><td>A 5+5 / B 5</td><td>「真ん中の点」→ 平行な補助線を1本引く</td></tr>
+  <tr><td>4</td><td>0，1，2，2，3，4，5のカードで4けたの整数</td><td>A 5+5 / B 5</td><td>「2が2枚」→ 2を使う場所で分けて数える</td></tr></table>
+  <p>取り方: <b>大問2の3問と、大問3・4の(1)(2)はAで、7問とも取りたい</b>。大問3(3)は(1)と同じ「平行線を引く」を2回くり返せば届く。大問4(3)は(2)の72個が使えると気づけば手を付けてよい。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (1)</span> 図1の1行目11列目の数 <span class="type">A・5点｜規則性（ななめに並ぶ数）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は図1の「<b>1行目</b>」の数 1，3，6，10，15。差が2，3，4，5とふえる → <b>11列目は 1から11までの和</b>と直して書く。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>図1は、左下から右上へ、ななめの列に順に数を入れている（2→3、4→5→6）。ななめの列の長さは 1個，2個，3個，…とふえる。</li>
+    <li>1から11までの和は（1＋11）×11÷2 で出せる。1から4なら（1＋4）×4÷2＝10。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>1行目の数を見る。1，3，6，10，15。4列目の10は 1＋2＋3＋4、5列目の15は 1＋2＋3＋4＋5。</li>
+    <li>□列目の数は、1から□までの和。11列目は 1＋2＋3＋…＋11。</li>
+    <li>（1＋11）×11÷2＝<b>66</b>。</li>
+    <li>落としやすい所: 1行目は、ななめの列のいちばん最後の数。1から10まででやめると55になる。</li>
+  </ol>
+  <div class="ans">答え：66</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (2)</span> 図2で2025は何行目何列目か <span class="type">A・5点｜規則性（平方数のかぎ形）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は図2の端の数「1」「<b>9</b>」「<b>25</b>」（1列目）と「4」「16」（1行目）。どれも平方数 → 2025＝45×45 と直して書く。45は奇数だから1列目。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>同じ数を2回かけた数を平方数という。3×3＝9、5×5＝25。</li>
+    <li>2025は 45×45。45×45＝（40＋5）×（40＋5）でも確かめられる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>図2の平方数の場所を書き出す。
+      <table><tr><th>平方数</th><th>1×1＝1</th><th>2×2＝4</th><th>3×3＝9</th><th>4×4＝16</th><th>5×5＝25</th></tr>
+      <tr><td>場所</td><td>1行目1列目</td><td>1行目2列目</td><td><b>3行目1列目</b></td><td>1行目4列目</td><td><b>5行目1列目</b></td></tr></table></li>
+    <li>□×□ は、□が奇数なら「□行目1列目」、偶数なら「1行目□列目」にある。</li>
+    <li>2025を分ける。2025＝5×5×9×9＝45×45。</li>
+    <li>45は奇数。だから2025は <b>45行目1列目</b>。</li>
+    <li>落としやすい所: 偶数と奇数で、平方数のある場所が1列目と1行目で入れかわる。表の2つの例で確かめてから書く。</li>
+  </ol>
+  <div class="ans">答え：45行目1列目</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (3)</span> 図2の20行目25列目の数 <span class="type">A・5点｜規則性（平方数のかぎ形）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>25列目</b>」。25列目の数は、24×24 の次から始まる → (2)の表から <b>1行目24列目＝576</b> と書き、そこから20個先の数を出す。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>図2は、□×□ までで □行□列 の正方形がうまる。その外側に、L字のかぎ形で次の数が並ぶ。</li>
+    <li>図で見ると、16（1行目4列目）の次の17は1行目5列目。17，18，19，20，21と下へ進む。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>24は偶数。だから 24×24＝576 は1行目24列目にある。</li>
+    <li>次の577は、すぐ右の1行目25列目。図の17と同じ動きで、25列目を下へ進む。
+      <table><tr><th>場所</th><th>1行目24列目</th><th>1行目25列目</th><th>2行目25列目</th><th>…</th><th>20行目25列目</th></tr>
+      <tr><td>数</td><td>576</td><td>577</td><td>578</td><td>…</td><td><b>576＋20</b></td></tr></table></li>
+    <li>□行目25列目は 576＋□。20行目は 576＋20＝<b>596</b>。</li>
+    <li>確かめ。図の5列目で同じことをすると、4×4＝16 の次から、2行目5列目は 16＋2＝18。図と合っている。</li>
+  </ol>
+  <div class="ans">答え：596</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (1)</span> AE：EM <span class="type">A・5点｜相似（平行線を引く）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>辺BCの真ん中の点をM</b>」と「AD：DB＝1：2」。Mから<b>ABに平行な線</b>をCDまで引いて図に置く → AE：EMを砂時計の形で出せる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>平行な線を引くと、形が同じで大きさがちがう三角形（相似）ができる。辺の比がそのまま使える。</li>
+    <li>三角形の1辺の真ん中から、別の辺に平行な線を引くと、長さはその辺のちょうど半分になる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>AD＝1、DB＝2 とする。Mから、ABに平行な線をCDまで引く。CDとぶつかる点をNとする。
+<svg viewBox="0 0 340 235" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+<polygon points="190,20 20,210 320,210" fill="none" stroke="#222" stroke-width="1.6"/>
+<line x1="190" y1="20" x2="170" y2="210" stroke="#222" stroke-width="1.4"/>
+<line x1="133.3" y1="83.3" x2="320" y2="210" stroke="#222" stroke-width="1.4"/>
+<line x1="170" y1="210" x2="226.7" y2="146.7" stroke="#1565c0" stroke-width="1.6" stroke-dasharray="5,4"/>
+<text x="185" y="15" font-size="14">A</text>
+<text x="6" y="225" font-size="14">B</text>
+<text x="322" y="225" font-size="14">C</text>
+<text x="163" y="227" font-size="14">M</text>
+<text x="116" y="80" font-size="14">D</text>
+<text x="186" y="112" font-size="14" fill="#d32f2f">E</text>
+<text x="230" y="143" font-size="14">N</text>
+<text x="150" y="48" font-size="13" fill="#d32f2f">1</text>
+<text x="62" y="142" font-size="13">2</text>
+<text x="206" y="188" font-size="13" fill="#1565c0">1</text>
+</svg></li>
+    <li>三角形BCDと三角形MCNは相似。BC：MC＝2：1 だから、MN＝DB÷2＝1。</li>
+    <li>三角形ADEと三角形MNEは砂時計の形の相似。AD：MN＝1：1。</li>
+    <li>だから AE：EM＝<b>1：1</b>。EはAMの真ん中になる。</li>
+    <li>落としやすい所: MNは、DB（＝2）の半分で1。ADの半分にしない。</li>
+  </ol>
+  <div class="ans">答え：1：1</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (2)</span> DE：EC <span class="type">A・5点｜相似（平行線を引く）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は(1)の図の点Nと、「<b>真ん中の点M</b>」。MNはDBに平行だから <b>NはDCの真ん中</b>と図に書く → DE：EN：NC をそろえればよい。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>三角形BCDと三角形MCNの相似比は2：1。だから CN：CD＝1：2 で、NはDCの真ん中になる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>(1)の砂時計で、AD：MN＝1：1。だから DE：EN＝1：1。</li>
+    <li>NはDCの真ん中。DN＝NC。DE＝EN＝1 とすると、DN＝2 で、NC＝2。</li>
+    <li>DCを線分図に書く。
+<pre class="fig">D ├─1─┼─1─┼───2───┤ C
+       E     N
+DE＝1   EC＝1＋2＝3</pre></li>
+    <li>DE：EC＝1：（1＋2）＝<b>1：3</b>。</li>
+    <li>落としやすい所: ECは「EN」と「NC」の2つ分。ENだけを見て1：1にしない。</li>
+  </ol>
+  <div class="ans">答え：1：3</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (3)</span> 三角形EFGは三角形ABCの何倍か <span class="type">B・5点｜相似と面積比</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>ECの真ん中の点をF</b>」と「BFとAMの交わる点G」。(1)と同じく、Fから<b>AMに平行な線</b>をBCまで引いて図に置く → EG：EM が出る。(1)ができたら手を付けてよい。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>高さが同じ三角形の面積の比は、底辺の比と同じ。</li>
+    <li>三角形ABCの面積を、割りやすい数（ここでは12）とおくと、面積を整数で追える。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>三角形ABCの面積を12とする。AMはBCの真ん中を通るから、三角形AMCは 12÷2＝6。EはAMの真ん中だから、三角形EMCは 6÷2＝3。東京学参の解説の 12÷4＝3 と同じ。</li>
+    <li>Fから、AMに平行な線をBCまで引く。BCとぶつかる点をLとする。EM＝6 とおく。
+<svg viewBox="0 0 340 235" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+<polygon points="173.3,178.3 180,115 250,162.5" fill="#ffe0b2" stroke="none"/>
+<polygon points="190,20 20,210 320,210" fill="none" stroke="#222" stroke-width="1.6"/>
+<line x1="190" y1="20" x2="170" y2="210" stroke="#222" stroke-width="1.4"/>
+<line x1="133.3" y1="83.3" x2="320" y2="210" stroke="#222" stroke-width="1.4"/>
+<line x1="20" y1="210" x2="250" y2="162.5" stroke="#222" stroke-width="1.4"/>
+<line x1="250" y1="162.5" x2="245" y2="210" stroke="#1565c0" stroke-width="1.6" stroke-dasharray="5,4"/>
+<text x="185" y="15" font-size="14">A</text>
+<text x="6" y="225" font-size="14">B</text>
+<text x="322" y="225" font-size="14">C</text>
+<text x="163" y="227" font-size="14">M</text>
+<text x="240" y="227" font-size="14">L</text>
+<text x="116" y="80" font-size="14">D</text>
+<text x="186" y="112" font-size="14">E</text>
+<text x="254" y="158" font-size="14">F</text>
+<text x="154" y="176" font-size="14" fill="#d32f2f">G</text>
+<text x="163" y="150" font-size="13" fill="#d32f2f">4</text>
+<text x="160" y="200" font-size="13" fill="#d32f2f">2</text>
+<text x="252" y="192" font-size="13" fill="#1565c0">3</text>
+<text x="88" y="225" font-size="12">2</text>
+<text x="200" y="225" font-size="12">1</text>
+<text x="275" y="225" font-size="12">1</text>
+</svg></li>
+    <li>三角形EMCと三角形FLCは相似。EC：FC＝2：1 だから、FL＝6÷2＝3。LはMCの真ん中。BM＝2 とすると、ML＝LC＝1。</li>
+    <li>三角形BMGと三角形BLFは相似。BM：BL＝2：3。だから GM＝3×2/3＝2。EG＝6−2＝4。<br>EG：EM＝4：6＝<b>2：3</b>。</li>
+    <li>面積をたどる。三角形EMFは、三角形EMCの半分（FはECの真ん中）で 3÷2。三角形EFGは、そのうちEG：EM＝2：3 の分。
+<pre class="fig">三角形EFG＝3×2/3÷2＝1
+三角形ABC＝12　→　1÷12＝1/12</pre></li>
+    <li>三角形EFGは、三角形ABCの <b>1/12倍</b>。</li>
+  </ol>
+  <div class="ans">答え：1/12倍</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (1)</span> 千の位が1、百の位が0の4けたの整数 <span class="type">A・5点｜場合の数（同じ数字のカード）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>2，2</b>」（同じカードが2枚）と「千の位が1，百の位が0」。残りは 2，2，3，4，5 → 十の位の数で分けて、<b>2のときだけ一の位にも2が使える</b>と書いて数える。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>同じ数字のカードが2枚あると、ふつうのかけ算で数えると同じ整数を2回数えてしまう。数字の種類で分けて数える。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>10□□。残りのカードは 2，2，3，4，5。</li>
+    <li>十の位で分けて表にする。
+      <table><tr><th>十の位</th><th>一の位に使える数字</th><th>個数</th></tr>
+      <tr><td>2</td><td><b>2</b>，3，4，5</td><td><b>4</b></td></tr>
+      <tr><td>3</td><td>2，4，5</td><td>3</td></tr>
+      <tr><td>4</td><td>2，3，5</td><td>3</td></tr>
+      <tr><td>5</td><td>2，3，4</td><td>3</td></tr></table></li>
+    <li>合わせて 4＋3×3＝<b>13個</b>。</li>
+    <li>落としやすい所: 十の位が2のとき、もう1枚の2が残っている。1022 を数え忘れると12個になる。</li>
+  </ol>
+  <div class="ans">答え：13個</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (2)</span> 千の位が1の4けたの整数 <span class="type">A・5点｜場合の数（同じ数字のカード）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>千の位が1</b>」。残りは 0，2，2，3，4，5 → <b>百の位で分けて</b>表に書く。百の位が0は(1)の13個がそのまま使える。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>千の位が1と決まれば、百・十・一の位には0を置いてもよい。</li>
+    <li>百の位が3でも4でも5でも、残るカードの形（0，2，2と、ほかに2種類）は同じ。だから個数も同じになる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>百の位で分けて、十の位ごとに数える。
+      <table><tr><th>百の位</th><th>十の位ごとの個数</th><th>合計</th></tr>
+      <tr><td>0</td><td>02□…4，03□…3，04□…3，05□…3</td><td>13</td></tr>
+      <tr><td>2</td><td>20□，22□，23□，24□，25□…どれも4</td><td><b>20</b></td></tr>
+      <tr><td>3</td><td>30□…3，32□…4，34□…3，35□…3</td><td>13</td></tr>
+      <tr><td>4</td><td>3と同じ形</td><td>13</td></tr>
+      <tr><td>5</td><td>3と同じ形</td><td>13</td></tr></table></li>
+    <li>百の位が2のときは、残りに2が1枚と0，3，4，5。5種類が1枚ずつだから、十の位がどれでも一の位は4通り。</li>
+    <li>合わせて 20＋13×4＝<b>72個</b>。</li>
+    <li>落としやすい所: 百の位が2の行だけ数え方がちがう。全部を13個にすると65個になる。</li>
+  </ol>
+  <div class="ans">答え：72個</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (3)</span> 4けたの整数は全部で何個か <span class="type">B・5点｜場合の数（同じ数字のカード）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>千の位が0の整数は数えない</b>」と、(2)の「千の位が1」の72個。千の位で分ける → 1，3，4，5は(2)と同じ形、<b>2だけ別に数える</b>。(2)の72が使えると見えたら手を付けてよい。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>千の位が1でも3でも4でも5でも、残りのカードは「0，2，2と、ほかに3種類」。形が同じだから、どれも72個。</li>
+    <li>ちがう数字が6枚から3枚を順に並べると 6×5×4 通り。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>千の位で分けて表にする。
+      <table><tr><th>千の位</th><th>残りのカード</th><th>個数</th></tr>
+      <tr><td>1，3，4，5</td><td>0，2，2と、ほかに3種類</td><td>72×4＝288</td></tr>
+      <tr><td>2</td><td>0，1，2，3，4，5（全部ちがう）</td><td><b>6×5×4＝120</b></td></tr></table></li>
+    <li>千の位が2のときは、残りの6枚が全部ちがう数字。百・十・一の位に 6×5×4＝120 通り。</li>
+    <li>合わせて 288＋120＝<b>408個</b>。</li>
+  </ol>
+  <div class="ans">答え：408個</div>
+</section>
+
+<section class="card card-summary">
+  <h2><span class="qid">2〜4</span> まとめ</h2>
+  <ul>
+    <li>数の並びは、端の数（1行目・1列目）を書き出し、和や平方数の形を見つけてから式にする。</li>
+    <li>「真ん中の点」があれば、そこから平行な線を引いて砂時計の形を作る。大問3は同じ動きを2回使う。</li>
+    <li>同じ数字のカードがあるときは、その数字を使う場所で分けて表で数える。</li>
+  </ul>
+</section>
+</div>
+<div class="daimon" id="5"><h1 class="dtitle">大問5（水そうとおもり・グラフ）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">5</span> この回の全体像（担当の大問5） <span class="type">A 0点／B 15点／C 0点</span></h2>
+  <table>
+    <tr><th>小問</th><th>題材</th><th>難易度・配点</th><th>入口の合図</th></tr>
+    <tr><td>5 (1)</td><td>おもりが底につく時間</td><td>B 5</td><td>グラフの最初の折れ目＝おもりが水面にふれた時</td></tr>
+    <tr><td>5 (2)</td><td>2つ目の折れ目の高さ</td><td>B 5</td><td>30分から50分は、おもりが底に立ったまま</td></tr>
+    <tr><td>5 (3)</td><td>XとYの底面積の比</td><td>B 5</td><td>最初と最後の区間の「1分で上がる高さ」をくらべる</td></tr>
+  </table>
+  <p>取り方: 3問とも B だが、<b>(1)で「おもりが1分に2cm下りる」が出れば (2)(3)は続けて解ける</b>。グラフの折れ目ごとに「おもりがどこにいるか」を書けるなら手を付ける価値がある。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (1)</span> おもりYが底につく時間 <span class="type">B・5点｜水そうとグラフ</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【資料問題】部品はグラフの最初の折れ目「<b>24分・12cm</b>」と、問題文の「<b>Yの底面はXの上面と同じ高さ</b>」。折れ目で「Yの底が水面にふれた」と図に書きこむ → 24分で 60−12 下りたと分かり、下りる速さが決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>水を入れる割合が同じなら、グラフが折れるのは「水が入る所の広さ」が変わった時。ここでは、おもりが水につかり始めた時に折れる。</li>
+    <li>一定の速さで下りるおもりは、下りた長さ÷時間で1分あたりの長さが出る。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>24分の時の図を描く。水面は12cm。Yの底はちょうど水面にふれている。
+<svg id="q5_1_fig" viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block">
+  <rect x="40" y="194" width="240" height="36" fill="#dbe9ff"/>
+  <polyline points="40,50 40,230 280,230 280,50" fill="none" stroke="#222" stroke-width="2"/>
+  <rect x="140" y="14" width="140" height="180" fill="#e0e0e0" stroke="#222" stroke-width="2"/>
+  <text x="210" y="100" font-size="16" text-anchor="middle" fill="#222">Y</text>
+  <text x="70" y="218" font-size="13" fill="#222">X</text>
+  <line x1="20" y1="50" x2="140" y2="50" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="44" y="44" font-size="11" fill="#1565c0">はじめのYの底</text>
+  <line x1="115" y1="54" x2="115" y2="190" stroke="#d32f2f" stroke-width="2"/>
+  <polygon points="110,182 120,182 115,192" fill="#d32f2f"/>
+  <text x="68" y="118" font-size="14" fill="#d32f2f">48cm</text>
+  <text x="68" y="136" font-size="14" fill="#d32f2f">下りた</text>
+  <line x1="300" y1="194" x2="300" y2="230" stroke="#222" stroke-width="1"/>
+  <text x="306" y="217" font-size="13" fill="#222">12cm</text>
+  <line x1="290" y1="50" x2="290" y2="230" stroke="#222" stroke-width="1"/>
+  <text x="296" y="140" font-size="13" fill="#222">60cm</text>
+</svg></li>
+    <li>Yは24分で 60−12＝48cm 下りた。1分あたり 48÷24＝<b>2cm</b> 下りる。</li>
+    <li>Yが底につくのは、60cm 下りた時。60÷2＝30分。これが ア。</li>
+    <li>たしかめ。24分から30分の間は、Yが水にしずんでいくので水面の上がり方が速い。グラフの急な区間と合う。</li>
+  </ol>
+  <div class="ans">答え：30</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (2)</span> 2つ目の折れ目の高さ イ <span class="type">B・5点｜水そうとグラフ</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【資料問題】部品は (1)の「<b>30分</b>」とグラフの終わり「<b>50分・60cm</b>」。30分から先はYが底に立ったままなので、水が入る所は同じ広さ → 高さは入れた時間に比例し、30分：20分で60cmを分ければよい。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>水が入る所の底面積が同じなら、水面の高さは入れた水の量に比例する。水を入れる割合が一定なら、時間に比例する。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>Yが底に立った図を描く。Yの高さも60cmなので、水が入るのは「XからYを除いた所」だけ。ここに0分から50分までの水がたまって、60cmになる。
+<svg id="q5_2_fig" viewBox="0 0 380 240" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block">
+  <rect x="80" y="122" width="100" height="108" fill="#dbe9ff"/>
+  <rect x="80" y="50" width="100" height="72" fill="#ffe0b2"/>
+  <rect x="180" y="50" width="140" height="180" fill="#e0e0e0" stroke="#222" stroke-width="2"/>
+  <polyline points="80,50 80,230 320,230 320,50" fill="none" stroke="#222" stroke-width="2"/>
+  <text x="250" y="145" font-size="16" text-anchor="middle" fill="#222">Y</text>
+  <line x1="80" y1="122" x2="180" y2="122" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="130" y="91" font-size="14" text-anchor="middle" fill="#222">20分ぶん</text>
+  <text x="130" y="181" font-size="14" text-anchor="middle" fill="#222">30分ぶん</text>
+  <line x1="332" y1="50" x2="332" y2="230" stroke="#222" stroke-width="1"/>
+  <text x="338" y="145" font-size="13" fill="#222">60cm</text>
+  <line x1="66" y1="122" x2="66" y2="230" stroke="#d32f2f" stroke-width="2"/>
+  <text x="48" y="182" font-size="14" fill="#d32f2f">イ</text>
+</svg></li>
+    <li>30分の時、Yはちょうど底についた。そこまでの30分ぶんの水も、全部この「XからYを除いた所」に入っている。</li>
+    <li>60cmを、30分ぶんと20分ぶんに分ける。30：20＝3：2。</li>
+    <li>イ＝60÷（2＋3）×3＝<b>36</b>cm。</li>
+    <li>落とさないために: 0分からの水も、最後はYのまわりに入っていると見る。30分から50分の20分だけで考えると、高さが決まらない。</li>
+  </ol>
+  <div class="ans">答え：36</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (3)</span> XとYの底面積の比 <span class="type">B・5点｜水そうとグラフ・比</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【資料問題】部品は最初の区間「<b>24分で12cm</b>」と最後の区間「<b>20分で60−36cm</b>」。どちらも1分で上がる高さに直して書く → 入れる水は同じなので、底面積は上がる高さの逆の比になる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>同じ量の水を入れるとき、底面積が広いほど水面はゆっくり上がる。たとえば底面積が2倍なら、上がる高さは半分。</li>
+    <li>「Xの底面積−Yの底面積」がYのまわりの広さ。Yの底面積は、ひき算で出す。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>2つの区間を表にする。
+<table>
+  <tr><th>区間</th><th>水が入る所</th><th>上がった高さ</th><th>時間</th><th>1分で上がる高さ</th></tr>
+  <tr><td>0〜24分</td><td>Xぜんぶ</td><td>12cm</td><td>24分</td><td>12÷24＝0.5cm</td></tr>
+  <tr><td>30〜50分</td><td>Xの底面積−Yの底面積</td><td>60−36＝24cm</td><td>20分</td><td>24÷20＝1.2cm</td></tr>
+</table></li>
+    <li>入れる水は1分あたり同じ。だから底面積の比は、1分で上がる高さの逆になる。</li>
+    <li>Xの底面積：（Xの底面積−Yの底面積）＝1.2：0.5＝12：5。</li>
+    <li>Yの底面積は 12−5＝7。Xの底面積：Yの底面積＝<b>12：7</b>。</li>
+    <li>たしかめ。Xを12、Yを7とすると、水は1分に 12×0.5＝6 入る。30分で180。Yのまわり（広さ5）なら 180÷5＝36cm。(2)のイと同じになる。</li>
+  </ol>
+  <div class="ans">答え：12：7</div>
+</section>
+</div>
