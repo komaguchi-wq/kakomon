@@ -484,5 +484,74 @@
     "sansu"
    ]
   }
+ },
+ "sakae": {
+  "base": "https://komaguchi-wq.github.io/kakomon-booklet-sakae",
+  "local": "../kakomon-booklet-sakae",
+  "items": {
+   "2026-3": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2026-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2026-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2025-3": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2025-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2025-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2024-3": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2024-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2024-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2023-1": [
+    "kokugo"
+   ],
+   "2022-1": [
+    "kokugo"
+   ],
+   "2021-1": [
+    "kokugo"
+   ]
+  }
  }
 }
