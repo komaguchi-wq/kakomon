@@ -5307,7 +5307,8 @@
        "5(2)": "57番目",
        "5(3)": "219番目"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2025-1/sansu.html"
     },
     {
      "id": "shakai",
@@ -6094,7 +6095,8 @@
        "四 問9": "イ・ウ・エ",
        "四 問10": "おばさんは，イズミ・リラだ。"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2025-1/kokugo.html"
     }
    ]
   },
@@ -6290,7 +6292,8 @@
        "5(2)": "39点",
        "5(3)": "13・14・16個"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2024-3/sansu.html"
     },
     {
      "id": "shakai",
@@ -7531,7 +7534,8 @@
        "2 問12": "ウ",
        "2 問13": "条例"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2024-2/shakai.html"
     },
     {
      "id": "rika",
@@ -7795,7 +7799,8 @@
        "4 問4(1)": "エ",
        "4 問4(2)": "イ"
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/sakae/2024-2/rika.html"
     },
     {
      "id": "kokugo",

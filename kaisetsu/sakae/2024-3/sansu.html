@@ -1,0 +1,557 @@
+<!-- generated kakomon sakae/2024-3/sansu kaisetsu (scripts/kaisetsu/kakomon/assemble.py) -->
+<nav class="toc"><b>目次</b><ul><li><a href="#1">大問1（計算・逆算・食塩水・過不足算・場合の数・ニュートン算・おうぎ形・立体の体積比）</a></li>
+<li><a href="#2-3-4">大問2〜4（クレープの売買損益・正方形2つの十六角形・荷物を運ぶ速さとグラフ）</a></li>
+<li><a href="#5">大問5（長方形の対角線と正方形の辺が交わる点の数）</a></li></ul></nav>
+<div class="daimon" id="1"><h1 class="dtitle">大問1（計算・逆算・食塩水・過不足算・場合の数・ニュートン算・おうぎ形・立体の体積比）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">1</span> この回の全体像（大問1） <span class="type">A 35点／B 5点／C 0点</span></h2>
+  <table>
+    <tr><th>小問</th><th>題材</th><th>難易度・配点</th><th>入口の合図</th></tr>
+    <tr><td>(1)</td><td>計算のくふう</td><td>A 5</td><td>2024は23でわれる</td></tr>
+    <tr><td>(2)</td><td>□をふくむ逆算</td><td>A 5</td><td>外側から順にもどす</td></tr>
+    <tr><td>(3)</td><td>食塩水のやりとり</td><td>A 5</td><td>1回ずつ混ぜた濃さを出す</td></tr>
+    <tr><td>(4)</td><td>かごとみかん</td><td>A 5</td><td>「使わないかごが1つ」</td></tr>
+    <tr><td>(5)</td><td>部屋の分け方</td><td>A 5</td><td>A・Bの部屋が2人か3人か</td></tr>
+    <tr><td>(6)</td><td>行列と受付</td><td>B 5</td><td>受付1つが1分に受ける人数を①</td></tr>
+    <tr><td>(7)</td><td>おうぎ形と半円</td><td>A 5</td><td>共通の部分ウをたす</td></tr>
+    <tr><td>(8)</td><td>展開図の立体の体積</td><td>A 5</td><td>大きい正三角すいの角を切る</td></tr>
+  </table>
+  <p>取り方: <b>A の7問（35点）を先に確実に</b>。(6)は「受付1つの1分の人数」を①とおけたら手を付ける。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (1)</span> 分数をふくむかけ算とひき算 <span class="type">A・5点｜計算のくふう</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>2024×20/23</b>」。2024＝23×88 → <b>先に23でわってから20をかける</b>。2024×20を先に計算すると数が大きくなる。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>分数をかけるときは、先に約分できるところを約分する。たとえば 46×3/23 は、46÷23＝2 にしてから ×3 で6。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>2024を23でわる。2024÷23＝88。</li>
+    <li>前の部分を計算する。
+<pre class="fig">2024×20/23 ＝ 88×20 ＝ 1760
+20×22 ＝ 440</pre></li>
+    <li>ひく。1760−440＝<b>1320</b>。</li>
+    <li>落としやすいのは、ひき算より先にかけ算をする順番。20×22 を先に出してからひく。</li>
+  </ol>
+  <div class="ans">答え：1320</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (2)</span> □をふくむ式の逆算 <span class="type">A・5点｜逆算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>8/35＋</b>」と「<b>×2 2/5＝4</b>」。外側から順にもどす → 中かっこの中を先に出す。中かっこの中の 2/3 と 1 1/3 は、まとめて2にできる。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>逆算は、計算の最後にしたことから順にもどす。「○＋8/35＝4」なら ○＝4−8/35。「△×12/5＝○」なら △＝○÷12/5。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>中かっこ×2 2/5 は、4−8/35＝132/35。</li>
+    <li>中かっこの中は 132/35÷12/5。
+<pre class="fig">132/35 × 5/12 ＝ 11/7</pre></li>
+    <li>中かっこの中の 2/3 と 1 1/3 をたすと2。だから「2−（□−1/5）÷0.7＝11/7」。</li>
+    <li>（□−1/5）÷0.7 は 2−11/7＝3/7。（□−1/5）は 3/7×7/10＝3/10。</li>
+    <li>□は 3/10＋1/5＝1/2。小数で <b>0.5</b>。</li>
+    <li>確かめ。0.5−0.2＝0.3。0.3÷0.7＝3/7。2−3/7＝11/7。11/7×12/5＝132/35。8/35をたすと4。合っている。</li>
+  </ol>
+  <div class="ans">答え：0.5</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (3)</span> 食塩水を行ったり来たりさせる <span class="type">A・5点｜食塩水</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>Aから食塩水を50g取り出しBに</b>」「<b>Bから食塩水を50g取り出しAに</b>」。動きを2回に分けて、<b>1回ごとに混ぜた後の濃さ</b>を出す。重さの比で平均をとれば早い。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>2つの食塩水を混ぜた濃さは、重さの比で平均をとる。たとえば 5％と9％を1：3で混ぜると、(1×5＋3×9)÷4＝8％。</li>
+  <li>取り出した食塩水の濃さは、もとの容器の濃さと同じ。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>重さと濃さを表にする。
+<table><tr><th></th><th>A</th><th>B</th></tr>
+<tr><td>はじめ</td><td>250g・5％</td><td>150g・9％</td></tr>
+<tr><td>1回目（A→Bへ50g）</td><td>200g・5％</td><td>200g・<b>8％</b></td></tr>
+<tr><td>2回目（B→Aへ50g）</td><td>250g・？％</td><td>150g・8％</td></tr></table></li>
+    <li>1回目。5％の50gと9％の150gを混ぜる。重さの比は1：3。
+<pre class="fig">(1×5＋3×9)÷(1＋3) ＝ 8（％）</pre></li>
+    <li>2回目。Aに残った5％の200gと、8％の50gを混ぜる。重さの比は4：1。
+<pre class="fig">(4×5＋1×8)÷(4＋1) ＝ 5.6（％）</pre></li>
+    <li>確かめ。食塩は 200×0.05＋50×0.08＝14g。14÷250＝0.056。5.6％で合っている。落としやすいのは、2回目にAの重さを250gのまま使うこと。50g取り出した後なので200g。</li>
+  </ol>
+  <div class="ans">答え：5.6％</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (4)</span> かごに入れるみかんの数 <span class="type">A・5点｜過不足算（差集め算）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>39個余り</b>」と「<b>使わないかごが1つ</b>」。使うかごの数を同じにそろえる → <b>5個ずつのときも1つ空けて考える</b>。空けたかごの5個も余りに入れて44個。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>同じかごの数で、1かごの数を5個から7個にふやすと、1かごにつき2個多く入る。余りの44個を2個ずつ配れば、かごの数が出る。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>7個ずつのとき、使ったかごは「全部−1」。5個ずつのときも、同じ数のかごだけ使うと考える。
+<table><tr><th>入れ方</th><th>使うかご</th><th>余り</th></tr>
+<tr><td>5個ずつ</td><td>全部−1</td><td>39＋5＝<b>44個</b></td></tr>
+<tr><td>7個ずつ</td><td>全部−1</td><td>0個</td></tr></table></li>
+    <li>1かごにつき 7−5＝2個多く入る。使うかごは 44÷2＝22個。かごは全部で 22＋1＝23個。</li>
+    <li>みかんは 7×22＝<b>154</b>個。</li>
+    <li>確かめ。5×23＋39＝154。合っている。落としやすいのは、23個全部に7個入れて 7×23 にすること。</li>
+  </ol>
+  <div class="ans">答え：154個</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (5)</span> 2つの部屋への分け方 <span class="type">A・5点｜場合の数</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>ともに3人まで</b>」と「<b>AさんとBさんが同じ部屋</b>」。5人を3人まで→ 分け方は3人と2人だけ。<b>A・Bの部屋が2人か3人か</b>で場合を分ける。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>5人を2部屋に、どちらも3人までで分けると、人数は「3人と2人」しかない。4人と1人では、4人の部屋が入りきらない。</li>
+  <li>アとイは別の部屋。同じメンバーでも、どちらの部屋に入るかで別の分け方になる。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>A・Bの部屋の人数で分けて表にする。
+<table><tr><th>A・Bの部屋</th><th>いっしょに入る人</th><th>部屋（アかイか）</th><th>通り</th></tr>
+<tr><td>2人（A・Bだけ）</td><td>なし（C・D・Eは別の部屋）</td><td>2</td><td>1×2＝2</td></tr>
+<tr><td>3人（A・B＋1人）</td><td>C・D・Eから1人＝3</td><td>2</td><td>3×2＝6</td></tr></table></li>
+    <li>合わせて 2＋6＝<b>8</b>通り。</li>
+    <li>落としやすいのは、部屋がアかイかの2通りをかけ忘れること。</li>
+  </ol>
+  <div class="ans">答え：8通り</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (6)</span> 受付の数と列がなくなる時間 <span class="type">B・5点｜ニュートン算・消去算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>1分あたり30人</b>」と「<b>3つのときの2/5の時間</b>」。受付1つが1分に受ける人数を①とおく → 1分で減る人数を③−30、⑤−30に直して書く。①が置ければ手を付ける価値がある。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>はじめの人数が同じ600人なら、「1分で減る人数×時間」は同じ。時間が2/5倍になると、1分で減る人数は5/2倍になる。</li>
+  <li>列の人数が1分に減る数＝受付が受ける人数−新しく来る人数。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>受付1つが1分に受ける人数を①とする。1分で減る人数は、受付3つで③−30、受付5つで⑤−30。</li>
+    <li>時間の比が 1：2/5＝5：2。だから減る人数の比は 2：5。
+<pre class="fig">(③−30)：(⑤−30) ＝ 2：5
+③−30 ＝ (⑤−30)×0.4 ＝ ②−12</pre></li>
+    <li>③−30 と ②−12 が同じ。①は 30−12＝<b>18人</b>。</li>
+    <li>受付3つで1分に減る人数は 18×3−30＝24人。600÷24＝<b>25</b>分。</li>
+    <li>確かめ。受付5つなら 18×5−30＝60人ずつ減る。600÷60＝10分。25分の2/5で合っている。</li>
+  </ol>
+  <div class="ans">答え：25分</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (7)</span> おうぎ形と半円の面積の差 <span class="type">A・5点｜平面図形（等積・差の面積）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>アの部分とイの部分の面積の差</b>」。アとイは形が別々で、そのままでは出せない → <b>両方に重なりのウをたす</b>。ア＋ウはおうぎ形、イ＋ウは半円になる。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>2つの部分に同じ部分をたしても、差は変わらない。7と4の差は3。両方に10をたした17と14の差も3。</li>
+  <li>おうぎ形の面積＝半径×半径×3.14×（中心角÷360）。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>重なっている白い部分をウとする。ア＋ウとイ＋ウが何の形か見る。
+<svg viewBox="0 0 320 300" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block">
+<path id="q1_7_u" d="M20,270 L87.5,153.1 A135,135 0 0 1 290,270 Z" fill="#dbe9ff" stroke="none"/>
+<path id="q1_7_a" d="M87.5,153.1 L155,36.2 A270,270 0 0 1 290,270 A135,135 0 0 0 87.5,153.1 Z" fill="#ffe0b2" stroke="none"/>
+<path id="q1_7_i" d="M20,270 L87.5,153.1 A135,135 0 0 0 20,270 Z" fill="#c8e6c9" stroke="none"/>
+<path d="M20,270 A135,135 0 0 1 290,270" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M20,270 L155,36.2 A270,270 0 0 1 290,270 Z" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M44,270 A24,24 0 0 0 32,249.2" fill="none" stroke="#222" stroke-width="1.2"/>
+<g font-size="15" fill="#222">
+<text x="190" y="120">ア</text><text x="150" y="215">ウ</text><text x="34" y="215">イ</text>
+<text x="48" y="262" font-size="12">60°</text>
+<text x="138" y="292">6cm</text>
+</g>
+<text x="210" y="70" font-size="12" fill="#d32f2f">おうぎ形＝ア＋ウ</text>
+<text x="180" y="250" font-size="12" fill="#1565c0">半円＝イ＋ウ</text>
+</svg></li>
+    <li>ア＋ウは、半径6cm・中心角60°のおうぎ形。6×6×3.14÷6＝<b>6×3.14</b>（cm²）。</li>
+    <li>イ＋ウは、直径6cm（半径3cm）の半円。3×3×3.14÷2＝4.5×3.14（cm²）。</li>
+    <li>差は (6−4.5)×3.14＝1.5×3.14＝<b>4.71</b>（cm²）。×3.14 はまとめて最後に1回だけかける。</li>
+  </ol>
+  <div class="ans">答え：4.71cm²</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (8)</span> 正六角形と正三角形でできた立体の体積 <span class="type">A・5点｜立体図形・相似（体積比）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>正六角形4個と正三角形4個</b>」と、図2の「<b>1辺が3cmの正三角形4個</b>」。1辺3cmの正三角すいの4つの角を、<b>1辺1cmの正三角すいとして切り取った形</b>と見る。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>形が同じで辺の長さが3倍なら、体積は 3×3×3＝27倍。1辺1cmと1辺3cmの正三角すいの体積の比は 1：27。</li>
+  <li>1辺3cmの正三角形の3つの角から1辺1cmの正三角形を切ると、まん中に1辺1cmの正六角形が残る。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>図2の立体（1辺3cmの正三角すい）の面を1つ取り出す。角を1cmずつ切ると、展開図と同じ正六角形になる。
+<svg viewBox="0 0 300 260" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block">
+<polygon id="q1_8_hex" points="110,230 190,230 230,160.7 190,91.4 110,91.4 70,160.7" fill="#dbe9ff" stroke="#222" stroke-width="1.5"/>
+<polygon points="30,230 110,230 70,160.7" fill="#ffe0b2" stroke="#d32f2f" stroke-width="1.5"/>
+<polygon points="270,230 190,230 230,160.7" fill="#ffe0b2" stroke="#d32f2f" stroke-width="1.5"/>
+<polygon points="150,22.2 190,91.4 110,91.4" fill="#ffe0b2" stroke="#d32f2f" stroke-width="1.5"/>
+<polygon points="30,230 270,230 150,22.2" fill="none" stroke="#222" stroke-width="2"/>
+<g font-size="13" fill="#222">
+<text x="66" y="248">1</text><text x="146" y="248">1</text><text x="226" y="248">1</text>
+<text x="128" y="170">正六角形</text>
+</g>
+<text x="182" y="40" font-size="12" fill="#d32f2f">切り取る角</text>
+<text x="10" y="18" font-size="12" fill="#222">大きい正三角すいの面（1辺3cm）</text>
+</svg></li>
+    <li>4つの面すべてが正六角形になる。切り口の4つの正三角形が、展開図の正三角形4個。</li>
+    <li>大きい正三角すいの体積を27とすると、切り取る小さい正三角すい1つは1。4つの角で4。</li>
+    <li>残りは 27−1×4＝23。求める割合は <b>23÷27＝23/27</b>（倍）。</li>
+    <li>落としやすいのは、切り取る角を3つと数えること。正三角すいの頂点は4つある。</li>
+  </ol>
+  <div class="ans">答え：23/27倍</div>
+</section>
+
+<section class="card card-summary">
+  <h2><span class="qid">1</span> まとめ</h2>
+  <ul>
+    <li>形が別々の2つの差は、同じ部分をたして知っている形にする（(7)）。</li>
+    <li>そろえてから比べる。(4)は使うかごの数、(6)は1分で減る人数をそろえる。</li>
+    <li>見なれない立体は、知っている立体から切り取った形と見る（(8)）。</li>
+  </ul>
+</section>
+</div>
+<div class="daimon" id="2-3-4"><h1 class="dtitle">大問2〜4（クレープの売買損益・正方形2つの十六角形・荷物を運ぶ速さとグラフ）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">2〜4</span> この回の全体像（大問2・3・4） <span class="type">A 25点／B 20点／C 0点</span></h2>
+  <table>
+    <tr><th>大問</th><th>題材</th><th>難易度・配点</th><th>入口の合図</th></tr>
+    <tr><td>2</td><td>文化祭のクレープの値段と利益</td><td>A 5+5+5</td><td>原価300円から、時間帯ごとの値段を表にする</td></tr>
+    <tr><td>3</td><td>1辺3cmの正方形の中の、かたむいた正方形2つ</td><td>A 5 / B 5+5</td><td>方眼の点を使って、2本の線の交わる点の高さを出す</td></tr>
+    <tr><td>4</td><td>荷物の数で速さが変わる2人のグラフ</td><td>A 5 / B 5+5</td><td>速さの比5：3：2：1を、区間ごとに当てはめる</td></tr>
+  </table>
+  <p>取り方: <b>大問2の3問と、3(1)・4(1)の5問（A 25点）を先に確実に</b>。3(2)(3)と4(2)(3)は、(1)の答えをそのまま使う続きの問題。(1)が出ていれば手を付ける価値がある。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (1)</span> 午後2時以降の1個の値段 <span class="type">A・5点｜売買損益</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>3割の利益を見込んだ</b>」「40円安い」「<b>さらにその1割引き</b>」。300円から順に、時間帯ごとの値段に直して書く → 3つ目の値段が答え。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>「原価の3割の利益を見込む」＝原価の1.3倍の値段。300円なら 300×1.3＝390円。</li>
+    <li>「その1割引き」の「その」は、すぐ前の値段のこと。0.9倍する。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>午前の値段を出す。<pre class="fig">300×1.3＝390（円）</pre></li>
+    <li>午後は40円安い。<pre class="fig">390−40＝350（円）</pre></li>
+    <li>午後2時以降は、350円の1割引き。<pre class="fig">350×0.9＝315（円）</pre></li>
+    <li>落としやすい所: 「その1割引き」を390円の1割引きにしてしまう。元になるのは、すぐ前の350円。</li>
+  </ol>
+  <div class="ans">答え：315円</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (2)</span> 1日目の利益の総額 <span class="type">A・5点｜売買損益</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>130個売れました</b>」と「<b>30個が売れ残っていた</b>」。250個を 130個／90個／30個 に分けて表に置く → 1個の利益×個数を3回たす。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>1個の利益＝売った値段−原価。午前なら 390−300＝90円。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>午後0時〜2時に売れた数を出す。午後2時の時点で30個残っていた。<pre class="fig">250−（130＋30）＝90（個）</pre></li>
+    <li>時間帯ごとに表にする。
+      <table>
+        <tr><th>時間帯</th><th>値段</th><th>1個の利益</th><th>個数</th><th>利益</th></tr>
+        <tr><td>午前</td><td>390円</td><td>90円</td><td>130個</td><td>11700円</td></tr>
+        <tr><td>午後0〜2時</td><td>350円</td><td>50円</td><td>90個</td><td>4500円</td></tr>
+        <tr><td>午後2時以降</td><td>315円</td><td>15円</td><td>30個</td><td>450円</td></tr>
+      </table>
+    </li>
+    <li>3つをたす。<pre class="fig">11700＋4500＋450＝16650（円）</pre></li>
+    <li>落としやすい所: 午後の個数を 250−130＝120個 のまま50円をかけること。30個は値段がちがう。</li>
+  </ol>
+  <div class="ans">答え：16650円</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (3)</span> 2日目に売れた数の最少 <span class="type">A・5点｜売買損益・不等号</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>何個か売れ残りました</b>」と「<b>1日目よりも多い</b>」。売れ残りも250個分の原価がかかる → 「全部売れたときの利益−売れ残りで減る分＞16650円」に直して書く。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>作った250個の原価は、売れても売れなくてもかかる。1個売れ残ると、利益80円がもらえない。それだけでなく原価300円も取りもどせない。だから1個につき 80＋300＝380円 へる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>250個全部売れたときの利益を出す。<pre class="fig">80×250＝20000（円）</pre></li>
+    <li>1日目より多くするには、へってよい分は 20000−16650＝3350円 より小さい。</li>
+    <li>1個売れ残るごとに380円へる。<pre class="fig">3350÷380＝8 あまり 310</pre></li>
+    <li>売れ残りは8個までならよい。9個だと 380×9＝3420円 へって、16650円を下回る。</li>
+    <li>売れた数は 250−8＝242個。確かめ: 380×242−300×250＝16960円。16650円より多い。</li>
+  </ol>
+  <div class="ans">答え：242個</div>
+  <div class="tip">コツ：売れ残りの問題は「全部売れたとき」から引いていく。1個あたりへるのは「利益＋原価」＝売り値と同じ380円。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (1)</span> 点PからBCまでの高さPX <span class="type">A・5点｜相似（ちょうちょ型）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>1辺1cmの正方形を9個</b>」。E〜Lは方眼の点 → FLの横線とJKの交わる点をUとして図に置く。<b>三角形FPUとGPK</b>のちょうちょ型で、Pの高さが決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>平行な2本の線の間で、ななめの2本が交わると、ちょうちょ型の相似ができる。上下の辺の長さの比が、高さの比になる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>FからLへ横線を引く。JKとの交点をUとする。JはBから2cm上で、KはBC上にある。FLの高さは1cmで、JとKのちょうど真ん中。だからFUは、BK（1cm）の半分の1/2cmになる。
+<svg viewBox="0 0 360 300" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <g stroke="#bbb" stroke-width="1" fill="none">
+    <rect x="40" y="40" width="240" height="240"/>
+    <line x1="120" y1="40" x2="120" y2="280"/><line x1="200" y1="40" x2="200" y2="280"/>
+    <line x1="40" y1="120" x2="280" y2="120"/>
+  </g>
+  <polygon id="q3_1_t1" points="40,200 80,200 93.3,226.7" fill="#dbe9ff" stroke="none"/>
+  <polygon id="q3_1_t2" points="93.3,226.7 120,280 200,280" fill="#ffe0b2" stroke="none"/>
+  <line x1="40" y1="200" x2="280" y2="200" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="40" y1="200" x2="200" y2="280" stroke="#222" stroke-width="2"/>
+  <line x1="40" y1="120" x2="120" y2="280" stroke="#222" stroke-width="2"/>
+  <line x1="93.3" y1="226.7" x2="93.3" y2="280" stroke="#d32f2f" stroke-width="2" stroke-dasharray="4,3"/>
+  <circle cx="93.3" cy="226.7" r="3" fill="#d32f2f"/>
+  <g font-size="14" fill="#222">
+    <text x="20" y="125">J</text><text x="20" y="205">F</text><text x="20" y="295">B</text>
+    <text x="114" y="296">K</text><text x="194" y="296">G</text><text x="285" y="205">L</text>
+    <text x="74" y="194">U</text><text x="99" y="222" fill="#d32f2f">P</text><text x="86" y="296">X</text>
+  </g>
+  <g font-size="12" fill="#1565c0">
+    <text x="48" y="190">1/2</text>
+  </g>
+  <text x="150" y="276" font-size="12" fill="#222">1cm</text>
+  <text x="225" y="250" font-size="12" fill="#222">青と橙が相似</text>
+</svg></li>
+    <li>三角形FPUとGPKを比べる。FU＝1/2cm、GK＝1cm。相似比は 1/2：1＝1：2。</li>
+    <li>FUとGKの間の高さは1cm。これを1：2に分ける。PはFUから下に1/3cm。<pre class="fig">PX＝1÷（1＋2）×2＝2/3（cm）</pre></li>
+    <li>落としやすい所: FU（1/2cm）の長さを方眼の1目もりと見まちがえること。UはJとKの真ん中にある。</li>
+  </ol>
+  <div class="ans">答え：2/3cm</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (2)</span> FP：PQ：QG <span class="type">B・5点｜相似・辺の比</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>FP：PQ：QG</b>」。ななめの線FGの比は、BC上の影の長さの比と同じ → P・Qから真下に線を下ろし、<b>BX：XV：VG</b>に直して書く。(1)が出ていれば手を付けてよい。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>1本のななめの線を区切った長さの比は、真下（BC上）に下ろした長さの比と同じ。平行線が比をそのまま写す。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>BX を出す。三角形FBGとPXGは相似。FB＝1cm、PX＝2/3cm なので、XG＝BG×2/3＝4/3cm。だから BX＝2−4/3＝2/3cm。</li>
+    <li>QはKLとFGの交わる点。KLもFGも、KGの真ん中に対して左右対称なので、QはKGのちょうど真ん中の上にある。真下の点をVとする。VG＝1÷2＝1/2cm。
+<svg viewBox="0 0 360 200" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <line x1="30" y1="160" x2="330" y2="160" stroke="#bbb" stroke-width="1"/>
+  <line x1="30" y1="40" x2="30" y2="160" stroke="#bbb" stroke-width="1"/>
+  <line x1="150" y1="160" x2="330" y2="70" stroke="#222" stroke-width="1.5"/>
+  <line x1="30" y1="40" x2="270" y2="160" stroke="#222" stroke-width="2"/>
+  <line x1="110" y1="80" x2="110" y2="160" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="210" y1="130" x2="210" y2="160" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <circle cx="110" cy="80" r="3" fill="#d32f2f"/><circle cx="210" cy="130" r="3" fill="#d32f2f"/>
+  <g font-size="14" fill="#222">
+    <text x="12" y="45">F</text><text x="12" y="175">B</text>
+    <text x="104" y="74">P</text><text x="205" y="120">Q</text><text x="318" y="60" font-size="12">Lへ</text>
+    <text x="104" y="178">X</text><text x="144" y="178">K</text><text x="204" y="178">V</text><text x="264" y="178">G</text>
+  </g>
+  <g font-size="12" fill="#d32f2f">
+    <text x="55" y="196">2/3</text><text x="150" y="196">5/6</text><text x="228" y="196">1/2</text>
+  </g>
+</svg></li>
+    <li>XV は残り。<pre class="fig">XV＝2−（2/3＋1/2）＝5/6（cm）</pre></li>
+    <li>比を整数にする。6倍する。<pre class="fig">2/3：5/6：1/2＝4：5：3</pre></li>
+  </ol>
+  <div class="ans">答え：4：5：3</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (3)</span> 十六角形の面積 <span class="type">B・5点｜面積（外側を引く）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>太線で囲まれた十六角形</b>」。図は90度回すと重なる形 → 大きい正方形9cm²から、<b>外側の四角形1つと三角形1つを4組</b>引く。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>形のこみ入った図形は、まわりの正方形から外側を引く。外側が同じ形のくり返しなら、1組だけ求めて何倍かする。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>Bのかどの外側は四角形FBKP（橙）。BPで2つの三角形に分ける。FB＝1cm、BK＝1cm。高さはどちらもPの位置で2/3cm。<pre class="fig">1×2/3÷2×2＝2/3（cm²）</pre>
+<svg viewBox="0 0 360 360" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <rect x="30" y="30" width="300" height="300" fill="#fff" stroke="#222" stroke-width="1.5"/>
+  <g stroke="#ccc" stroke-width="1">
+    <line x1="130" y1="30" x2="130" y2="330"/><line x1="230" y1="30" x2="230" y2="330"/>
+    <line x1="30" y1="130" x2="330" y2="130"/><line x1="30" y1="230" x2="330" y2="230"/>
+  </g>
+  <polygon id="q3_3_quad" points="30,230 30,330 130,330 96.7,263.3" fill="#ffe0b2" stroke="#d32f2f" stroke-width="1"/>
+  <polygon id="q3_3_tri" points="130,330 180,305 230,330" fill="#c8e6c9" stroke="#d32f2f" stroke-width="1"/>
+  <polygon id="q3_3_poly" points="130,30 96.7,96.7 30,130 55,180 30,230 96.7,263.3 130,330 180,305 230,330 263.3,263.3 330,230 305,180 330,130 263.3,96.7 230,30 180,55" fill="#dbe9ff" fill-opacity="0.6" stroke="#222" stroke-width="2.5"/>
+  <line x1="30" y1="330" x2="96.7" y2="263.3" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="180" y1="305" x2="180" y2="330" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <g font-size="14" fill="#222">
+    <text x="12" y="235">F</text><text x="12" y="348">B</text><text x="124" y="348">K</text><text x="224" y="348">G</text>
+    <text x="100" y="262">P</text><text x="174" y="300">Q</text>
+    <text x="124" y="24">E</text><text x="12" y="135">J</text>
+  </g>
+  <text x="185" y="324" font-size="11" fill="#1565c0">1/4</text>
+</svg></li>
+    <li>KGの上の外側は三角形QKG（緑）。底辺KG＝1cm。高さQVは、(2)の比でQGがFG全体の3/12。だから Fの高さ1cmの3/12＝1/4cm。<pre class="fig">1×1/4÷2＝1/8（cm²）</pre></li>
+    <li>この2つの組が4か所ある。正方形から引く。<pre class="fig">3×3−（2/3＋1/8）×4＝9−19/6＝35/6（cm²）</pre></li>
+    <li>帯分数にすると 5 5/6cm²。</li>
+  </ol>
+  <div class="ans">答え：35/6［5 5/6］cm²</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (1)</span> 時間アとイの比 <span class="type">A・5点｜速さと比</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>道のりの1/10</b>」と「<b>速さの比が5：3：2：1</b>」。アは荷物3個の栄くんが84m、イは荷物1個の東さんが残り756m → 道のりの比÷速さの比で時間の比が決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>時間＝道のり÷速さ。比のままでも同じ計算ができる。道のり1：9、速さ1：3なら、時間は 1÷1：9÷3＝1：3。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>出会った地点を出す。<pre class="fig">840×1/10＝84（m）</pre></li>
+    <li>アの間、栄くんは荷物3個で84m進む。速さは①。</li>
+    <li>イの間、東さんは荷物1個で、84mから家まで 840−84＝756m 進む。速さは③。</li>
+    <li>道のりの比は 84：756＝1：9。時間の比を出す。<pre class="fig">（1÷1）：（9÷3）＝1：3</pre></li>
+    <li>落としやすい所: 東さんの荷物は1個。2個の栄くんの速さ（②）と取りちがえない。</li>
+  </ol>
+  <div class="ans">答え：1：3</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (2)</span> 合流した地点から家までの道のり <span class="type">B・5点｜旅人算（出会い）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>先に家についた東さん</b>」と「<b>引き返し</b>」。東さんが家に着いた瞬間の2人の間の道のりを出す → そこから荷物0個の東さん⑤と荷物2個の栄くん②の出会い算に直す。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>向かい合って進む2人が出会うまでに進む道のりは、速さの比で分けられる。速さ②と⑤なら、間の道のりを2：5に分ける。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>イの間、栄くんは荷物2個で速さ②、東さんは荷物1個で速さ③。同じ時間に進む道のりは2：3。</li>
+    <li>東さんが756m進む間に、栄くんは 756×2/3＝504m 進む。2人の間は残りの1つ分。<pre class="fig">756÷3＝252（m）</pre></li>
+    <li>ここから東さんは荷物0個で⑤、栄くんは②で向かい合う。252mを2：5に分ける。東さんは家から5の分だけ進む。<pre class="fig">252÷（2＋5）×5＝180（m）</pre>
+<svg viewBox="0 0 360 120" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <line x1="20" y1="60" x2="340" y2="60" stroke="#222" stroke-width="2"/>
+  <g stroke="#222" stroke-width="1.5">
+    <line x1="20" y1="52" x2="20" y2="68"/><line x1="52" y1="52" x2="52" y2="68"/>
+    <line x1="244" y1="52" x2="244" y2="68"/><line x1="271.4" y1="52" x2="271.4" y2="68"/><line x1="340" y1="52" x2="340" y2="68"/>
+  </g>
+  <rect x="244" y="56" width="96" height="8" fill="#ffe0b2"/>
+  <line x1="271.4" y1="52" x2="271.4" y2="68" stroke="#d32f2f" stroke-width="2.5"/>
+  <g font-size="12" fill="#222">
+    <text x="4" y="104">スーパー</text><text x="45" y="84">84</text><text x="232" y="84">588</text><text x="332" y="84">家</text>
+    <text x="270" y="22">間は252</text>
+  </g>
+  <text x="258" y="104" font-size="12" fill="#d32f2f">合流</text>
+  <text x="295" y="84" font-size="12" fill="#d32f2f">180</text>
+  <text x="250" y="46" font-size="11" fill="#1565c0">72</text>
+  <text x="100" y="46" font-size="11" fill="#222">栄くん②で504m</text>
+</svg></li>
+    <li>確かめ: 栄くんは 252−180＝72m 進む。72：180＝2：5。合う。</li>
+  </ol>
+  <div class="ans">答え：180m</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (3)</span> 荷物3個のときの栄くんの速さ <span class="type">B・5点｜速さと比・グラフ</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>17分早く</b>」と「<b>荷物を3つ持ったとき</b>」。手伝ってもらったときの時間を、全部「荷物3個の速さで進めた道のり」に直して書く → 840mとの差が17分で進む道のり。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>速さが②の区間は、速さ①なら半分の道のりしか進めない。速さ③なら3分の1。こうしてそろえると、時間を道のりで比べられる。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>栄くんの道のりを3つの区間に分けて表にする。最後の区間は(2)の180m。
+      <table>
+        <tr><th>区間</th><th>道のり</th><th>荷物と速さ</th><th>速さ①なら進める道のり</th></tr>
+        <tr><td>スーパー→出会い</td><td>84m</td><td>3個・①</td><td>84m</td></tr>
+        <tr><td>出会い→合流</td><td>840−84−180＝576m</td><td>2個・②</td><td>576÷2＝288m</td></tr>
+        <tr><td>合流→家</td><td>180m</td><td>1個ずつ・③</td><td>180÷3＝60m</td></tr>
+      </table>
+    </li>
+    <li>手伝ってもらった時間で、荷物3個のままなら進める道のりは <b>84＋288＋60＝432m</b>。</li>
+    <li>1人で運ぶと840m。差の 840−432＝408m を、荷物3個の速さで進むのに17分かかる。<pre class="fig">408÷17＝24（m／分）</pre></li>
+    <li>確かめ: 1人なら 840÷24＝35分。手伝いありは 432÷24＝18分。差は17分。合う。</li>
+  </ol>
+  <div class="ans">答え：分速24m</div>
+  <div class="tip">コツ：東京学参の解説は時間の比 7：24：5 で同じ432mを出している。区間ごとに「速さ①ならどこまで進めたか」に直すと、表1つで追える。</div>
+</section>
+
+<section class="card card-summary">
+  <h2><span class="qid">2〜4</span> まとめ</h2>
+  <ul>
+    <li>大問2: 値段・利益は時間帯ごとに表にする。売れ残りは「全部売れたとき」から1個380円ずつ引く。</li>
+    <li>大問3: 方眼の点を使い、ちょうちょ型でPの高さを出す。比はBC上の影の長さに写す。面積は外側を引く。</li>
+    <li>大問4: 速さの比5：3：2：1を区間ごとに当てはめ、「速さ①ならどこまで進めたか」にそろえる。</li>
+  </ul>
+</section>
+</div>
+<div class="daimon" id="5"><h1 class="dtitle">大問5（長方形の対角線と正方形の辺が交わる点の数）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">5</span> この回の全体像（大問5） <span class="type">A 5点／B 10点／C 0点</span></h2>
+  <table><tr><th>小問</th><th>題材</th><th>難易度・配点</th><th>入口の合図</th></tr>
+  <tr><td>(1)</td><td>縦4個・横5個の対角線</td><td>A 5</td><td>縦の線と横の線に分けて数える</td></tr>
+  <tr><td>(2)</td><td>縦20個・横25個の対角線</td><td>B 5</td><td>20：25＝4：5 → (1)の長方形が5つ並ぶ</td></tr>
+  <tr><td>(3)</td><td>縦4個で15点になる横の数</td><td>B 5</td><td>かどを通るかどうかで場合分け</td></tr></table>
+  <p>取り方: <b>(1)は図を描いて確実に</b>。(2)(3)は「対角線が正方形のかどを通ると、1点に数がまとまる」ことに気づけば一気に進む。東京学参の解説も、(3)は「ミスしやすく注意が要る」と書いている。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (1)</span> 縦4個・横5個の長方形の対角線 <span class="type">A・5点｜規則性（対角線と線の交わり）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>辺および頂点</b>」と「<b>両端の点は交わる点に含めません</b>」。縦の線と交わる点、横の線と交わる点に分けて数える（図に置く）。両はしは数えない。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>横に5個並ぶと、内側の縦の線は5−1＝4本。縦に4個並ぶと、内側の横の線は4−1＝3本。植木算と同じ考え方。</li>
+    <li>対角線は左下から右上へまっすぐ進む。内側の線1本と、1回ずつ交わる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>縦4個・横5個の図を描き、対角線を引く。縦の線との交わりに●、横の線との交わりに■をつける。
+<svg id="q5_1_fig" viewBox="0 0 320 295" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block"><line x1="30" y1="20" x2="30" y2="220" stroke="#222" stroke-width="1"/><line x1="80" y1="20" x2="80" y2="220" stroke="#222" stroke-width="1"/><line x1="130" y1="20" x2="130" y2="220" stroke="#222" stroke-width="1"/><line x1="180" y1="20" x2="180" y2="220" stroke="#222" stroke-width="1"/><line x1="230" y1="20" x2="230" y2="220" stroke="#222" stroke-width="1"/><line x1="280" y1="20" x2="280" y2="220" stroke="#222" stroke-width="1"/><line x1="30" y1="20" x2="280" y2="20" stroke="#222" stroke-width="1"/><line x1="30" y1="70" x2="280" y2="70" stroke="#222" stroke-width="1"/><line x1="30" y1="120" x2="280" y2="120" stroke="#222" stroke-width="1"/><line x1="30" y1="170" x2="280" y2="170" stroke="#222" stroke-width="1"/><line x1="30" y1="220" x2="280" y2="220" stroke="#222" stroke-width="1"/><line x1="30" y1="220" x2="280" y2="20" stroke="#222" stroke-width="2"/><circle cx="80" cy="180.0" r="5.5" fill="#d32f2f"/><circle cx="130" cy="140.0" r="5.5" fill="#d32f2f"/><circle cx="180" cy="100.0" r="5.5" fill="#d32f2f"/><circle cx="230" cy="60.0" r="5.5" fill="#d32f2f"/><rect x="87.5" y="165" width="10" height="10" fill="#1565c0"/><rect x="150.0" y="115" width="10" height="10" fill="#1565c0"/><rect x="212.5" y="65" width="10" height="10" fill="#1565c0"/><circle cx="40" cy="250" r="5.5" fill="#d32f2f"/><text x="50" y="255" font-size="14" fill="#222">縦の線と交わる点 4</text><rect x="35" y="270" width="10" height="10" fill="#1565c0"/><text x="50" y="280" font-size="14" fill="#222">横の線と交わる点 3</text></svg></li>
+    <li>縦の線とは4点、横の線とは3点で交わる。</li>
+    <li>●と■は重ならない。対角線が正方形のかどを1つも通らないからである。</li>
+    <li>合わせて 4＋3＝<b>7点</b>。</li>
+    <li>落としやすい所: 対角線の両はし（長方形のかど）を数えて9点にしてしまう。</li>
+  </ol>
+  <div class="ans">答え：7点</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (2)</span> 縦20個・横25個の長方形の対角線 <span class="type">B・5点｜規則性（かどを通る点）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>縦に20個，横に25個</b>」。20：25＝4：5 に直して書く → 対角線は<b>(1)の長方形5つ</b>をななめにつないで通る。つなぎ目のかどを足せば出る。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>縦20個・横25個の対角線は、縦に4個進むと、横にちょうど5個進む。このとき正方形のかどをちょうど通る。</li>
+    <li>かどを通る点は、縦の線とも横の線とも交わる。でも点としては1つ。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>20÷4＝5、25÷5＝5。対角線は、縦4個・横5個の長方形を5つ通る。
+<svg id="q5_2_fig" viewBox="0 0 330 250" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block"><line x1="20" y1="180" x2="20" y2="220" stroke="#999" stroke-width="0.7"/><line x1="30" y1="180" x2="30" y2="220" stroke="#999" stroke-width="0.7"/><line x1="40" y1="180" x2="40" y2="220" stroke="#999" stroke-width="0.7"/><line x1="50" y1="180" x2="50" y2="220" stroke="#999" stroke-width="0.7"/><line x1="60" y1="180" x2="60" y2="220" stroke="#999" stroke-width="0.7"/><line x1="70" y1="180" x2="70" y2="220" stroke="#999" stroke-width="0.7"/><line x1="20" y1="180" x2="70" y2="180" stroke="#999" stroke-width="0.7"/><line x1="20" y1="190" x2="70" y2="190" stroke="#999" stroke-width="0.7"/><line x1="20" y1="200" x2="70" y2="200" stroke="#999" stroke-width="0.7"/><line x1="20" y1="210" x2="70" y2="210" stroke="#999" stroke-width="0.7"/><line x1="20" y1="220" x2="70" y2="220" stroke="#999" stroke-width="0.7"/><rect x="20" y="180" width="50" height="40" fill="none" stroke="#222" stroke-width="1.4"/><line x1="70" y1="140" x2="70" y2="180" stroke="#999" stroke-width="0.7"/><line x1="80" y1="140" x2="80" y2="180" stroke="#999" stroke-width="0.7"/><line x1="90" y1="140" x2="90" y2="180" stroke="#999" stroke-width="0.7"/><line x1="100" y1="140" x2="100" y2="180" stroke="#999" stroke-width="0.7"/><line x1="110" y1="140" x2="110" y2="180" stroke="#999" stroke-width="0.7"/><line x1="120" y1="140" x2="120" y2="180" stroke="#999" stroke-width="0.7"/><line x1="70" y1="140" x2="120" y2="140" stroke="#999" stroke-width="0.7"/><line x1="70" y1="150" x2="120" y2="150" stroke="#999" stroke-width="0.7"/><line x1="70" y1="160" x2="120" y2="160" stroke="#999" stroke-width="0.7"/><line x1="70" y1="170" x2="120" y2="170" stroke="#999" stroke-width="0.7"/><line x1="70" y1="180" x2="120" y2="180" stroke="#999" stroke-width="0.7"/><rect x="70" y="140" width="50" height="40" fill="none" stroke="#222" stroke-width="1.4"/><line x1="120" y1="100" x2="120" y2="140" stroke="#999" stroke-width="0.7"/><line x1="130" y1="100" x2="130" y2="140" stroke="#999" stroke-width="0.7"/><line x1="140" y1="100" x2="140" y2="140" stroke="#999" stroke-width="0.7"/><line x1="150" y1="100" x2="150" y2="140" stroke="#999" stroke-width="0.7"/><line x1="160" y1="100" x2="160" y2="140" stroke="#999" stroke-width="0.7"/><line x1="170" y1="100" x2="170" y2="140" stroke="#999" stroke-width="0.7"/><line x1="120" y1="100" x2="170" y2="100" stroke="#999" stroke-width="0.7"/><line x1="120" y1="110" x2="170" y2="110" stroke="#999" stroke-width="0.7"/><line x1="120" y1="120" x2="170" y2="120" stroke="#999" stroke-width="0.7"/><line x1="120" y1="130" x2="170" y2="130" stroke="#999" stroke-width="0.7"/><line x1="120" y1="140" x2="170" y2="140" stroke="#999" stroke-width="0.7"/><rect x="120" y="100" width="50" height="40" fill="none" stroke="#222" stroke-width="1.4"/><line x1="170" y1="60" x2="170" y2="100" stroke="#999" stroke-width="0.7"/><line x1="180" y1="60" x2="180" y2="100" stroke="#999" stroke-width="0.7"/><line x1="190" y1="60" x2="190" y2="100" stroke="#999" stroke-width="0.7"/><line x1="200" y1="60" x2="200" y2="100" stroke="#999" stroke-width="0.7"/><line x1="210" y1="60" x2="210" y2="100" stroke="#999" stroke-width="0.7"/><line x1="220" y1="60" x2="220" y2="100" stroke="#999" stroke-width="0.7"/><line x1="170" y1="60" x2="220" y2="60" stroke="#999" stroke-width="0.7"/><line x1="170" y1="70" x2="220" y2="70" stroke="#999" stroke-width="0.7"/><line x1="170" y1="80" x2="220" y2="80" stroke="#999" stroke-width="0.7"/><line x1="170" y1="90" x2="220" y2="90" stroke="#999" stroke-width="0.7"/><line x1="170" y1="100" x2="220" y2="100" stroke="#999" stroke-width="0.7"/><rect x="170" y="60" width="50" height="40" fill="none" stroke="#222" stroke-width="1.4"/><line x1="220" y1="20" x2="220" y2="60" stroke="#999" stroke-width="0.7"/><line x1="230" y1="20" x2="230" y2="60" stroke="#999" stroke-width="0.7"/><line x1="240" y1="20" x2="240" y2="60" stroke="#999" stroke-width="0.7"/><line x1="250" y1="20" x2="250" y2="60" stroke="#999" stroke-width="0.7"/><line x1="260" y1="20" x2="260" y2="60" stroke="#999" stroke-width="0.7"/><line x1="270" y1="20" x2="270" y2="60" stroke="#999" stroke-width="0.7"/><line x1="220" y1="20" x2="270" y2="20" stroke="#999" stroke-width="0.7"/><line x1="220" y1="30" x2="270" y2="30" stroke="#999" stroke-width="0.7"/><line x1="220" y1="40" x2="270" y2="40" stroke="#999" stroke-width="0.7"/><line x1="220" y1="50" x2="270" y2="50" stroke="#999" stroke-width="0.7"/><line x1="220" y1="60" x2="270" y2="60" stroke="#999" stroke-width="0.7"/><rect x="220" y="20" width="50" height="40" fill="none" stroke="#222" stroke-width="1.4"/><line x1="20" y1="220" x2="270" y2="20" stroke="#222" stroke-width="1.6"/><circle cx="70" cy="180" r="5" fill="#d32f2f"/><circle cx="120" cy="140" r="5" fill="#d32f2f"/><circle cx="170" cy="100" r="5" fill="#d32f2f"/><circle cx="220" cy="60" r="5" fill="#d32f2f"/><text x="160" y="232" font-size="13" fill="#222">縦4・横5の長方形が5つ</text><text x="20" y="40" font-size="13" fill="#d32f2f">●＝つなぎ目のかど 4つ</text></svg></li>
+    <li>1つの長方形の中では、(1)と同じ7点で交わる。5つで 7×5＝35点。</li>
+    <li>長方形どうしのつなぎ目のかどが4つある。これも交わる点に入る。</li>
+    <li>合わせて 7×5＋4＝<b>39点</b>。</li>
+    <li>確かめ: 内側の縦の線は24本、横の線は19本で、24＋19＝43。かどの4点は2回数えているので、43−4＝39。同じになる。</li>
+  </ol>
+  <div class="ans">答え：39点</div>
+  <div class="tip">コツ：縦と横の個数に同じ約数があると、対角線はとちゅうのかどを通る。最大公約数（ここでは5）で割ると、小さい長方形がいくつ並ぶかが分かる。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (3)</span> 縦4個で15点になる横の個数 <span class="type">B・5点｜規則性（場合分け）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>すべて答えなさい</b>」と「15点」。答えは1つとは限らない → 横の個数を<b>13〜16の表に書いて1つずつ数える</b>。かどを通ると点が減るので、候補が何個も出る。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>横に□個だと、縦の線と□−1点、横の線と3点で交わる。かどを通らなければ合計は□＋2点。</li>
+    <li>かどを通るたびに、2点が1点にまとまる。1点へる。縦4個だと、とちゅうのかどは多くて3つ。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>はばを決める。かどを通らなければ □＋2＝15 で □＝13。かどで減っても3点まで。だから□は13から16までの4つだけ調べればよい。</li>
+    <li>4つを表にして数える。4と同じ約数（2や4）があるかで、かどを通るかが決まる。
+<table><tr><th>横の個数</th><th>小さい長方形に分けると</th><th>交わる点</th><th>15点？</th></tr>
+<tr><td>13</td><td>分けられない（かどを通らない）</td><td>縦の線12＋横の線3＝15</td><td><b>○</b></td></tr>
+<tr><td>14</td><td>縦2・横7 が2つ</td><td>7×2＋1＝15</td><td><b>○</b></td></tr>
+<tr><td>15</td><td>分けられない（かどを通らない）</td><td>縦の線14＋横の線3＝17</td><td>×</td></tr>
+<tr><td>16</td><td>縦1・横4 が4つ</td><td>3×4＋3＝15</td><td><b>○</b></td></tr></table></li>
+    <li>横14個の図。縦2・横7の長方形の中は 1＋6＝7点。真ん中のかどを1点足す。
+<svg id="q5_3_fig" viewBox="0 0 300 125" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block"><line x1="10" y1="15" x2="10" y2="95" stroke="#222" stroke-width="1"/><line x1="30" y1="15" x2="30" y2="95" stroke="#222" stroke-width="1"/><line x1="50" y1="15" x2="50" y2="95" stroke="#222" stroke-width="1"/><line x1="70" y1="15" x2="70" y2="95" stroke="#222" stroke-width="1"/><line x1="90" y1="15" x2="90" y2="95" stroke="#222" stroke-width="1"/><line x1="110" y1="15" x2="110" y2="95" stroke="#222" stroke-width="1"/><line x1="130" y1="15" x2="130" y2="95" stroke="#222" stroke-width="1"/><line x1="150" y1="15" x2="150" y2="95" stroke="#222" stroke-width="1"/><line x1="170" y1="15" x2="170" y2="95" stroke="#222" stroke-width="1"/><line x1="190" y1="15" x2="190" y2="95" stroke="#222" stroke-width="1"/><line x1="210" y1="15" x2="210" y2="95" stroke="#222" stroke-width="1"/><line x1="230" y1="15" x2="230" y2="95" stroke="#222" stroke-width="1"/><line x1="250" y1="15" x2="250" y2="95" stroke="#222" stroke-width="1"/><line x1="270" y1="15" x2="270" y2="95" stroke="#222" stroke-width="1"/><line x1="290" y1="15" x2="290" y2="95" stroke="#222" stroke-width="1"/><line x1="10" y1="15" x2="290" y2="15" stroke="#222" stroke-width="1"/><line x1="10" y1="35" x2="290" y2="35" stroke="#222" stroke-width="1"/><line x1="10" y1="55" x2="290" y2="55" stroke="#222" stroke-width="1"/><line x1="10" y1="75" x2="290" y2="75" stroke="#222" stroke-width="1"/><line x1="10" y1="95" x2="290" y2="95" stroke="#222" stroke-width="1"/><rect x="10" y="55" width="140" height="40" fill="#dbe9ff" opacity="0.6"/><rect x="150" y="15" width="140" height="40" fill="#ffe0b2" opacity="0.6"/><line x1="10" y1="15" x2="10" y2="95" stroke="#222" stroke-width="1"/><line x1="30" y1="15" x2="30" y2="95" stroke="#222" stroke-width="1"/><line x1="50" y1="15" x2="50" y2="95" stroke="#222" stroke-width="1"/><line x1="70" y1="15" x2="70" y2="95" stroke="#222" stroke-width="1"/><line x1="90" y1="15" x2="90" y2="95" stroke="#222" stroke-width="1"/><line x1="110" y1="15" x2="110" y2="95" stroke="#222" stroke-width="1"/><line x1="130" y1="15" x2="130" y2="95" stroke="#222" stroke-width="1"/><line x1="150" y1="15" x2="150" y2="95" stroke="#222" stroke-width="1"/><line x1="170" y1="15" x2="170" y2="95" stroke="#222" stroke-width="1"/><line x1="190" y1="15" x2="190" y2="95" stroke="#222" stroke-width="1"/><line x1="210" y1="15" x2="210" y2="95" stroke="#222" stroke-width="1"/><line x1="230" y1="15" x2="230" y2="95" stroke="#222" stroke-width="1"/><line x1="250" y1="15" x2="250" y2="95" stroke="#222" stroke-width="1"/><line x1="270" y1="15" x2="270" y2="95" stroke="#222" stroke-width="1"/><line x1="290" y1="15" x2="290" y2="95" stroke="#222" stroke-width="1"/><line x1="10" y1="15" x2="290" y2="15" stroke="#222" stroke-width="1"/><line x1="10" y1="35" x2="290" y2="35" stroke="#222" stroke-width="1"/><line x1="10" y1="55" x2="290" y2="55" stroke="#222" stroke-width="1"/><line x1="10" y1="75" x2="290" y2="75" stroke="#222" stroke-width="1"/><line x1="10" y1="95" x2="290" y2="95" stroke="#222" stroke-width="1"/><line x1="10" y1="95" x2="290" y2="15" stroke="#222" stroke-width="1.8"/><circle cx="150" cy="55" r="5" fill="#d32f2f"/><text x="10" y="117" font-size="12" fill="#222">縦2・横7の長方形が2つ。●＝真ん中のかど</text></svg></li>
+    <li>横16個は、縦1・横4の長方形が4つ。1つの中は縦の線と3点。つなぎ目のかどが3つ。3×4＋3＝15。</li>
+    <li>当てはまるのは 13・14・16。15は、かどを通らないので17点になって合わない。</li>
+  </ol>
+  <div class="ans">答え：13・14・16個</div>
+  <div class="tip">コツ：「すべて答えなさい」では、先にはば（ここでは13〜16）を決めると、数え落としも数えすぎもなくなる。</div>
+</section>
+</div>
