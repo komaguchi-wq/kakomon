@@ -3213,7 +3213,8 @@
        "jukensha": 57.3,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2025-3/kokugo.html"
     }
    ]
   },
@@ -4106,7 +4107,8 @@
        "jukensha": 65.8,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2025-2/kokugo.html"
     }
    ]
   },
@@ -4294,7 +4296,8 @@
        "jukensha": 47.6,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2025-1/sansu.html"
     },
     {
      "id": "shakai",
@@ -4856,7 +4859,8 @@
        "jukensha": 56.9,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2025-1/kokugo.html"
     }
    ]
   },
@@ -5050,7 +5054,8 @@
        "jukensha": 64.9,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2024-3/sansu.html"
     },
     {
      "id": "shakai",
@@ -5332,8 +5337,8 @@
      "nanido": {
       "src": "claude",
       "sums": {
-       "A": 35,
-       "B": 15,
+       "A": 40,
+       "B": 10,
        "C": 0
       },
       "q": {
@@ -5362,7 +5367,7 @@
         5
        ],
        "3(3)": [
-        "B",
+        "A",
         5
        ],
        "4(1)": [
@@ -5397,7 +5402,8 @@
        "jukensha": 29.3,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2024-3/rika.html"
     },
     {
      "id": "kokugo",
@@ -5481,8 +5487,8 @@
      "nanido": {
       "src": "claude",
       "sums": {
-       "A": 52,
-       "B": 48,
+       "A": 46,
+       "B": 54,
        "C": 0
       },
       "q": {
@@ -5515,7 +5521,7 @@
         6
        ],
        "一 問8": [
-        "A",
+        "B",
         6
        ],
        "一 問9": [
@@ -5769,7 +5775,8 @@
        "jukensha": 69.3,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2024-2/sansu.html"
     },
     {
      "id": "shakai",
@@ -5905,8 +5912,8 @@
      "nanido": {
       "src": "claude",
       "sums": {
-       "A": 68,
-       "B": 32,
+       "A": 64,
+       "B": 36,
        "C": 0
       },
       "q": {
@@ -6003,7 +6010,7 @@
         4
        ],
        "3 問6": [
-        "A",
+        "B",
         4
        ],
        "3 問7": [
@@ -6045,7 +6052,8 @@
        "jukensha": 59.1,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2024-2/shakai.html"
     },
     {
      "id": "rika",
@@ -6251,7 +6259,8 @@
        "jukensha": 59.6,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2024-2/rika.html"
     },
     {
      "id": "kokugo",
@@ -6355,8 +6364,8 @@
      "nanido": {
       "src": "claude",
       "sums": {
-       "A": 56,
-       "B": 44,
+       "A": 52,
+       "B": 48,
        "C": 0
       },
       "q": {
@@ -6417,7 +6426,7 @@
         4
        ],
        "二 問1": [
-        "A",
+        "B",
         4
        ],
        "二 問2": [
@@ -6901,7 +6910,8 @@
        "jukensha": 27.7,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2024-1/shakai.html"
     },
     {
      "id": "rika",
@@ -7023,7 +7033,8 @@
        "jukensha": 30.5,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2024-1/rika.html"
     },
     {
      "id": "kokugo",
@@ -7495,8 +7506,8 @@
      "nanido": {
       "src": "claude",
       "sums": {
-       "A": 40,
-       "B": 10,
+       "A": 38,
+       "B": 12,
        "C": 0
       },
       "q": {
@@ -7509,7 +7520,7 @@
         2
        ],
        "1 問3": [
-        "A",
+        "B",
         2
        ],
        "1 問4": [
@@ -8272,8 +8283,8 @@
       "src": "claude",
       "sums": {
        "A": 64,
-       "B": 36,
-       "C": 0
+       "B": 32,
+       "C": 4
       },
       "q": {
        "1 問1": [
@@ -8373,7 +8384,7 @@
         4
        ],
        "3 問8": [
-        "B",
+        "C",
         4
        ]
       },

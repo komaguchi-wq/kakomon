@@ -1,0 +1,561 @@
+<!-- generated kakomon toho/2025-1/sansu kaisetsu (scripts/kaisetsu/kakomon/assemble.py) -->
+<nav class="toc"><b>目次</b><ul><li><a href="#1-2-3">大問1〜3（計算・小問集合・約束記号）</a></li>
+<li><a href="#4-5-6">大問4〜6（三角形の辺の比と面積の比・立方体の切断・半円上を往復する2点）</a></li></ul></nav>
+<div class="daimon" id="1-2-3"><h1 class="dtitle">大問1〜3（計算・小問集合・約束記号）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">1〜3</span> この回の全体像（担当の大問） <span class="type">6点×7／5点×2＝52点</span></h2>
+  <table><tr><th>大問</th><th>題材</th><th>配点</th><th>入口の合図</th></tr>
+  <tr><td>1</td><td>四則計算・□を求める計算</td><td>6+6</td><td>小数は分数に／□は外側からもどす</td></tr>
+  <tr><td>2</td><td>周期・分数の和・つるかめ算・図形の転がり・サイコロ</td><td>6×5</td><td>「同じ数が入ります」「16分かかった」「すべらないように転がり」</td></tr>
+  <tr><td>3</td><td>約束記号（◎と●）</td><td>5+5</td><td>分母がどちらも a＋b</td></tr></table>
+  <p>配点は解答用紙の推定配点（1・2は各6点、3は各5点）。どれも1〜2行の式で決まる問題がならぶ。<b>ここは全問を取りに行く</b>場所で、計算の写しまちがいが一番の失点になる。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (1)</span> 分数と小数がまざった計算 <span class="type">A・6点｜四則計算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>2.7</b>」と「<b>1 1/3</b>」。どちらも分数に直して書く（27/10、4/3）→ わり算をかけ算にして、かっこの中から片づける。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>分数でわるときは、ひっくり返してかける。3/5÷27/10 は 3/5×10/27 になる。</li>
+  <li>かっこの中でも、たし算よりかけ算が先。1/3×2/3 を先に計算する。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>前半。5/6×4/3＝10/9。3/5×10/27＝2/9。</li>
+    <li>かっこの中。1/3×2/3＝2/9。1/3＋2/9＝3/9＋2/9＝5/9。</li>
+    <li>全部を分母9にそろえる。10/9−2/9−5/9＝3/9＝<b>1/3</b>。</li>
+    <li>落としやすい所: かっこの中を左から 1/3＋1/3 と先にたしてしまうと、答えがずれる。</li>
+  </ol>
+  <div class="ans">答え：1/3</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (2)</span> □を求める計算（逆算） <span class="type">A・6点｜還元算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>6÷{ }＝33/10</b>」。まず { } の中身を1つの数に直して書く（6÷33/10＝20/11）→ あとは外側から1枚ずつもどす。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>6÷□＝3 なら □＝6÷3。わられる数÷答え で、わる数が出る。</li>
+  <li>{ } の中は「9/11 と 10/3 をたして、7/11×(□＋3) をひく」と同じ。たす数どうしを先にまとめてよい。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>{ } の中身＝6÷33/10＝6×10/33＝20/11。</li>
+    <li>たす数をまとめる。9/11＋10/3＝27/33＋110/33＝137/33。</li>
+    <li>137/33 から何かをひいて 20/11（＝60/33）。ひいた数は 137/33−60/33＝77/33＝7/3。</li>
+    <li>7/11×(□＋3)＝7/3。□＋3＝7/3÷7/11＝11/3。</li>
+    <li>□＝11/3−3＝11/3−9/3＝<b>2/3</b>。たしかめに代入すると 33/10 になる。</li>
+  </ol>
+  <div class="ans">答え：2/3</div>
+  <div class="tip">コツ：声教の本には、学校から「実際の入試問題では不適切な問題であったため，受験生全員を正解にした」とのコメントがあった、という編集部注がある。本に載っている式では 2/3 で合うので、逆算の練習として解いておく。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (1)</span> 125/999 の小数第2025位 <span class="type">A・6点｜周期</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は分母の「<b>999</b>」と「<b>小数第2025位</b>」。分母999は3けたのくり返しになる → 125が何回目でちょうど終わるかを÷3で出す。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>1/999＝0.001001001…。だから 125/999＝0.125125125…。分母が999なら、分子の3けたがそのままくり返す。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>小数点以下は「1, 2, 5」の3個のくり返し。</li>
+    <li>2025÷3＝675 あまり0。あまりが0なので、675回目の周期の最後の数。</li>
+    <li>周期の最後は5。答えは <b>5</b>。</li>
+    <li>落としやすい所: あまり0を「周期の1番目」と取りちがえると1になる。あまり0は最後の数。</li>
+  </ol>
+  <div class="ans">答え：5</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (2)</span> 分母が同じ分数の和が194 <span class="type">A・6点｜等差数列の和</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>すべての□には同じ数</b>」。分母が全部同じ → 分子だけをたして「4656/□＝194」の1本の式に直して書く。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>1から96までの和は、はしとはしを組にする。1＋96＝97 が 96÷2＝48組。97×48＝4656。</li>
+  <li>分母が同じ分数のたし算は、分子だけをたす。1/5＋2/5＝3/5。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>分子の和＝(1＋96)×96÷2＝4656。</li>
+    <li>式は 4656/□＝194。つまり 4656÷□＝194。</li>
+    <li>□＝4656÷194＝<b>24</b>。</li>
+    <li>落としやすい所: 和を (1＋96)×96 で止めて ÷2 をわすれると、□が48になる。</li>
+  </ol>
+  <div class="ans">答え：24</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (3)</span> 歩いて走って16分で1500m <span class="type">A・6点｜速さとつるかめ算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>16分</b>」「<b>1500m</b>」と2つの速さ「分速70m」「分速110m」。時間の合計と道のりの合計がそろっている → つるかめ算の表に置く。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>つるかめ算は「全部を片方だと思う」→ 実際とのずれ ÷ 1つあたりの差 で、もう片方の数が出る。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>16分ずっと走ったとする。110×16＝1760m。実際より 1760−1500＝260m 長い。</li>
+    <li>1分を歩きにかえると、進む道のりは 110−70＝40m へる。</li>
+    <li>歩いた時間＝260÷40＝6.5分。
+      <table><tr><th></th><th>歩く</th><th>走る</th><th>合計</th></tr>
+      <tr><td>時間</td><td>6.5分</td><td>9.5分</td><td>16分</td></tr>
+      <tr><td>道のり</td><td><b>455m</b></td><td>1045m</td><td>1500m</td></tr></table></li>
+    <li>家からお店まで＝70×6.5＝<b>455m</b>。たしかめ。110×9.5＝1045。455＋1045＝1500 で合う。</li>
+    <li>落としやすい所: 260÷40＝6.5 は「分」。これをそのまま答えにしない。</li>
+  </ol>
+  <div class="ans">答え：455m</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (4)</span> おうぎ形が直線上を転がるときの点P <span class="type">A・6点｜図形の移動（転がり）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>すべらないように転がり</b>」と「<b>PRが直線AB上にはじめて重なるまで</b>」。転がりを3つの場面に分けて図に置く → 円の弧2つと直線1本になる。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>おうぎ形が直線上を転がるとき、①かどQを中心に回る ②弧が直線に接して転がる ③かどRを中心に回る、の3つの場面がある。</li>
+  <li>②で弧が転がるとき、中心Pは直線からいつも半径12cmの高さにある。だからPはまっすぐ動く。動く長さは弧の長さと同じ。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>Pが通るあとを3つに分けて描く（赤い線）。
+<svg viewBox="0 50 360 192" style="max-width:360px;width:100%;height:auto;display:block">
+  <line x1="5" y1="200" x2="355" y2="200" stroke="#222" stroke-width="1.5"/>
+  <path d="M20,200 L140,200 A120,120 0 0 0 124,140 Z" fill="#dbe9ff" stroke="#222" stroke-width="1.2"/>
+  <path d="M140,80 L140,200 A120,120 0 0 0 200,184 Z" fill="none" stroke="#1565c0" stroke-width="1" stroke-dasharray="4 3"/>
+  <path d="M323,200 L203,200 A120,120 0 0 1 219,140 Z" fill="none" stroke="#1565c0" stroke-width="1" stroke-dasharray="4 3"/>
+  <path d="M20,200 A120,120 0 0 1 140,80 L203,80 A120,120 0 0 1 323,200" fill="none" stroke="#d32f2f" stroke-width="3"/>
+  <circle cx="20" cy="200" r="3" fill="#222"/><circle cx="140" cy="200" r="3" fill="#222"/>
+  <circle cx="203" cy="200" r="3" fill="#222"/><circle cx="323" cy="200" r="3" fill="#d32f2f"/>
+  <text x="14" y="218" font-size="12" fill="#222">P</text>
+  <text x="116" y="134" font-size="12" fill="#222">R</text>
+  <text x="134" y="218" font-size="12" fill="#222">Q</text>
+  <text x="186" y="218" font-size="12" fill="#222">Rがつく</text>
+  <text x="300" y="218" font-size="12" fill="#d32f2f">Pの終わり</text>
+  <text x="42" y="196" font-size="11" fill="#222">30°</text>
+  <text x="48" y="138" font-size="11" fill="#d32f2f">①Q中心 90°</text>
+  <text x="128" y="68" font-size="12" fill="#d32f2f">② まっすぐ</text>
+  <text x="236" y="132" font-size="11" fill="#d32f2f">③R中心 90°</text>
+  <text x="120" y="236" font-size="11" fill="#1565c0">QR間＝30°の弧の長さ（②の長さ）</text>
+</svg></li>
+    <li>①はQを中心に、半径12cmで90°。③はRを中心に、半径12cmで90°。</li>
+    <li>②のまっすぐな部分は、半径12cm・中心角30°の弧と同じ長さ。</li>
+    <li>3つとも「半径12cmの円の一部」と見ると、中心角の合計は 90＋30＋90＝<b>210°</b>。</li>
+    <li>長さ＝12×2×3.14×210/360＝14×3.14＝<b>43.96cm</b>。</li>
+    <li>落としやすい所: ②の直線を数え落として 90°＋90° だけにすると 37.68cm になる。</li>
+  </ol>
+  <div class="ans">答え：43.96cm</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (5)</span> 大の目が残り2つの目の差の倍数 <span class="type">B・6点｜場合の数</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>残りの2つのサイコロの出た目の数の差</b>」と「<b>倍数</b>」。「大の目が差の倍数」を「差が大の目の約数」に直して書く → 差ごとに表にして数える。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>6が3の倍数なら、3は6の約数。「AがBの倍数」と「BがAの約数」は同じこと。</li>
+  <li>中と小は別のサイコロ。(中1,小2) と (中2,小1) は別の出方になる。</li>
+  <li>差が0（中と小が同じ目）は入らない。0の倍数は0だけで、サイコロの目は0にならない。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>差は1〜5。差ごとに「中と小の組」と「大の目」を数えて表にする。
+      <table><tr><th>差</th><th>中と小の組</th><th>組×2（入れかえ）</th><th>大の目（差の倍数）</th><th>出方</th></tr>
+      <tr><td>1</td><td>(1,2)(2,3)(3,4)(4,5)(5,6)</td><td>10</td><td>1〜6の6通り</td><td>60</td></tr>
+      <tr><td>2</td><td>(1,3)(2,4)(3,5)(4,6)</td><td>8</td><td>2, 4, 6の3通り</td><td>24</td></tr>
+      <tr><td>3</td><td>(1,4)(2,5)(3,6)</td><td>6</td><td>3, 6の2通り</td><td>12</td></tr>
+      <tr><td>4</td><td>(1,5)(2,6)</td><td>4</td><td>4の1通り</td><td>4</td></tr>
+      <tr><td>5</td><td>(1,6)</td><td>2</td><td>5の1通り</td><td>2</td></tr></table></li>
+    <li>全部たす。60＋24＋12＋4＋2＝<b>102通り</b>。</li>
+    <li>落としやすい所: 中と小の入れかえ（×2）をわすれると51通りになる。</li>
+  </ol>
+  <div class="ans">答え：102通り</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (1)</span> ◎と●のきまりで計算 <span class="type">A・5点｜約束記号</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>a◎b＝a÷(a＋b)</b>」「<b>a●b＝b÷(a＋b)</b>」。わる数がどちらも a＋b → 13◎11 と 13●11 は分母24の分数に直して書く。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>約束記号は、きまりの a と b に数をそのまま入れるだけ。13◎11 なら a＝13、b＝11。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>13◎11＝13÷24＝13/24。13●11＝11÷24＝11/24。</li>
+    <li>13/24÷11/24＝13/11。分母が同じなので、分子どうしのわり算になる。13/11×121＝<b>143</b>。</li>
+    <li>1/3◎1/3＝1/3÷(1/3＋1/3)＝1/3÷2/3＝1/2。1/2×14＝7。</li>
+    <li>143＋7＝<b>150</b>。</li>
+  </ol>
+  <div class="ans">答え：150</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (2)</span> (a◎b)−(a●b)＝1/8 のときの a：b <span class="type">A・5点｜約束記号と比</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>(a◎b)−(a●b)＝1/8</b>」と「<b>a：b</b>」。分母が同じ a＋b なので「(a−b)÷(a＋b)＝1/8」に直して書く → 和と差の比 8：1 から a：b が出る。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>和と差が分かれば、2つの数が出る（和差算）。大きい数＝(和＋差)÷2、小さい数＝(和−差)÷2。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>a/(a＋b)−b/(a＋b)＝(a−b)/(a＋b)。これが1/8。</li>
+    <li>つまり 和：差＝(a＋b)：(a−b)＝8：1。</li>
+    <li>和を⑧、差を①とおく。a は (⑧＋①)÷2＝⑨÷2。b は (⑧−①)÷2＝⑦÷2。</li>
+    <li>どちらも÷2なので、a：b＝9：7。答えは <b>9：7</b>。たしかめ。9/16−7/16＝2/16＝1/8 で合う。</li>
+  </ol>
+  <div class="ans">答え：9：7</div>
+  <div class="tip">コツ：声教の解説は 8×(a−b)＝1×(a＋b) を整理して 7×a＝9×b とし、a：b＝1/7：1/9＝9：7 と出している。どちらで解いても同じ答えになる。</div>
+</section>
+</div>
+<div class="daimon" id="4-5-6"><h1 class="dtitle">大問4〜6（三角形の辺の比と面積の比・立方体の切断・半円上を往復する2点）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">4〜6</span> この回の全体像（大問4〜6） <span class="type">推定配点 48点（15＋15＋18）</span></h2>
+  <table>
+    <tr><th>小問</th><th>題材</th><th>配点</th><th>入口の合図</th></tr>
+    <tr><td>4 (1)</td><td>面積からQR：AC</td><td>5</td><td>面積1・3・2 → 高さが同じ三角形で底辺の比に</td></tr>
+    <tr><td>4 (2)</td><td>BC：CS</td><td>5</td><td>平行線 → PQRとSQCのちょうちょ型</td></tr>
+    <tr><td>4 (3)</td><td>CQSとAPRの面積の比</td><td>5</td><td>BCQとAPQを底辺の比で分ける</td></tr>
+    <tr><td>5 (1)</td><td>P・Q・Rで切る</td><td>5</td><td>3点ともGから2cm → かどの三角すい</td></tr>
+    <tr><td>5 (2)</td><td>D・Q・Rで切る</td><td>5</td><td>QRとDBが平行 → 3本の辺をのばして1点に</td></tr>
+    <tr><td>5 (3)</td><td>A・Q・Rで切る</td><td>5</td><td>QRを両側にのばす → 大きい三角すいから2つ引く</td></tr>
+    <tr><td>6 (1)</td><td>11/3秒後の角あ</td><td>6</td><td>半径1：2 → Qは半周に4秒</td></tr>
+    <tr><td>6 (2)</td><td>一直線に並ぶ回数</td><td>6</td><td>止まる1秒をふくめたグラフを描く</td></tr>
+    <tr><td>6 (3)</td><td>100回目</td><td>6</td><td>20秒で10回のくり返し</td></tr>
+  </table>
+  <p>配点は解答用紙の推定配点（大問4・5は5点ずつ、大問6は6点ずつ）。大問4は<b>面積の比を辺の比に直す</b>ところから3問がつながる。大問5は切り口の線を<b>のばして大きな三角すいを作る</b>。大問6はグラフに2点の動きを描けば、(2)(3)は数えるだけになる。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (1)</span> 面積1・3・2の三角形からQR：AC <span class="type">A・5点｜辺の比と面積の比</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は3つの面積「<b>1cm²</b>」「3cm²」「2cm²」と「<b>BCと平行</b>」。面積は、高さが同じ三角形どうしの底辺の比に直して書く → AB と AC に比が入り、AC の上の R・Q の位置が決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>高さが同じ三角形は、面積の比と底辺の比が同じ。底辺が2倍なら、面積も2倍。</li>
+    <li>辺に平行な線で切ると、2本の辺は同じ比に分かれる。PR が BC と平行なら、AR：RC＝AP：PB。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>APQ と BPQ は、Qから見て高さが同じ。面積は1：3。だから AP：PB＝1：3。</li>
+    <li>ABQ（1＋3＝4）と BCQ（2）は、Bから見て高さが同じ。だから AQ：QC＝4：2＝<b>2：1</b>。</li>
+    <li>PR は BC と平行。だから AR：RC＝AP：PB＝1：3。</li>
+    <li>AC は「2：1」なら3つ分、「1：3」なら4つ分。3でも4でも割れる12を AC の長さにする。AR＝12×1/4＝3。QC＝12×1/3＝4。QR＝12−3−4＝<b>5</b>。
+<svg viewBox="0 0 300 290" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block" font-family="sans-serif" font-size="13">
+<polygon points="20,260 117.5,80 183.3,180" fill="#dbe9ff"/>
+<polygon points="150,20 117.5,80 183.3,180" fill="#ffe0b2"/>
+<polygon points="20,260 200,260 183.3,180" fill="#c8e6c9"/>
+<polygon points="150,20 20,260 200,260" fill="none" stroke="#222" stroke-width="1.6"/>
+<line x1="117.5" y1="80" x2="183.3" y2="180" stroke="#222" stroke-width="1.4"/>
+<line x1="20" y1="260" x2="183.3" y2="180" stroke="#222" stroke-width="1.4"/>
+<line x1="117.5" y1="80" x2="162.5" y2="80" stroke="#1565c0" stroke-width="1.4" stroke-dasharray="5,3"/>
+<text x="146" y="14">A</text><text x="6" y="276">B</text><text x="196" y="278">C</text>
+<text x="100" y="80">P</text><text x="166" y="78">R</text><text x="189" y="182">Q</text>
+<text x="145" y="98" font-weight="bold">1</text>
+<text x="100" y="178" font-weight="bold">3</text>
+<text x="160" y="240" font-weight="bold">2</text>
+<text x="112" y="50" fill="#d32f2f">①</text>
+<text x="48" y="170" fill="#d32f2f">③</text>
+<text x="166" y="54" fill="#d32f2f" font-weight="bold">3</text>
+<text x="180" y="134" fill="#d32f2f" font-weight="bold">5</text>
+<text x="198" y="224" fill="#d32f2f" font-weight="bold">4</text>
+<text x="210" y="110" fill="#d32f2f">AC＝12</text>
+</svg></li>
+    <li>QR：AC＝5：12。落としやすい所: AQ：QC と AR：RC は、AC を分ける数がちがう（3つ分と4つ分）。12にそろえる前に引くと合わない。</li>
+  </ol>
+  <div class="ans">答え：5：12</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (2)</span> のばした交点SでBC：CS <span class="type">B・5点｜相似（ちょうちょ型）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>点Pを通りBCと平行な直線</b>」と「PQとBCをそれぞれのばしたところで交わる点をS」。平行線の間に、Qをはさんで<b>ちょうちょの形</b>（PQR と SQC）ができる → PR を仲立ちにして BC と CS を比べる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>平行線にはさまれ、1点で向かい合う2つの三角形は、形が同じ（相似）。辺の比はどこも同じ。</li>
+    <li>APR と ABC も相似。PR：BC は AP：AB と同じ。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>APR と ABC。AP：AB＝1：（1＋3）＝1：4。だから PR：BC＝1：4。</li>
+    <li>PQR と SQC。QR：QC＝5：4（(1)の目もり）。だから PR：CS＝5：4。</li>
+    <li>PR を両方で同じ5にする。BC＝5×4＝<b>20</b>。CS＝4。
+<svg viewBox="0 0 300 290" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block" font-family="sans-serif" font-size="13">
+<polygon points="117.5,80 162.5,80 183.3,180" fill="#dbe9ff"/>
+<polygon points="183.3,180 200,260 236,260" fill="#ffe0b2"/>
+<polygon points="150,20 20,260 200,260" fill="none" stroke="#222" stroke-width="1.6"/>
+<line x1="117.5" y1="80" x2="236" y2="260" stroke="#222" stroke-width="1.4"/>
+<line x1="200" y1="260" x2="236" y2="260" stroke="#1565c0" stroke-width="1.4" stroke-dasharray="5,3"/>
+<line x1="117.5" y1="80" x2="162.5" y2="80" stroke="#222" stroke-width="1.4"/>
+<text x="146" y="14">A</text><text x="6" y="276">B</text><text x="194" y="278">C</text><text x="236" y="278">S</text>
+<text x="100" y="80">P</text><text x="166" y="78">R</text><text x="191" y="180">Q</text>
+<text x="132" y="74" fill="#d32f2f" font-weight="bold">5</text>
+<text x="180" y="134" fill="#222">5</text>
+<text x="196" y="224" fill="#222">4</text>
+<text x="210" y="252" fill="#d32f2f" font-weight="bold">4</text>
+<text x="95" y="252" fill="#d32f2f" font-weight="bold">20</text>
+</svg></li>
+    <li>BC：CS＝20：4＝5：1。落としやすい所: CS の4は PR を5とした目もり。(1)の QC＝4 は AC を12とした目もりで、たまたま同じ数になっただけ。</li>
+  </ol>
+  <div class="ans">答え：5：1</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (3)</span> 三角形CQSと三角形APRの面積の比 <span class="type">B・5点｜面積の比</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>三角形CQS</b>」と「<b>三角形APR</b>」。CQS は BCQ（2cm²）のとなり、APR は APQ（1cm²）の一部 → それぞれ底辺の比で面積に直して書く。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>頂点が同じで、底辺が一直線の上にある三角形は、高さが同じ。面積の比は底辺の比と同じ。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>CQS と BCQ は、Qから見て高さが同じ。底辺は CS：BC＝1：5。CQS＝2×1/5＝<b>2/5</b>(cm²)。
+<svg viewBox="0 0 300 290" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block" font-family="sans-serif" font-size="13">
+<polygon points="150,20 117.5,80 162.5,80" fill="#ffe0b2"/>
+<polygon points="20,260 200,260 183.3,180" fill="#c8e6c9"/>
+<polygon points="183.3,180 200,260 236,260" fill="#ffcdd2"/>
+<polygon points="150,20 20,260 200,260" fill="none" stroke="#222" stroke-width="1.6"/>
+<line x1="117.5" y1="80" x2="236" y2="260" stroke="#222" stroke-width="1.4"/>
+<line x1="20" y1="260" x2="236" y2="260" stroke="#222" stroke-width="1.4"/>
+<line x1="20" y1="260" x2="183.3" y2="180" stroke="#222" stroke-width="1.4"/>
+<line x1="117.5" y1="80" x2="162.5" y2="80" stroke="#222" stroke-width="1.4"/>
+<line x1="117.5" y1="80" x2="183.3" y2="180" stroke="#222" stroke-width="1.4"/>
+<text x="146" y="14">A</text><text x="6" y="276">B</text><text x="194" y="278">C</text><text x="236" y="278">S</text>
+<text x="100" y="80">P</text><text x="166" y="78">R</text><text x="191" y="180">Q</text>
+<text x="120" y="244">BCQ＝2</text>
+<text x="210" y="208" fill="#d32f2f" font-weight="bold">CQS</text>
+<text x="160" y="40" fill="#d32f2f" font-weight="bold">APR</text>
+<text x="40" y="285" fill="#222">BC：CS＝5：1</text>
+</svg></li>
+    <li>APR と APQ は、Pから見て高さが同じ。底辺は AR：AQ＝3：（3＋5）＝3：8。APR＝1×3/8＝<b>3/8</b>(cm²)。</li>
+    <li>2/5：3/8。分母を40にそろえると 16/40：15/40。だから16：15。</li>
+    <li>落としやすい所: AR：RQ＝3：5 だが、APQ の底辺は AQ 全体（3＋5＝8）。3/5 をかけると合わない。</li>
+  </ol>
+  <div class="ans">答え：16：15</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (1)</span> 3つの辺のまん中P・Q・Rで切る <span class="type">A・5点｜立方体の切断（三角すい）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>辺CG，FG，GHのまん中の点</b>」。3点ともGから2cmの所にある → 切り取られるのは<b>Gをかどにした三角すい</b>。底面 QGR、高さ PG で計算できる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>三角すいの体積は、底面積×高さ÷3。</li>
+    <li>立方体のかどは、3本の辺が直角に集まる。底面を直角三角形にすると、高さは残りの辺の長さそのもの。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>Gをふくむ立体は三角すい P-GRQ。
+<svg viewBox="0 80 300 225" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block" font-family="sans-serif" font-size="13">
+<polygon points="160,200 100,260 185,240" fill="#ffe0b2" stroke="#d32f2f" stroke-width="1.6"/>
+<polygon points="160,200 160,260 100,260" fill="#ffcdd2" opacity="0.6"/>
+<line x1="40" y1="140" x2="160" y2="140" stroke="#222" stroke-width="1.4"/>
+<line x1="160" y1="140" x2="160" y2="260" stroke="#222" stroke-width="1.4"/>
+<line x1="160" y1="260" x2="40" y2="260" stroke="#222" stroke-width="1.4"/>
+<line x1="40" y1="260" x2="40" y2="140" stroke="#222" stroke-width="1.4"/>
+<line x1="40" y1="140" x2="90" y2="100" stroke="#222" stroke-width="1.4"/>
+<line x1="90" y1="100" x2="210" y2="100" stroke="#222" stroke-width="1.4"/>
+<line x1="210" y1="100" x2="160" y2="140" stroke="#222" stroke-width="1.4"/>
+<line x1="210" y1="100" x2="210" y2="220" stroke="#222" stroke-width="1.4"/>
+<line x1="210" y1="220" x2="160" y2="260" stroke="#222" stroke-width="1.4"/>
+<line x1="90" y1="100" x2="90" y2="220" stroke="#888" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="90" y1="220" x2="40" y2="260" stroke="#888" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="90" y1="220" x2="210" y2="220" stroke="#888" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="84" y="94">A</text><text x="214" y="96">D</text><text x="26" y="140">B</text><text x="144" y="134">C</text>
+<text x="94" y="214" fill="#666">E</text><text x="216" y="224">H</text><text x="26" y="274">F</text><text x="162" y="276">G</text>
+<line x1="160" y1="200" x2="160" y2="260" stroke="#d32f2f" stroke-width="2.2"/>
+<line x1="100" y1="260" x2="160" y2="260" stroke="#d32f2f" stroke-width="2.2"/>
+<line x1="160" y1="260" x2="185" y2="240" stroke="#d32f2f" stroke-width="2.2"/>
+<circle cx="160" cy="200" r="3"/><circle cx="100" cy="260" r="3"/><circle cx="185" cy="240" r="3"/>
+<text x="164" y="200">P</text><text x="94" y="278">Q</text><text x="190" y="248">R</text>
+<text x="166" y="234" fill="#d32f2f" font-weight="bold">2</text><text x="122" y="278" fill="#d32f2f" font-weight="bold">2</text><text x="176" y="264" fill="#d32f2f" font-weight="bold">2</text>
+</svg></li>
+    <li>底面は三角形 QGR。GQ＝GR＝2cm で、Gが直角。面積は 2×2÷2＝2(cm²)。</li>
+    <li>高さは GP＝2cm。体積は 2×2÷3＝4/3＝<b>1 1/3</b>(cm³)。</li>
+    <li>落としやすい所: 最後の÷3を忘れると4cm³になる。</li>
+  </ol>
+  <div class="ans">答え：1 1/3cm³</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (2)</span> D・Q・Rで切ったときのGをふくむ立体 <span class="type">A・5点｜立方体の切断（三角すい台）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>3点D，Q，R</b>」。QR は FH と平行なので、上の面ではDを通る平行な線 DB が切り口になる → <b>辺BQ・DR・CGをのばして1点Oに集め</b>、大きい三角すいから小さい三角すいを引く。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>向かい合う平行な2つの面を1つの平面で切ると、2本の切り口の線は平行になる。</li>
+    <li>三角すいの頭を切り落とした形（三角すい台）は、「大きい三角すい−小さい三角すい」で求める。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>切り口は、B・D・R・Q を結んだ台形。Gをふくむ立体は三角すい台 GRQ-CDB。</li>
+    <li>BQ と CG をのばして交わる点をOとする。三角形 QBF と QOG は合同（QF＝QG＝2cm）。だから <b>OG＝4cm</b>、OC＝8cm。DR をのばしても同じ点Oを通る。
+<svg viewBox="-10 80 320 320" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block" font-family="sans-serif" font-size="13">
+<polygon points="40,140 210,100 185,240 100,260" fill="#ffe0b2" opacity="0.8"/>
+<line x1="40" y1="140" x2="160" y2="140" stroke="#222" stroke-width="1.4"/>
+<line x1="160" y1="140" x2="160" y2="260" stroke="#222" stroke-width="1.4"/>
+<line x1="160" y1="260" x2="40" y2="260" stroke="#222" stroke-width="1.4"/>
+<line x1="40" y1="260" x2="40" y2="140" stroke="#222" stroke-width="1.4"/>
+<line x1="40" y1="140" x2="90" y2="100" stroke="#222" stroke-width="1.4"/>
+<line x1="90" y1="100" x2="210" y2="100" stroke="#222" stroke-width="1.4"/>
+<line x1="210" y1="100" x2="160" y2="140" stroke="#222" stroke-width="1.4"/>
+<line x1="210" y1="100" x2="210" y2="220" stroke="#222" stroke-width="1.4"/>
+<line x1="210" y1="220" x2="160" y2="260" stroke="#222" stroke-width="1.4"/>
+<line x1="90" y1="100" x2="90" y2="220" stroke="#888" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="90" y1="220" x2="40" y2="260" stroke="#888" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="90" y1="220" x2="210" y2="220" stroke="#888" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="84" y="94">A</text><text x="214" y="96">D</text><text x="26" y="140">B</text><text x="144" y="134">C</text>
+<text x="94" y="214" fill="#666">E</text><text x="216" y="224">H</text><text x="26" y="274">F</text><text x="162" y="276">G</text>
+<line x1="40" y1="140" x2="210" y2="100" stroke="#d32f2f" stroke-width="2"/>
+<line x1="40" y1="140" x2="100" y2="260" stroke="#d32f2f" stroke-width="2"/>
+<line x1="210" y1="100" x2="185" y2="240" stroke="#d32f2f" stroke-width="2"/>
+<line x1="100" y1="260" x2="185" y2="240" stroke="#d32f2f" stroke-width="2"/>
+<line x1="100" y1="260" x2="160" y2="380" stroke="#1565c0" stroke-width="1.4" stroke-dasharray="5,3"/>
+<line x1="185" y1="240" x2="160" y2="380" stroke="#1565c0" stroke-width="1.4" stroke-dasharray="5,3"/>
+<line x1="160" y1="260" x2="160" y2="380" stroke="#1565c0" stroke-width="1.4" stroke-dasharray="5,3"/>
+<circle cx="100" cy="260" r="3"/><circle cx="185" cy="240" r="3"/><circle cx="160" cy="380" r="3" fill="#1565c0"/>
+<text x="86" y="278">Q</text><text x="190" y="250">R</text><text x="166" y="392" fill="#1565c0">O</text>
+<text x="190" y="330" fill="#d32f2f" font-weight="bold">OG＝4</text>
+</svg></li>
+    <li>大きい三角すい O-CDB。底面 CDB は 4×4÷2＝8(cm²)、高さ OC＝4＋4＝8cm。体積は 8×8÷3＝64/3(cm³)。</li>
+    <li>小さい三角すい O-GRQ。底面 GRQ は 2×2÷2＝2(cm²)、高さ OG＝4cm。体積は 2×4÷3＝8/3(cm³)。</li>
+    <li>64/3−8/3＝56/3＝<b>18 2/3</b>(cm³)。</li>
+  </ol>
+  <div class="ans">答え：18 2/3cm³</div>
+  <div class="tip">別の見方：O-CDB と O-GRQ は形が同じで、長さの比は 4：2＝2：1。体積の比は 2×2×2：1×1×1＝8：1。三角すい台は小さい三角すいの 8−1＝7倍。8/3×7＝56/3 でも出る。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (3)</span> A・Q・Rで切ったときのEをふくむ立体 <span class="type">B・5点｜立方体の切断（のばして三角すい）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>3点A，Q，R</b>」。同じ面にある2点は Q と R だけ → <b>QR を両側にのばし、EF・EH のつづきと交わる点 I・J</b> を作る。Aと結ぶと大きい三角すい A-EIJ ができる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>切り口の線は、同じ面にある2点を結んで引く。同じ面に2点が無いときは、辺をのばして交わる点を作る。</li>
+    <li>形が同じ立体は、長さが3倍なら体積は 3×3×3＝27倍。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>QR をのばし、EF のつづきと交わる点をI、EH のつづきと交わる点をJとする。三角形 QFI と QGR は合同なので FI＝2cm。同じように HJ＝2cm。EI＝EJ＝4＋2＝6cm。</li>
+    <li>AI と BF の交点をM、AJ と DH の交点をNとする。切り口は五角形 AMQRN。Eをふくむ立体は、<b>A-EIJ から、はみ出した三角すい M-FIQ と N-HRJ を引いた形</b>。
+<svg viewBox="0 80 300 225" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block" font-family="sans-serif" font-size="13">
+<polygon points="90,100 40,220 100,260 185,240 210,180" fill="#ffe0b2" opacity="0.8"/>
+<line x1="40" y1="140" x2="160" y2="140" stroke="#222" stroke-width="1.4"/>
+<line x1="160" y1="140" x2="160" y2="260" stroke="#222" stroke-width="1.4"/>
+<line x1="160" y1="260" x2="40" y2="260" stroke="#222" stroke-width="1.4"/>
+<line x1="40" y1="260" x2="40" y2="140" stroke="#222" stroke-width="1.4"/>
+<line x1="40" y1="140" x2="90" y2="100" stroke="#222" stroke-width="1.4"/>
+<line x1="90" y1="100" x2="210" y2="100" stroke="#222" stroke-width="1.4"/>
+<line x1="210" y1="100" x2="160" y2="140" stroke="#222" stroke-width="1.4"/>
+<line x1="210" y1="100" x2="210" y2="220" stroke="#222" stroke-width="1.4"/>
+<line x1="210" y1="220" x2="160" y2="260" stroke="#222" stroke-width="1.4"/>
+<line x1="90" y1="100" x2="90" y2="220" stroke="#888" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="90" y1="220" x2="40" y2="260" stroke="#888" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="90" y1="220" x2="210" y2="220" stroke="#888" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="84" y="94">A</text><text x="214" y="96">D</text><text x="26" y="140">B</text><text x="144" y="134">C</text>
+<text x="94" y="214" fill="#666">E</text><text x="216" y="224">H</text><text x="46" y="276">F</text><text x="162" y="276">G</text>
+<polyline points="90,100 40,220 100,260 185,240 210,180 90,100" fill="none" stroke="#d32f2f" stroke-width="2"/>
+<line x1="40" y1="220" x2="15" y2="280" stroke="#1565c0" stroke-width="1.4" stroke-dasharray="5,3"/>
+<line x1="100" y1="260" x2="15" y2="280" stroke="#1565c0" stroke-width="1.4" stroke-dasharray="5,3"/>
+<line x1="40" y1="260" x2="15" y2="280" stroke="#1565c0" stroke-width="1.4" stroke-dasharray="5,3"/>
+<line x1="210" y1="180" x2="270" y2="220" stroke="#1565c0" stroke-width="1.4" stroke-dasharray="5,3"/>
+<line x1="185" y1="240" x2="270" y2="220" stroke="#1565c0" stroke-width="1.4" stroke-dasharray="5,3"/>
+<line x1="210" y1="220" x2="270" y2="220" stroke="#1565c0" stroke-width="1.4" stroke-dasharray="5,3"/>
+<circle cx="100" cy="260" r="3"/><circle cx="185" cy="240" r="3"/><circle cx="40" cy="220" r="3" fill="#d32f2f"/><circle cx="210" cy="180" r="3" fill="#d32f2f"/>
+<circle cx="15" cy="280" r="3" fill="#1565c0"/><circle cx="270" cy="220" r="3" fill="#1565c0"/>
+<text x="102" y="278">Q</text><text x="188" y="256">R</text><text x="26" y="218" fill="#d32f2f">M</text><text x="216" y="178" fill="#d32f2f">N</text>
+<text x="6" y="296" fill="#1565c0">I</text><text x="274" y="216" fill="#1565c0">J</text>
+</svg></li>
+    <li>MF の長さ。三角形 MAB と MIF は形が同じで、AB：IF＝4：2＝2：1。MF＝4×1/（2＋1）＝4/3(cm)。</li>
+    <li>M-FIQ の体積。底面 FIQ は 2×2÷2＝2(cm²)、高さ MF＝4/3cm。2×4/3÷3＝<b>8/9</b>(cm³)。</li>
+    <li>A-EIJ・M-FIQ・N-HRJ は形が同じ。長さの比は EI：FI：HR＝6：2：2＝3：1：1。体積の比は 27：1：1。</li>
+    <li>求める立体は M-FIQ の 27−1−1＝25倍。8/9×25＝200/9＝22 2/9(cm³)。たしかめ。A-EIJ は 6×6÷2×4÷3＝24(cm³) で、8/9×27＝24 と合う。</li>
+  </ol>
+  <div class="ans">答え：22 2/9cm³</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">6 (1)</span> 11/3秒後の角あ <span class="type">A・6点｜点の移動（角度）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>半径の長さの比が1：2</b>」と「AからCへ移動するのに2秒」。同じ速さなので、<b>Qは弧BDを4秒</b>で進むと直して書く。Qは「1秒後にBを出発」するので、動いた時間は 11/3−1。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>半円の弧の長さは半径に比例する。半径が2倍なら、弧の長さも2倍。同じ速さなら、かかる時間も2倍。</li>
+    <li>弧の何分のいくつ進んだかが、そのまま180°の何分のいくつになる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>Qが弧BDを進む時間は 2×2/1＝4秒。</li>
+    <li>11/3秒後、Qが動いた時間は 11/3−1＝8/3秒。</li>
+    <li>8/3÷4＝2/3。Qは弧BDの2/3だけ進んでいる。
+<svg viewBox="0 0 300 175" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block" font-family="sans-serif" font-size="13">
+<path d="M270.0,140.0 A120,120 0 0 0 30.0,140.0" fill="none" stroke="#222" stroke-width="1.4"/>
+<path d="M210.0,140.0 A60,60 0 0 0 90.0,140.0" fill="none" stroke="#222" stroke-width="1.4"/>
+<path d="M270.0,140.0 A120,120 0 0 0 90.0,36.1" fill="none" stroke="#d32f2f" stroke-width="3"/>
+<path d="M150,140 L172,140 A22,22 0 0 0 139.0,120.9 Z" fill="#ffe0b2" stroke="#d32f2f"/>
+<line x1="30" y1="140" x2="270" y2="140" stroke="#222" stroke-width="1.4"/>
+<line x1="150" y1="140" x2="90.0" y2="36.1" stroke="#1565c0" stroke-width="1.4" stroke-dasharray="5,3"/>
+<circle cx="202.0" cy="110.0" r="3.5"/><circle cx="90.0" cy="36.1" r="3.5"/>
+<circle cx="150" cy="140" r="2.5"/>
+<text x="208.0" y="106.0">P</text><text x="74.0" y="32.1">Q</text>
+<text x="25" y="158">D</text><text x="85" y="158">C</text><text x="145" y="158">O</text><text x="205" y="158">A</text><text x="265" y="158">B</text>
+<text x="166" y="128" fill="#d32f2f" font-weight="bold">あ</text>
+<text x="172" y="72" fill="#d32f2f" font-weight="bold">弧BDの2/3</text>
+</svg></li>
+    <li>角あ＝180×2/3＝<b>120度</b>。</li>
+    <li>落としやすい所: 11/3秒をそのまま使うと、Qが1秒おくれて出発した分がぬける。</li>
+  </ol>
+  <div class="ans">答え：120度</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">6 (2)</span> はじめて同時にA・Bにつくのは何回目の一直線か <span class="type">B・6点｜点の移動（グラフ）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>Dについたら1秒間止まった後</b>」「Bについたら1秒間止まった後」と「一直線上」。Qの1往復を 4＋1＋4＋1＝10秒と直して書く → <b>時間と位置のグラフ</b>に2点を描き、線の交わりを数える。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>O・P・Q が一直線＝Oから見たPとQの向きが同じ。グラフでは2本の線が交わる所。</li>
+    <li>もう1つ、直径の両はしに分かれたとき（PがCでQがB、PがAでQがD）も一直線。この2つはグラフの交わりに出ないので、別に数える。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>Pは4秒で1往復（Aを出るのは0秒、4秒、8秒…）。Qは1秒にBを出て、5秒にD、6秒まで止まり、10秒にB、11秒まで止まる。10秒ごとに同じ動き。</li>
+    <li>Qが Bにつくのは10秒、20秒…。PがAにつくのは4の倍数の秒。両方そろうのは<b>20秒後</b>がはじめて。</li>
+    <li>0〜20秒のグラフを描く。たては位置（下がA・B、上がC・D）。
+<svg viewBox="-12 0 372 215" xmlns="http://www.w3.org/2000/svg" style="max-width:420px;width:100%;height:auto;display:block" font-family="sans-serif" font-size="12">
+<line x1="30" y1="170" x2="335" y2="170" stroke="#222"/><line x1="30" y1="25" x2="30" y2="170" stroke="#222"/>
+<line x1="30" y1="30" x2="330" y2="30" stroke="#bbb" stroke-dasharray="2,3"/>
+<text x="26" y="186">0</text><text x="101" y="186">5</text><text x="176" y="186">10</text><text x="251" y="186">15</text><text x="326" y="186">20</text><text x="312" y="200">（秒）</text><text x="-10" y="34">C,D</text><text x="-10" y="174">A,B</text><text x="-6" y="104">90°</text><polyline points="30.0,170.0 45.0,100.0 60.0,30.0 75.0,100.0 90.0,170.0 105.0,100.0 120.0,30.0 135.0,100.0 150.0,170.0 165.0,100.0 180.0,30.0 195.0,100.0 210.0,170.0 225.0,100.0 240.0,30.0 255.0,100.0 270.0,170.0 285.0,100.0 300.0,30.0 315.0,100.0 330.0,170.0" fill="none" stroke="#1565c0" stroke-width="1.4"/><polyline points="30.0,170.0 45.0,170.0 105.0,30.0 120.0,30.0 180.0,170.0 195.0,170.0 255.0,30.0 270.0,30.0 330.0,170.0" fill="none" stroke="#222" stroke-width="2.4"/><circle cx="75.0" cy="100.0" r="4" fill="#d32f2f"/><circle cx="120.0" cy="30.0" r="4" fill="#d32f2f"/><circle cx="160.0" cy="123.3" r="4" fill="#d32f2f"/><circle cx="205.0" cy="146.7" r="4" fill="#d32f2f"/><circle cx="225.0" cy="100.0" r="4" fill="#d32f2f"/><circle cx="245.0" cy="53.3" r="4" fill="#d32f2f"/><circle cx="290.0" cy="76.7" r="4" fill="#d32f2f"/><circle cx="330.0" cy="170.0" r="4" fill="#d32f2f"/><line x1="180" y1="30" x2="180" y2="170" stroke="#d32f2f" stroke-width="1.6" stroke-dasharray="4,3"/><line x1="270" y1="30" x2="270" y2="170" stroke="#d32f2f" stroke-width="1.6" stroke-dasharray="4,3"/><text x="170" y="22" fill="#d32f2f">10</text><text x="260" y="22" fill="#d32f2f">16</text><text x="40" y="208" fill="#1565c0">細線＝P</text><text x="110" y="208" fill="#222" font-weight="bold">太線＝Q</text><text x="180" y="208" fill="#d32f2f">●・赤の破線＝一直線</text></svg></li>
+    <li>一直線になる時を、早い順にならべる。
+<table>
+<tr><th>回目</th><th>秒後</th><th>Pの場所</th><th>Qの場所</th></tr>
+<tr><td>1</td><td>3</td><td>90°</td><td>90°</td></tr>
+<tr><td>2</td><td>6</td><td>C</td><td>D</td></tr>
+<tr><td>3</td><td>8 2/3</td><td>60°</td><td>60°</td></tr>
+<tr><td>4</td><td>10</td><td>C</td><td>B（反対側）</td></tr>
+<tr><td>5</td><td>11 2/3</td><td>30°</td><td>30°</td></tr>
+<tr><td>6</td><td>13</td><td>90°</td><td>90°</td></tr>
+<tr><td>7</td><td>14 1/3</td><td>150°</td><td>150°</td></tr>
+<tr><td>8</td><td>16</td><td>A</td><td>D（反対側）</td></tr>
+<tr><td>9</td><td>17 1/3</td><td>120°</td><td>120°</td></tr>
+<tr><td>10</td><td>20</td><td>A</td><td>B</td></tr>
+</table>
+（角はOBの側からはかった大きさ。0秒は数えない約束。）</li>
+    <li>交わりが8回、反対側が2回で、20秒後は8＋2＝<b>10回目</b>。落としやすい所: 10秒と16秒の「反対側で一直線」を数え落とすと8回目になる。</li>
+  </ol>
+  <div class="ans">答え：10回目</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">6 (3)</span> 100回目に一直線に並ぶ時刻 <span class="type">B・6点｜周期</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>100回目</b>」。(2)で20秒後に2点がAとBにそろい、出発のときと同じ形にもどった → <b>20秒で10回のくり返し</b>と見て、100÷10 を計算する。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>動きがはじめと同じ状態にもどれば、そのあとは同じことのくり返し。20秒後、PはAから出発し、QはBで1秒止まってから出る。0秒のときと同じ。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>1回のくり返しは20秒で、その間に一直線は10回。くり返しの最後（20秒後）が10回目。</li>
+    <li>100÷10＝10。100回目は、10回目のくり返しの最後。</li>
+    <li>20×10＝<b>200秒後</b>。</li>
+  </ol>
+  <div class="ans">答え：200秒後</div>
+</section>
+
+<section class="card card-summary">
+  <h2><span class="qid">4〜6</span> まとめ</h2>
+  <ul>
+    <li>面積が並んだ三角形は、高さが同じ組を見つけて底辺の比に直す（大問4）。</li>
+    <li>切断は、同じ面の2点を結ぶ。結べないときは辺をのばして大きい三角すいを作り、はみ出しを引く（大問5）。</li>
+    <li>往復する点が2つあるときは、時間と位置のグラフを描き、交わりと「反対側」を数える（大問6）。</li>
+  </ul>
+</section>
+</div>

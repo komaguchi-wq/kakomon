@@ -1,0 +1,541 @@
+<!-- generated kakomon toho/2024-3/sansu kaisetsu (scripts/kaisetsu/kakomon/assemble.py) -->
+<nav class="toc"><b>目次</b><ul><li><a href="#1-2-3-4">大問1〜4（計算・小問集合・平行線と面積比・ドットプロット）</a></li>
+<li><a href="#5-6">大問5・6（ビー玉のやりとり・直方体の切断）</a></li>
+<li><a href="#7">大問7（リンゴを3人で分ける場合の数）</a></li></ul></nav>
+<div class="daimon" id="1-2-3-4"><h1 class="dtitle">大問1〜4（計算・小問集合・平行線と面積比・ドットプロット）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">1〜4</span> この回の全体像（大問1〜4） <span class="type">10問・60点（各6点・推定配点）</span></h2>
+  <table>
+    <tr><th>大問</th><th>題材</th><th>配点</th><th>入口の合図</th></tr>
+    <tr><td>1</td><td>計算・逆算</td><td>6＋6</td><td>小数は分数に直してから計算する</td></tr>
+    <tr><td>2</td><td>小問集合（周期・四捨五入・割合・旅人算・濃度）</td><td>6×5</td><td>「小数第29位」「四捨五入」「ごとに」「3倍の量」などの言葉を式の形に直す</td></tr>
+    <tr><td>3</td><td>平行線と面積比</td><td>6＋6</td><td>「平行」→ 同じ形の三角形と、高さが同じ三角形</td></tr>
+    <tr><td>4</td><td>ドットプロットと中央値</td><td>6（完答）</td><td>30人の中央値＝15番目と16番目の平均</td></tr>
+  </table>
+  <p>声の教育社の本は後期の解説を省いている（解答だけ）。ここの解き方は問題から組み立てたもの。取り方: <b>大問1・2は計算の手順が決まっている問題</b>。1問ずつ確実に取ってから、大問3・4に進む。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (1)</span> 分数と小数のまじった計算 <span class="type">A・6点｜計算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は小数の「<b>÷1.25</b>」「<b>0.25</b>」。どちらも分数に直して書く（1.25＝5/4、0.25＝1/4）→ <b>全部分数で計算</b>できる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>1.25＝5/4、0.25＝1/4。よく出る小数は、分数の形ですぐ書けると速い。</li>
+    <li>÷5/4 は ×4/5 と同じ。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>かっこの中を通分する。6と15と40の最小公倍数は120。
+<pre class="fig">1/6＋2/15＋3/40＝20/120＋16/120＋9/120＝45/120＝3/8</pre></li>
+    <li>÷1.25 は ×4/5。3/8×4/5＝3/10。</li>
+    <li>0.25＝1/4 をひく。3/10−1/4＝6/20−5/20＝<b>1/20</b>。</li>
+    <li>落としやすい所: 45/120 を約分しないまま進むと、あとの計算が重くなる。先に 3/8 にしておく。</li>
+  </ol>
+  <div class="ans">答え：1/20</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (2)</span> □をふくむ式の逆算 <span class="type">A・6点｜逆算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>＋10 1/11＝11</b>」。最後のたし算からもどす → □をふくむ部分は 11−10 1/11＝10/11 と決まる。あとは「<b>÷1.1</b>」を ×10/11 に直してもどす。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>逆算は、計算の順番の最後からもどす。たし算はひき算に、わり算はかけ算にもどす。</li>
+    <li>1.1＝11/10。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>11−10 1/11＝10/11。これが「(1−□)×4/3÷1.1」の答え。</li>
+    <li>÷1.1 をもどす。10/11×1.1＝10/11×11/10＝1。</li>
+    <li>×4/3 をもどす。1÷4/3＝3/4。これが (1−□)。</li>
+    <li>□＝1−3/4＝<b>1/4</b>。</li>
+    <li>たしかめ。(1−1/4)×4/3＝1。1÷1.1＝10/11。10/11＋10 1/11＝11。合っている。</li>
+  </ol>
+  <div class="ans">答え：1/4</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (1)</span> 6÷7 の小数第29位 <span class="type">A・6点｜周期</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>6÷7</b>」と「<b>小数第29位</b>」。÷7 は6けたでくり返す → <b>くり返しの6けたを書き出して</b>、29を6でわったあまりで決める。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>7でわると、あまりは1〜6の6種類だけ。同じあまりが出ると、そこから先は同じ計算になる。だから小数は6けたごとにくり返す。たとえば 1÷7＝0.142857142857…。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>6÷7 を筆算で6けたまで出す。
+<pre class="fig">6÷7＝0.857142 857142 857142 …
+けた   1 2 3 4 5 6 | 7 8 …</pre></li>
+    <li>29÷6＝4 あまり5。6けたのまとまりが4回終わって、5けた目。</li>
+    <li>「857142」の5けた目は <b>4</b>。</li>
+    <li>落としやすい所: あまりが0のときは6けた目になる。あまりと「何けた目」の対応を表で確かめる。</li>
+  </ol>
+  <div class="ans">答え：4</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (2)</span> 40でわった商の四捨五入 <span class="type">A・6点｜がい数のはんい</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>小数第2位を四捨五入すると2.3</b>」。これを「2.25以上 2.35未満」と<b>はんいに直して書く</b> → 40倍すると、もとの整数のはんいが決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>小数第2位を四捨五入して2.3になる数は、2.25以上で2.35未満。2.35は2.4になるので入らない。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>商のはんいを書く。2.25 ≦ 商 ＜ 2.35。</li>
+    <li>40倍して、もとの整数のはんいにする。
+<pre class="fig">2.25×40＝90  2.35×40＝94
+90以上 94未満 → 90, 91, 92, 93</pre></li>
+    <li>いちばん大きいのは <b>93</b>。94は「未満」なので入らない。</li>
+    <li>たしかめ。93÷40＝2.325。小数第2位を四捨五入すると2.3。94÷40＝2.35 は2.4になる。</li>
+  </ol>
+  <div class="ans">答え：93</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (3)</span> ぬれた部分とぬれていない部分 <span class="type">A・6点｜割合と線分図</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>2/5より7cm長く</b>」「<b>1/2より9cm長かった</b>」。ぬれた部分とぬれていない部分を合わせると棒全体 → <b>線分図に2本の部分を並べて書く</b>と、全体の何分のいくつが16cmか決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>ぬれた部分＋ぬれていない部分＝棒全体。</li>
+    <li>2/5＋1/2＝4/10＋5/10＝9/10。全体1から9/10をひいた残りが、7cmと9cmの分になる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>棒全体を1として、線分図を書く。
+<pre class="fig">棒全体 ├──── 2/5 ────┤7┤──── 1/2 ─────┤9┤
+        ぬれた部分        ぬれていない部分</pre></li>
+    <li>割合の部分を合わせると 9/10。残りの 1/10 が、7＋9＝16cm。</li>
+    <li>棒全体は 16÷1/10＝<b>160cm</b>。</li>
+    <li>たしかめ。ぬれた部分は 160×2/5＋7＝71cm。ぬれていない部分は 160×1/2＋9＝89cm。71＋89＝160。合っている。</li>
+  </ol>
+  <div class="ans">答え：160cm</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (4)</span> 8分ごとに追いこされ、6分ごとにすれちがう <span class="type">A・6点｜旅人算（運行間隔）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>8分ごとに後ろから来るバスに追い越され</b>」「<b>6分ごとに前から来るバスとすれ違います</b>」。追いこされる＝速さの差、すれちがう＝速さの和に直して書く → どちらも<b>バスとバスの間の道のり</b>が同じ、で式が1本できる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>バスの間かくは一定。後ろのバスが人に追いつくまでに縮めるのも、前から来るバスとすれちがうまでに縮めるのも、同じ「バスとバスの間の道のり」。</li>
+    <li>追いこされる: 縮まる速さ＝バス−人。すれちがう: 縮まる速さ＝バス＋人。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>バスの速さを分速□mとして、間の道のりを2通りに書く。
+<pre class="fig">追いこされる: (□−75)×8
+すれちがう  : (□＋75)×6</pre></li>
+    <li>2つは同じ道のり。8倍と6倍なので、速さの比は (□−75)：(□＋75)＝6：8＝3：4。</li>
+    <li>比の差 4−3＝1 が、(□＋75)−(□−75)＝150 にあたる。比の1は150。</li>
+    <li>□−75＝150×3＝450。バスの速さは 450＋75＝<b>分速525m</b>。</li>
+    <li>たしかめ。(525−75)×8＝3600。(525＋75)×6＝3600。同じ道のりになる。</li>
+  </ol>
+  <div class="ans">答え：分速525m</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (5)</span> 3つの食塩水を混ぜる <span class="type">A・6点｜濃度（面積図）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>Bからはその3倍の量</b>」。AとBは量の比が1：3と決まっている → <b>AとBを先に1つの食塩水にまとめて</b>、Cとの2つの混ぜ合わせにする。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>2つの食塩水を混ぜるとき、面積図のはみ出した部分と足りない部分の面積は等しい。だから、量の比は濃度の差の逆の比になる。</li>
+    <li>食塩の重さ＝食塩水の重さ×濃度。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>Aを1、Bを3として、AとBをまとめた濃度を出す。食塩は 1×5＋3×10＝35。量は4。濃度は 35÷4＝8.75%。</li>
+    <li>8.75%の食塩水4と、18%のCを混ぜて12%にする。面積図を書く。
+<svg viewBox="0 0 360 200" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13">
+  <line x1="40" y1="170" x2="340" y2="170" stroke="#222"/>
+  <rect id="q2_5_ab" x="50" y="110" width="160" height="60" fill="#dbe9ff" stroke="#222"/>
+  <rect id="q2_5_c" x="210" y="47" width="87" height="123" fill="#ffe0b2" stroke="#222"/>
+  <line x1="40" y1="88" x2="330" y2="88" stroke="#1565c0" stroke-dasharray="5,4"/>
+  <rect x="50" y="88" width="160" height="22" fill="none" stroke="#d32f2f" stroke-width="2"/>
+  <rect x="210" y="47" width="87" height="41" fill="none" stroke="#d32f2f" stroke-width="2"/>
+  <text x="4" y="114" fill="#222">8.75%</text>
+  <text x="6" y="92" fill="#1565c0">12%</text>
+  <text x="6" y="51" fill="#222">18%</text>
+  <text x="95" y="146" fill="#222">A＋B（4）</text>
+  <text x="228" y="140" fill="#222">C（□）</text>
+  <text x="80" y="104" fill="#d32f2f">足りない 3.25</text>
+  <text x="214" y="72" fill="#d32f2f">はみ出し 6</text>
+</svg></li>
+    <li>赤い2つの長方形の面積は等しい。たての長さは 12−8.75＝3.25 と 18−12＝6。だから量の比は (A＋B)：C＝6：3.25＝24：13。</li>
+    <li>A＋B＝24 なら、A：B＝1：3 より A＝6。C＝13。A：C＝<b>6：13</b>。</li>
+    <li>たしかめ。A6・B18・C13 で、食塩は 0.3＋1.8＋2.34＝4.44。量は37。4.44÷37＝0.12 で12%。</li>
+  </ol>
+  <div class="ans">答え：6：13</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (1)</span> 三角形BRPと三角形CQR <span class="type">A・6点｜平行線と面積</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>辺BCに平行な直線</b>」。PとQはBCから同じ高さにある → 三角形PBCとQBCは<b>底辺BCが共通で高さも同じ</b>。共通の三角形RBCをひけば決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>底辺と高さが同じ三角形は、形がちがっても面積が同じ。平行線の上で頂点を動かしても面積は変わらない。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>図を書く。PはABを1：2に分ける点。PQはBCに平行。BQとCPの交点がR。
+<svg viewBox="0 0 360 260" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="14">
+  <polygon id="q3_1_brp" points="30,230 165,125 110,90" fill="#dbe9ff"/>
+  <polygon id="q3_1_cqr" points="330,230 165,125 210,90" fill="#ffe0b2"/>
+  <polygon points="150,20 30,230 330,230" fill="none" stroke="#222" stroke-width="1.5"/>
+  <line x1="110" y1="90" x2="210" y2="90" stroke="#222" stroke-width="1.5"/>
+  <line x1="30" y1="230" x2="210" y2="90" stroke="#222"/>
+  <line x1="330" y1="230" x2="110" y2="90" stroke="#222"/>
+  <text x="144" y="14">A</text>
+  <text x="14" y="248">B</text>
+  <text x="334" y="248">C</text>
+  <text x="92" y="90">P</text>
+  <text x="216" y="90">Q</text>
+  <text x="158" y="148">R</text>
+  <text x="112" y="58" fill="#d32f2f">1</text>
+  <text x="54" y="166" fill="#d32f2f">2</text>
+</svg></li>
+    <li>三角形PBCとQBCは、底辺BCが共通。PとQはBCに平行な線の上にあるので、高さも同じ。だから面積が同じ。</li>
+    <li>どちらからも三角形RBCをひく。残りは三角形BRP（青）と三角形CQR（オレンジ）。だから面積は同じで、比は <b>1：1</b>。</li>
+    <li>落としやすい所: AP：PB＝1：2 は使わなくても決まる。数字を使おうとして手が止まらないようにする。</li>
+  </ol>
+  <div class="ans">答え：1：1</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (2)</span> 三角形ABCと三角形CQR <span class="type">A・6点｜相似と面積比</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>AP：PB＝1：2</b>」と「平行」。AQ：QC も1：2、PQ：BC＝1：3 に直して書く → RはBQを <b>QR：RB＝1：3</b> に分ける。三角形ABC→QBC→CQRの順にけずる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>平行線があると、同じ形の三角形ができる。三角形APQとABCは、辺の比が1：3。</li>
+    <li>高さが同じ三角形の面積の比は、底辺の比と同じ。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>PQ：BC＝AP：AB＝1：3。三角形RPQとRCBは同じ形（砂時計の形）。だから QR：RB＝PQ：CB＝1：3。</li>
+    <li>三角形ABCの面積を36とする。AQ：QC＝1：2 なので、三角形QBC は 36×2/3＝24。</li>
+    <li>三角形QBCをQR：RB＝1：3 で分ける。三角形CQR は 24×1/4＝6。
+<table>
+  <tr><th>三角形</th><th>どう分けたか</th><th>面積</th></tr>
+  <tr><td>ABC</td><td>（もと）</td><td>36</td></tr>
+  <tr><td>QBC</td><td>AC を 1：2 → 2/3</td><td>24</td></tr>
+  <tr><td>CQR</td><td>QB を 1：3 → 1/4</td><td><b>6</b></td></tr>
+</table></li>
+    <li>ABC：CQR＝36：6＝<b>6：1</b>。</li>
+    <li>落としやすい所: QR：RB は 1：2 ではない。AP：PB の比ではなく、PQ：BC＝1：3 の比から出る。</li>
+  </ol>
+  <div class="ans">答え：6：1</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4</span> 一部が見えないドットプロット <span class="type">B・6点（完答）｜中央値</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【資料問題】部品は「生徒30人」「<b>中央値は12点</b>」と聞かれ方「常に正しい」。30人の中央値＝<b>⑮と⑯の平均</b>に直して書く → 言えるのは ⑮＋⑯＝24 だけ。これで決まらない文は消す。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>人数が偶数のとき、中央値はまん中の2人の平均。30人なら15番目と16番目。</li>
+    <li>「常に正しい」は、1つでも反例があれば×。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>中央値が12点なので、⑮＋⑯＝24。⑮は⑯以下だから、⑮は12以下、⑯は12以上（カ）。12−⑮ と ⑯−12 も同じになる（キ）。</li>
+    <li>図から見える人数を数える。10点以下は4人（「⑤は11」と合う）、15点以上は9人。11点の2人目から上と、12〜14点のらんはかくれている。
+<table>
+  <tr><th>点数</th><th>人数</th><th>順番</th></tr>
+  <tr><td>7・9・9・10点</td><td>4人</td><td>①〜④</td></tr>
+  <tr><td>11〜14点（内わけはかくれている）</td><td>17人</td><td>⑤〜㉑</td></tr>
+  <tr><td>15点以上</td><td>9人</td><td>㉒〜㉚</td></tr>
+</table></li>
+    <li>⑮と⑯は、この17人の中。点数は11〜14点のどれか。合計24になるのは (12, 12) か (11, 13)。どちらも起こりうる。</li>
+    <li>(11, 13) なら ウ「⑮は12」とオ「⑮と⑯は同じ」は×。(12, 12) なら エ「⑯は12ではない」は×。⑭も12なら ク「⑭は12ではない」も×。</li>
+    <li>ア（平均）とイ（最頻値）は、かくれた点数の分かれ方で変わる。決まらないので×。常に正しいのは <b>カとキ</b>。</li>
+  </ol>
+  <div class="ans">答え：カ・キ</div>
+</section>
+</div>
+<div class="daimon" id="5-6"><h1 class="dtitle">大問5・6（ビー玉のやりとり・直方体の切断）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">5〜6</span> この回の全体像（大問5・6） <span class="type">5問・25点</span></h2>
+  <table>
+    <tr><th>大問</th><th>題材</th><th>配点</th><th>入口の合図</th></tr>
+    <tr><td>5</td><td>3人のビー玉のやりとり（分数で渡す）</td><td>5+5+5</td><td>分かっている数「90個」「32個」から、表をうしろへもどす</td></tr>
+    <tr><td>6</td><td>直方体を3点P・F・Hで切る</td><td>5+5</td><td>上の面の切り口は FH と平行。AQ は AP と同じ割合</td></tr>
+  </table>
+  <p>どちらも<b>(1)が次の小問の足場</b>になる形。5は「はじめ／操作1後／操作2後／操作3後」の表を1つ書いて全部うめる。6は(1)で出したAQ＝2cmが、(2)の立体の上の面の大きさになる。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (1)</span> 操作2の後のCさんの個数 <span class="type">A・5点｜やりとり算（うしろから）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>Cさんが持っているビー玉は32個</b>」（操作3の後）と「1/2をAさんに、1/10をBさんに」。Cの手もとに残るのは 1−1/2−1/10＝<b>2/5</b> に直して書く → 32個が操作2後の2/5と決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>「1/2と1/10を渡した」なら、残りは 1−1/2−1/10。たとえば10個持っていたら、5個と1個を渡して4個残る。4/10＝2/5。</li>
+    <li>「もとの数の2/5が32」なら、もとの数は 32÷2/5 で出る。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>3人×4つの時点の表を書く。分かっている数を先に入れる。操作1の後のBは90個。操作3の後のCは32個。
+<table>
+<tr><th></th><th>はじめ</th><th>操作1後</th><th>操作2後</th><th>操作3後</th></tr>
+<tr><th>A</th><td></td><td></td><td></td><td></td></tr>
+<tr><th>B</th><td></td><td>90</td><td></td><td></td></tr>
+<tr><th>C</th><td></td><td></td><td><b>？</b></td><td>32</td></tr>
+</table></li>
+    <li>操作3でCに残るのは 1−1/2−1/10＝2/5。</li>
+    <li>操作2の後のCは 32÷2/5＝<b>80個</b>。</li>
+    <li>落としやすい所: 32個は、1/2と1/10の両方を渡したあとの数。32÷1/2 とすると、Bさんに渡した1/10がぬける。</li>
+  </ol>
+  <div class="ans">答え：80個</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (2)</span> 操作3の後のAさんの個数 <span class="type">A・5点｜やりとり算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>Bさんが持っているビー玉は90個</b>」（操作1の後）と「Bさんが持っているビー玉より<b>20個多く</b>」。90個から操作2・操作3のBを順に表へ書く → Bが出れば A＝B＋20 で決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>90個の1/5は18個、1/3は30個。Bに残るのは 90−18−30＝42個。</li>
+    <li>「AはBより20個多い」は、A＝B＋20 と直して書く。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>操作2: Bの90個から、Aに18個、Cに30個。Bは42個になる。</li>
+    <li>操作3: (1)のCの80個から、Aに 80÷2＝40個、Bに 80÷10＝8個。Cは32個（問題の数と合う）。</li>
+    <li>操作3の後のBは 42＋8＝50個。</li>
+    <li>Aは 50＋20＝<b>70個</b>。</li>
+    <li>落としやすい所: 操作3でBにも8個入る。42個のまま20をたすと62個になってしまう。</li>
+  </ol>
+  <div class="ans">答え：70個</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (3)</span> はじめのBさんの個数 <span class="type">A・5点｜やりとり算（うしろから）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「Aさんは持っているビー玉の<b>1/6をBさんに</b>」。Bのはじめは「90個−Aからもらった数」に直して書く → Aのはじめが分かれば決まる。Aは表をうしろへもどして出す。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>渡したものをもどすときは、もらった人からひいて、渡した人にたす。</li>
+    <li>操作1でAに残るのは 1−1/6−1/2＝1/3。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>Aをうしろへもどす。操作3の後70個 → Cからもらった40個をひく → 操作2の後は30個。</li>
+    <li>Bからもらった18個をひく → 操作1の後のAは12個。</li>
+    <li>12個がはじめのAの1/3。はじめのAは 12÷1/3＝36個。</li>
+    <li>Aは36個の1/6＝6個をBに渡した。はじめのBは 90−6＝<b>84個</b>。</li>
+    <li>表を全部うめて確かめる。3人の合計はどの時点でも152個で同じ。
+<table>
+<tr><th></th><th>はじめ</th><th>操作1後</th><th>操作2後</th><th>操作3後</th></tr>
+<tr><th>A</th><td>36</td><td>12</td><td>30</td><td>70</td></tr>
+<tr><th>B</th><td><b>84</b></td><td>90</td><td>42</td><td>50</td></tr>
+<tr><th>C</th><td>32</td><td>50</td><td>80</td><td>32</td></tr>
+<tr><th>合計</th><td>152</td><td>152</td><td>152</td><td>152</td></tr>
+</table></li>
+  </ol>
+  <div class="ans">答え：84個</div>
+  <div class="tip">コツ：やりとりの問題は、時点ごとの表を1つ書いてうめていく。合計が変わらないことで、最後に確かめができる。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">6 (1)</span> 切り口と辺ADが交わる点Q・四角形AEHQの面積 <span class="type">A・5点｜立体の切断（平行な切り口）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>AP：PB＝1：2</b>」と「3点P、F、Hを通る平面」。下の面の切り口FHと、上の面の切り口は<b>平行</b>（図に置く）→ PQはBDと平行になり、AQ：QD＝1：2 と決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>直方体の向かい合う面（上の面と下の面）の切り口は平行になる。</li>
+    <li>上の面のBDは、下の面のFHの真上にあって、FHと平行。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>下の面の切り口はFH。上の面には、Pを通ってFHと平行な線を引く。これはBDとも平行。この線がADと交わる点がQ。</li>
+    <li>三角形APQと三角形ABDは同じ形。AP：AB＝1：3 だから、AQ：AD＝1：3。AQ＝6÷3＝<b>2cm</b>。
+<svg viewBox="0 0 470 200" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+  <text x="110" y="16" font-size="13" text-anchor="middle" fill="#222">上の面ABCD（真上から）</text>
+  <rect x="20" y="40" width="180" height="90" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="20" y1="130" x2="200" y2="40" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="20" y1="70" x2="80" y2="40" stroke="#d32f2f" stroke-width="2.5"/>
+  <circle cx="20" cy="70" r="3" fill="#d32f2f"/><circle cx="80" cy="40" r="3" fill="#d32f2f"/>
+  <text x="12" y="36" font-size="13" fill="#222">A</text>
+  <text x="204" y="36" font-size="13" fill="#222">D</text>
+  <text x="8" y="145" font-size="13" fill="#222">B</text>
+  <text x="204" y="145" font-size="13" fill="#222">C</text>
+  <text x="6" y="74" font-size="13" fill="#d32f2f">P</text>
+  <text x="76" y="34" font-size="13" fill="#d32f2f">Q</text>
+  <text x="44" y="34" font-size="11" fill="#222">2</text>
+  <text x="136" y="34" font-size="11" fill="#222">4</text>
+  <text x="24" y="58" font-size="11" fill="#222">1</text>
+  <text x="24" y="104" font-size="11" fill="#222">2</text>
+  <text x="120" y="102" font-size="11" fill="#1565c0">BD（FHの真上）</text>
+  <text x="110" y="170" font-size="12" text-anchor="middle" fill="#222">PQ と BD は平行</text>
+  <text x="340" y="16" font-size="13" text-anchor="middle" fill="#222">面ADHE（正面から）</text>
+  <polygon points="250,40 310,40 430,160 250,160" fill="#ffe0b2" stroke="#d32f2f" stroke-width="2"/>
+  <rect x="250" y="40" width="180" height="120" fill="none" stroke="#222" stroke-width="1.5"/>
+  <text x="240" y="36" font-size="13" fill="#222">A</text>
+  <text x="434" y="36" font-size="13" fill="#222">D</text>
+  <text x="240" y="176" font-size="13" fill="#222">E</text>
+  <text x="434" y="176" font-size="13" fill="#222">H</text>
+  <text x="304" y="34" font-size="13" fill="#d32f2f">Q</text>
+  <text x="274" y="56" font-size="11" fill="#222">2cm</text>
+  <text x="328" y="176" font-size="11" fill="#222">6cm</text>
+  <text x="232" y="104" font-size="11" fill="#222">4</text>
+  <text x="316" y="122" font-size="12" fill="#d32f2f">AEHQ</text>
+</svg></li>
+    <li>四角形AEHQは、上の辺AQ＝2cm、下の辺EH＝6cm、高さAE＝4cm の台形。</li>
+    <li>面積は (2＋6)×4÷2＝<b>16cm²</b>。</li>
+    <li>落としやすい所: Qの位置をADのまん中などと決めつけない。AQはAPと同じ「3つに分けた1つぶん」。</li>
+  </ol>
+  <div class="ans">答え：16cm²</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">6 (2)</span> 頂点Eをふくむ立体の体積 <span class="type">B・5点｜立体の切断（すい台の体積）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>頂点Eを含む立体</b>」と(1)の「AP＝1cm、AQ＝2cm」。この立体は三角すいの先を切った形（すい台）→ <b>辺FP・HQ・EAをのばして1点Oに集める</b>図に置くと、大きい三角すい−小さい三角すい で決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>三角すいの体積＝底面積×高さ÷3。</li>
+    <li>すい台は、のばしてできる大きいすいから、先の小さいすいをひいて求める。上の面と下の面は同じ形なので、長さの比で高さが出る。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>立体は、上の面が三角形APQ、下の面が三角形EFH。FP・HQ・EAをのばすと、Aの真上の点Oで1つに集まる。
+<svg viewBox="0 0 320 275" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+  <polygon points="100,80 80,96.7 40,250 100,200" fill="#dbe9ff" stroke="none"/>
+  <polygon points="100,80 160,80 280,200 100,200" fill="#dbe9ff" stroke="none"/>
+  <polygon points="80,96.7 160,80 280,200 40,250" fill="#ffe0b2" stroke="none" opacity="0.8"/>
+  <line x1="40" y1="130" x2="220" y2="130" stroke="#222" stroke-width="1"/>
+  <line x1="220" y1="130" x2="220" y2="250" stroke="#222" stroke-width="1"/>
+  <line x1="220" y1="130" x2="280" y2="80" stroke="#222" stroke-width="1"/>
+  <line x1="40" y1="130" x2="80" y2="96.7" stroke="#222" stroke-width="1"/>
+  <line x1="40" y1="130" x2="40" y2="250" stroke="#222" stroke-width="1"/>
+  <line x1="40" y1="250" x2="220" y2="250" stroke="#222" stroke-width="1"/>
+  <line x1="220" y1="250" x2="280" y2="200" stroke="#222" stroke-width="1"/>
+  <line x1="160" y1="80" x2="280" y2="80" stroke="#222" stroke-width="1"/>
+  <line x1="280" y1="80" x2="280" y2="200" stroke="#222" stroke-width="1"/>
+  <line x1="100" y1="80" x2="100" y2="200" stroke="#222" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="100" y1="200" x2="280" y2="200" stroke="#222" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="100" y1="200" x2="40" y2="250" stroke="#222" stroke-width="1" stroke-dasharray="4,3"/>
+  <polygon points="80,96.7 160,80 280,200 40,250" fill="none" stroke="#d32f2f" stroke-width="2.5"/>
+  <line x1="100" y1="80" x2="80" y2="96.7" stroke="#222" stroke-width="2"/>
+  <line x1="100" y1="80" x2="160" y2="80" stroke="#222" stroke-width="2"/>
+  <line x1="80" y1="96.7" x2="100" y2="20" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="160" y1="80" x2="100" y2="20" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="100" y1="80" x2="100" y2="20" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <circle cx="100" cy="20" r="3" fill="#1565c0"/>
+  <text x="106" y="18" font-size="13" fill="#1565c0">O</text>
+  <text x="104" y="54" font-size="11" fill="#1565c0">2cm</text>
+  <text x="104" y="76" font-size="13" fill="#222">A</text>
+  <text x="68" y="94" font-size="13" fill="#d32f2f">P</text>
+  <text x="156" y="74" font-size="13" fill="#d32f2f">Q</text>
+  <text x="284" y="78" font-size="13" fill="#222">D</text>
+  <text x="26" y="134" font-size="13" fill="#222">B</text>
+  <text x="234" y="148" font-size="13" fill="#222">C</text>
+  <text x="104" y="214" font-size="13" fill="#222">E</text>
+  <text x="284" y="214" font-size="13" fill="#222">H</text>
+  <text x="26" y="264" font-size="13" fill="#222">F</text>
+  <text x="224" y="264" font-size="13" fill="#222">G</text>
+  <text x="104" y="144" font-size="11" fill="#222">4cm</text>
+</svg></li>
+    <li>三角形APQ と三角形EFH は同じ形で、長さの比は AP：EF＝1：3。だから OA：OE＝1：3。AE＝4cm が 3−1＝2 にあたる。OA＝2cm、OE＝6cm。</li>
+    <li>大きい三角すい O-EFH: 底面 3×6÷2＝9cm²、高さ6cm。9×6÷3＝18cm³。</li>
+    <li>小さい三角すい O-APQ: 底面 1×2÷2＝1cm²、高さ2cm。1×2÷3＝2/3cm³。</li>
+    <li>Eをふくむ立体は 18−2/3＝<b>17 1/3cm³</b>。</li>
+    <li>落としやすい所: 小さいすいの高さは OA＝2cm。AEの4cmを使わない。</li>
+  </ol>
+  <div class="ans">答え：17 1/3cm³</div>
+  <div class="tip">コツ：切り口の上と下が同じ形の三角形なら、すい台。辺をのばして1点に集め、「大−小」で出す。</div>
+</section>
+
+<section class="card card-summary">
+  <h2><span class="qid">5〜6</span> まとめ <span class="type">この2題の入口</span></h2>
+  <ul>
+    <li>やりとり算は、時点ごとの表を書いて、分かっている数から<b>うしろへもどす</b>。合計が変わらないことで確かめる。</li>
+    <li>向かい合う面の切り口は平行。上の面の点の位置は、下の面と同じ割合になる。</li>
+    <li>すい台は辺をのばして1点に集め、「大きいすい−小さいすい」。</li>
+  </ul>
+</section>
+</div>
+<div class="daimon" id="7"><h1 class="dtitle">大問7（リンゴを3人で分ける場合の数）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">7</span> この回の全体像（大問7） <span class="type">6問・15点（(1)2点×5／(2)5点・推定配点）</span></h2>
+  <table><tr><th>小問</th><th>題材</th><th>配点</th><th>入口の合図</th></tr>
+  <tr><td>7 (1)ア〜エ</td><td>3個を3人で分ける</td><td>2点×4</td><td>会話の「Cさんの取り方で分けて」</td></tr>
+  <tr><td>7 (1)オ</td><td>10個を3人で分ける</td><td>2点</td><td>ア〜エの数の並び 4・3・2・1</td></tr>
+  <tr><td>7 (2)</td><td>どの人も1個以上</td><td>5点</td><td>「少なくとも1個」→ 先に1個ずつ配る</td></tr></table>
+  <p>会話が解き方をそのまま教えてくれる問題。<b>Cさんの個数を決めると、残りはAさんとBさんの2人だけ</b>になる。2人で分ける数え方が分かれば、(1)も(2)も同じ表で数えられる。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">7 (1)ア・イ・ウ・エ</span> 3個のリンゴを3人で分ける <span class="type">A・8点｜場合の数（書き出し）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>Cさんの取り方で分けてみよう</b>」と、0個のときの「3−0−0」の書き方。Cさんの個数ごとに行を分けた表に直して書く → <b>残りをAさんとBさんの2人で分ける数</b>だけ数えればよい。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>2人で□個を分けるとき、Aさんは0個から□個までのどれか。Aさんが決まればBさんも決まる。だから分け方は □＋1 通り。たとえば3個なら、Aさんが0・1・2・3個の4通り。</li>
+    <li>「2−1−0」と「1−2−0」は別の分け方。もらう人がちがうから、別に数える。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>Cさんの個数ごとに、AさんとBさんに残る個数を表にする。
+      <table><tr><th>Cさんの個数</th><th>AとBで分ける個数</th><th>書き出し（A−B−C）</th><th>通り</th></tr>
+      <tr><td>0個</td><td>3個</td><td>3−0−0, 2−1−0, 1−2−0, 0−3−0</td><td>4</td></tr>
+      <tr><td>1個</td><td>2個</td><td>2−0−1, 1−1−1, 0−2−1</td><td><b>3</b></td></tr>
+      <tr><td>2個</td><td>1個</td><td>1−0−2, 0−1−2</td><td>2</td></tr>
+      <tr><td>3個</td><td>0個</td><td>0−0−3</td><td>1</td></tr></table></li>
+    <li>Cさんが1個のときが ア＝3、2個のときが イ＝2、3個のときが ウ＝1。</li>
+    <li>全部たす。4＋3＋2＋1＝<b>10</b>。これが エ。</li>
+    <li>落としやすい所: Cさんが3個のときの「0−0−3」の1通り。AさんとBさんが0個ずつでも、1通りに数える。</li>
+  </ol>
+  <div class="ans">答え：ア 3／イ 2／ウ 1／エ 10</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">7 (1)オ</span> 10個のリンゴを3人で分ける <span class="type">A・2点｜場合の数（規則を使う）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>10個だと</b>」。3個のときの表の「通り」が 4・3・2・1 と1ずつ減っていた → 10個なら <b>11から1までをたす</b>と決まる。全部書き出すと66通りになり、数え落としが出る。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>AさんとBさんで□個を分けると □＋1 通り（ア〜エと同じ）。</li>
+    <li>1から□までの和は（1＋□）×□÷2。たとえば1から4までなら 5×4÷2＝10。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>Cさんの個数で行を分ける。Cさんが0個から10個まで、11行になる。
+      <table><tr><th>Cさんの個数</th><td>0</td><td>1</td><td>2</td><td>…</td><td>9</td><td>10</td></tr>
+      <tr><th>AとBで分ける個数</th><td>10</td><td>9</td><td>8</td><td>…</td><td>1</td><td>0</td></tr>
+      <tr><th>通り</th><td>11</td><td>10</td><td>9</td><td>…</td><td>2</td><td>1</td></tr></table></li>
+    <li>11から1までをたす。（11＋1）×11÷2＝<b>66</b>。</li>
+    <li>確かめ。3個のときは 4＋3＋2＋1＝10 で、エと同じになる。</li>
+  </ol>
+  <div class="ans">答え：66</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">7 (2)</span> どの人も1個以上もらう分け方 <span class="type">A・5点｜場合の数（先に配る）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>少なくとも1個はもらえます</b>」。これを「先に1人1個ずつ配る」に直して書く → <b>残り7個を、もらえない人がいてもよい形で分ける</b>。(1)と同じ数え方になる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>先に1個ずつ配っておけば、あとで0個の人がいても、もとの数は1個以上になる。たとえば残りを「7−0−0」と分けると、もとは「8−1−1」。</li>
+    <li>残りの分け方と、もとの分け方は1つずつ対応する。だから残りの分け方を数えればよい。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>3人に1個ずつ配る。残りは 10−3＝7個。</li>
+    <li>7個を、もらえない人がいてもよい形で分ける。(1)と同じ表を作る。
+      <table><tr><th>Cさんの（残りの）個数</th><td>0</td><td>1</td><td>2</td><td>…</td><td>7</td></tr>
+      <tr><th>通り</th><td>8</td><td>7</td><td>6</td><td>…</td><td>1</td></tr></table></li>
+    <li>8から1までをたす。（8＋1）×8÷2＝<b>36</b>。</li>
+    <li>確かめ（もとの個数で数える）。Cさんは1個から8個まで。Cさんが1個なら、AとBで9個を1個以上ずつ分けて8通り。Cさんが8個なら「1−1−8」の1通り。8＋7＋…＋1＝36 で同じになる。</li>
+  </ol>
+  <div class="ans">答え：36通り</div>
+  <div class="tip">コツ：「少なくとも1個」と見たら、先に1個ずつ配って「0個でもよい」問題に直す。(1)で作った表がそのまま使える。</div>
+</section>
+</div>
