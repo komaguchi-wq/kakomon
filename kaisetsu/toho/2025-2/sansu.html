@@ -1,0 +1,509 @@
+<!-- generated kakomon toho/2025-2/sansu kaisetsu (scripts/kaisetsu/kakomon/assemble.py) -->
+<nav class="toc"><b>目次</b><ul><li><a href="#1-2-3">大問1〜3（計算・小問集合・ます目の数の並び）</a></li>
+<li><a href="#4-5-6">大問4〜6（水そうのグラフ・3点の往復・正八面体の最短経路）</a></li></ul></nav>
+<div class="daimon" id="1-2-3"><h1 class="dtitle">大問1〜3（計算・小問集合・ます目の数の並び）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">1〜3</span> この回の全体像（大問1〜3） <span class="type">5点×8＋6点×2＝52点</span></h2>
+  <table><tr><th>大問</th><th>題材</th><th>配点</th><th>入口の合図</th></tr>
+  <tr><td>1</td><td>計算・逆算・分数の和</td><td>5点×3</td><td>小数を分数に直す／分子を分母でわって「1と□」にする</td></tr>
+  <tr><td>2</td><td>濃度・周期・速さと燃費・30°の三角形・回転体</td><td>5点×5</td><td>食塩の重さ／15で1周期／「1時間で」そろえる／垂線を引く／4本の辺の行き先</td></tr>
+  <tr><td>3</td><td>ます目に書く数の並び</td><td>6点×2（(2)は完答）</td><td>1行目と1列目に並ぶ平方数</td></tr></table>
+  <p>取り方: 1と2は<b>1問5点の計算と基本問題</b>。ここを全部取ってから4〜6に進む。3は平方数の位置に気づけば2問とも短い時間で取れる。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (1)</span> 小数と分数のまざった計算 <span class="type">A・5点｜四則計算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>1.925</b>」と「<b>1÷1/2</b>」。1.925は分数の 77/40 に直して書く。1÷1/2 は「×2」に直す → 分数だけの計算になる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>0.025 は 1/40。だから 1.925 は 77/40。0.125＝1/8、0.375＝3/8 も同じように分数に直せる。</li>
+    <li>÷1/2 は ×2 と同じ。わる数の分母と分子を入れかえてかける。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>左のかっこ。3/8＝15/40 にそろえる。77/40＋15/40＝92/40。</li>
+    <li>右のかっこ。77/40×5×1/11＝7/8。1÷1/2＝2。たすと 2 7/8＝23/8。</li>
+    <li>92/40＝23/10。23/10÷23/8＝23/10×8/23＝4/5。</li>
+    <li>落としやすい所: 1.925×5÷11 を小数のまま計算すると、わり切れずに止まる。先に分数にして約分する。</li>
+  </ol>
+  <div class="ans">答え：4/5</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (2)</span> 逆算（□が2重のかっこの中） <span class="type">A・5点｜逆算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>□÷1 1/7</b>」と、外側の「<b>＝0.6</b>」。□のまわりのかたまりを1つずつ外からはがす。11.375 は 11 3/8 に直して書く。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>逆算は外側から。「A÷（かたまり）＝0.6」なら、かたまり＝A÷0.6。</li>
+    <li>0.375＝3/8。だから 11.375＝11 3/8＝91/8。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>はじめのかっこを先に計算する。4 13/18−3 9/18＝1 4/18＝1 2/9。</li>
+    <li>1 2/9÷{ }＝0.6。だから { }＝11/9÷3/5＝55/27。</li>
+    <li>3−11.375÷（ ）＝55/27。だから 11.375÷（ ）＝3−55/27＝26/27。</li>
+    <li>（□÷1 1/7）＝91/8÷26/27＝189/16。</li>
+    <li>□＝189/16×8/7＝27/2＝13 1/2。</li>
+    <li>落としやすい所: 「3−（かたまり）＝55/27」は、かたまり＝3−55/27。たし算にしない。</li>
+  </ol>
+  <div class="ans">答え：13 1/2</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (3)</span> 分母がかけ算の分数の和 <span class="type">A・5点｜計算のくふう</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は分子が分母より1大きいこと（「<b>43/6×7</b>」の 6×7＝42）と、最後の「<b>−4</b>」。どれも「1と□」に直して書く → 4つの1が「−4」で消え、1/42＋1/56＋1/72＋1/90 が残る。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>となりあう2つの数のかけ算が分母なら、分数を2つの差に分けられる。たとえば 1/(6×7)＝1/6−1/7。たしかめると 7/42−6/42＝1/42 で合う。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>43/42＝1 1/42、57/56＝1 1/56、73/72＝1 1/72、91/90＝1 1/90。</li>
+    <li>1が4つで4。−4 と消しあう。残りは 1/42＋1/56＋1/72＋1/90。</li>
+    <li>差に分ける。
+<pre class="fig">(1/6−1/7)＋(1/7−1/8)＋(1/8−1/9)＋(1/9−1/10)
+＝1/6−1/10   （まん中は全部消える）</pre></li>
+    <li>1/6−1/10＝5/30−3/30＝2/30＝1/15。</li>
+    <li>落としやすい所: 分母を全部通分しようとすると、数が大きくなってまちがえやすい。</li>
+  </ol>
+  <div class="ans">答え：1/15</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (1)</span> 捨てて同じ量の水を加える食塩水 <span class="type">A・5点｜濃度</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>同じ量の水を加えた</b>」。だから最後も200gのまま → 食塩の重さを前後でくらべて、へった分を「捨てた食塩水にふくまれていた食塩」と書く。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>食塩の重さ＝食塩水の重さ×濃度。200gの2.5%なら 200×0.025＝5g。</li>
+    <li>水を加えても、食塩の重さは変わらない。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>表に書く。
+<table><tr><th></th><th>はじめ</th><th>最後</th></tr>
+<tr><td>食塩水</td><td>200g</td><td>200g</td></tr>
+<tr><td>濃度</td><td>2.5%</td><td>1.9%</td></tr>
+<tr><td>食塩</td><td>5g</td><td>3.8g</td></tr></table></li>
+    <li>へった食塩は 5−3.8＝<b>1.2g</b>。これは捨てた食塩水の中にあった分。</li>
+    <li>捨てた食塩水も2.5%。□×0.025＝1.2 だから □＝1.2÷0.025＝48g。</li>
+    <li>落としやすい所: 水を加えたあとも200g。最後の食塩水の重さを200gより少なくしない。</li>
+  </ol>
+  <div class="ans">答え：48g</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (2)</span> 3でも5でも割り切れない数の個数 <span class="type">A・5点｜周期算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>3でも5でも割り切れない</b>」と「<b>2025</b>」。3と5の最小公倍数15で1周期と見て、1〜15の中の個数を数える → 2025÷15＝135周期にかける。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>3の倍数かどうか、5の倍数かどうかは、15ごとに同じ並びをくり返す。16は1と、17は2と同じ。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>1〜15で、3でも5でも割り切れない数を書き出す。1, 2, 4, 7, 8, 11, 13, 14 の<b>8個</b>。</li>
+    <li>2025÷15＝135。あまりはないので、ちょうど135周期。</li>
+    <li>8×135＝1080個。</li>
+    <li>たしかめ。3の倍数675個、5の倍数405個、15の倍数135個。2025−(675＋405−135)＝1080 で合う。</li>
+  </ol>
+  <div class="ans">答え：1080個</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (3)</span> 2台の車でガソリンを分け合う <span class="type">A・5点｜速さと割合</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>同じ時間だけ走らせて</b>」。時間がそろうので、どちらも「1時間に使うガソリン」に直して書く → 2台合わせて1時間に何リットルかで24リットルをわる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>100kmで4リットルなら、1kmで 4÷100＝0.04リットル。1時間に60km走れば 0.04×60 で出る。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>Aは1時間に60km。使うガソリンは 0.04×60＝2.4リットル。</li>
+    <li>Bは1kmで 5÷75＝1/15リットル。1時間に72kmだから 1/15×72＝4.8リットル。</li>
+    <li>2台で1時間に 2.4＋4.8＝<b>7.2リットル</b>。24÷7.2＝10/3時間 走れる。</li>
+    <li>Aの距離は 60×10/3＝200km。</li>
+    <li>落としやすい所: 聞かれているのはAの距離。時間（10/3時間）や、Aが使ったガソリンで止めない。</li>
+  </ol>
+  <div class="ans">答え：200km</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (4)</span> 30°と105°の三角形に接する正方形 <span class="type">A・5点｜面積（30°の三角形）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>30°</b>」と「<b>3cm</b>」。CからABに垂直な線CFを図に置く → 正三角形の半分ができて CF＝1.5cm。残りの角が45°になり、CFが正方形の面積につながる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>30°・60°・90°の三角形は正三角形の半分。いちばん短い辺は、いちばん長い辺の半分。</li>
+    <li>正方形は2本の対角線で、合同な直角二等辺三角形4つに分けられる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>CからABに垂直な線CFを引く。角BCF＝180−(30＋90)＝60°。三角形BCFは正三角形の半分。CF＝3÷2＝1.5cm。</li>
+    <li>角ACF＝105−60＝45°。三角形FCAは<b>直角二等辺三角形</b>。FA＝FC＝1.5cm。面積は 1.5×1.5÷2＝9/8cm²。
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 50 400 215" style="max-width:360px;width:100%;height:auto;display:block" font-family="sans-serif" font-size="14">
+<polygon points="165,122.1 210,200 242.9,77.1" fill="#ffe0b2"/>
+<polygon points="242.9,77.1 210,200 332.9,232.9 365.9,110" fill="none" stroke="#222" stroke-width="2"/>
+<polygon points="30,200 210,200 242.9,77.1" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="210" y1="200" x2="365.9" y2="110" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="242.9" y1="77.1" x2="332.9" y2="232.9" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="210" y1="200" x2="165" y2="122.1" stroke="#d32f2f" stroke-width="2.5"/>
+<polyline points="173.7,117.1 178.7,125.8 170,130.8" fill="none" stroke="#222" stroke-width="1.2"/>
+<text x="20" y="214">B</text><text x="203" y="222">C</text><text x="236" y="70">A</text><text x="150" y="116">F</text>
+<text x="335" y="252">D</text><text x="372" y="112">E</text>
+<text x="60" y="194" font-size="12">30°</text>
+<text x="110" y="220" font-size="13">3cm</text>
+<text x="140" y="168" fill="#d32f2f" font-size="13">1.5cm</text>
+<text x="176" y="188" font-size="12">60°</text>
+<text x="198" y="174" font-size="12" fill="#d32f2f">45°</text>
+<text x="214" y="106" font-size="12">45°</text>
+</svg></li>
+    <li>正方形ACDEを対角線で4つに分ける。1つは辺ACを斜めの辺にした直角二等辺三角形。三角形FCAと同じ形・同じ大きさ。</li>
+    <li>正方形の面積は 9/8×4＝4.5cm²。</li>
+    <li>落としやすい所: 105°の角をそのまま使おうとしない。垂線で60°と45°に分けてから考える。</li>
+  </ol>
+  <div class="ans">答え：4.5cm²</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (5)</span> 2つの直角三角形を回転させた立体 <span class="type">B・5点｜回転体の表面積</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は外側の辺4本（上の「<b>5cm</b>」、たての12cm＋12cm、斜めの13cm＋13cm、下の5cm）。1本ずつ「回すと何の面になるか」を図の横に書く → 4つの面積をたす。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>円すいの側面積＝母線×底面の半径×円周率。母線26cm・半径10cmなら 26×10×3.14。</li>
+    <li>円柱の側面積＝底面の円のまわり×高さ。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>点に名前をつける（上の左はしA・右はしB、下の左はしC・右はしD）。1本ずつ行き先を書く。
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 350" style="max-width:340px;width:100%;height:auto;display:block" font-family="sans-serif" font-size="13">
+<line x1="60" y1="10" x2="60" y2="340" stroke="#222" stroke-width="1.5"/>
+<text x="44" y="340" font-style="italic">l</text>
+<polygon points="60,30 120,30 120,174" fill="#dbe9ff" stroke="none"/>
+<polygon points="120,174 120,318 180,318" fill="#dbe9ff" stroke="none"/>
+<line x1="60" y1="30" x2="120" y2="30" stroke="#d32f2f" stroke-width="3"/>
+<line x1="120" y1="318" x2="180" y2="318" stroke="#d32f2f" stroke-width="3"/>
+<line x1="120" y1="30" x2="120" y2="318" stroke="#1565c0" stroke-width="3"/>
+<line x1="60" y1="30" x2="180" y2="318" stroke="#222" stroke-width="3"/>
+<line x1="60" y1="318" x2="120" y2="318" stroke="#222" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="48" y="28">A</text><text x="124" y="26">B</text><text x="106" y="336">C</text><text x="184" y="336">D</text>
+<text x="76" y="22" font-size="12">5cm</text>
+<text x="76" y="334" font-size="12">5cm</text><text x="140" y="334" font-size="12">5cm</text>
+<text x="128" y="110" font-size="12">12cm</text><text x="72" y="250" font-size="12">12cm</text>
+<text x="64" y="124" font-size="12">13cm</text><text x="160" y="240" font-size="12">13cm</text>
+<text x="200" y="40" fill="#d32f2f">AB → 上の円（半径5cm）</text>
+<text x="200" y="64" fill="#d32f2f">CD → 下のドーナツ形</text>
+<text x="200" y="130" fill="#1565c0">BC → 円柱の側面</text>
+<text x="200" y="148" fill="#1565c0">　（半径5cm・高さ24cm）</text>
+<text x="200" y="214" fill="#222">AD → 円すいの側面</text>
+<text x="200" y="232" fill="#222">　（母線26cm・半径10cm）</text>
+</svg></li>
+    <li>ABは半径5cmの円。CDは半径10cmの円から半径5cmの円をぬいた形。2つを合わせると<b>半径10cmの円1つ分</b>。10×10×3.14＝100×3.14。</li>
+    <li>BCは半径5cm・高さ12＋12＝24cmの円柱の側面。5×2×3.14×24＝240×3.14。</li>
+    <li>ADは母線13＋13＝26cm・半径10cmの円すいの側面。26×10×3.14＝260×3.14。</li>
+    <li>合計 (100＋240＋260)×3.14＝600×3.14＝1884cm²。</li>
+    <li>落としやすい所: 下の三角形の内側（BCの下半分）も、回すと立体の表面になる。円柱の側面は24cm分で計算する。</li>
+  </ol>
+  <div class="ans">答え：1884cm²</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (1)(2)</span> ます目にうずまきのように書く数 <span class="type">A・6点（(2)は完答）｜数列</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【資料問題】部品は図の1行目の「<b>4</b>」「<b>16</b>」と1列目の「<b>9</b>」。平方数に丸をつける → 偶数の平方数は1行目、奇数の平方数は1列目に来ると決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>平方数は同じ数を2回かけた数。4＝2×2、9＝3×3、16＝4×4、25＝5×5。</li>
+    <li>□列目までの正方形の中には、1から □×□ までの数がちょうど入る。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>図の数をたどる。2×2の正方形の最後が4（1行目2列目）。3×3の最後が9（3行目1列目）。4×4の最後が16（1行目4列目）。偶数の平方数は1行目、奇数の平方数は1列目。</li>
+    <li>(1) 12×12＝144 は偶数の平方数。1行目12列目に入る。そこから1つ前の数は、12列目を下から上へ書いてきた最後の数。だから《2,12》＝143。
+<table><tr><th></th><th>1列目</th><th>2列目</th><th>3列目</th><th>4列目</th><th>…</th><th>12列目</th></tr>
+<tr><td>1行目</td><td>1</td><td>4</td><td>5</td><td>16</td><td>…</td><td><b>144</b></td></tr>
+<tr><td>2行目</td><td>2</td><td>3</td><td>6</td><td>15</td><td>…</td><td><b>143</b></td></tr>
+<tr><td>3行目</td><td>9</td><td>8</td><td>7</td><td>14</td><td>…</td><td>142</td></tr></table></li>
+    <li>(2) 2030に近い平方数をさがす。45×45＝2025。45は奇数だから、2025は45行目1列目。</li>
+    <li>次の2026は46行目1列目。46行目を左から右へ 2026, 2027, 2028, 2029, 2030。2030は46行目5列目。
+<table><tr><th></th><th>1列目</th><th>2列目</th><th>3列目</th><th>4列目</th><th>5列目</th></tr>
+<tr><td>45行目</td><td>2025</td><td>2024</td><td>2023</td><td>2022</td><td>2021</td></tr>
+<tr><td>46行目</td><td>2026</td><td>2027</td><td>2028</td><td>2029</td><td><b>2030</b></td></tr></table></li>
+    <li>たしかめ。例の《3,4》＝14、《4,2》＝11 も、この並び方で合う。落としやすい所: 行と列を逆に書くと（5, 46）になる。《○, △》は「○行目、△列目」の順。</li>
+  </ol>
+  <div class="ans">答え：3 (1) 143／3 (2) ア…46・イ…5</div>
+</section>
+</div>
+<div class="daimon" id="4-5-6"><h1 class="dtitle">大問4〜6（水そうのグラフ・3点の往復・正八面体の最短経路）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">4〜6</span> この回の全体像（大問4〜6） <span class="type">6点×8＝48点</span></h2>
+  <table>
+    <tr><th>大問</th><th>題材</th><th>配点</th><th>入口の合図</th></tr>
+    <tr><td>4</td><td>おもり2つを入れた水そうと、水面の高さのグラフ</td><td>6点×2</td><td>グラフの折れ目「1cm」「3cm」で高さを3段に切り、段ごとに水の入る底面積を出す</td></tr>
+    <tr><td>5</td><td>3つの点X・Y・Zの往復（24cm）</td><td>6点×3</td><td>片道の時間 6秒・3秒・4秒を出し、時間と位置のグラフ（ダイヤグラム）を描く</td></tr>
+    <tr><td>6</td><td>正八面体の表面を通る最短の線</td><td>6点×3</td><td>線が通る4つの面を展開図にならべ、AとBを直線で結ぶ</td></tr>
+  </table>
+  <p>取り方: 3つとも<b>図やグラフを1枚描けば決まる</b>問題。4は段ごとの体積と時間の表、5はダイヤグラム、6は展開図。描く図を先に決めてから手を動かす。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (1)</span> おもり①の穴の1辺 <span class="type">A・6点｜水そうとグラフ</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品はグラフの目もり「<b>4</b>」「<b>1</b>」（4秒で1cm）と、高さ3cmで水平になる所の「<b>29.5</b>」。高さを0〜1・1〜3に分けて図に置く → 最初の4秒で毎秒の水の量が出て、止まっている時間から穴の体積が出る。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>水が入る部分の底面積は「容器の底面積 − おもりの底面積」。底面積が小さいほど、水面は速く上がる。</li>
+    <li>グラフが水平な間は、水面の高さが変わらない。水がほかの所（ここでは穴）に流れこんでいる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>容器を正面から見た図を描き、高さで3段に切る。容器の底は 4cm×3cm＝12cm²。おもり①の底は 3×3＝9cm²、おもり②は 1×1＝1cm²。
+<svg viewBox="0 0 300 250" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+  <rect id="q4_1_l3" x="40" y="20" width="160" height="80" fill="#c8e6c9"/>
+  <rect id="q4_1_l2" x="160" y="100" width="40" height="80" fill="#dbe9ff"/>
+  <rect id="q4_1_l1" x="160" y="180" width="40" height="40" fill="#ffe0b2" stroke="#222" stroke-width="2"/>
+  <rect x="40" y="100" width="120" height="120" fill="#eeeeee" stroke="#222" stroke-width="2"/>
+  <rect x="70" y="100" width="60" height="120" fill="#ffffff" stroke="#222" stroke-width="1.5"/>
+  <text x="100" y="165" font-size="13" text-anchor="middle" fill="#d32f2f">穴</text>
+  <text x="100" y="94" font-size="12" text-anchor="middle" fill="#d32f2f">（ア）cm</text>
+  <rect x="40" y="20" width="160" height="200" fill="none" stroke="#222" stroke-width="2"/>
+  <text x="55" y="165" font-size="11" text-anchor="middle" fill="#222">①</text>
+  <text x="180" y="205" font-size="11" text-anchor="middle" fill="#222">②</text>
+  <line x1="200" y1="180" x2="290" y2="180" stroke="#1565c0" stroke-dasharray="4 3"/>
+  <line x1="200" y1="100" x2="290" y2="100" stroke="#1565c0" stroke-dasharray="4 3"/>
+  <text x="208" y="205" font-size="11" fill="#222">0〜1cm 底2cm²</text>
+  <text x="208" y="145" font-size="11" fill="#222">1〜3cm 底3cm²</text>
+  <text x="208" y="65" font-size="11" fill="#222">3〜5cm 底12cm²</text>
+  <text x="100" y="240" font-size="12" text-anchor="middle" fill="#222">3cm</text>
+  <text x="180" y="240" font-size="12" text-anchor="middle" fill="#222">1cm</text>
+  <text x="20" y="125" font-size="12" text-anchor="middle" fill="#222">5cm</text>
+</svg></li>
+    <li>0〜1cmで水が入る底面積は 12−9−1＝2cm²。体積は 2×1＝2cm³。グラフではこれが4秒。水は毎秒 2÷4＝<b>0.5cm³</b>。</li>
+    <li>1〜3cmで水が入る底面積は 12−9＝3cm²。体積は 3×2＝6cm³。かかる時間は 6÷0.5＝12秒。3cmに着くのは 4＋12＝16秒後。</li>
+    <li>そこから29.5秒まで水面は止まる。穴に水が入っている時間は 29.5−16＝13.5秒。穴の体積は 0.5×13.5＝6.75cm³。</li>
+    <li>穴の高さは3cm。穴の底面積は 6.75÷3＝<b>2.25cm²</b>。穴は正方形で、1.5×1.5＝2.25。だから（ア）は1.5cm。</li>
+  </ol>
+  <div class="ans">答え：1.5cm</div>
+  <div class="tip">落としやすい所：0〜1cmの段で、おもり②の1cm²を引き忘れると、毎秒の量がずれて全部くずれる。グラフの折れ目「1」は、おもり②の高さの合図。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (2)</span> 水そうがいっぱいになる時刻（イ） <span class="type">A・6点｜水そうとグラフ</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品はグラフの目もり「<b>3</b>」「<b>5</b>」（3cmから5cmの段）と、(1)で出した<b>毎秒0.5cm³</b>。3cmより上はおもりが無いので、底面積は容器全体の12cm²と図に置く → 体積÷0.5で時間が出る。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>時間＝入れる体積÷1秒に入る量。たとえば 6cm³ を毎秒0.5cm³ で入れると12秒。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>段ごとの表にまとめる。
+<table>
+  <tr><th>水面の高さ</th><th>水が入る底面積</th><th>体積</th><th>かかる時間</th><th>終わる時刻</th></tr>
+  <tr><td>0〜1cm</td><td>2cm²</td><td>2cm³</td><td>4秒</td><td>4秒後</td></tr>
+  <tr><td>1〜3cm</td><td>3cm²</td><td>6cm³</td><td>12秒</td><td>16秒後</td></tr>
+  <tr><td>3cmで止まる（穴）</td><td>2.25cm²</td><td>6.75cm³</td><td>13.5秒</td><td>29.5秒後</td></tr>
+  <tr><td>3〜5cm</td><td>12cm²</td><td>24cm³</td><td><b>48秒</b></td><td>？</td></tr>
+</table></li>
+    <li>3〜5cmの体積は 3×4×（5−3）＝24cm³。時間は 24÷0.5＝48秒。</li>
+    <li>（イ）＝29.5＋48＝<b>77.5秒</b>。</li>
+  </ol>
+  <div class="ans">答え：77.5秒</div>
+  <div class="tip">落としやすい所：3cmより上の段で、まだおもり①の9cm²を引いてしまうこと。穴にも水が入ったので、3cmより上は容器ぜんぶに水が入る。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (1)</span> XとYが初めて出会うときのZとの距離 <span class="type">A・6点｜点の移動（往復）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は速さ「<b>毎秒4cm</b>」「毎秒8cm」「毎秒6cm」と、Zの出発点「<b>C地点から右方向に</b>」。24cmを片道何秒かに直して書く（6秒・3秒・4秒）→ 時間と位置のグラフに3本の線を描けば、出会う場所が読める。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>往復の問題は、横に時間、縦に位置をとったグラフ（ダイヤグラム）を描く。線が交わった所が「同じ位置」。</li>
+    <li>向かい合って進む2点は、1秒に速さの和だけ近づく。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>片道の時間を出す。Xは 24÷4＝6秒。Yは 24÷8＝3秒。Zは 24÷6＝4秒。ZはC地点から出るので、B地点に着くのは 12÷6＝2秒後。</li>
+    <li>グラフに描く（上がA地点、下がB地点）。太線X、点線Y、細線Z。
+<svg viewBox="0 0 350 182" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+  <line x1="40" y1="20" x2="40" y2="140" stroke="#222"/>
+  <line x1="40" y1="140" x2="328" y2="140" stroke="#222"/>
+  <line x1="40" y1="20" x2="328" y2="20" stroke="#bbb"/>
+  <line x1="40" y1="80" x2="328" y2="80" stroke="#ddd"/>
+  <text x="34" y="24" font-size="11" text-anchor="end" fill="#222">A</text>
+  <text x="34" y="84" font-size="11" text-anchor="end" fill="#222">C</text>
+  <text x="34" y="144" font-size="11" text-anchor="end" fill="#222">B</text>
+  <polyline points="40,20 112,140 184,20 256,140 328,20" fill="none" stroke="#222" stroke-width="2.5"/>
+  <polyline points="40,140 76,20 112,140 148,20 184,140 220,20 256,140 292,20 328,140" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <polyline points="40,80 64,140 112,20 160,140 208,20 256,140 304,20 328,80" fill="none" stroke="#666" stroke-width="1"/>
+  <line x1="64" y1="60" x2="64" y2="140" stroke="#d32f2f" stroke-width="2"/>
+  <circle cx="64" cy="60" r="3.5" fill="#d32f2f"/>
+  <circle cx="64" cy="140" r="3.5" fill="#d32f2f"/>
+  <text x="70" y="104" font-size="11" fill="#d32f2f">16cm</text>
+  <text x="48" y="64" font-size="10" fill="#d32f2f">P</text>
+  <text x="62" y="156" font-size="10" fill="#d32f2f">2秒 Q</text>
+  <circle cx="256" cy="140" r="4" fill="none" stroke="#1565c0" stroke-width="2"/>
+  <text x="256" y="156" font-size="10" text-anchor="middle" fill="#1565c0">18秒</text>
+  <text x="112" y="156" font-size="10" text-anchor="middle" fill="#222">6</text>
+  <text x="184" y="156" font-size="10" text-anchor="middle" fill="#222">12</text>
+  <text x="328" y="156" font-size="10" text-anchor="middle" fill="#222">24秒</text>
+  <text x="40" y="176" font-size="10" fill="#222">X太線・Y点線・Z細線</text>
+</svg></li>
+    <li>XとYは、はじめ24cmはなれて向かい合う。1秒に 4＋8＝12cm 近づく。出会うのは 24÷12＝<b>2秒後</b>。</li>
+    <li>2秒後、ZはちょうどB地点にいる（Q＝B地点）。PとQの距離は、Yが2秒で進んだ道のりと同じ。8×2＝<b>16cm</b>。</li>
+  </ol>
+  <div class="ans">答え：16cm</div>
+  <div class="tip">落としやすい所：Zの出発点はA地点ではなくC地点。最初の片道だけ半分の2秒になる。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (2)</span> 3つの点が初めて同じ位置になる時刻 <span class="type">B・6点｜点の移動（往復）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>3つの点が初めて同じ位置</b>」。3本の線が<b>1点で交わる所</b>をグラフでさがす → 端（A地点・B地点）で3本がそろう時刻を先に調べると早い。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>往復する点は、往復の時間ごとに同じ地点にもどる。たとえばYは往復6秒。B地点を出たので、6秒、12秒、18秒…にB地点にいる。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>B地点にいる時刻を書き出す。
+<table>
+  <tr><th>点</th><th>B地点にいる時刻（秒後）</th></tr>
+  <tr><td>X（往復12秒）</td><td>6, <b>18</b>, 30, …</td></tr>
+  <tr><td>Y（往復6秒）</td><td>0, 6, 12, <b>18</b>, 24, …</td></tr>
+  <tr><td>Z（往復8秒）</td><td>2, 10, <b>18</b>, 26, …</td></tr>
+</table></li>
+    <li>3つがそろう最初の時刻は<b>18秒後</b>。グラフでも、18秒のB地点で3本の線が1点に集まる。</li>
+    <li>それより前に、途中で3本が1点で交わる所はグラフに無い。だから答えは18秒後。</li>
+  </ol>
+  <div class="ans">答え：18秒後</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (3)</span> 3つの点が4回目に同じ位置になる時刻 <span class="type">B・6点｜点の移動・周期</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>4回目</b>」。グラフを先まで描かず、3つの点が<b>はじめの状態にもどる時刻</b>（周期）を出す → 1周期に1回ずつそろうなら、4回目は3周期と18秒。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>はじめの位置・向きに全員がもどる時刻は、それぞれの「もとにもどる時間」の最小公倍数。12と6と8なら24。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>はじめの状態にもどる時間を出す。XはA地点に 12秒、24秒、36秒…にもどる。YはB地点に 6秒、12秒、18秒、24秒…にもどる。ZはAからBへ向かう途中でC地点を 8秒、16秒、24秒…に通る。</li>
+    <li>3つとも同時にもどるのは<b>24秒後</b>。ここから先は、0〜24秒と同じ動きのくり返し。</li>
+    <li>0〜24秒の中で3つがそろうのは、18秒後の1回だけ。だから1回目18秒、2回目 24＋18＝42秒、3回目 48＋18＝66秒。</li>
+    <li>4回目は 24×3＋18＝<b>90秒後</b>。</li>
+  </ol>
+  <div class="ans">答え：90秒後</div>
+  <div class="tip">落としやすい所：Zは「C地点を右向きに通る」時刻でそろえる。C地点を通るだけなら4秒ごとにあるが、向きが逆の時刻はもとの状態ではない。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">6 (1)</span> 最短の線が辺DEを切る比 <span class="type">B・6点｜展開図・相似</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>APとPQとQRとRBの長さの合計が最も短く</b>」。線が通る4つの面（AED・EDF・DFC・FCB）を展開図にならべて置く → AとBを結ぶ直線が辺を切る点がP・Q・R。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>立体の表面を通る最短の線は、展開図の上でまっすぐな線になる。</li>
+    <li>平行な線にはさまれた2つの三角形は、形が同じ（相似）。辺の比がそのまま使える。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>4つの正三角形をならべた展開図を描き、AとBを直線で結ぶ。点P・Q・Rは、この直線と辺DE・DF・CFの交わる点。
+<svg viewBox="0 0 220 260" style="max-width:300px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+  <polygon id="q6_1_s1" points="80,31 40,100 93.3,100" fill="#dbe9ff"/>
+  <polygon id="q6_1_s2" points="93.3,100 120,100 100,134.6" fill="#ffe0b2"/>
+  <polygon points="80,31 40,100 120,100" fill="none" stroke="#222" stroke-width="1.5"/>
+  <polygon points="40,100 120,100 80,169.3" fill="none" stroke="#222" stroke-width="1.5"/>
+  <polygon points="120,100 80,169.3 160,169.3" fill="none" stroke="#222" stroke-width="1.5"/>
+  <polygon points="80,169.3 160,169.3 120,238.6" fill="none" stroke="#222" stroke-width="1.5"/>
+  <line x1="80" y1="31" x2="120" y2="238.6" stroke="#d32f2f" stroke-width="2.5"/>
+  <circle cx="93.3" cy="100" r="3.5" fill="#d32f2f"/>
+  <circle cx="100" cy="134.6" r="3.5" fill="#d32f2f"/>
+  <circle cx="106.7" cy="169.3" r="3.5" fill="#d32f2f"/>
+  <text x="80" y="24" font-size="13" text-anchor="middle" fill="#222">A</text>
+  <text x="30" y="104" font-size="13" text-anchor="middle" fill="#222">E</text>
+  <text x="130" y="104" font-size="13" text-anchor="middle" fill="#222">D</text>
+  <text x="70" y="176" font-size="13" text-anchor="middle" fill="#222">F</text>
+  <text x="170" y="176" font-size="13" text-anchor="middle" fill="#222">C</text>
+  <text x="120" y="254" font-size="13" text-anchor="middle" fill="#222">B</text>
+  <text x="97" y="94" font-size="12" fill="#d32f2f">P</text>
+  <text x="106" y="138" font-size="12" fill="#d32f2f">Q</text>
+  <text x="110" y="184" font-size="12" fill="#d32f2f">R</text>
+</svg></li>
+    <li>この展開図は、Qを中心にくるりと半回転させると自分に重なる形（点対称）。だから QはDFのまん中で、DQ：QF＝1：1。</li>
+    <li>辺EAと辺DQは平行。青の三角形PAEとオレンジの三角形PQDは相似で、相似比は EA：DQ＝2：1。</li>
+    <li>だから PE：DP＝2：1。DP：PE＝<b>1：2</b>。</li>
+  </ol>
+  <div class="ans">答え：1：2</div>
+  <div class="tip">落としやすい所：比の順番。聞かれているのは「DP：PE」で、短いほうが先。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">6 (2)</span> 四角形PQFEは表面積の何倍か <span class="type">B・6点｜辺の比と面積の比</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は(1)で出した「<b>DP：PE＝1：2</b>」と「<b>Qは辺DFのまん中</b>」。正三角形1つの面積を1と直して書く → 四角形PQFEは「三角形EDF−三角形DPQ」で出る。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>角を共有する三角形の面積は、その角をはさむ2辺の比をかけて出せる。たとえば2辺がそれぞれ半分なら、面積は 1/2×1/2＝1/4。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>正三角形1つ（三角形EDF）の面積を1とする。</li>
+    <li>三角形DPQは、角Dを三角形DEFと共有する。DPはDEの 1/3、DQはDFの 1/2。面積は 1×1/3×1/2＝<b>1/6</b>。</li>
+    <li>四角形PQFEは 1−1/6＝5/6。</li>
+    <li>正八面体の表面積は 1×8＝8。5/6÷8＝<b>5/48</b>倍。</li>
+  </ol>
+  <div class="ans">答え：5/48倍</div>
+  <div class="tip">落としやすい所：最後に8で割り忘れて「5/6倍」と書くこと。比べる相手は正三角形1つではなく表面積全体。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">6 (3)</span> 三角形AYQは四角形BCDEの何倍か <span class="type">B・6点｜展開図・切り口の面積</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は2本目の線「<b>AXとXYとYZとZD</b>」と、(1)と同じ形の展開図。Yも辺のまん中（BFのまん中）になると図に置く → A・Y・Qは正方形ABFDの上にあり、正方形から3つの三角形を引けばよい。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>正八面体を4つの頂点で切った面（ABFD、BCDEなど）は、どれも同じ大きさの正方形。</li>
+    <li>正方形の中の三角形は「正方形−まわりの直角三角形」で出すと速い。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>面ABE・BEF・BFC・CFDをならべた展開図でAとDを結ぶ。(1)と同じ形なので、Yは辺BFのまん中。Qは(1)で出したとおり辺DFのまん中。</li>
+    <li>A・B・F・Dは同じ平面の正方形。1辺を2として、Y・Qを書きこむ（外の数は長さ、中の数は面積）。
+<svg viewBox="0 0 220 200" style="max-width:280px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+  <rect x="40" y="20" width="140" height="140" fill="#ffffff" stroke="#222" stroke-width="2"/>
+  <polygon id="q6_3_t1" points="40,20 40,160 110,160" fill="#dbe9ff"/>
+  <polygon id="q6_3_t2" points="40,20 180,20 180,90" fill="#c8e6c9"/>
+  <polygon id="q6_3_t3" points="110,160 180,160 180,90" fill="#ffe0b2"/>
+  <polygon points="40,20 110,160 180,90" fill="none" stroke="#d32f2f" stroke-width="2.5"/>
+  <rect x="40" y="20" width="140" height="140" fill="none" stroke="#222" stroke-width="2"/>
+  <text x="30" y="18" font-size="13" text-anchor="middle" fill="#222">A</text>
+  <text x="30" y="172" font-size="13" text-anchor="middle" fill="#222">B</text>
+  <text x="190" y="172" font-size="13" text-anchor="middle" fill="#222">F</text>
+  <text x="190" y="18" font-size="13" text-anchor="middle" fill="#222">D</text>
+  <text x="110" y="176" font-size="13" text-anchor="middle" fill="#d32f2f">Y</text>
+  <text x="192" y="94" font-size="13" text-anchor="middle" fill="#d32f2f">Q</text>
+  <text x="46" y="130" font-size="11" fill="#222">面積1</text>
+  <text x="128" y="40" font-size="11" fill="#222">面積1</text>
+  <text x="140" y="152" font-size="11" fill="#222">面積0.5</text>
+  <text x="75" y="192" font-size="11" text-anchor="middle" fill="#222">1</text>
+  <text x="145" y="192" font-size="11" text-anchor="middle" fill="#222">1</text>
+  <text x="192" y="58" font-size="11" text-anchor="middle" fill="#222">1</text>
+  <text x="192" y="130" font-size="11" text-anchor="middle" fill="#222">1</text>
+  <text x="26" y="94" font-size="11" text-anchor="middle" fill="#222">2</text>
+</svg></li>
+    <li>正方形ABFDの面積は 2×2＝4。三角形ABYは 2×1÷2＝1。三角形ADQも 2×1÷2＝1。三角形FQYは 1×1÷2＝0.5。</li>
+    <li>三角形AYQは 4−（1＋1＋0.5）＝<b>1.5</b>。正方形の 1.5÷4＝3/8。</li>
+    <li>四角形BCDEは正方形ABFDと同じ大きさ。だから <b>3/8倍</b>。</li>
+  </ol>
+  <div class="ans">答え：3/8倍</div>
+  <div class="tip">落としやすい所：三角形AYQを立体のまま見ようとすると、形がつかめない。A・Y・Qが正方形ABFDの上にあると気づけば、平面の問題になる。</div>
+</section>
+
+<section class="card card-summary">
+  <h2><span class="qid">4〜6</span> まとめ</h2>
+  <ul>
+    <li>水そうのグラフは、折れ目の高さで段に切り、段ごとに「底面積・体積・時間」の表を作る。最初の段で1秒の水の量を出す。</li>
+    <li>往復の点は、片道の時間を出してダイヤグラムを描く。「◯回目」は、全員がもとにもどる周期を使う。</li>
+    <li>立体の表面の最短の線は、通る面を展開図にならべて直線で結ぶ。</li>
+  </ul>
+</section>
+</div>

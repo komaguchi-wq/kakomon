@@ -1673,7 +1673,8 @@
        "jukensha": 60.4,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2026-2/kokugo.html"
     }
    ]
   },
@@ -3400,7 +3401,8 @@
        "jukensha": 54.8,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2025-2/sansu.html"
     },
     {
      "id": "shakai",
@@ -4520,7 +4522,8 @@
        "jukensha": 29.1,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2025-1/shakai.html"
     },
     {
      "id": "rika",
@@ -5275,7 +5278,8 @@
        "jukensha": 27.4,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2024-3/shakai.html"
     },
     {
      "id": "rika",
