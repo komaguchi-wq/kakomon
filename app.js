@@ -1593,6 +1593,8 @@ async function printDuo(pages, rtl, btn, withTarget) {
 // 解答用紙: B4縦にB5→B4拡大で1面ずつ
 function printSheets(pages) {
   if (!pages || !pages.length) return;
+  // ★2026-12-11 横長の解答用紙（栄東の国語など）は canvas で90°回して B4縦いっぱいに刷る（printSolved と同じ処理）
+  if (pages.some((p) => p.landscape)) return printSolved(pages);
   setPageStyle('@media print { @page { size: B4 portrait; margin: 8mm; } }');
   const container = $('#print-container');
   container.innerHTML = pages
