@@ -1,0 +1,450 @@
+<!-- generated kakomon toho/2023-2/sansu kaisetsu (scripts/kaisetsu/kakomon/assemble.py) -->
+<nav class="toc"><b>目次</b><ul><li><a href="#1-2-3">大問1〜3（計算・小問集合・濃度）</a></li>
+<li><a href="#4-5-6">大問4・5・6（池のまわりの旅人算・台形と相似・立方体の切断）</a></li></ul></nav>
+<div class="daimon" id="1-2-3"><h1 class="dtitle">大問1〜3（計算・小問集合・濃度）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">1〜3</span> この回の全体像（担当の大問） <span class="type">10問・60点</span></h2>
+  <table><tr><th>大問</th><th>題材</th><th>配点</th><th>入口の合図</th></tr>
+  <tr><td>1</td><td>計算のくふう・逆算</td><td>6+6+6</td><td>「202300」「20230」「2023」→ 2023でそろえる／□は外側からもどす</td></tr>
+  <tr><td>2</td><td>つるかめ算・比・ヤギと草・おうぎ形・相似</td><td>6×5</td><td>「本数の差は5本」／「割った数は同じ」／「以内」／中心角45°／延長して交わる点</td></tr>
+  <tr><td>3</td><td>濃度（水と食塩を加える）</td><td>6+6</td><td>AとBが「ともに10%」→ 加えた分も10%</td></tr>
+  </table>
+  <p>配点は1〜3が各6点、4〜6が各5点。<b>前半の10問だけで60点</b>になる。どれも短い式で出るので、ここを取りきってから後半に進む。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (1)</span> 2023でそろえる計算 <span class="type">A・6点｜計算のくふう</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>202300</b>」「<b>20230</b>」「2023」。どれも2023の何倍かに直して書く → 最初の項は <b>2023×3.75</b> になり、最後の項と消し合う。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>3/80 を100倍すると 300/80＝3.75。だから「2023×100×3/80」は「2023×3.75」と同じ。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>202300 と 20230 を、2023の形に直す。
+<pre class="fig">202300×3/80 ＝ 2023×100×3/80 ＝ 2023×3.75
+20230×1/1190 ＝ 2023×10×1/1190 ＝ 2023×1/119</pre></li>
+    <li>1つ目と3つ目の項は、同じ 2023×3.75。たしてひくと0になる。</li>
+    <li>残りは 2023×1/119。2023÷119＝17。
+<pre class="fig">2023×1/119 ＝ 17</pre></li>
+    <li>落としやすい所は 1190 の扱い。20230÷1190 は、0を1つずつ消して 2023÷119 にする。</li>
+  </ol>
+  <div class="ans">答え：17</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (2)</span> □を求める逆算 <span class="type">A・6点｜逆算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は外側の「<b>0.75×</b>」と「<b>×15/121</b>」。0.75 を 3/4 に直して書く → <b>外側から1つずつもどす</b>と、かっこの中の値が出る。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>逆算は外側からもどす。「ア×イ＝ウ」なら、ア＝ウ÷イ。わり算は逆数のかけ算にする。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>かっこの外の「0.75×」と「×15/121」をもどす。
+<pre class="fig">( ) ＝ 9/22÷15/121÷3/4
+    ＝ 9/22×121/15×4/3 ＝ 22/5</pre></li>
+    <li>かっこの中の「3＋」をもどす。
+<pre class="fig">7/20×□ ＝ 22/5−3 ＝ 22/5−15/5 ＝ 7/5</pre></li>
+    <li>「7/20×」をもどす。
+<pre class="fig">□ ＝ 7/5÷7/20 ＝ 7/5×20/7 ＝ 4</pre></li>
+    <li>落としやすい所は 22/5−3。3 を 15/5 に直してからひく。</li>
+  </ol>
+  <div class="ans">答え：4</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (3)</span> 1/□でわる逆算 <span class="type">A・6点｜逆算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は □と関係のない「<b>{(3.25＋2 1/2)×4/9−1}×1/40</b>」。ここを先に 7/180 に直して書く → 残りは「<b>7/180÷1/□＝0.7</b>」だけになる。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>「÷1/□」は「×□」と同じ。1/2 でわるのは、2をかけるのと同じになる。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>□と関係のない所を先に計算する。3.25＋2.5＝5.75＝23/4。
+<pre class="fig">(23/4×4/9−1)×1/40 ＝ (23/9−9/9)×1/40
+                 ＝ 14/9×1/40 ＝ 7/180</pre></li>
+    <li>「7/180÷1/□＝0.7」をもどす。わられる数が分かっているので、わり算でもどす。
+<pre class="fig">1/□ ＝ 7/180÷0.7 ＝ 7/180×10/7 ＝ 1/18</pre></li>
+    <li>1/□＝1/18 だから、□＝18。</li>
+    <li>落としやすい所は2のもどし方。「÷1/□」をかけ算でもどすと逆になる。</li>
+  </ol>
+  <div class="ans">答え：18</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (1)</span> 鉛筆とボールペン、本数の差5本 <span class="type">A・6点｜つるかめ算（差あり）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>本数の差は5本</b>」。どちらが多いかは書いていない → <b>両方の場合をためす</b>。多いほうの5本分を代金から取りのぞくと、同じ本数ずつの組になる。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>鉛筆とボールペンを1本ずつ組にすると、1組は 120＋150＝270円。本数が同じなら、代金は270円のかたまりになる。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>鉛筆が5本多いとする。ボールペンにも5本足すと、代金は 150×5＝750円ふえる。
+<pre class="fig">270×□ ＝ 3450＋750 ＝ 4200 → □ ＝ 15.5…</pre>
+    本数が整数にならない。この場合はちがう。</li>
+    <li>ボールペンが5本多いとする。その5本分 750円をひく。
+<pre class="fig">270×□ ＝ 3450−750 ＝ 2700 → □ ＝ 10</pre></li>
+    <li>鉛筆は10本、ボールペンは15本。</li>
+    <li>たしかめ。120×10＋150×15＝1200＋2250＝3450円。落としやすい所は、鉛筆が多いと決めつけること。</li>
+  </ol>
+  <div class="ans">答え：10本</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (2)</span> 3・4・5で割った数が同じ <span class="type">A・6点｜比の性質</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「3で割った数」「4で割った数」「5で割った数は<b>同じ</b>」。個数の比 <b>3：4：5</b> に直して書く → 全部の168個を比で分ける。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>3で割っても4で割っても同じ数（たとえば2）になるなら、もとの数は 6 と 8。比は 3：4 になる。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>りんご：みかん：いちご ＝ 3：4：5。</li>
+    <li>比の合計は 3＋4＋5＝12。168個が12にあたる。
+<pre class="fig">いちご ＝ 168×5/12 ＝ 70（個）</pre></li>
+    <li>たしかめ。りんご42個、みかん56個。42÷3＝56÷4＝70÷5＝14。</li>
+  </ol>
+  <div class="ans">答え：70個</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (3)</span> ヤギが草を食べつくす <span class="type">A・6点｜正比例と反比例</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>12頭</b>」「<b>10000m²</b>を<b>4週間</b>」。まず<b>1頭が1週間に食べる広さ</b>に直して書く。草は生えてこないので、ニュートン算ではない。</div>
+  <h3>📚 前提知識</h3>
+  <ul><li>「以内に食べつくす」には、頭数が少ないとだめ。計算で小数が出たら、切り上げて整数にする。</li></ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>1頭が1週間に食べる広さを出す。
+<pre class="fig">10000÷4÷12 ＝ 625/3（m²）</pre></li>
+    <li>72000m² を18週間で食べるには、1週間に何m²食べればよいかを出す。
+<pre class="fig">72000÷18 ＝ 4000（m²）</pre></li>
+    <li>4000m² を、1頭分の 625/3m² でわる。
+<pre class="fig">4000÷625/3 ＝ 4000×3/625 ＝ 19.2（頭）</pre></li>
+    <li>19頭では足りない。20頭いれば18週間以内に食べつくせる。落としやすい所は、19.2を切り捨てて19頭と書くこと。</li>
+  </ol>
+  <div class="ans">答え：20頭</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (4)</span> 半円2つとおうぎ形の影 <span class="type">A・6点｜面積（等積移動）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>中心角が45°</b>」。12cmの線は、下の半円のてっぺんCを通る → 右の影は左の弓形と同じ形。<b>右の影を左へ移す</b>と、おうぎ形−三角形 になる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>直角二等辺三角形の角は 45°・45°・90°。底辺の両はしから45°の線をひくと、ちょうど真上で交わる。</li>
+    <li>同じ形の部分は、動かしても面積は変わらない。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>下の半円の中心をOとする。Bから45°の線は、Oの真上の点C（半円のてっぺん）を通る。三角形OBCと三角形OACは、同じ大きさの直角二等辺三角形になる。
+<svg viewBox="0 0 300 225" style="max-width:360px;width:100%;height:auto;display:block">
+  <path id="q2_4_a" d="M30,190 A240,240 0 0,1 100.3,20.3 L150,70 A120,120 0 0,0 30,190 Z" fill="#ffe0b2" stroke="none"/>
+  <path id="q2_4_b" d="M150,70 A120,120 0 0,1 270,190 Z" fill="#ffe0b2" stroke="none"/>
+  <path d="M30,190 A120,120 0 0,1 150,70 Z" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <path d="M30,190 A240,240 0 0,1 100.3,20.3" fill="none" stroke="#222" stroke-width="1.5"/>
+  <path d="M30,190 A120,120 0 0,1 270,190 Z" fill="none" stroke="#222" stroke-width="1.5"/>
+  <line x1="100.3" y1="20.3" x2="270" y2="190" stroke="#222" stroke-width="1.5"/>
+  <line x1="150" y1="70" x2="150" y2="190" stroke="#1565c0" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <circle cx="150" cy="190" r="2.5" fill="#222"/>
+  <path d="M212,128 Q150,150 95,120" fill="none" stroke="#d32f2f" stroke-width="1.8"/>
+  <path d="M95,120 l9,-1 l-4,8 z" fill="#d32f2f"/>
+  <text x="22" y="207" font-size="13" fill="#222">A</text>
+  <text x="145" y="207" font-size="13" fill="#222">O</text>
+  <text x="270" y="207" font-size="13" fill="#222">B</text>
+  <text x="152" y="64" font-size="13" fill="#222">C</text>
+  <text x="88" y="18" font-size="13" fill="#222">D</text>
+  <text x="76" y="186" font-size="11" fill="#222">6cm</text>
+  <text x="196" y="186" font-size="11" fill="#222">6cm</text>
+  <text x="232" y="180" font-size="11" fill="#222">45°</text>
+</svg></li>
+    <li>弦CBで切りとった右の影と、弦ACで切りとった左の弓形は、同じ形。右の影を、赤い矢印のように左へ移す。</li>
+    <li>影は「おうぎ形BDA」から「三角形CAB」をひいた形になる。
+<svg viewBox="0 0 300 225" style="max-width:360px;width:100%;height:auto;display:block">
+  <path d="M30,190 A240,240 0 0,1 100.3,20.3 L270,190 Z" fill="#dbe9ff" stroke="none"/>
+  <path d="M30,190 A240,240 0 0,1 100.3,20.3 L150,70 Z" fill="#ffe0b2" stroke="#d32f2f" stroke-width="2"/>
+  <path d="M30,190 L150,70 L270,190 Z" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="150" y1="70" x2="150" y2="190" stroke="#1565c0" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="30" y1="190" x2="270" y2="190" stroke="#222" stroke-width="1.5"/>
+  <line x1="150" y1="70" x2="270" y2="190" stroke="#222" stroke-width="1.5"/>
+  <text x="22" y="207" font-size="13" fill="#222">A</text>
+  <text x="145" y="207" font-size="13" fill="#222">O</text>
+  <text x="270" y="207" font-size="13" fill="#222">B</text>
+  <text x="152" y="64" font-size="13" fill="#222">C</text>
+  <text x="88" y="18" font-size="13" fill="#222">D</text>
+  <text x="156" y="140" font-size="11" fill="#1565c0">高さ6cm</text>
+  <text x="176" y="184" font-size="11" fill="#222">底辺12cm</text>
+  <text x="58" y="120" font-size="12" fill="#d32f2f">求める面積</text>
+</svg></li>
+    <li>おうぎ形BDAは、半径12cm・中心角45°。
+<pre class="fig">12×12×3.14×45/360 ＝ 18×3.14 ＝ 56.52（cm²）</pre></li>
+    <li>三角形CABは、底辺12cm・高さ6cm。
+<pre class="fig">12×6÷2 ＝ 36（cm²）
+56.52−36 ＝ <b>20.52</b>（cm²）</pre></li>
+    <li>落としやすい所は、右上のもう1つの半円（直径BD）。これは面積の計算には使わない。</li>
+  </ol>
+  <div class="ans">答え：20.52cm²</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (5)</span> 長方形の中の影（四角形） <span class="type">A・6点｜相似・辺の比と面積の比</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>BF＝9cm, FC＝3cm</b>」。影は「<b>三角形ABF−三角形AEG</b>」と直して書く（GはAFとEDの交点）→ AFとDCを延長して交わる点Hを作り、相似でEG：GDを出す。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>平行な2本の線にはさまれた2つの三角形は相似（ピラミッド形・ちょうちょ形）。</li>
+    <li>高さが同じ三角形の面積の比は、底辺の比と同じ。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>AFとDCを延長して、交わる点をHとする。AD＝9＋3＝12cm、AB＝6＋3＝9cm。
+<svg viewBox="0 0 300 280" style="max-width:360px;width:100%;height:auto;display:block">
+  <polygon points="30,140 110,100 210,200 30,200" fill="#dbe9ff" stroke="none"/>
+  <polygon points="30,20 110,100 30,140" fill="#ffe0b2" stroke="#d32f2f" stroke-width="2"/>
+  <rect x="30" y="20" width="240" height="180" fill="none" stroke="#222" stroke-width="1.5"/>
+  <line x1="30" y1="20" x2="210" y2="200" stroke="#222" stroke-width="1.5"/>
+  <line x1="30" y1="140" x2="270" y2="20" stroke="#222" stroke-width="1.5"/>
+  <line x1="210" y1="200" x2="270" y2="260" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="270" y1="200" x2="270" y2="260" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="16" y="20" font-size="13" fill="#222">A</text>
+  <text x="274" y="20" font-size="13" fill="#222">D</text>
+  <text x="16" y="146" font-size="13" fill="#222">E</text>
+  <text x="16" y="212" font-size="13" fill="#222">B</text>
+  <text x="274" y="212" font-size="13" fill="#222">C</text>
+  <text x="204" y="216" font-size="13" fill="#222">F</text>
+  <text x="105" y="92" font-size="13" fill="#222">G</text>
+  <text x="276" y="268" font-size="13" fill="#1565c0">H</text>
+  <text x="34" y="84" font-size="11" fill="#222">6</text>
+  <text x="34" y="176" font-size="11" fill="#222">3</text>
+  <text x="114" y="214" font-size="11" fill="#222">9</text>
+  <text x="236" y="214" font-size="11" fill="#222">3</text>
+  <text x="276" y="236" font-size="11" fill="#1565c0">3</text>
+  <text x="140" y="14" font-size="11" fill="#222">12</text>
+</svg></li>
+    <li>三角形ABFと三角形HCFは相似。BF：CF＝9：3＝3：1。だからCHは、ABの1/3。
+<pre class="fig">CH ＝ (6＋3)×1/3 ＝ 3（cm）</pre></li>
+    <li>三角形AEGと三角形HDGも相似（ちょうちょ形）。AE：HD＝6：(3＋3＋6)＝1：2。だから EG：GD＝1：2。</li>
+    <li>三角形AEDの面積を、EG：GD＝1：2 で分ける。
+<pre class="fig">三角形AED ＝ 6×12÷2 ＝ 36（cm²）
+三角形AEG ＝ 36×1/(1＋2) ＝ 12（cm²）</pre></li>
+    <li>三角形ABFから三角形AEGをひく。
+<pre class="fig">三角形ABF ＝ 9×9÷2 ＝ 40.5（cm²）
+40.5−12 ＝ <b>28.5</b>（cm²）</pre></li>
+    <li>落としやすい所は HD の長さ。DC の9cmに CH の3cmをたして 12cm にする。</li>
+  </ol>
+  <div class="ans">答え：28.5cm²</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (1)(2)</span> 水を加えた食塩水A、さらに水と食塩を加えたB <span class="type">A・6点×2｜濃度</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>食塩水Aと食塩水Bの濃度がともに10%</b>」。10%に足しても10%のまま → <b>加えた「水＋食塩40g」も10%</b>と直して書く。ここから水の重さが出る。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>同じ濃度の食塩水どうしを混ぜても、濃度は変わらない。10%と10%を混ぜたら10%。</li>
+    <li>食塩の重さ＝食塩水の重さ×濃度。たとえば 400g の10%は 40g。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>加え方を表にする。はじめに加えた水と、あとで加えた水は同じ量（□g）。
+<table><tr><th></th><th>もとの食塩水</th><th>加えるもの</th><th>できたもの</th></tr>
+<tr><td>Ⅰ</td><td>?%・?g</td><td>水□g</td><td>A（10%）</td></tr>
+<tr><td>Ⅱ</td><td>A（10%）</td><td>水□g＋食塩40g</td><td>B（10%）</td></tr></table></li>
+    <li>(1) Ⅱで、Aは10%、Bも10%。だから加えた「水□g＋食塩40g」も10%の食塩水になる。食塩40gが10%にあたる。
+<pre class="fig">(□＋40)×0.1 ＝ 40 → □＋40 ＝ 400 → □ ＝ <b>360</b>（g）</pre></li>
+    <li>(2) Bの食塩は100g。Bは10%なので、Bの重さを出す。
+<pre class="fig">B ＝ 100÷0.1 ＝ 1000（g）</pre></li>
+    <li>表をさかのぼる。Aは Bから水360gと食塩40gをひいた重さ。もとの食塩水は Aから水360gをひいた重さ。
+<pre class="fig">A ＝ 1000−360−40 ＝ 600（g）
+もとの食塩水 ＝ 600−360 ＝ 240（g）</pre></li>
+    <li>Aの食塩は 600×0.1＝60g。水を加えても食塩は変わらないので、もとの食塩水にも60g。
+<pre class="fig">60÷240 ＝ 0.25 → <b>25</b>%</pre></li>
+    <li>落としやすい所は、もとの食塩水の重さ。Aの600gをそのまま使わず、水360gをひいてから割る。</li>
+  </ol>
+  <div class="ans">答え：(1) 360g　(2) 25%</div>
+</section>
+</div>
+<div class="daimon" id="4-5-6"><h1 class="dtitle">大問4・5・6（池のまわりの旅人算・台形と相似・立方体の切断）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">4〜6</span> この回の全体像（大問4・5・6） <span class="type">8問・40点</span></h2>
+  <table>
+    <tr><th>大問</th><th>題材</th><th>配点</th><th>入口の合図</th></tr>
+    <tr><td>4</td><td>池のまわりを3人が歩く（旅人算）</td><td>5+5+5</td><td>「同じ向き」は速さの差、「反対向き」は速さの和。14分後の3人の位置を円に置く</td></tr>
+    <tr><td>5</td><td>台形の中の正方形と、2本の線の交わり</td><td>5+5+5</td><td>BCが10cmと分かれば、EC：BC＝4：10。PBとFEが平行な相似（ピラミッド形）</td></tr>
+    <tr><td>6</td><td>27個の立方体を3点で切る</td><td>5+5</td><td>向かい合う面の切り口は平行。切られる立方体は段ごとに真上から数える</td></tr>
+  </table>
+  <p>どの大問も<b>前の小問が次の小問の足場</b>になる。4は(2)の2170mを(3)で使う。5は(1)のBC＝10cmから出る「5：2」を(2)と(3)の両方で使う。6は(1)で見つけた4つ目の点Dを(2)で使う。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (1)</span> Cさんの速さ <span class="type">A・5点｜旅人算（池のまわり）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>14分後</b>にAさんとCさんが初めてすれちがい」と「その<b>1分30秒後</b>にBさんとCさんが」。14分後の3人の位置を円に置く → AとBの間のきょりを、BとCが1分30秒でうめる、と決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>同じ向きに進む2人の間は、1分ごとに「速さの差」だけ開く。80m と 65m なら、1分で15mずつ開く。</li>
+    <li>向かい合って進む2人の間は、1分ごとに「速さの和」だけちぢまる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>14分後にAとCが出会った地点をP、そのときBがいた地点をQとして円に書く。BはAより遅いので、Pの手前にいる。
+<svg viewBox="0 0 360 262" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg"><circle cx="170" cy="125" r="85" fill="#f4f4f4" stroke="#222" stroke-width="1.5"/><path d="M170.0,222.0 A97,97 0 1 0 160.2,28.5" fill="none" stroke="#222" stroke-width="2.5" /><path d="M170.0,232.0 A107,107 0 0 0 221.9,31.4" fill="none" stroke="#888" stroke-width="2.5" /><path d="M170.0,198.0 A73,73 0 0 1 162.6,52.4" fill="none" stroke="#1565c0" stroke-width="2.5" stroke-dasharray="5,4"/><path d="M211.3,50.7 A85,85 0 0 0 161.4,40.4" fill="none" stroke="#d32f2f" stroke-width="2.5" /><path d="M211.3,50.7" /><circle cx="170.0" cy="210.0" r="4" fill="#222"/><text x="136.0" y="218.0" font-size="14" text-anchor="middle">出発</text><circle cx="161.4" cy="40.4" r="4" fill="#222"/><text x="146" y="18" font-size="14" text-anchor="middle">P</text><circle cx="211.3" cy="50.7" r="4" fill="#222"/><text x="203" y="70" font-size="14" text-anchor="middle">Q</text><text x="170" y="119" font-size="13" text-anchor="middle" fill="#d32f2f">PQ＝210m</text><text x="170" y="139" font-size="11" text-anchor="middle" fill="#d32f2f">(80−65)×14</text><text x="288" y="70" font-size="12" fill="#222">A 毎分80m</text><text x="288" y="86" font-size="12" fill="#888">B 毎分65m</text><text x="8" y="120" font-size="12" fill="#1565c0">C（反対向き）</text><text x="8" y="256" font-size="11" fill="#222">14分後: AとCがPで、Bは手前のQ</text></svg></li>
+    <li>PQの長さは、AとBが14分で開いたきょり。(80−65)×14＝<b>210m</b>。</li>
+    <li>このあとBとCは向かい合って進み、1分30秒で210mをうめる。1分30秒は 1 30/60分＝1.5分。</li>
+    <li>BとCの速さの和は、210÷1.5＝毎分140m。</li>
+    <li>Cの速さは、140−65＝<b>毎分75m</b>。</li>
+    <li>落としやすい所: 1分30秒を「1.3分」として割ってしまう。30秒は0.5分。</li>
+  </ol>
+  <div class="ans">答え：毎分75m</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (2)</span> 池のまわりの長さ <span class="type">A・5点｜旅人算（出会い）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「反対向き」と「<b>初めてすれちがい</b>」。反対向きの2人が初めて出会うまでに、2人で<b>ちょうど1周</b>ぶん歩いた、と直して書く → 速さの和×14分が池の長さ。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>同じ場所から反対向きに出発した2人は、2人の歩いた道のりを合わせて1周になったときに初めて出会う。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>AとCの速さの和は、80＋75＝毎分155m。</li>
+    <li>14分で2人合わせて1周する。155×14＝<b>2170m</b>。</li>
+    <li>確かめ: BとCは 14＋1.5＝15.5分で出会う。(65＋75)×15.5＝2170m。同じ長さになる。</li>
+  </ol>
+  <div class="ans">答え：2170m</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (3)</span> DさんとEさんのすれちがう間かく <span class="type">B・5点｜旅人算（和と差）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>31分ごとに追い抜き</b>」と「<b>10分20秒ごとにすれちがい</b>」。追い抜き＝DとFの速さの<b>差</b>、すれちがい＝EとFの速さの<b>和</b>に直して書く → 2つをたすとFが消えて、DとEの速さの和が出る。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>同じ向きで追い抜くたびに、速いほうは遅いほうより1周（2170m）多く進んでいる。だから 2170÷31分＝速さの差。</li>
+    <li>反対向きですれちがうたびに、2人で1周ぶん進んでいる。だから 2170÷10分20秒＝速さの和。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>DとFの速さの差は、2170÷31＝毎分70m。</li>
+    <li>10分20秒は 10 20/60分＝10 1/3分。EとFの速さの和は、2170÷10 1/3＝毎分210m。</li>
+    <li>2つの式をならべて、たす。
+<table>
+<tr><th>式</th><th>速さ（毎分）</th></tr>
+<tr><td>D − F</td><td>70m</td></tr>
+<tr><td>E ＋ F</td><td>210m</td></tr>
+<tr><td>たすと D ＋ E</td><td><b>280m</b></td></tr>
+</table>
+「−F」と「＋F」が打ち消し合う。Fの速さが分からなくても、DとEの速さの和が出る。</li>
+    <li>DとEは反対向きなので、2人で1周するたびにすれちがう。2170÷280＝7 3/4分。</li>
+    <li>3/4分は 60×3/4＝45秒。だから <b>7分45秒ごと</b>。</li>
+  </ol>
+  <div class="ans">答え：7分45秒</div>
+  <div class="tip">コツ：D・E・Fの速さを1つずつ出そうとすると、式が足りなくて止まる。「差」と「和」の式をたせば、ほしい「D＋E」がそのまま出る。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (1)</span> BCの長さ <span class="type">A・5点｜台形の面積</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>面積が48cm²</b>の台形」と「1辺の長さが<b>6cm</b>の正方形」。正方形から上底6cm・高さ6cmを図に書きこむ → 台形の面積の式で下底が決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>台形の面積＝（上底＋下底）×高さ÷2。もどして考えると、（上底＋下底）＝面積×2÷高さ。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>上底ADは6cm、高さABも6cm。下底BCを□cmとする。</li>
+    <li>（6＋□）×6÷2＝48。</li>
+    <li>□＝48×2÷6−6＝<b>10cm</b>。</li>
+    <li>BEは正方形の1辺で6cm。残りのECは 10−6＝4cm。この4cmが(2)(3)で効いてくる。</li>
+  </ol>
+  <div class="ans">答え：10cm</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (2)</span> BP：DF＝1：3 のときのBP <span class="type">B・5点｜相似（ピラミッド形）と比</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>BP：DF＝1：3</b>」。BPを①、DFを③として図に置く → 三角形PBCとFECの相似でEFも①で表せる。DE＝6cmが何個ぶんかで①が決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>PBとFEはどちらもBCに垂直なので平行。三角形PBCと三角形FECは、Cを頂点にした同じ形（ピラミッド形）。</li>
+    <li>同じ形の三角形は、辺の比がそろう。BC：EC＝10：4＝5：2 なら、BP：EF も 5：2。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>BP＝①、DF＝③ と図に書く。
+<svg viewBox="0 0 330 225" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg"><polygon points="40,46 184,46 280,190 40,190" fill="none" stroke="#222" stroke-width="1.8"/><line x1="184" y1="46" x2="184" y2="190" stroke="#222" stroke-width="1.5"/><line x1="184" y1="46" x2="40" y2="147.6" stroke="#222" stroke-width="1.5"/><line x1="40" y1="147.6" x2="280" y2="190" stroke="#222" stroke-width="1.5"/><circle cx="40" cy="46.0" r="2.5" fill="#222"/><text x="28" y="46.0" font-size="13" text-anchor="middle">A</text><circle cx="40" cy="190.0" r="2.5" fill="#222"/><text x="28" y="202.0" font-size="13" text-anchor="middle">B</text><circle cx="184" cy="46.0" r="2.5" fill="#222"/><text x="188" y="40.0" font-size="13" text-anchor="middle">D</text><circle cx="184" cy="190.0" r="2.5" fill="#222"/><text x="184" y="206.0" font-size="13" text-anchor="middle">E</text><circle cx="280" cy="190.0" r="2.5" fill="#222"/><text x="288" y="202.0" font-size="13" text-anchor="middle">C</text><circle cx="40" cy="147.6" r="2.5" fill="#222"/><text x="26" y="151.6" font-size="13" text-anchor="middle">P</text><circle cx="184" cy="173.1" r="2.5" fill="#222"/><text x="172" y="167.1" font-size="13" text-anchor="middle">F</text><text x="112.0" y="40" font-size="12" text-anchor="middle">6cm</text><text x="160.0" y="220" font-size="12" text-anchor="middle">BC＝10cm（BE 6cm・EC 4cm）</text><line x1="36" y1="190" x2="36" y2="147.6" stroke="#d32f2f" stroke-width="3"/><text x="52" y="173.8" font-size="13" fill="#d32f2f" font-weight="bold">①</text><line x1="188" y1="46" x2="188" y2="173.1" stroke="#d32f2f" stroke-width="3"/><text x="200" y="109.5" font-size="13" fill="#d32f2f" font-weight="bold">③</text><line x1="180" y1="173.1" x2="180" y2="190" stroke="#1565c0" stroke-width="3"/><text x="176" y="206" font-size="12" fill="#1565c0" text-anchor="end">EF＝①×2/5</text></svg></li>
+    <li>BC：EC＝10：(10−6)＝5：2。だから BP：EF＝5：2。</li>
+    <li>EFは①の2/5。①の<b>0.4個ぶん</b>にあたる。</li>
+    <li>DE＝DF＋EF。①の 3＋0.4＝3.4個ぶんになる。</li>
+    <li>DEは正方形の1辺で6cm。①の3.4個ぶんが6cmにあたる。①＝6÷3.4＝30/17＝<b>1 13/17cm</b>。</li>
+    <li>確かめ: EF＝30/17×2/5＝12/17cm、DF＝6−12/17＝90/17cm。BPの3倍（90/17）と同じになる。</li>
+  </ol>
+  <div class="ans">答え：1 13/17cm</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (3)</span> 三角形DPCが28cm² のときのBP <span class="type">A・5点｜面積と相似</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>三角形DPCの面積が28cm²</b>」。三角形DPCを線DFで左右2つに切り、DFを共通の底辺に直して書く → 高さは6cmと4cmで、<b>DF×10÷2＝28</b>からDFが決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>三角形を縦の線で2つに切ると、どちらも同じ底辺（その縦の線）を持つ。高さは、それぞれの頂点からその線までの横のきょり。</li>
+    <li>(2)の「BP：EF＝5：2」は、Pの位置が変わっても同じ。BCとECの長さは変わらないから。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>三角形DPCを、DFで青い三角形DPFとオレンジの三角形DFCに分ける。
+<svg viewBox="0 0 330 225" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg"><polygon points="184,46 184.0,180.4 40,166.0" fill="#dbe9ff" stroke="none"/><polygon points="184,46 184.0,180.4 280,190" fill="#ffe0b2" stroke="none"/><polygon points="40,46 184,46 280,190 40,190" fill="none" stroke="#222" stroke-width="1.8"/><line x1="184" y1="46" x2="184" y2="190" stroke="#222" stroke-width="1.5"/><line x1="184" y1="46" x2="40" y2="166.0" stroke="#222" stroke-width="1.5"/><line x1="40" y1="166.0" x2="280" y2="190" stroke="#222" stroke-width="1.5"/><circle cx="40" cy="46.0" r="2.5" fill="#222"/><text x="28" y="46.0" font-size="13" text-anchor="middle">A</text><circle cx="40" cy="190.0" r="2.5" fill="#222"/><text x="28" y="202.0" font-size="13" text-anchor="middle">B</text><circle cx="184" cy="46.0" r="2.5" fill="#222"/><text x="188" y="40.0" font-size="13" text-anchor="middle">D</text><circle cx="184" cy="190.0" r="2.5" fill="#222"/><text x="184" y="206.0" font-size="13" text-anchor="middle">E</text><circle cx="280" cy="190.0" r="2.5" fill="#222"/><text x="288" y="202.0" font-size="13" text-anchor="middle">C</text><circle cx="40" cy="166.0" r="2.5" fill="#222"/><text x="26" y="170.0" font-size="13" text-anchor="middle">P</text><circle cx="184" cy="180.4" r="2.5" fill="#222"/><text x="190" y="174.4" font-size="13" text-anchor="middle">F</text><text x="112.0" y="40" font-size="12" text-anchor="middle">6cm</text><text x="160.0" y="220" font-size="12" text-anchor="middle">BC＝10cm（BE 6cm・EC 4cm）</text><line x1="40" y1="180.4" x2="40" y2="180.4" stroke="none"/><line x1="40" y1="106.0" x2="184" y2="106.0" stroke="#1565c0" stroke-width="1.3" stroke-dasharray="5,4"/><text x="72" y="101.0" font-size="12" fill="#1565c0" text-anchor="middle">高さ6</text><line x1="184" y1="182" x2="280" y2="182" stroke="#1565c0" stroke-width="1.3" stroke-dasharray="5,4"/><text x="238" y="178" font-size="12" fill="#1565c0" text-anchor="middle">高さ4</text><text x="170" y="130.0" font-size="13" fill="#d32f2f" font-weight="bold" text-anchor="middle">DF</text></svg></li>
+    <li>DPFは、底辺DF・高さ6cm（PからDEまで）。DFCは、底辺DF・高さ4cm（DEからCまで）。</li>
+    <li>合わせると DF×(6＋4)÷2＝28。DF＝28×2÷10＝<b>5.6cm</b>。</li>
+    <li>EF＝6−5.6＝0.4cm。</li>
+    <li>(2)と同じで BP：EF＝5：2。BP＝0.4×5/2＝<b>1cm</b>。</li>
+    <li>確かめ: BP＝1cm のとき、台形48cm²から三角形ADP（6×5÷2＝15）と三角形PBC（10×1÷2＝5）を引くと、48−15−5＝28cm²。合っている。</li>
+  </ol>
+  <div class="ans">答え：1cm</div>
+  <div class="tip">別の見方：声の教育社の解説は、三角形DPCを等しい面積の三角形AFGに移している（GはADをのばした線の上で、Cの真上の点）。底辺AGが10cm、高さがDFの三角形になる。どちらも「DF×10÷2」の式にたどり着く。</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">6 (1)</span> 切り口の形 <span class="type">A・5点｜立方体の切断</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>点A，B，Cを通る平面</b>」。AとB、BとCは同じ面の上なので線で結ぶ。<b>向かい合う面の切り口は平行</b>に直して書く → ABに平行な線をCから引くと、4つ目の点Dが左奥の上のかどに決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>同じ面の上にある2点は、そのまま直線で結んでよい。</li>
+    <li>平行な2つの面を1つの平面で切ると、2本の切り口は平行になる。前の面の切り口ABと、後ろの面の切り口は平行。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>点の位置を確かめる。Aは左手前の縦の辺の下から1つ目、Bは右手前の下のかど、Cは右奥の縦の辺の上から1つ目。</li>
+    <li>ABは前の面、BCは右の面の上にある。どちらも結ぶ。</li>
+    <li>前の面のABは「右へ3つ進むと1つ下がる」かたむき。後ろの面でもCから同じかたむきで左へ3つ進むと、1つ上がって左奥の上のかどDに着く。
+<svg viewBox="0 0 340 300" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg"><line x1="50.0" y1="262.0" x2="50.0" y2="97.0" stroke="#999" stroke-width="1"/><line x1="50.0" y1="262.0" x2="215.0" y2="262.0" stroke="#999" stroke-width="1"/><line x1="215.0" y1="262.0" x2="215.0" y2="97.0" stroke="#999" stroke-width="1"/><line x1="215.0" y1="262.0" x2="281.0" y2="196.0" stroke="#999" stroke-width="1"/><line x1="50.0" y1="97.0" x2="116.0" y2="31.0" stroke="#999" stroke-width="1"/><line x1="50.0" y1="97.0" x2="215.0" y2="97.0" stroke="#999" stroke-width="1"/><line x1="105.0" y1="262.0" x2="105.0" y2="97.0" stroke="#999" stroke-width="1"/><line x1="50.0" y1="207.0" x2="215.0" y2="207.0" stroke="#999" stroke-width="1"/><line x1="237.0" y1="240.0" x2="237.0" y2="75.0" stroke="#999" stroke-width="1"/><line x1="215.0" y1="207.0" x2="281.0" y2="141.0" stroke="#999" stroke-width="1"/><line x1="105.0" y1="97.0" x2="171.0" y2="31.0" stroke="#999" stroke-width="1"/><line x1="72.0" y1="75.0" x2="237.0" y2="75.0" stroke="#999" stroke-width="1"/><line x1="160.0" y1="262.0" x2="160.0" y2="97.0" stroke="#999" stroke-width="1"/><line x1="50.0" y1="152.0" x2="215.0" y2="152.0" stroke="#999" stroke-width="1"/><line x1="259.0" y1="218.0" x2="259.0" y2="53.0" stroke="#999" stroke-width="1"/><line x1="215.0" y1="152.0" x2="281.0" y2="86.0" stroke="#999" stroke-width="1"/><line x1="160.0" y1="97.0" x2="226.0" y2="31.0" stroke="#999" stroke-width="1"/><line x1="94.0" y1="53.0" x2="259.0" y2="53.0" stroke="#999" stroke-width="1"/><line x1="215.0" y1="262.0" x2="215.0" y2="97.0" stroke="#999" stroke-width="1"/><line x1="50.0" y1="97.0" x2="215.0" y2="97.0" stroke="#999" stroke-width="1"/><line x1="281.0" y1="196.0" x2="281.0" y2="31.0" stroke="#999" stroke-width="1"/><line x1="215.0" y1="97.0" x2="281.0" y2="31.0" stroke="#999" stroke-width="1"/><line x1="215.0" y1="97.0" x2="281.0" y2="31.0" stroke="#999" stroke-width="1"/><line x1="116.0" y1="31.0" x2="281.0" y2="31.0" stroke="#999" stroke-width="1"/><polygon points="50.0,207.0 215.0,262.0 281.0,86.0 116.0,31.0" fill="#ffe0b2" fill-opacity="0.55" stroke="none"/><line x1="50.0" y1="207.0" x2="215.0" y2="262.0" stroke="#d32f2f" stroke-width="2.5"/><line x1="215.0" y1="262.0" x2="281.0" y2="86.0" stroke="#d32f2f" stroke-width="2.5"/><line x1="281.0" y1="86.0" x2="116.0" y2="31.0" stroke="#d32f2f" stroke-width="2" stroke-dasharray="6,4"/><line x1="116.0" y1="31.0" x2="50.0" y2="207.0" stroke="#d32f2f" stroke-width="2" stroke-dasharray="6,4"/><circle cx="50.0" cy="207.0" r="3.5" fill="#d32f2f"/><text x="36.0" y="211.0" font-size="14" font-weight="bold">A</text><circle cx="215.0" cy="262.0" r="3.5" fill="#d32f2f"/><text x="219.0" y="278.0" font-size="14" font-weight="bold">B</text><circle cx="281.0" cy="86.0" r="3.5" fill="#d32f2f"/><text x="293.0" y="90.0" font-size="14" font-weight="bold">C</text><circle cx="116.0" cy="31.0" r="3.5" fill="#d32f2f"/><text x="112.0" y="23.0" font-size="14" font-weight="bold">D</text><text x="8" y="294" font-size="11">D＝左奥の上のかど（ABと平行にCから引く）</text></svg></li>
+    <li>左の面のDAは、右の面のBCと平行。どちらも「奥へ3つ進むと2つ上がる」かたむき。だから切り口ABCDは、向かい合う辺が2組とも平行な四角形。</li>
+    <li>ABは横3つ・縦1つの長方形の対角線。BCは横3つ・縦2つの長方形の対角線。長さがちがうので、ひし形・正方形ではない。</li>
+    <li>4本の辺はどれも立方体の辺に平行でない（全部ななめ）。この形の切り口では、かどは直角にならない。だから長方形でもない。答えは<b>平行四辺形（カ）</b>。</li>
+  </ol>
+  <div class="ans">答え：カ</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">6 (2)</span> 切断されない小さな立方体の個数 <span class="type">B・5点｜立方体の切断（段ごとに数える）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>切断されない</b>小さな立方体」。3つの段に分け、各段の<b>上の面と下の面の切り口</b>を真上から見た図に置く → 2本の線にはさまれた立方体が切られる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>1つの段の中では、切り口は上の面の線から下の面の線へまっすぐ移っていく。2本の線の間を通る立方体だけが切られる。</li>
+    <li>段のさかい目の面（高さ1・2の面）の切り口は、下の段の「上の面」と上の段の「下の面」で同じ線になる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>段のさかい目の切り口を出す。高さ1の面の切り口は、Aと、BCのまん中E（BCの上で高さ1の点）を結ぶ線。真上から見ると、右へ3つ進む間に奥へ1.5進む。</li>
+    <li>高さ2の面の切り口は、Cを通りAEと平行な線。ADのまん中（高さ2の点）からCへ。高さ0の面はBの1点、高さ3の面はDの1点だけ。</li>
+    <li>段ごとに、上の面の線（赤）と下の面の線（青点線）を真上から見た図に書く。間にある立方体に色をぬる。
+<svg viewBox="0 0 390 215" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg"><text x="67" y="32" font-size="13" text-anchor="middle">下の段</text><rect x="22" y="120" width="30" height="30" fill="#c8e6c9" stroke="#222" stroke-width="1"/><rect x="22" y="90" width="30" height="30" fill="#fff" stroke="#222" stroke-width="1"/><text x="37.0" y="110.0" font-size="12" text-anchor="middle" fill="#888">○</text><rect x="22" y="60" width="30" height="30" fill="#fff" stroke="#222" stroke-width="1"/><text x="37.0" y="80.0" font-size="12" text-anchor="middle" fill="#888">○</text><rect x="52" y="120" width="30" height="30" fill="#c8e6c9" stroke="#222" stroke-width="1"/><rect x="52" y="90" width="30" height="30" fill="#fff" stroke="#222" stroke-width="1"/><text x="67.0" y="110.0" font-size="12" text-anchor="middle" fill="#888">○</text><rect x="52" y="60" width="30" height="30" fill="#fff" stroke="#222" stroke-width="1"/><text x="67.0" y="80.0" font-size="12" text-anchor="middle" fill="#888">○</text><rect x="82" y="120" width="30" height="30" fill="#c8e6c9" stroke="#222" stroke-width="1"/><rect x="82" y="90" width="30" height="30" fill="#c8e6c9" stroke="#222" stroke-width="1"/><rect x="82" y="60" width="30" height="30" fill="#fff" stroke="#222" stroke-width="1"/><text x="97.0" y="80.0" font-size="12" text-anchor="middle" fill="#888">○</text><line x1="22" y1="150.0" x2="112" y2="105.0" stroke="#d32f2f" stroke-width="2.5"/><circle cx="112" cy="150.0" r="4" fill="#1565c0"/><text x="195" y="32" font-size="13" text-anchor="middle">まん中の段</text><rect x="150" y="120" width="30" height="30" fill="#c8e6c9" stroke="#222" stroke-width="1"/><rect x="150" y="90" width="30" height="30" fill="#c8e6c9" stroke="#222" stroke-width="1"/><rect x="150" y="60" width="30" height="30" fill="#fff" stroke="#222" stroke-width="1"/><text x="165.0" y="80.0" font-size="12" text-anchor="middle" fill="#888">○</text><rect x="180" y="120" width="30" height="30" fill="#c8e6c9" stroke="#222" stroke-width="1"/><rect x="180" y="90" width="30" height="30" fill="#c8e6c9" stroke="#222" stroke-width="1"/><rect x="180" y="60" width="30" height="30" fill="#c8e6c9" stroke="#222" stroke-width="1"/><rect x="210" y="120" width="30" height="30" fill="#fff" stroke="#222" stroke-width="1"/><text x="225.0" y="140.0" font-size="12" text-anchor="middle" fill="#888">○</text><rect x="210" y="90" width="30" height="30" fill="#c8e6c9" stroke="#222" stroke-width="1"/><rect x="210" y="60" width="30" height="30" fill="#c8e6c9" stroke="#222" stroke-width="1"/><line x1="150" y1="105.0" x2="240" y2="60.0" stroke="#d32f2f" stroke-width="2.5"/><line x1="150" y1="150.0" x2="240" y2="105.0" stroke="#1565c0" stroke-width="2.5" stroke-dasharray="5,4"/><text x="323" y="32" font-size="13" text-anchor="middle">上の段</text><rect x="278" y="120" width="30" height="30" fill="#fff" stroke="#222" stroke-width="1"/><text x="293.0" y="140.0" font-size="12" text-anchor="middle" fill="#888">○</text><rect x="278" y="90" width="30" height="30" fill="#c8e6c9" stroke="#222" stroke-width="1"/><rect x="278" y="60" width="30" height="30" fill="#c8e6c9" stroke="#222" stroke-width="1"/><rect x="308" y="120" width="30" height="30" fill="#fff" stroke="#222" stroke-width="1"/><text x="323.0" y="140.0" font-size="12" text-anchor="middle" fill="#888">○</text><rect x="308" y="90" width="30" height="30" fill="#fff" stroke="#222" stroke-width="1"/><text x="323.0" y="110.0" font-size="12" text-anchor="middle" fill="#888">○</text><rect x="308" y="60" width="30" height="30" fill="#c8e6c9" stroke="#222" stroke-width="1"/><rect x="338" y="120" width="30" height="30" fill="#fff" stroke="#222" stroke-width="1"/><text x="353.0" y="140.0" font-size="12" text-anchor="middle" fill="#888">○</text><rect x="338" y="90" width="30" height="30" fill="#fff" stroke="#222" stroke-width="1"/><text x="353.0" y="110.0" font-size="12" text-anchor="middle" fill="#888">○</text><rect x="338" y="60" width="30" height="30" fill="#c8e6c9" stroke="#222" stroke-width="1"/><circle cx="278" cy="60.0" r="4" fill="#d32f2f"/><line x1="278" y1="105.0" x2="368" y2="60.0" stroke="#1565c0" stroke-width="2.5" stroke-dasharray="5,4"/><text x="9" y="155" font-size="12" font-weight="bold">A</text><text x="114" y="166" font-size="12" font-weight="bold">B</text><text x="117" y="110.0" font-size="12" font-weight="bold">E</text><text x="137" y="155" font-size="12" font-weight="bold">A</text><text x="245" y="110.0" font-size="12" font-weight="bold">E</text><text x="244" y="56" font-size="12" font-weight="bold">C</text><text x="372" y="56" font-size="12" font-weight="bold">C</text><text x="264" y="56" font-size="12" font-weight="bold">D</text><text x="6" y="185" font-size="11"><tspan fill="#d32f2f">赤＝その段の上の面の切り口</tspan>　<tspan fill="#1565c0">青点線＝その段の下の面の切り口</tspan></text><text x="6" y="203" font-size="11">緑＝切られる小さな立方体　○＝切られない（真上から見た図・下が手前）</text></svg></li>
+    <li>切られない立方体（○）を数える。下の段5個、まん中の段2個、上の段5個。5＋2＋5＝<b>12個</b>。</li>
+    <li>確かめ: 切られるのは 4＋7＋4＝15個。15＋12＝27個で、全部の数と同じ。</li>
+  </ol>
+  <div class="ans">答え：12個</div>
+  <div class="tip">コツ：立体のまま数えると、奥の立方体を数え落とす。段ごとに真上から見た3×3の図にすると、2本の線の間をぬるだけになる。</div>
+</section>
+</div>

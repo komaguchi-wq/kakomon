@@ -6505,7 +6505,8 @@
        "jukensha": 64.7,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2024-2/kokugo.html"
     }
    ]
   },
@@ -7416,7 +7417,8 @@
        "jukensha": 68.0,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2023-3/sansu.html"
     },
     {
      "id": "shakai",
@@ -7628,7 +7630,8 @@
        "jukensha": 29.4,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2023-3/shakai.html"
     },
     {
      "id": "rika",
@@ -7758,7 +7761,8 @@
        "jukensha": 33.4,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2023-3/rika.html"
     },
     {
      "id": "kokugo",
@@ -8152,7 +8156,8 @@
        "jukensha": 71.8,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2023-2/sansu.html"
     },
     {
      "id": "shakai",
@@ -8424,7 +8429,8 @@
        "jukensha": 65.9,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2023-2/shakai.html"
     },
     {
      "id": "rika",
@@ -8634,7 +8640,8 @@
        "jukensha": 59.7,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2023-2/rika.html"
     },
     {
      "id": "kokugo",
@@ -9044,7 +9051,8 @@
        "jukensha": 49.5,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2023-1/sansu.html"
     },
     {
      "id": "shakai",
@@ -9262,7 +9270,8 @@
        "jukensha": 28.1,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2023-1/shakai.html"
     },
     {
      "id": "rika",
@@ -9388,7 +9397,8 @@
        "jukensha": 28.9,
        "gokakusha": null
       }
-     }
+     },
+     "kaisetsu": "kaisetsu/toho/2023-1/rika.html"
     },
     {
      "id": "kokugo",

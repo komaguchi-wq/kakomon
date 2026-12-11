@@ -1,0 +1,565 @@
+<!-- generated kakomon toho/2023-1/sansu kaisetsu (scripts/kaisetsu/kakomon/assemble.py) -->
+<nav class="toc"><b>目次</b><ul><li><a href="#1-2-3">大問1〜3（計算3題・速さ／濃度／硬貨の比／平均の4題・池の周りの旅人算）</a></li>
+<li><a href="#4-5-6">大問4〜6（三角柱の容器をかたむける・平行四辺形と相似・カードで作る4けたの数）</a></li></ul></nav>
+<div class="daimon" id="1-2-3"><h1 class="dtitle">大問1〜3（計算3題・速さ／濃度／硬貨の比／平均の4題・池の周りの旅人算）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">1〜3</span> この回の全体像（担当の大問） <span class="type">6点×10問＝60点</span></h2>
+  <table><tr><th>大問</th><th>題材</th><th>配点</th><th>入口の合図</th></tr>
+  <tr><td>1</td><td>分数と小数の計算・逆算・計算のくふう</td><td>6+6+6</td><td>小数は分数に直す／わる数を先に計算／12.3 でくくる</td></tr>
+  <tr><td>2</td><td>速さの単位・食塩を加える濃度・硬貨の金額の比・2教科の点数表と平均</td><td>6+6+6+6（(4)は完答）</td><td>単位をそろえる／水は変わらない／金額の比を枚数の比に直す／同じ点の人は差に入らない</td></tr>
+  <tr><td>3</td><td>池の周りを、1周ごとに速さを変えて走る2人</td><td>6+6+6</td><td>1周ごとにかかる時間を表にする</td></tr></table>
+  <p>取り方: 大問1・2は1問ずつ独立していて、どれも数行で終わる。<b>ここは全部取る</b>つもりで進める。大問3は(1)(2)で作った<b>1周ごとの時間の表</b>が(3)でもそのまま使えるので、表を消さずに残しておく。推定配点は大問1〜3が各6点、大問4〜6が各5点。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (1)</span> 分数と小数のまじった計算 <span class="type">A・6点｜四則計算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>3.4</b>」と帯分数の「1 4/5」「2 1/5」。小数・帯分数を仮分数に直して書く → かっこの中が <b>1/15</b> と小さくなり、あとは約分で進む。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>3.4＝34/10＝17/5。分母が3と5なので、15にそろえてひく。</li>
+    <li>かっこは内側から。かけ算・わり算は、たし算・ひき算より先。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>小数と帯分数を書き直す。3.4＝17/5、1 4/5＝9/5、2 1/5＝11/5。</li>
+    <li>いちばん内側のかっこ。17/5−10/3＝51/15−50/15＝<b>1/15</b>。</li>
+    <li>かけ算をする。1/15×9/5＝3/25。中かっこの中は 1−3/25＝22/25。</li>
+    <li>最後にわる。22/25÷11/5＝22/25×5/11＝<b>2/5</b>。</li>
+    <li>落としやすい所: 1/15×9/5 の約分。15と9を3でわって 3/25 にする。</li>
+  </ol>
+  <div class="ans">答え：2/5</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (2)</span> □をふくむ逆算 <span class="type">A・6点｜逆算</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>(2＋12÷7)</b>」と答えの「2 5/8」。わる数のかっこを先に計算して 26/7 と書く → □のあるかっこは <b>2 5/8×26/7</b> にもどして出す。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>「○÷26/7＝2 5/8」なら、○＝2 5/8×26/7。わり算はかけ算にもどせる。</li>
+    <li>「10 1/2−□＝39/4」なら、□＝10 1/2−39/4。ひかれる数からひく。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>わる数を計算する。12÷7＝12/7。2＋12/7＝14/7＋12/7＝<b>26/7</b>。</li>
+    <li>□のあるかっこをもどす。2 5/8×26/7＝21/8×26/7＝39/4。</li>
+    <li>□を出す。10 1/2−39/4＝42/4−39/4＝<b>3/4</b>。</li>
+    <li>落としやすい所: 2＋12÷7 を左から計算して 14÷7＝2 にしてしまう。わり算が先。</li>
+  </ol>
+  <div class="ans">答え：3/4</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">1 (3)</span> 12.3 でくくる計算 <span class="type">A・6点｜計算のくふう</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>12.3</b>」「36.9」「0.123×50」。36.9＝12.3×3、0.123×50＝12.3×1/2 に直して書く → 3つとも <b>12.3×（分数）</b> になり、12.3 でまとめられる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>同じ数をかけたものどうしは、まとめられる。5×2＋5×3＝5×（2＋3）。</li>
+    <li>0.123 は 12.3 の 1/100。だから 0.123×50＝12.3×50/100＝12.3×1/2。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>1つ目のかっこ。1 1/9−0.5＝10/9−1/2＝20/18−9/18＝11/18。</li>
+    <li>2つ目のかっこ。1/9−1/27＝3/27−1/27＝2/27。36.9＝3×12.3 なので、2/27×3×12.3＝<b>12.3×2/9</b>。</li>
+    <li>3つ目。0.123×50＝12.3×1/2。</li>
+    <li>まとめる。
+<pre class="fig">12.3×（11/18 ＋ 2/9 − 1/2）
+＝12.3×（11/18 ＋ 4/18 − 9/18）
+＝12.3×6/18 ＝ 12.3×1/3 ＝ 4.1</pre></li>
+    <li>落としやすい所: 12.3×11/18 を先に小数で計算し始めると、わり切れずに止まる。最後までまとめてからかける。</li>
+  </ol>
+  <div class="ans">答え：4.1</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (1)</span> 時速と秒速がまじった道のり <span class="type">A・6点｜速さ（単位の換算）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>時速72kmで25分間</b>」と「<b>秒速9mで7/18時間</b>」。速さと時間の単位がばらばら → 25分は時間に、7/18時間は秒に直して書く。答えはkmでそろえる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>道のり＝速さ×時間。速さと時間の単位をそろえてからかける。</li>
+    <li>1時間＝60分＝3600秒。1km＝1000m。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>前半。25分＝25/60時間＝5/12時間。72×5/12＝<b>30km</b>。</li>
+    <li>後半。7/18時間＝7/18×3600＝1400秒。9×1400＝12600m＝<b>12.6km</b>。</li>
+    <li>合わせる。30＋12.6＝42.6km。</li>
+    <li>落としやすい所: 後半をmのままたしてしまう。たす前に、両方kmになっているかを見る。</li>
+  </ol>
+  <div class="ans">答え：42.6km</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (2)</span> 食塩を加えて濃くする <span class="type">A・6点｜濃度</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>食塩を加えて</b>」。加えるのが食塩だけなので、<b>水の重さは変わらない</b> → 水の重さを先に出して書き、12%のときの全体の重さにもどす。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>濃度7.6%なら、水は 100−7.6＝92.4%。食塩水の重さ×水の割合＝水の重さ。</li>
+    <li>食塩を足すと食塩も全体も増える。変わらないのは水だけ。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>はじめの水の重さを出す。360×0.924＝<b>332.64g</b>。</li>
+    <li>あとの食塩水は12%なので、水は88%。全体を□gとすると、□×0.88＝332.64。</li>
+    <li>□＝332.64÷0.88＝378g。</li>
+    <li>増えた分が加えた食塩。378−360＝<b>18g</b>。</li>
+    <li>たしかめ。食塩は 360×0.076＝27.36g に18gを足して45.36g。45.36÷378＝0.12。合う。</li>
+  </ol>
+  <div class="ans">答え：18g</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (3)</span> 金額の比から枚数を出す <span class="type">A・6点｜比の性質</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>合わせて36枚</b>」と「<b>合計金額の比が1：3：8</b>」。枚数の合計が分かっているので、金額の比を<b>枚数の比に直して書く</b>（金額÷1枚の金額）。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>枚数＝合計金額÷1枚の金額。5円玉で15円なら3枚。</li>
+    <li>比の数はそれぞれ同じ数をかけても変わらない。1/1：3/5：8/10 に10をかけると 10：6：8。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>金額の比を、1枚の金額でわる。
+<pre class="fig">        1円   5円   10円
+金額の比  1     3     8
+÷1枚      ÷1    ÷5    ÷10
+枚数の比  1/1   3/5   8/10 → 10：6：8 → 5：3：4</pre></li>
+    <li>比の合計は 5＋3＋4＝12。36枚なので、比の1は 36÷12＝<b>3枚</b>。</li>
+    <li>枚数は 1円15枚、5円9枚、10円12枚。</li>
+    <li>合計金額は 1×15＋5×9＋10×12＝15＋45＋120＝<b>180円</b>。</li>
+    <li>たしかめ。15：45：120＝1：3：8。合う。</li>
+  </ol>
+  <div class="ans">答え：180円</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">2 (4)</span> 国語と算数の点数表と平均点 <span class="type">A・6点（完答）｜平均とのべ</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【資料問題】部品は表の正体「<b>国語の点（たて）×算数の点（横）ごとの人数・20人</b>」と、人数の分からない「▲」「■」。▲■はどちらも国語と算数が<b>同じ点</b>のマス → 同じ点の人は差に関係しないので、のぞいて合計点の差を出す。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>平均点の差＝合計点の差÷人数。人数は同じ20人なので、合計点の差だけ分かればよい。</li>
+    <li>国語も算数も30点の人は、国語の合計にも算数の合計にも30点ずつ入る。差にすると0になる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>表の左上から右下へのななめ（国語と算数が同じ点のマス）に線を引いて、消す。▲と■もここに入る。</li>
+    <li>残りのマスを書き出す。
+<table><tr><th>国語</th><th>算数</th><th>人数</th></tr>
+<tr><td>10点</td><td>30点</td><td>1</td></tr>
+<tr><td>20点</td><td>10点</td><td>1</td></tr>
+<tr><td>20点</td><td>30点</td><td>2</td></tr>
+<tr><td>30点</td><td>50点</td><td>1</td></tr>
+<tr><td>40点</td><td>0点</td><td>1</td></tr>
+<tr><td>40点</td><td>50点</td><td>1</td></tr>
+<tr><td>50点</td><td>20点</td><td>1</td></tr></table></li>
+    <li>国語の合計。10×1＋20×3＋30×1＋40×2＋50×1＝<b>230点</b>。</li>
+    <li>算数の合計。10×1＋20×1＋30×3＋50×2＝220点（0点の1人は0）。</li>
+    <li>差は 230−220＝10点。20人でわると 10÷20＝<b>0.5点</b>。国語のほうが高い。</li>
+    <li>落としやすい所: 完答なので「国語が」を書き忘れると0点。どちらが高いかと何点かを両方書く。</li>
+  </ol>
+  <div class="ans">答え：国語が0.5点高い</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (1)</span> 1周ごとに遅くなるAさんの10分間 <span class="type">A・6点｜速さ（1周ごとの表）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>1周600m</b>」「1周目を分速180m」「<b>1周ごとに…分速30mずつ遅く</b>」。1周ごとの速さとかかる時間を<b>表に書く</b> → 10分が何周目の途中かが決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>1周にかかる時間＝600÷その周の速さ。分速150mなら 600÷150＝4分。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>Aさんの表を作る。
+<table><tr><th>Aさん</th><th>1周目</th><th>2周目</th><th>3周目</th></tr>
+<tr><td>分速</td><td>180m</td><td>150m</td><td>120m</td></tr>
+<tr><td>かかる時間</td><td>3 1/3分</td><td>4分</td><td>5分</td></tr>
+<tr><td>走り終わる時刻</td><td>3 1/3分</td><td>7 1/3分</td><td><b>12 1/3分</b></td></tr></table></li>
+    <li>10分は 7 1/3分と 12 1/3分の間。3周目の途中にいる。</li>
+    <li>3周目に入ってからの時間。10−3 1/3−4＝2 2/3分。</li>
+    <li>3周目に走った道のり。120×2 2/3＝<b>320m</b>。</li>
+    <li>合わせて 600×2＋320＝1520m。</li>
+    <li>落としやすい所: 2周分の1200mを足し忘れて320mと答える。聞かれているのは出発からの道のり。</li>
+  </ol>
+  <div class="ans">答え：1520m</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (2)</span> 1.5倍ずつ速くなるBさんの1周目 <span class="type">A・6点｜速さと比</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>速さを1.5倍</b>」と「<b>2周するのに12分30秒</b>」。道のりが同じ600mなので、速さの比 2：3 を<b>時間の比 3：2 に直して書く</b> → 12.5分を3：2に分ける。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>同じ道のりなら、速さが1.5倍になると時間は 1÷1.5＝2/3倍。速さの比 2：3 は、時間の比 3：2。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>1周目と2周目の速さの比は 1：1.5＝2：3。時間の比はその逆で <b>3：2</b>。</li>
+    <li>12分30秒＝12.5分。1周目は 12.5×3/5＝7.5分。</li>
+    <li>1周目の速さ。600÷7.5＝<b>分速80m</b>。</li>
+    <li>たしかめ。2周目は分速120mで5分。7.5＋5＝12.5分。合う。</li>
+  </ol>
+  <div class="ans">答え：分速80m</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">3 (3)</span> 2人が2度目に横にならぶ時刻 <span class="type">B・6点｜旅人算（周回）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>2度目に横にならぶ</b>」と「<b>出発するときは1度目に数えません</b>」。(1)(2)の表を<b>2人分ならべて、1周ごとの時刻を書く</b> → 横にならぶのは、2人の道のりの差がちょうど600mになるとき。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>同じ向きに回るとき、2人が横にならぶのは、道のりの差が600mの倍数になったとき。差が15mなら、追う人は「15÷速さの差」分で追いつく。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>表を続ける。Aさんの4周目は分速90mで 600÷90＝6 2/3分。Bさんの3周目は分速180mで 600÷180＝3 1/3分。
+<table><tr><th></th><th>1周目</th><th>2周目</th><th>3周目</th><th>4周目</th></tr>
+<tr><td>Aさん 分速</td><td>180m</td><td>150m</td><td>120m</td><td>90m</td></tr>
+<tr><td>Aさん 走り終わり</td><td>3 1/3分</td><td>7 1/3分</td><td><b>12 1/3分</b></td><td>19分</td></tr>
+<tr><td>Bさん 分速</td><td>80m</td><td>120m</td><td>180m</td><td></td></tr>
+<tr><td>Bさん 走り終わり</td><td>7.5分</td><td><b>12.5分</b></td><td>15 5/6分</td><td></td></tr></table></li>
+    <li>池の何m地点にいるかを、時刻ごとにグラフにする（黒＝Aさん、青の破線＝Bさん）。線が交わる所で横にならぶ。1度目はAさんがBさんを1周追いぬく所（7分すぎ）。2度目は12.5分の少しあと。
+<svg viewBox="0 0 400 285" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+  <line x1="40" y1="220" x2="390" y2="220" stroke="#222" stroke-width="1"/>
+  <line x1="40" y1="220" x2="40" y2="15" stroke="#222" stroke-width="1"/>
+  <line x1="40" y1="20" x2="390" y2="20" stroke="#999" stroke-width="0.8"/>
+  <text x="34" y="24" font-size="11" text-anchor="end" fill="#222">600</text>
+  <text x="34" y="224" font-size="11" text-anchor="end" fill="#222">0</text>
+  <text x="44" y="12" font-size="10" fill="#222">（m地点）</text>
+  <line x1="40" y1="220" x2="110.8" y2="20" stroke="#222" stroke-width="1.8"/>
+  <line x1="110.8" y1="220" x2="195.8" y2="20" stroke="#222" stroke-width="1.8"/>
+  <line x1="195.8" y1="220" x2="302.1" y2="20" stroke="#222" stroke-width="1.8"/>
+  <line x1="302.1" y1="220" x2="380" y2="110" stroke="#222" stroke-width="1.8"/>
+  <line x1="40" y1="220" x2="199.4" y2="20" stroke="#1565c0" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <line x1="199.4" y1="220" x2="305.6" y2="20" stroke="#1565c0" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <line x1="305.6" y1="220" x2="376.5" y2="20" stroke="#1565c0" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <text x="44" y="70" font-size="11" fill="#222">A180</text>
+  <text x="150" y="165" font-size="11" fill="#222">A150</text>
+  <text x="212" y="120" font-size="11" fill="#222">A120</text>
+  <text x="350" y="175" font-size="11" fill="#222">A90</text>
+  <text x="66" y="207" font-size="11" fill="#1565c0">B80</text>
+  <text x="260" y="175" font-size="11" fill="#1565c0">B120</text>
+  <text x="316" y="70" font-size="11" fill="#1565c0">B180</text>
+  <circle cx="191.8" cy="29.5" r="4" fill="none" stroke="#d32f2f" stroke-width="1.8"/>
+  <text x="136" y="36" font-size="10" fill="#d32f2f">1度目</text>
+  <circle cx="309.2" cy="210" r="4.5" fill="#d32f2f"/>
+  <text x="332" y="216" font-size="11" fill="#d32f2f" font-weight="bold">2度目</text>
+  <line x1="302.1" y1="220" x2="302.1" y2="226" stroke="#222"/>
+  <line x1="305.6" y1="220" x2="305.6" y2="246" stroke="#222" stroke-width="0.8"/>
+  <text x="40" y="236" font-size="10" text-anchor="middle" fill="#222">0</text>
+  <text x="110.8" y="236" font-size="10" text-anchor="middle" fill="#222">3 1/3</text>
+  <text x="196" y="236" font-size="10" text-anchor="end" fill="#222">7 1/3</text>
+  <text x="212" y="250" font-size="10" text-anchor="middle" fill="#222">7.5</text>
+  <text x="302" y="236" font-size="10" text-anchor="end" fill="#222">12 1/3</text>
+  <text x="314" y="258" font-size="10" text-anchor="middle" fill="#222">12.5</text>
+  <text x="380" y="236" font-size="10" text-anchor="middle" fill="#222">（分）</text>
+  <line x1="195.8" y1="220" x2="195.8" y2="226" stroke="#222"/>
+  <line x1="199.4" y1="220" x2="199.4" y2="242" stroke="#222" stroke-width="0.8"/>
+  <line x1="110.8" y1="220" x2="110.8" y2="226" stroke="#222"/>
+  <text x="200" y="278" font-size="10" text-anchor="middle" fill="#555">黒＝Aさん　青の破線＝Bさん（数字は分速）</text>
+</svg></li>
+    <li>12.5分のときを見る。Bさんはちょうど2周を走り終えて、0m地点にいる。Aさんは12 1/3分から4周目に入っていて、12.5−12 1/3＝1/6分だけ進んでいる。90×1/6＝<b>15m</b> 先にいる。
+<svg viewBox="0 0 360 90" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+  <line x1="30" y1="50" x2="330" y2="50" stroke="#222" stroke-width="1.5"/>
+  <line x1="30" y1="44" x2="30" y2="56" stroke="#222"/>
+  <text x="30" y="84" font-size="11" text-anchor="middle" fill="#222">0m地点</text>
+  <circle cx="30" cy="50" r="6" fill="#1565c0"/>
+  <text x="8" y="32" font-size="11" fill="#1565c0">B 分速180m</text>
+  <circle cx="150" cy="50" r="6" fill="#222"/>
+  <text x="150" y="32" font-size="11" text-anchor="middle" fill="#222">A 分速90m</text>
+  <line x1="36" y1="60" x2="144" y2="60" stroke="#d32f2f" stroke-width="1.5"/>
+  <text x="96" y="76" font-size="11" text-anchor="middle" fill="#d32f2f" font-weight="bold">15m</text>
+  <text x="250" y="72" font-size="11" text-anchor="middle" fill="#555">時計回り →</text>
+</svg></li>
+    <li>Bさんが15mの差をうめる。速さの差は 180−90＝90m。15÷90＝<b>1/6分</b>。</li>
+    <li>12.5＋1/6＝12 2/3分。2/3分は 60×2/3＝40秒。だから12分40秒後。</li>
+    <li>確かめ。12 2/3分のとき、Aさんは4周目に入って 90×1/3＝30m。Bさんは3周目に入って 180×1/6＝30m。2人とも30m地点で、Aさんがちょうど1周多い。</li>
+    <li>落としやすい所: 1度目を数え落として、7分すぎの追いぬきを答えにする。グラフか表で1度目の位置を先に確かめる。</li>
+  </ol>
+  <div class="ans">答え：12分40秒後</div>
+  <div class="tip">コツ：1周ごとに速さが変わる問題は、まず「何分に何周目が終わるか」の表を2人分ならべる。速さが変わる時刻の近くで、2人の位置を比べる。</div>
+</section>
+
+<section class="card card-summary">
+  <h2><span class="qid">1〜3</span> まとめ <span class="type">この回の入口</span></h2>
+  <ul>
+    <li>単位・形をそろえてから計算する（小数→分数、分→時間、秒→時間、金額の比→枚数の比）。</li>
+    <li>変わらないものを先に出す（食塩を加えるときの水、同じ点の人は差に入らない）。</li>
+    <li>速さが周ごとに変わるときは、1周ごとの時刻の表を作り、その表を次の小問でも使う。</li>
+  </ul>
+</section>
+</div>
+<div class="daimon" id="4-5-6"><h1 class="dtitle">大問4〜6（三角柱の容器をかたむける・平行四辺形と相似・カードで作る4けたの数）</h1>
+<section class="card card-overview">
+  <h2><span class="qid">4〜6</span> この回の全体像（大問4〜6） <span class="type">5点×8問＝40点</span></h2>
+  <table>
+    <tr><th>大問</th><th>題材</th><th>配点</th><th>入口の合図</th></tr>
+    <tr><td>4</td><td>三角柱の容器をかたむけて水をこぼす</td><td>5+5</td><td>水が入っていない部分＝三角すい。かたむけた面を横から見た図を描く</td></tr>
+    <tr><td>5</td><td>平行四辺形 DBEF と相似</td><td>5+5+5</td><td>DF と BC が平行。ちょうちょ形とピラミッド形を順にさがす</td></tr>
+    <tr><td>6</td><td>10〜50のカード2枚で作る4けたの数</td><td>5+5+5</td><td>カードの十の位は1〜5。数字の並びの形（AAAB など）で分ける</td></tr>
+  </table>
+  <p>どの小問も前の小問の結果を使う。<b>(1)を確実に出してから(2)(3)へ進む</b>。大問6は(1)(2)が短い時間で取れるので、図形で手が止まったら先に6へ回ってよい。</p>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (1)</span> かたむけた容器を戻したときの水の高さ <span class="type">A・5点｜水の深さと体積</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>水面は辺AD上の点Pを通る三角形PBC</b>」と「AP＝3.6cm」。こぼれた後の空っぽの部分は三角すい P-ABC と直して書く → <b>空っぽの体積</b>が出れば、戻したときの水の高さが決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>三角すいの体積＝底面積×高さ÷3。</li>
+    <li>容器を戻しても、空っぽの部分の体積は変わらない。戻すと空っぽの部分は「底面が三角形、上にたまった三角柱」になる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>かたむけたときの面 ADFC を横から見た図を描く。水面 PC は床と平行。PC より上の A のかどが空っぽの部分。
+<svg viewBox="0 0 330 300" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+  <polygon id="q4_1_water" points="38.7,220.9 170,280 258.6,83 100.7,83" fill="#dbe9ff" stroke="none"/>
+  <polygon id="q4_1_empty" points="100.7,83 258.6,83 127.3,23.9" fill="#ffe0b2" stroke="none"/>
+  <polygon points="38.7,220.9 170,280 258.6,83 127.3,23.9" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="100.7" y1="83" x2="258.6" y2="83" stroke="#d32f2f" stroke-width="2.5"/>
+  <line x1="15" y1="280" x2="320" y2="280" stroke="#222" stroke-width="1.5"/>
+  <text x="120" y="18" font-size="15" fill="#222">A</text>
+  <text x="264" y="82" font-size="15" fill="#222">C</text>
+  <text x="84" y="88" font-size="15" fill="#d32f2f">P</text>
+  <text x="22" y="226" font-size="15" fill="#222">D</text>
+  <text x="174" y="297" font-size="14" fill="#222">F（J）</text>
+  <text x="18" y="297" font-size="14" fill="#222">G</text>
+  <text x="80" y="50" font-size="13" fill="#222">3.6cm</text>
+  <text x="196" y="45" font-size="13" fill="#222">8cm</text>
+  <text x="140" y="100" font-size="13" fill="#d32f2f">水面（床と平行）</text>
+  <text x="120" y="190" font-size="13" fill="#1565c0">水</text>
+</svg></li>
+    <li>空っぽの部分は、三角形 ABC を底面、AP を高さとする三角すい P-ABC。三角形 ABC の面積は 8×5÷2＝20cm²。</li>
+    <li>空っぽの体積は 20×3.6÷3＝<b>24cm³</b>。</li>
+    <li>容器を戻す。空っぽの部分は底面20cm²の三角柱になる。高さは 24÷20＝1.2cm。
+<svg viewBox="0 0 230 260" style="max-width:240px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+  <rect x="40" y="43.6" width="144" height="194.4" fill="#dbe9ff"/>
+  <rect x="40" y="22" width="144" height="21.6" fill="#ffe0b2"/>
+  <rect x="40" y="22" width="144" height="216" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="40" y1="43.6" x2="184" y2="43.6" stroke="#d32f2f" stroke-width="2.5"/>
+  <line x1="10" y1="238" x2="215" y2="238" stroke="#222" stroke-width="1.5"/>
+  <text x="190" y="38" font-size="13" fill="#222">1.2cm</text>
+  <text x="190" y="145" font-size="13" fill="#d32f2f">10.8cm</text>
+  <text x="80" y="38" font-size="12" fill="#222">空っぽ 24cm³</text>
+  <text x="96" y="145" font-size="13" fill="#1565c0">水</text>
+  <text x="24" y="20" font-size="14" fill="#222">A</text>
+  <text x="188" y="20" font-size="14" fill="#222">C</text>
+  <text x="24" y="252" font-size="14" fill="#222">D</text>
+  <text x="188" y="252" font-size="14" fill="#222">F</text>
+</svg></li>
+    <li>床から水面までの高さは 12−1.2＝10.8cm。落としやすい所は、三角すいの「÷3」を忘れて空っぽの高さを3.6cmにしてしまうこと。</li>
+  </ol>
+  <div class="ans">答え：10.8cm</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">4 (2)</span> 辺DFを床につけてかたむけたときのBR <span class="type">B・5点｜相似（かたむけた角）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>辺FEと辺FIの作る角</b>」が(1)の「辺FDと辺FGの作る角」と等しいこと。この角を(1)の図のCのかどに移して書く → 三角形 APC と <b>三角形 BRC が相似</b>と決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>水面は床と平行。床と辺のなす角は、平行線の錯角で水面と辺のなす角に移せる。</li>
+    <li>2つの直角三角形で、直角でない角が1つ等しければ相似になる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>(1)の図で、FD と床の角は、平行な CA と水面 PC の角と同じ。つまり角 ACP が「かたむけた角」。</li>
+    <li>(2)でも同じ角だけかたむける。今度は面 BEFC を横から見る。BC と水面 RC の角 BCR が同じ角になる。
+<svg viewBox="-20 0 370 120" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+  <polygon points="20,20 180,20 20,92" fill="#ffe0b2" stroke="#222" stroke-width="2"/>
+  <polygon points="230,20 330,20 230,65" fill="#ffe0b2" stroke="#222" stroke-width="2"/>
+  <line x1="20" y1="92" x2="180" y2="20" stroke="#d32f2f" stroke-width="2.5"/>
+  <line x1="230" y1="65" x2="330" y2="20" stroke="#d32f2f" stroke-width="2.5"/>
+  <polyline points="20,32 32,32 32,20" fill="none" stroke="#222"/>
+  <polyline points="230,32 242,32 242,20" fill="none" stroke="#222"/>
+  <circle cx="160" cy="25" r="3" fill="#d32f2f"/>
+  <circle cx="314" cy="25" r="3" fill="#d32f2f"/>
+  <text x="10" y="16" font-size="14" fill="#222">A</text>
+  <text x="182" y="18" font-size="14" fill="#222">C</text>
+  <text x="6" y="100" font-size="14" fill="#222">P</text>
+  <text x="90" y="15" font-size="13" fill="#222">8cm</text>
+  <text x="-16" y="62" font-size="12" fill="#222">3.6</text>
+  <text x="220" y="16" font-size="14" fill="#222">B</text>
+  <text x="332" y="18" font-size="14" fill="#222">C</text>
+  <text x="216" y="76" font-size="14" fill="#222">R</text>
+  <text x="270" y="15" font-size="13" fill="#222">5cm</text>
+  <text x="236" y="54" font-size="13" fill="#d32f2f">？</text>
+  <text x="80" y="115" font-size="12" fill="#d32f2f">●＝かたむけた角（同じ大きさ）</text>
+</svg></li>
+    <li>三角形 APC と三角形 BRC は、直角と●の角が等しいので相似。相似比は AC：BC＝8：5。</li>
+    <li>BR＝3.6×5/8＝<b>2.25cm</b>。落としやすい所は、相似比を逆の 5：8 で使ってしまうこと。</li>
+  </ol>
+  <div class="ans">答え：2.25cm</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (1)</span> BG：GI <span class="type">A・5点｜相似（ちょうちょ形）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>DG：GF＝3：1</b>」と「<b>GI＝IH</b>」。DB と FH は平行なので、三角形 DBG と FHG のちょうちょ形を見る → BG：GH＝3：1 と直して書き、GH を半分に分ければ決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>平行四辺形の向かい合う辺は平行。DB と EF は平行で、H は EF の延長上にある。</li>
+    <li>ちょうちょ形の2つの三角形は相似。対応する辺の比はみな同じになる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>図に DG＝③、GF＝① を書きこむ。BE も DF と同じ長さで④。
+<svg viewBox="0 0 380 310" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+  <polygon id="q5_1_dbg" points="63.2,173.6 20,288.8 207.2,173.6" fill="#ffe0b2" stroke="none"/>
+  <polygon id="q5_1_fhg" points="255.2,173.6 269.6,135.2 207.2,173.6" fill="#c8e6c9" stroke="none"/>
+  <polygon points="120.8,20 20,288.8 356,288.8" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="63.2" y1="173.6" x2="255.2" y2="173.6" stroke="#222" stroke-width="2"/>
+  <line x1="212" y1="288.8" x2="269.6" y2="135.2" stroke="#222" stroke-width="2"/>
+  <line x1="20" y1="288.8" x2="269.6" y2="135.2" stroke="#d32f2f" stroke-width="2"/>
+  <text x="114" y="16" font-size="14" fill="#222">A</text>
+  <text x="6" y="304" font-size="14" fill="#222">B</text>
+  <text x="358" y="304" font-size="14" fill="#222">C</text>
+  <text x="44" y="178" font-size="14" fill="#222">D</text>
+  <text x="206" y="304" font-size="14" fill="#222">E</text>
+  <text x="264" y="168" font-size="14" fill="#222">F</text>
+  <text x="196" y="166" font-size="14" fill="#222">G</text>
+  <text x="274" y="134" font-size="14" fill="#222">H</text>
+  <text x="232" y="148" font-size="14" fill="#222">I</text>
+  <text x="125" y="192" font-size="13" fill="#222">③</text>
+  <text x="225" y="192" font-size="13" fill="#222">①</text>
+  <text x="108" y="304" font-size="13" fill="#222">④</text>
+  <text x="100" y="236" font-size="13" fill="#d32f2f">3</text>
+  <text x="236" y="168" font-size="12" fill="#d32f2f">1</text>
+</svg></li>
+    <li>三角形 DBG と三角形 FHG は相似。相似比は DG：FG＝3：1。だから BG：GH＝3：1。</li>
+    <li>BG＝3、GH＝1 とおく。GI＝IH だから GI＝1÷2＝0.5。</li>
+    <li>BG：GI＝3：0.5＝6：1。落としやすい所は、GH の1をそのまま GI にしてしまうこと。</li>
+  </ol>
+  <div class="ans">答え：6：1</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (2)</span> 三角形ADFと三角形DBGの面積比 <span class="type">B・5点｜相似と面積比</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は(1)の「<b>BG：GI＝6：1</b>」。GF と BC が平行なので、三角形 IGF と IBC のピラミッド形から <b>BC の長さ</b>を①の何個分かに直して書く → EC が出て、AD：DB が決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>高さが同じ三角形の面積比は底辺の比。底辺も高さも違うときは「底辺の比×高さの比」。</li>
+    <li>DF と BC は平行なので、三角形 ADF と三角形 FEC は相似（どちらも三角形 ABC と同じ形）。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>(1)より BG＝6、GI＝1。IB＝6＋1＝7。</li>
+    <li>三角形 IGF と三角形 IBC は相似。相似比は IG：IB＝1：7。GF＝①だから BC＝⑦。</li>
+    <li>BE＝④ なので EC＝⑦−④＝③。</li>
+    <li>三角形 ADF と三角形 FEC は相似。相似比は DF：EC＝4：3。だから AD：DB＝4：3（DB は FE と同じ長さ）。</li>
+    <li>三角形 ADF と三角形 DBG を比べる。底辺は AD：DB＝4：3。高さは F と G から AB までの距離で、DF：DG＝4：3。面積比は (4×4)：(3×3)＝<b>16：9</b>。</li>
+  </ol>
+  <div class="ans">答え：16：9</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">5 (3)</span> 三角形ABIと四角形BEFIの面積比 <span class="type">B・5点｜相似と面積比</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は(2)の「<b>BC：DF：EC＝7：4：3</b>」。相似な3つの三角形の面積を 49：16：9 と直して書き、三角形 ABC＝49 として <b>三角形 ABI を引き算でなく直接</b>出す → 四角形は残りで決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>相似比が a：b なら、面積比は (a×a)：(b×b)。</li>
+    <li>1つの角が同じ2つの三角形の面積比は、その角をはさむ2辺の積の比。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>三角形 ABC、ADF、FEC は相似。相似比 7：4：3 から面積比は 49：16：9。三角形 ABC＝49 とする。
+<svg viewBox="0 0 380 310" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+  <polygon id="q5_3_abi" points="120.8,20 20,288.8 238.4,154.4" fill="#ffe0b2" stroke="none"/>
+  <polygon id="q5_3_befi" points="20,288.8 212,288.8 255.2,173.6 238.4,154.4" fill="#dbe9ff" stroke="none"/>
+  <polygon id="q5_3_fec" points="255.2,173.6 212,288.8 356,288.8" fill="#c8e6c9" stroke="none"/>
+  <polygon points="120.8,20 20,288.8 356,288.8" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="63.2" y1="173.6" x2="255.2" y2="173.6" stroke="#222" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="212" y1="288.8" x2="255.2" y2="173.6" stroke="#222" stroke-width="2"/>
+  <line x1="20" y1="288.8" x2="238.4" y2="154.4" stroke="#d32f2f" stroke-width="2"/>
+  <text x="114" y="16" font-size="14" fill="#222">A</text>
+  <text x="6" y="304" font-size="14" fill="#222">B</text>
+  <text x="358" y="304" font-size="14" fill="#222">C</text>
+  <text x="44" y="178" font-size="14" fill="#222">D</text>
+  <text x="206" y="304" font-size="14" fill="#222">E</text>
+  <text x="264" y="168" font-size="14" fill="#222">F</text>
+  <text x="240" y="148" font-size="14" fill="#222">I</text>
+  <text x="90" y="140" font-size="13" fill="#d32f2f">ABI＝24.5</text>
+  <text x="120" y="250" font-size="13" fill="#1565c0">BEFI＝？</text>
+  <text x="262" y="270" font-size="13" fill="#2e7d32">FEC＝9</text>
+  <text x="32" y="110" font-size="12" fill="#222">AD 4</text>
+  <text x="0" y="235" font-size="12" fill="#222">DB 3</text>
+</svg></li>
+    <li>(2)より、三角形 DBG は 16 の 9/16 倍で 9。</li>
+    <li>三角形 DBG と三角形 ABI は、角 B が同じ。BG：BI＝6：7、BD：BA＝3：7。面積比は (6×3)：(7×7)＝18：49。</li>
+    <li>三角形 ABI＝9×49/18＝<b>24.5</b>。</li>
+    <li>三角形 ABC から三角形 ABI と三角形 FEC を引く。四角形 BEFI＝49−24.5−9＝15.5。</li>
+    <li>24.5：15.5＝49：31。</li>
+  </ol>
+  <div class="ans">答え：49：31</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">6 (1)</span> 4けたの整数は全部で何通り <span class="type">A・5点｜場合の数（並べ方）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>10から50まで</b>」と「<b>1枚ずつ</b>」。カードは 50−10＋1＝41枚と直して書く → 1枚目41通り、2枚目は残りの40通りで決まる。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>「AからBまで」の整数の個数は B−A＋1。10から12までなら 10、11、12 の3個。</li>
+    <li>カードはどれも2けた。並べると、どの組み合わせでもちがう4けたの数になる。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>カードの枚数を出す。50−10＋1＝41枚。</li>
+    <li>1枚目は41通り。同じカードはもう使えないので、2枚目は40通り。</li>
+    <li>41×40＝<b>1640通り</b>。落としやすい所は、50−10＝40枚と数えてしまうこと。</li>
+  </ol>
+  <div class="ans">答え：1640通り</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">6 (2)</span> 各位の数字がすべて異なる数の最大と最小の差 <span class="type">A・5点｜場合の数（最大・最小）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>各位の数字がすべて異なる</b>」。1枚目で使った2つの数字を2枚目では使えない、と直して書く → 最大は1枚目に50、最小は1枚目に10を置いて、<b>2枚目を順にさがす</b>。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>4けたの数の大小は、上の位から決まる。だから1枚目のカードを先に決める。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>最大。1枚目は50。2枚目は5と0を使えない。49、48、…と大きいほうからさがすと、49 が使える。最大は 5049。</li>
+    <li>最小。1枚目は10。2枚目は1と0を使えない。十の位が1のカードは全部だめ。20 も0があるのでだめ。21 も1があるのでだめ。22 は2が重なるのでだめ。23 が使える。最小は 1023。</li>
+    <li>差は 5049−1023＝<b>4026</b>。落としやすい所は、最小の2枚目を 12 や 22 にしてしまうこと。</li>
+  </ol>
+  <div class="ans">答え：4026</div>
+</section>
+
+<section class="card">
+  <h2><span class="qid">6 (3)</span> 3つの数字が同じで3の倍数になる数 <span class="type">B・5点｜場合の数（整数の性質）</span></h2>
+  <h3 class="h-hint">👀 まず見るところ</h3>
+  <div class="hint">【条件文】部品は「<b>3つが同じ</b>」と「<b>3の倍数</b>」。数字を A（3つ）と B（1つ）にして、並びを AAAB・AABA・ABAA・BAAA の4つの形に分けて書く → A を3つたすと3の倍数なので、<b>B が3の倍数か0</b>なら合う。</div>
+  <h3>📚 前提知識</h3>
+  <ul>
+    <li>各位の数字の和が3の倍数なら、その数は3の倍数。たとえば 1113 は 1＋1＋1＋3＝6。</li>
+    <li>A＋A＋A は A×3 なので、いつも3の倍数。だから残りの B だけで決まる。</li>
+    <li>カードの十の位（1けた目と3けた目）は 1〜5。50 より大きいカードは無い。</li>
+  </ul>
+  <h3 class="h-read">🔍 整理して解く</h3>
+  <ol>
+    <li>4つの形のどれにも、AA のカードが1枚入る。AA のカードは 11、22、33、44 だけなので、A は 1〜4（55 のカードは無い）。AAAA は同じカードが2枚いるので作れない。B は 0、3、6、9 のどれか。</li>
+    <li>形ごとに、B に入れられる数を表にする。カードの十の位に来る B は 1〜5 だけ。A＝3 のときは B が3だと4つとも3になるのでだめ。
+<table>
+  <tr><th>形（カード）</th><th>A＝1・2・4 のときの B</th><th>A＝3 のときの B</th></tr>
+  <tr><td>AAAB（AA・AB）</td><td>0、3、6、9 → 4通り×3</td><td>0、6、9 → 3通り</td></tr>
+  <tr><td>AABA（AA・BA）</td><td>3 → 1通り×3</td><td>なし</td></tr>
+  <tr><td>ABAA（AB・AA）</td><td>0、3、6、9 → 4通り×3</td><td>0、6、9 → 3通り</td></tr>
+  <tr><td>BAAA（BA・AA）</td><td>3 → 1通り×3</td><td>なし</td></tr>
+</table></li>
+    <li>AABA と BAAA は、B がカードの十の位に来る。0 は十の位に置けない。6、9 だと 50 をこえる。残るのは 3 だけ。</li>
+    <li>たす。4×6＋1×6＋3×2＝24＋6＋6＝<b>36通り</b>。落としやすい所は、A＝3 のときに B＝3 も数えてしまうこと。</li>
+  </ol>
+  <div class="ans">答え：36通り</div>
+</section>
+</div>
