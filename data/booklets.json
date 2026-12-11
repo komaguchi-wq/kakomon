@@ -406,5 +406,83 @@
     "sansu"
    ]
   }
+ },
+ "toho": {
+  "base": "https://komaguchi-wq.github.io/kakomon-booklet-toho",
+  "local": "../kakomon-booklet-toho",
+  "items": {
+   "2023-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2023-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2023-3": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2024-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2024-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2024-3": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2025-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2025-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2025-3": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2026-1": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2026-2": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ],
+   "2026-3": [
+    "kokugo",
+    "rika",
+    "shakai",
+    "sansu"
+   ]
+  }
  }
 }
