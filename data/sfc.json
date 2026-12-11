@@ -5746,7 +5746,14 @@
        "6(3)": "17m²"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2021-1/sansu.html"
+     "kaisetsu": "kaisetsu/sfc/2021-1/sansu.html",
+     "solvedPages": [
+      {
+       "full": "2021-1/sansu/solved_2026-12-11_01.jpg",
+       "small": "2021-1/sansu/solved_2026-12-11_01_small.jpg",
+       "date": "2026-12-11"
+      }
+     ]
     },
     {
      "id": "shakai",
@@ -6061,7 +6068,14 @@
        "7 問6": "2"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2021-1/shakai.html"
+     "kaisetsu": "kaisetsu/sfc/2021-1/shakai.html",
+     "solvedPages": [
+      {
+       "full": "2021-1/shakai/solved_2026-12-11_01.jpg",
+       "small": "2021-1/shakai/solved_2026-12-11_01_small.jpg",
+       "date": "2026-12-11"
+      }
+     ]
     },
     {
      "id": "rika",
@@ -6274,6 +6288,11 @@
        "full": "2021-1/rika/solved_2026-09-21_01.jpg",
        "small": "2021-1/rika/solved_2026-09-21_01_small.jpg",
        "date": "2026-09-21"
+      },
+      {
+       "full": "2021-1/rika/solved_2026-12-11_01.jpg",
+       "small": "2021-1/rika/solved_2026-12-11_01_small.jpg",
+       "date": "2026-12-11"
       }
      ]
     },
@@ -6592,7 +6611,14 @@
        "四": "高齢者や体の不自由な人たちの散歩につきそう散歩隊をつくり，避難所で運動不足になりがちな人々の健康を守るという，人の役に立つ経験をさせたい。事前に上級生が高齢者の体調を確かめる，それぞれのご家族にも承だくを得る，安全に歩けるルートを見つけておくなどの準備をすれば実現できると思う。"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2021-1/kokugo.html"
+     "kaisetsu": "kaisetsu/sfc/2021-1/kokugo.html",
+     "solvedPages": [
+      {
+       "full": "2021-1/kokugo/solved_2026-12-11_01.jpg",
+       "small": "2021-1/kokugo/solved_2026-12-11_01_small.jpg",
+       "date": "2026-12-11"
+      }
+     ]
     }
    ]
   },
