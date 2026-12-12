@@ -987,7 +987,15 @@
        "gokakusha": null
       }
      },
-     "kaisetsu": "kaisetsu/toho/2026-2/sansu.html"
+     "kaisetsu": "kaisetsu/toho/2026-2/sansu.html",
+     "solvedPages": [
+      {
+       "full": "2026-2/sansu/solved_2026-12-12_01.jpg",
+       "small": "2026-2/sansu/solved_2026-12-12_01_small.jpg",
+       "date": "2026-12-12",
+       "note": "東邦大東邦 2026 前期 算数 解答用紙（評点72/100・氏名らん白塗り・裏白除去）"
+      }
+     ]
     },
     {
      "id": "shakai",
