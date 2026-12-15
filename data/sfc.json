@@ -9541,7 +9541,15 @@
        "4(4)": "ア 1・イ 3・ウ 2"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2018-1/rika.html"
+     "kaisetsu": "kaisetsu/sfc/2018-1/rika.html",
+     "solvedPages": [
+      {
+       "full": "2018-1/rika/solved_2026-12-15_01.jpg",
+       "small": "2018-1/rika/solved_2026-12-15_01_small.jpg",
+       "date": "2026-12-15",
+       "note": "慶應湘南藤沢 2018 理科 解答用紙（評点44/50・氏名らん白塗り・裏白除去）"
+      }
+     ]
     },
     {
      "id": "kokugo",

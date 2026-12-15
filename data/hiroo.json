@@ -16012,7 +16012,15 @@
        "gokakusha": 30.2
       }
      },
-     "kaisetsu": "kaisetsu/hiroo/2021-1/rika.html"
+     "kaisetsu": "kaisetsu/hiroo/2021-1/rika.html",
+     "solvedPages": [
+      {
+       "full": "2021-1/rika/solved_2026-12-15_01.jpg",
+       "small": "2021-1/rika/solved_2026-12-15_01_small.jpg",
+       "date": "2026-12-15",
+       "note": "広尾学園 2021 第1回 理科 解答用紙（評点28/50・氏名らん白塗り・裏白除去）"
+      }
+     ]
     },
     {
      "id": "kokugo",
