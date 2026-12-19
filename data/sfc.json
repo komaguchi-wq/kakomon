@@ -1327,7 +1327,15 @@
        "6(3)": "ウ…{8/15}倍，エ…{26/45}倍"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2025-1/sansu.html"
+     "kaisetsu": "kaisetsu/sfc/2025-1/sansu.html",
+     "solvedPages": [
+      {
+       "full": "2025-1/sansu/solved_2026-12-19_01.jpg",
+       "small": "2025-1/sansu/solved_2026-12-19_01_small.jpg",
+       "date": "2026-12-19",
+       "note": "慶應湘南藤沢 2025 算数 解答用紙（評点76/100・氏名らん白塗り・裏白除去）"
+      }
+     ]
     },
     {
      "id": "shakai",
@@ -1626,7 +1634,15 @@
        "7 問5": "1…○・2…×・3…×・4…○"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2025-1/shakai.html"
+     "kaisetsu": "kaisetsu/sfc/2025-1/shakai.html",
+     "solvedPages": [
+      {
+       "full": "2025-1/shakai/solved_2026-12-19_01.jpg",
+       "small": "2025-1/shakai/solved_2026-12-19_01_small.jpg",
+       "date": "2026-12-19",
+       "note": "慶應湘南藤沢 2025 社会 解答用紙（評点38/50・氏名らん白塗り・裏白除去）"
+      }
+     ]
     },
     {
      "id": "rika",
@@ -1857,7 +1873,15 @@
        "4 問6": "（点Bを）点Aに近づける。"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2025-1/rika.html"
+     "kaisetsu": "kaisetsu/sfc/2025-1/rika.html",
+     "solvedPages": [
+      {
+       "full": "2025-1/rika/solved_2026-12-19_01.jpg",
+       "small": "2025-1/rika/solved_2026-12-19_01_small.jpg",
+       "date": "2026-12-19",
+       "note": "慶應湘南藤沢 2025 理科 解答用紙（評点46/50・氏名らん白塗り・裏白除去）"
+      }
+     ]
     },
     {
      "id": "kokugo",
@@ -2170,7 +2194,15 @@
        "四 問2": "手に花，頭に帽子，デート服で女の子をむかえに来た男の子だが，犬には遊び相手，花は散らすもの，帽子は「とってこい」の道具である。今にも犬が飛びつきそうなのに女の子は笑うばかりで止めてくれない。とにかく犬を犬小屋にもどさなくては花も帽子も服も無事ではすまないとあせる，男の子のようすが描かれているから。"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2025-1/kokugo.html"
+     "kaisetsu": "kaisetsu/sfc/2025-1/kokugo.html",
+     "solvedPages": [
+      {
+       "full": "2025-1/kokugo/solved_2026-12-19_01.jpg",
+       "small": "2025-1/kokugo/solved_2026-12-19_01_small.jpg",
+       "date": "2026-12-19",
+       "note": "慶應湘南藤沢 2025 国語 解答用紙（評点63/100・氏名らん白塗り・裏白除去）"
+      }
+     ]
     }
    ]
   },
