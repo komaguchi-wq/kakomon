@@ -2261,7 +2261,14 @@
        "5(3)": "170分後"
       }
      },
-     "kaisetsu": "kaisetsu/sakae/2026-1/sansu.html"
+     "kaisetsu": "kaisetsu/sakae/2026-1/sansu.html",
+     "solvedPages": [
+      {
+       "full": "2026-1/sansu/solved_2026-12-21_01.jpg",
+       "small": "2026-1/sansu/solved_2026-12-21_01_small.jpg",
+       "date": "2026-12-21"
+      }
+     ]
     },
     {
      "id": "shakai",
@@ -2510,7 +2517,14 @@
        "2 問13": "2番目…ア・4番目…エ"
       }
      },
-     "kaisetsu": "kaisetsu/sakae/2026-1/shakai.html"
+     "kaisetsu": "kaisetsu/sakae/2026-1/shakai.html",
+     "solvedPages": [
+      {
+       "full": "2026-1/shakai/solved_2026-12-21_01.jpg",
+       "small": "2026-1/shakai/solved_2026-12-21_01_small.jpg",
+       "date": "2026-12-21"
+      }
+     ]
     },
     {
      "id": "rika",
@@ -2763,7 +2777,14 @@
        "4 問4": "南の空・83.6度"
       }
      },
-     "kaisetsu": "kaisetsu/sakae/2026-1/rika.html"
+     "kaisetsu": "kaisetsu/sakae/2026-1/rika.html",
+     "solvedPages": [
+      {
+       "full": "2026-1/rika/solved_2026-12-21_01.jpg",
+       "small": "2026-1/rika/solved_2026-12-21_01_small.jpg",
+       "date": "2026-12-21"
+      }
+     ]
     },
     {
      "id": "kokugo",
@@ -3085,7 +3106,14 @@
        "四 問9": "イ"
       }
      },
-     "kaisetsu": "kaisetsu/sakae/2026-1/kokugo.html"
+     "kaisetsu": "kaisetsu/sakae/2026-1/kokugo.html",
+     "solvedPages": [
+      {
+       "full": "2026-1/kokugo/solved_2026-12-21_01.jpg",
+       "small": "2026-1/kokugo/solved_2026-12-21_01_small.jpg",
+       "date": "2026-12-21"
+      }
+     ]
     }
    ]
   },

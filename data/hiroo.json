@@ -2006,7 +2006,14 @@
        "gokakusha": 62.5
       }
      },
-     "kaisetsu": "kaisetsu/hiroo/2026-1/sansu.html"
+     "kaisetsu": "kaisetsu/hiroo/2026-1/sansu.html",
+     "solvedPages": [
+      {
+       "full": "2026-1/sansu/solved_2026-12-21_01.jpg",
+       "small": "2026-1/sansu/solved_2026-12-21_01_small.jpg",
+       "date": "2026-12-21"
+      }
+     ]
     },
     {
      "id": "shakai",
@@ -2238,7 +2245,14 @@
        "gokakusha": 27.5
       }
      },
-     "kaisetsu": "kaisetsu/hiroo/2026-1/shakai.html"
+     "kaisetsu": "kaisetsu/hiroo/2026-1/shakai.html",
+     "solvedPages": [
+      {
+       "full": "2026-1/shakai/solved_2026-12-21_01.jpg",
+       "small": "2026-1/shakai/solved_2026-12-21_01_small.jpg",
+       "date": "2026-12-21"
+      }
+     ]
     },
     {
      "id": "rika",
@@ -2458,7 +2472,14 @@
        "gokakusha": 26.7
       }
      },
-     "kaisetsu": "kaisetsu/hiroo/2026-1/rika.html"
+     "kaisetsu": "kaisetsu/hiroo/2026-1/rika.html",
+     "solvedPages": [
+      {
+       "full": "2026-1/rika/solved_2026-12-21_01.jpg",
+       "small": "2026-1/rika/solved_2026-12-21_01_small.jpg",
+       "date": "2026-12-21"
+      }
+     ]
     },
     {
      "id": "kokugo",
@@ -2724,7 +2745,14 @@
        "gokakusha": 67.2
       }
      },
-     "kaisetsu": "kaisetsu/hiroo/2026-1/kokugo.html"
+     "kaisetsu": "kaisetsu/hiroo/2026-1/kokugo.html",
+     "solvedPages": [
+      {
+       "full": "2026-1/kokugo/solved_2026-12-21_01.jpg",
+       "small": "2026-1/kokugo/solved_2026-12-21_01_small.jpg",
+       "date": "2026-12-21"
+      }
+     ]
     }
    ]
   },
