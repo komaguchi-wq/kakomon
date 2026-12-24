@@ -36,6 +36,7 @@ async function init() {
     state.schools.forEach((s, i) => { state.schoolCache[s.id] = datas[i]; });
     // ★2026-12-02 本番形式のA3冊子PDF（別repo）。無くてもアプリは動く
     try { state.booklets = await fetch('data/booklets.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : {}); } catch (e) { state.booklets = {}; }
+    loadMatome();     // ★2026-12-24 全教科まとめPDF（別repo）の対応表。待たない＝無くてもアプリは動く
     renderHome();
     openFromHash();   // #school/exam/subject で直接その教科を開く（正誤提案の案内URL用）
   } catch (e) {
@@ -271,9 +272,50 @@ function openExam(examId) {
   const schoolLabel = state.school.shortName || state.school.name;
   $('#detail-title').textContent = `${schoolLabel} ${state.exam.label}${state.exam.roundNote ? '（' + state.exam.roundNote + '）' : ''}`;
   renderSubjectTabs();
+  renderMatomeButtons();
   syncViewTabs();
   showScreen('detail');
   renderDetail();
+}
+
+// ★2026-12-24 全教科まとめて印刷（A3冊子／解答一覧／解説）。先に作ったPDFを別タブで開く＝印刷はブラウザから。
+// PDF と対応表 manifest.json は別repo kakomon-matome（解答一覧・解説）と kakomon-booklet4-{学校}（A3冊子）。
+// 作る道具 = scripts/kakomon/matome/build.py（教科の頭が前の教科の裏にならないよう、奇数ページの教科の後ろに白紙を入れてある）
+const MATOME_BASE = ['localhost', '127.0.0.1'].includes(location.hostname) ? '../kakomon-matome' : 'https://komaguchi-wq.github.io/kakomon-matome';
+async function loadMatome() {
+  try {
+    const r = await fetch(`${MATOME_BASE}/manifest.json`, { cache: 'no-store' });
+    state.matome = r.ok ? await r.json() : {};
+  } catch (e) { state.matome = {}; }
+  if (state.exam) renderMatomeButtons();
+}
+const MATOME_KINDS = [
+  ['a3', '📖 A3冊子', 'A3・両面・短辺とじで印刷して、教科ごとに二つ折りにしてください'],
+  ['kaito', '解答一覧', 'A4縦。両面で刷っても教科の頭が裏に来ないよう白紙を入れてあります'],
+  ['kaisetsu', '解説', 'B4横。両面で刷っても教科の頭が裏に来ないよう白紙を入れてあります'],
+];
+function renderMatomeButtons() {
+  const g = $('#matome-group');
+  if (!g) return;
+  g.innerHTML = ''; g.hidden = true;
+  const m = state.matome, ex = state.exam;
+  const it = m && m.items && state.school && ex && (m.items[state.school.id] || {})[ex.id];
+  if (!it) return;
+  const local = ['localhost', '127.0.0.1'].includes(location.hostname);
+  const all = ex.subjects.length;
+  let html = '';
+  for (const [kind, text, tip] of MATOME_KINDS) {
+    const e = it[kind];
+    if (!e) continue;
+    const base = local ? e.local : e.base;
+    // 全教科そろっていない回（解説がまだ無い教科がある等）は、入っている教科を書く
+    const names = e.subs.map((id) => (ex.subjects.find((s) => s.id === id) || {}).name || id);
+    const part = e.subs.length < all ? `（${names.join('・')}）` : '';
+    html += `<a class="print-btn print-btn-booklet matome-btn" data-kind="${kind}" href="${base}/${e.file}?t=${e.t}" target="_blank" rel="noopener" title="${names.join('→')} の順・${e.pages}ページ。${tip}">${text}${part}</a>`;
+  }
+  if (!html) return;
+  g.innerHTML = `<span class="matome-label">🖨 ${all >= 4 ? '4科' : '全教科'}まとめて印刷</span>${html}`;
+  g.hidden = false;
 }
 
 function renderSubjectTabs() {

@@ -133,6 +133,10 @@ html, body {
 .print-btn-target { border-color: #ff3b30; color: #c0392b; font-weight: 700; }
 /* ★2026-12-02 本番形式のA3冊子PDFを開くリンク（ボタンと同じ見た目） */
 .print-btn-booklet { text-decoration: none; color: #1a6fb5; border-color: #1a6fb5; font-weight: 700; display: inline-flex; align-items: center; white-space: nowrap; }
+/* ★2026-12-24 全教科まとめて印刷の行（回の題名のすぐ下） */
+.matome-group { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: -6px 0 12px; }
+.matome-group[hidden] { display: none; }
+.matome-label { font-size: 13px; font-weight: 700; color: #555; }
 
 /* ---- ページ画像 ---- */
 .page-stack { display: flex; flex-direction: column; gap: 18px; align-items: center; }
