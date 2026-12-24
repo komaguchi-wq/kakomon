@@ -10,173 +10,179 @@
   <p>大問1は「振り子の周期は長さだけで決まる」「長さ4倍で周期2倍」の2つで問1〜問3が決まり、問4・問5は記述。大問2は結果を上から順に読んで、粉末を1つずつ消していく。問2〜問4は重曹の水溶液がアルカリ性であることから続く。</p>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問1</span> 長さ100cm・振幅10cm・50gの周期 <span class="type">A・2点｜周期の計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は表の「<b>10往復するのにかかった時間</b>」と答え方の「<b>小数第2位を四捨五入</b>」。表の数字は÷10に直して書く → 20.07秒から周期が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>周期＝振り子が1往復する時間。10往復の時間を10で割れば1往復の時間になる。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>長さ100cm・振幅10cm・50gの組は、【実験1−2の結果】の100cmの列（【実験1−1】の10cm、【実験1−3】の50gの列も同じ組）→ <b>20.07秒</b>。</li>
-    <li>20.07÷10＝2.007（秒）→ 小数第2位を四捨五入して2.0秒。落としやすい所: 「2秒」と書くこと。小数第1位まで書くので「2.0秒」。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問1</span> 長さ100cm・振幅10cm・50gの周期は何秒？ <span class="type">A・2点｜周期の計算</span></h2>
   <div class="ans">答え：2.0秒</div>
+  <p class="def"><b>周期</b>＝振り子が1往復するのにかかる時間。</p>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>表の数字は、どれも「<b>10往復</b>するのにかかった時間」。</li>
+    <li>長さ100cm・振幅10cm・50g の組は、【実験1−2の結果】の100cmのらんで <b>20.07秒</b>（【実験1−1】の10cm、【実験1−3】の50gのらんも同じ 20.07秒）。</li>
+    <li>答え方は「小数第2位を四捨五入」。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>10往復の時間を10で割って、1往復の時間にする。<span class="eq">20.07 ÷ 10 ＝ 2.007秒</span></li>
+    <li>小数第2位（0）を四捨五入する。<span class="eq">2.007 → 2.0秒</span></li>
+  </ol>
+  <div class="memo"><b class="t">ここに注意</b>　「2秒」ではなく「<b>2.0秒</b>」と書こう。小数第2位を四捨五入するのだから、答えは小数第1位まで書くよ。÷10 をわすれて「20.1秒」としないことも大事。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問2</span> 3つの実験からわかること <span class="type">A・2点｜条件をそろえた実験</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品は3つの表の正体「<b>振幅の条件を変えたとき</b>」「<b>振り子の長さの条件を変えたとき</b>」「<b>鉄球の重さの条件を変えたとき</b>」。表ごとに時間が動くかを見る → 動くのは長さの表だけと決まる。</div>
-  <h3>📚 前提知識（あれば答え合わせに使う）</h3>
-  <ul><li>振り子の周期は振り子の長さだけで決まり、振幅や<b>おもりの重さには関係しない</b>。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>【実験1−1】振幅5〜30cm → 20.05〜20.08秒。ほとんど変わらない → 振幅に関係しない。</li>
-    <li>【実験1−3】重さ25〜125g → 20.03〜20.08秒。ほとんど変わらない → 重さに関係しない。</li>
-    <li>【実験1−2】長さ25cm→200cm → 10.03秒→28.38秒。<b>長いほど長くなる</b> → イは逆、アは×、エは表に無い話 → ウ。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問2</span> 3つの実験の結果からわかること <span class="type">A・2点｜条件をそろえた実験</span></h2>
   <div class="ans">答え：ウ</div>
+  <h3>3つの実験で、変えたものと結果</h3>
+  <table><tr><th style="width:16%">実験</th><th style="width:26%">変えたもの</th><th style="width:30%">10往復の時間</th><th style="width:28%">わかること</th></tr>
+  <tr><td>1−1</td><td>振幅　5〜30cm</td><td>20.05〜20.08秒</td><td>ほとんど同じ → 振幅は関係しない</td></tr>
+  <tr class="hit"><td>1−2</td><td><b>長さ</b>　25〜200cm</td><td>10.03 → 14.19 → 17.38 → 20.07 → 28.38秒</td><td><b>長いほど時間が長い</b></td></tr>
+  <tr><td>1−3</td><td>重さ　25〜125g</td><td>20.03〜20.08秒</td><td>ほとんど同じ → 重さは関係しない</td></tr></table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:40%">選択肢</th><th style="width:53%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　長さ・振幅・重さによらず一定</td><td>長さを変えると、10.03秒から28.38秒まで大きく変わっている。正しくは「振幅と重さによらない」だけ。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　長いほど短くなり、振幅や重さには関係しない</td><td>長さの向きが逆。正しくは、長いほど周期は<b>長く</b>なる。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ウ　長いほど長くなり、振幅や重さには関係しない</b></td><td>3つの表の結果とぴったり合う。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　力を加えて速く動き出せば短くなる</td><td>3つの実験のどれも、ふり出すときの力は変えていない。表からはわからない話だよ。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　20.05秒と20.08秒のような小さなちがいは、測るときのずれ。「変わった」と読まないこと。聞かれているのは「結果から<b>わかること</b>」なので、実験していないエは選べないよ。</div>
+  <div class="memo know"><b class="t">覚え方</b>　振り子の周期は<b>長さだけ</b>で決まる。振幅とおもりの重さは関係しない。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問3</span> 長さ40cmの周期 <span class="type">A・2点｜長さと周期の関係</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>160cm</b>」で「<b>25.37秒</b>」と、求める「<b>40cm</b>」。40÷160＝1/4倍に直して書く → 表の「長さ4倍で時間2倍」を逆に使えば周期が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>振り子の長さが<b>4倍</b>（2×2倍）になると、周期は<b>2倍</b>になる。長さが1/4倍なら周期は1/2倍。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>表で確かめる: 100÷25＝4（倍）のとき、20.07÷10.03＝2.0…（倍）。200cmと50cmでも28.38÷14.19＝2.0（倍）。</li>
-    <li>40÷160＝1/4（倍）。1/4＝1/2×1/2 なので、周期は160cmのときの1/2倍。</li>
-    <li>25.37÷10×1/2＝<b>1.2685（秒）</b> → 小数第2位を四捨五入して1.3秒。落としやすい所: 25.37秒は10往復の時間。先に÷10をしないと12.7秒になる。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問3</span> 長さ40cmの周期は何秒？ <span class="type">A・2点｜長さと周期の関係</span></h2>
   <div class="ans">答え：1.3秒</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>長さ160cmのとき、10往復で 25.37秒。</li>
+    <li>【実験1−2の結果】で、長さが4倍になると時間は2倍。<span class="eq">100 ÷ 25 ＝ 4倍</span> のとき <span class="eq">20.07 ÷ 10.03 ＝ 2.0…倍</span>、<span class="eq">200 ÷ 50 ＝ 4倍</span> のとき <span class="eq">28.38 ÷ 14.19 ＝ 2倍</span>。</li>
+    <li>40cmは表に無いので、160cmとくらべて出す。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>長さが何倍かを出す。<span class="eq">40 ÷ 160 ＝ 4分の1倍</span></li>
+    <li>長さが4分の1倍（2分の1 × 2分の1）だから、周期は <b>2分の1倍</b>。</li>
+    <li>160cmの周期を出す。<span class="eq">25.37 ÷ 10 ＝ 2.537秒</span></li>
+    <li>その半分にする。<span class="eq">2.537 ÷ 2 ＝ 1.2685秒</span>　→　小数第2位を四捨五入して <b>1.3秒</b></li>
+  </ol>
+  <div class="memo"><b class="t">ここに注意</b>　25.37秒は10往復の時間。÷10 をしないと 12.7秒になってしまう。また、長さが4分の1だからと周期も4分の1（0.6秒）にしないこと。</div>
+  <div class="memo know"><b class="t">覚え方</b>　長さが 4倍（2×2）→ 周期は 2倍。長さが 9倍（3×3）→ 周期は 3倍。長さが 4分の1 → 周期は 2分の1。</div>
 </section>
 
-<section class="card">
+<section class="card sg">
   <h2><span class="qid">1 問4</span> 10往復を測って10で割る利点 <span class="type">A・3点｜記述・測定の誤差</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は波線部の「<b>10往復するのにかかる時間</b>」と「<b>その時間を10で割る</b>」。ストップウォッチを押すずれを1行で書く → ずれが10で割られる、が利点と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>ストップウォッチは人が押すので、押すタイミングがずれる（実験操作の<b>誤差</b>）。</li>
-    <li>10往復の時間を測って10で割ると、1往復あたりのずれは1/10になる。</li>
-  </ul>
-  <h3 class="h-read">✍️ 答案の組み立て</h3>
-  <ol>
-    <li>何が起こるか: 押すタイミングのずれ（誤差）は、1往復でも10往復でもほぼ同じ大きさで入る。</li>
-    <li>結び: 10で割ると、そのずれが<b>小さくなる</b> → 「誤差を小さくすることができる。」</li>
-  </ol>
   <div class="model">模範解答：誤差を小さくすることができる。</div>
-  <div class="tip">コツ：声教の解説には、振り子は左右の端より、いちばん低い位置にきたときの方が止める瞬間がわかりやすく、そこで測ると誤差が小さくなる、ともある。</div>
+  <p class="def"><b>誤差</b>＝測った値と、本当の値とのずれ。ストップウォッチは人が押すので、押すタイミングがどうしてもずれるよ。</p>
+  <h3>1往復だけ測るときと、10往復測るときのくらべ</h3>
+  <ul class="pt">
+    <li>1往復だけ測る → 押すときのずれが、1往復の時間にそのまま全部入る。</li>
+    <li>10往復測って10で割る → 押すときのずれはほぼ同じ大きさ。それを10で割るので、1往復あたりのずれは <b>10分の1</b> になる。</li>
+  </ul>
+  <ul class="pt">
+    <li>書くこと：「<b>誤差</b>（測るときのずれ）」が「<b>小さくなる</b>」。この2つが入っていればよい。</li>
+    <li>「より正確な周期を求めることができる」という書き方でも、同じ内容だよ。</li>
+  </ul>
+  <div class="memo know"><b class="t">つながる知識</b>　振り子は、左右のはし（いちばん高い所）では止まった瞬間がわかりにくい。<b>いちばん低い位置</b>を通る瞬間のほうがはっきりわかるので、そこで測り始めると誤差が小さくなるとされているよ。</div>
 </section>
 
-<section class="card">
+<section class="card sg">
   <h2><span class="qid">1 問5</span> 立ってこぐと周期が短くなる理由 <span class="type">A・3点｜記述・重心と振り子の長さ</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>座席に座ったまま</b>」と「<b>座席に立って</b>」、結果の「<b>周期が短く</b>」。問2の「周期は長さだけで決まる」に直して書く → 立つと振り子の長さが短くなった、が理由の中心と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>物体全体の重さが集まっていると考えられる点を<b>重心</b>という。</li>
-    <li>ブランコを振り子とみると、振り子の長さは支点から<b>重心まで</b>の長さ。</li>
-  </ul>
-  <h3 class="h-read">✍️ 答案の組み立て</h3>
-  <ol>
-    <li>要素1: 立つと、広尾さんとブランコを合わせた全体の重心が、座ったとき（①）より<b>高くなる</b>。
-      <svg viewBox="0 0 360 230" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
-        <line x1="40" y1="20" x2="320" y2="20" stroke="#222" stroke-width="3"/>
-        <circle cx="110" cy="20" r="4" fill="#222"/>
-        <circle cx="250" cy="20" r="4" fill="#222"/>
-        <line x1="110" y1="20" x2="110" y2="190" stroke="#222" stroke-width="2"/>
-        <rect x="85" y="190" width="50" height="8" fill="#222"/>
-        <line x1="250" y1="20" x2="250" y2="190" stroke="#222" stroke-width="2"/>
-        <rect x="225" y="190" width="50" height="8" fill="#222"/>
-        <rect x="95" y="150" width="30" height="40" rx="6" fill="#dbe9ff" stroke="#1565c0"/>
-        <rect x="235" y="100" width="30" height="90" rx="6" fill="#dbe9ff" stroke="#1565c0"/>
-        <circle cx="110" cy="170" r="6" fill="#d32f2f"/>
-        <circle cx="250" cy="135" r="6" fill="#d32f2f"/>
-        <line x1="140" y1="20" x2="140" y2="170" stroke="#d32f2f" stroke-width="2" stroke-dasharray="5,4"/>
-        <line x1="280" y1="20" x2="280" y2="135" stroke="#d32f2f" stroke-width="2" stroke-dasharray="5,4"/>
-        <text x="146" y="100" font-size="13" fill="#d32f2f">長い</text>
-        <text x="286" y="82" font-size="13" fill="#d32f2f">短い</text>
-        <text x="80" y="220" font-size="14" fill="#222">① 座る</text>
-        <text x="220" y="220" font-size="14" fill="#222">② 立つ</text>
-        <text x="14" y="174" font-size="12" fill="#d32f2f">●＝重心</text>
-      </svg>
-    </li>
-    <li>要素2: 支点から重心までが振り子の長さ → 長さが<b>短くなる</b> → 周期が短くなる（問2・問3と同じ決まり）。模範解答は要素1を書く形。</li>
-  </ol>
   <div class="model">模範解答：重心が①のときより高くなったから。</div>
-  <div class="tip">コツ：身長145cm・体重38kg・図2の240cm・40cmは、この問の答えには使わない。重さは周期に関係しない（問2）。</div>
+  <p class="def"><b>重心</b>＝物体全体の重さが集まっていると考えることのできる点。ブランコを振り子として考えるとき、振り子の長さは、支点（上のつけ根）から、人とブランコを合わせた全体の<b>重心まで</b>の長さだよ。</p>
+  <h3>座るとき（①）と立つとき（②）のくらべ</h3>
+  <ul class="pt">
+    <li>① 座る → 全体の重心が低い → 振り子の長さが長い → 周期が長い</li>
+    <li>② 立つ → 全体の重心が<b>高い</b> → 振り子の長さが<b>短い</b> → 周期が短い</li>
+  </ul>
+  <svg class="fig" viewBox="0 0 300 180" width="74mm">
+    <line x1="20" y1="15" x2="280" y2="15" stroke="#000" stroke-width="3"/>
+    <circle cx="90" cy="15" r="3" fill="#000"/><circle cx="210" cy="15" r="3" fill="#000"/>
+    <line x1="90" y1="15" x2="90" y2="140" stroke="#000" stroke-width="1.5"/>
+    <line x1="210" y1="15" x2="210" y2="140" stroke="#000" stroke-width="1.5"/>
+    <rect x="70" y="140" width="40" height="6" fill="#000"/>
+    <rect x="190" y="140" width="40" height="6" fill="#000"/>
+    <rect x="79" y="108" width="22" height="32" rx="5" fill="none" stroke="#1a6fb5" stroke-width="1.5"/>
+    <rect x="199" y="68" width="22" height="72" rx="5" fill="none" stroke="#1a6fb5" stroke-width="1.5"/>
+    <circle cx="90" cy="126" r="5" fill="#d40000"/>
+    <circle cx="210" cy="100" r="5" fill="#d40000"/>
+    <line x1="115" y1="15" x2="115" y2="126" stroke="#d40000" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <line x1="235" y1="15" x2="235" y2="100" stroke="#d40000" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="120" y="75" font-size="12" fill="#d40000">長い</text>
+    <text x="240" y="62" font-size="12" fill="#d40000">短い</text>
+    <text x="68" y="168" font-size="13" fill="#000">① 座る</text>
+    <text x="188" y="168" font-size="13" fill="#000">② 立つ</text>
+    <text x="4" y="130" font-size="11" fill="#d40000">●＝重心</text>
+  </svg>
+  <ul class="pt">
+    <li>理由の流れ：立つ → 全体の重心が<b>高くなる</b> → 支点から重心までが短くなる（振り子の長さが短くなる） → 周期が短くなる（問2・問3と同じ決まり）。</li>
+    <li>書くこと：「<b>重心</b>」が「<b>①のときより高く</b>なった」。「振り子の長さが短くなったから」まで続けて書いてもよい。</li>
+  </ul>
+  <div class="memo"><b class="t">ここに注意</b>　身長145cm・体重38kg・図2の240cm・40cm は、この問の答えには使わない数字。体重（重さ）は周期に関係しない（問2）。座っても立っても、くさりの長さは変わらない。変わるのは<b>重心の位置</b>だよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 問1A・問1B・問1C・問1D・問1E</span> 5種類の粉末の特定 <span class="type">A・1点×5｜結果から1つずつ決める</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【まざり型→素材文】結果1行につき手がかり1語に丸。「<b>Aはすべて溶けました</b>」（加熱後）と「<b>Cの溶液だけ色の変化</b>」→ A＝寒天・C＝重曹が先に決まり、残りは電気で決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>寒天は水にあまり溶けないが、<b>加熱すると溶ける</b>。片栗粉は水に溶けず、この実験では加熱しても全部は溶けなかった。</li>
-    <li>フェノールフタレイン溶液は酸性・中性で無色、<b>アルカリ性で赤色</b>。重曹の水溶液はアルカリ性。食塩水は電気を通し、砂糖水は通さない。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>【結果1】【結果2】: AとDは溶け残る。加熱して全部溶けたA＝寒天、溶けなかったD＝片栗粉。</li>
-    <li>【結果3】: 色が変わったのはCだけ → C＝アルカリ性の<b>重曹</b>。</li>
-    <li>【結果4】: 残りのBとEのうち、電気が流れたB＝食塩、残ったE＝砂糖。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 問1A・問1B・問1C・問1D・問1E</span> A〜Eの粉末はそれぞれ何？ <span class="type">A・1点×5｜結果から1つずつ決める</span></h2>
   <div class="ans">答え：A 寒天　B 食塩　C 重曹　D 片栗粉　E 砂糖</div>
+  <h3>5種類の粉末の性質と、実験の結果</h3>
+  <table><tr><th style="width:8%"></th><th style="width:15%">粉末</th><th style="width:19%">水に入れる（結果1）</th><th style="width:19%">加熱する（結果2）</th><th style="width:21%">フェノールフタレイン（結果3）</th><th style="width:18%">電気（結果4）</th></tr>
+  <tr><td class="c"><b>A</b></td><td><b>寒天</b></td><td>全部は溶けない</td><td><b>全部溶ける</b></td><td>変化なし</td><td>流れない</td></tr>
+  <tr><td class="c"><b>B</b></td><td><b>食塩</b></td><td>溶ける</td><td>—</td><td>変化なし（中性）</td><td><b>流れる</b></td></tr>
+  <tr><td class="c"><b>C</b></td><td><b>重曹</b></td><td>溶ける</td><td>—</td><td><b>色が変わる</b>（アルカリ性）</td><td>流れる</td></tr>
+  <tr><td class="c"><b>D</b></td><td><b>片栗粉</b></td><td>全部は溶けない</td><td>全部は溶けない</td><td>変化なし</td><td>流れない</td></tr>
+  <tr><td class="c"><b>E</b></td><td><b>砂糖</b></td><td>溶ける</td><td>—</td><td>変化なし（中性）</td><td>流れない</td></tr></table>
+  <h3 class="sel">決める順</h3>
+  <ol class="st">
+    <li>結果1・2：溶け残ったのは A と D。加熱して全部溶けた <b>A＝寒天</b>、加熱しても溶け残った <b>D＝片栗粉</b>。</li>
+    <li>結果3：フェノールフタレイン溶液は、酸性・中性で無色、<b>アルカリ性で赤色</b>。色が変わったのは C だけ → <b>C＝重曹</b>（水溶液がアルカリ性）。</li>
+    <li>結果4：残った B と E のうち、電気が流れた <b>B＝食塩</b>、流れなかった <b>E＝砂糖</b>。</li>
+  </ol>
+  <div class="memo"><b class="t">ここに注意</b>　結果4で電気が流れたのは B と C の2つ。C は結果3でもう重曹と決まっているから、ここで決まるのは B だけ。「電気が流れる＝食塩」と1つだけに決めつけないこと。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　片栗粉の正体は<b>でんぷん</b>。ヨウ素液をつけると青むらさき色になるので、それでも見分けられるよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 問2</span> B・C・Eを特定するほかの方法 <span class="type">B・3点｜記述・実験の方法</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>広子さんが行った実験以外</b>」と「<b>溶液B，C，E</b>」。3つのうち性質がちがうのはアルカリ性のC＝重曹だけと1行に書く → 重曹にしか起きない反応（酸で気体）を書けばよい。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>重曹に酸性の水溶液を加えると<b>二酸化炭素</b>が発生する。食塩水・砂糖水では気体は出ない。</li>
-    <li>B（食塩水）とE（砂糖水）は中性。Cだけアルカリ性。</li>
-  </ul>
-  <h3 class="h-read">✍️ 答案の組み立て</h3>
-  <ol>
-    <li>何をする: 酸性の溶液を入れる（フェノールフタレイン・電気以外の方法）。</li>
-    <li>何を見る: <b>気体が発生するか</b>を確認する → 発生したものが重曹。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 問2</span> B・C・Eを見分けるほかの方法 <span class="type">B・3点｜記述・実験の方法</span></h2>
   <div class="model">模範解答：酸性の溶液を入れて気体が発生するか確認する。</div>
-  <div class="tip">コツ：声教の解説では、赤色リトマス紙が青色に変わるか、緑色のBTB溶液が青色に変わるかを調べる方法も挙げている（どちらもアルカリ性のCを見つける方法）。</div>
-</section>
-
-<section class="card">
-  <h2><span class="qid">2 問3</span> 溶液Cと紫キャベツの煮汁 <span class="type">A・3点｜指示薬の色</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>溶液C</b>」と「<b>紫キャベツの煮汁の色はどうなりますか</b>」。C＝重曹＝弱いアルカリ性に直して書く → 紫キャベツの色の順で緑色と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>紫キャベツの煮汁は、強い酸性で赤色、弱い酸性で桃色、中性で<b>紫色</b>、弱いアルカリ性で<b>緑色</b>、強いアルカリ性で黄色。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>問1でC＝重曹。重曹の水溶液はアルカリ性（声教は「緑色や黄色に変化」と書いている）。</li>
-    <li>もとの紫色から変わるので「紫色から<b>緑色</b>に変化する」と、変化の前後を書く。</li>
-  </ol>
-  <div class="ans">答え：紫色から緑色に変化する。</div>
-</section>
-
-<section class="card">
-  <h2><span class="qid">2 問4</span> 同じしくみの色の変化 <span class="type">B・2点｜酸・アルカリで色素が変わる</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>【実験3】や問3と同じような色の変化</b>」。正体を1行「色素が酸性・アルカリ性で色を変える」と書く → 色素に酸（レモン汁）を入れた選択肢を選ぶ。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>フェノールフタレイン溶液や紫キャベツの煮汁の色の変化は、ふくまれる<b>色素</b>が酸性・アルカリ性の水溶液で変化して起こる。</li>
-    <li>うがい薬の色はヨウ素の色。こげて茶色になるのは炭素をふくむ物質がこげたため。</li>
+  <p>広子さんが使ったのは、フェノールフタレイン溶液（実験3）と電気（実験4）。それ以外の方法を書く問だよ。</p>
+  <h3>B・C・Eの水溶液のくらべ</h3>
+  <table><tr><th style="width:20%">水溶液</th><th style="width:16%">性質</th><th style="width:24%">酸性の溶液を入れる</th><th style="width:20%">赤色リトマス紙</th><th style="width:20%">緑色のBTB溶液</th></tr>
+  <tr><td>B　食塩水</td><td>中性</td><td>変化なし</td><td>赤のまま</td><td>緑のまま</td></tr>
+  <tr class="hit"><td>C　重曹の水溶液</td><td><b>アルカリ性</b></td><td><b>気体（二酸化炭素）が出る</b></td><td>青色に変わる</td><td>青色に変わる</td></tr>
+  <tr><td>E　砂糖水</td><td>中性</td><td>変化なし</td><td>赤のまま</td><td>緑のまま</td></tr></table>
+  <ul class="pt">
+    <li>書くこと：「<b>何をするか</b>（酸性の溶液を入れる）」と「<b>何を見るか</b>（気体が発生するか）」。方法だけでなく、見る所まで書こう。</li>
+    <li>「赤色リトマス紙が青色に変わるか調べる」「BTB溶液を加えて青色に変わるか調べる」でもよい。どれも、アルカリ性の C を見つける方法だよ。</li>
   </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>イ（カラメル）・ウ（クッキー）は、炭素をふくむ物質がこげた色 → ×。</li>
-    <li>ア（うがい薬＋レモン汁）は、ヨウ素がレモン汁のビタミンCによって変化したもの → 色素と酸の話ではない → ×。</li>
-    <li>エ（紅茶＋レモン汁）は、紅茶の<b>色素</b>が酸性のレモン汁で変化 → 同じしくみ → エ。</li>
-  </ol>
+  <div class="memo"><b class="t">ここに注意</b>　「フェノールフタレイン溶液を加える」「電気を流す」は、広子さんがもう行った実験なので答えにならない。問題文の「実験<b>以外</b>」を読み落とさないこと。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　残りの B と E は、水溶液を加熱して水を蒸発させても見分けられる。食塩水は白い粒が残り、砂糖水は黒くこげるよ。</div>
+</section>
+
+<section class="card sg">
+  <h2><span class="qid">2 問3</span> 溶液Cを入れた紫キャベツの煮汁の色 <span class="type">A・3点｜指示薬の色</span></h2>
+  <div class="ans">答え：紫色から緑色に変化する。</div>
+  <h3>紫キャベツの煮汁の色</h3>
+  <table><tr><th style="width:40%">水溶液の性質</th><th style="width:60%">紫キャベツの煮汁の色</th></tr>
+  <tr><td>強い酸性</td><td>赤色</td></tr>
+  <tr><td>弱い酸性</td><td>桃色（ピンク色）</td></tr>
+  <tr><td>中性</td><td>紫色（もとの色）</td></tr>
+  <tr class="hit"><td>弱いアルカリ性</td><td><b>緑色</b></td></tr>
+  <tr><td>強いアルカリ性</td><td>黄色</td></tr></table>
+  <ul class="pt">
+    <li>問1で、C＝重曹。重曹の水溶液は<b>アルカリ性</b>（実験3でフェノールフタレイン溶液の色が変わった）。</li>
+    <li>紫キャベツの煮汁は、アルカリ性で緑色（強いと黄色）になる。だから、もとの紫色から<b>緑色</b>に変わる。</li>
+  </ul>
+  <div class="memo"><b class="t">ここに注意</b>　「どうなりますか」と聞かれているので、「緑色」だけでなく「<b>紫色から</b>緑色に<b>変化する</b>」と、変わる前と後を書こう。</div>
+  <div class="memo know"><b class="t">覚え方</b>　紫キャベツの煮汁は、酸性の側が赤っぽい色、アルカリ性の側が緑・黄。まん中の中性が、もとの紫色だよ。</div>
+</section>
+
+<section class="card sg">
+  <h2><span class="qid">2 問4</span> 実験3・問3と同じしくみの色の変化 <span class="type">B・2点｜酸・アルカリで色素が変わる</span></h2>
   <div class="ans">答え：エ</div>
+  <p class="def"><b>実験3・問3の色の変化</b>＝フェノールフタレイン溶液や紫キャベツの煮汁にふくまれている<b>色素</b>が、酸性やアルカリ性の水溶液によって変化して起こる。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:38%">選択肢</th><th style="width:55%">色が変わるしくみ</th></tr>
+  <tr><td class="c ng">×</td><td>ア　うがい薬にレモン汁 → 色がうすくなった</td><td>うがい薬の色は<b>ヨウ素</b>の色。レモン汁のビタミンCによってヨウ素が変化して、色がうすくなる。酸性・アルカリ性で色素が変わる話ではない。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　砂糖を高温で熱する → かっ色のカラメル</td><td>炭素をふくむ物質（砂糖）が、熱で<b>こげた</b>色。水溶液の性質は関係ない。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　小麦粉・砂糖・バターを焼いたクッキーがかっ色</td><td>イと同じで、炭素をふくむ物質が焼かれてこげた色。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>エ　紅茶にレモン汁 → 色がうすくなった</b></td><td>紅茶にふくまれる<b>色素</b>が、<b>酸性</b>のレモン汁によって変化する。実験3・問3と同じしくみ。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　アとエは、どちらも「レモン汁を入れると色がうすくなった」で、見た目はそっくり。ちがいは、色を変えているのがレモン汁の<b>ビタミンC</b>（ア）か、<b>酸性</b>という性質（エ）か。イとウは「熱した・焼いた」だから、水溶液の性質の話ではないとすぐ外せるよ。</div>
 </section>
 
 <section class="card card-summary">
@@ -196,188 +202,198 @@
   <tr><td>4</td><td>金星と火星の動き、図2の金星の位置と満ち欠け、図4の出入りのグラフ、天動説</td><td>2×5＋3＝13点（問1・問5は完答）</td><td>「<b>午後8時</b>に西の空」から金星が夕方の側にあると決める。図4は●と○、▲と△の上下を比べる</td></tr></table>
   <p>どちらも選択肢を「全部選ぶ」「3つ選ぶ」形が多い。大問3は表の1行ずつで選択肢を○×に分けられる。大問4は問2で描いた太陽・金星・地球の図が、問5まで使える。</p>
 </section>
-
-<section class="card card-fact">
-  <h2><span class="qid">3 問1</span> 発芽に必要な条件 <span class="type">A・3点（完答）｜知識問題</span></h2>
-  <div class="fact">発芽に必要なのは<b>適度な温度・空気・水</b>の3つ。光と肥料分は、発芽したあと植物が成長するときに必要になる。土は発芽の条件ではない（しめらせただっし綿の上でも発芽する）。光発芽種子は光も必要とする特別な種子だが、ここは「植物が発芽するため」の一般の条件を聞いている。</div>
+<section class="card sg">
+  <h2><span class="qid">3 問1</span> 発芽に必要なものはどれ？ <span class="type">A・3点（完答）｜知識問題</span></h2>
   <div class="ans">答え：ア・イ・ウ</div>
-</section>
-
-<section class="card">
-  <h2><span class="qid">3 問2</span> 赤色光と赤外線を交互に当てる実験 <span class="type">B・3点（完答）｜条件のくらべ方</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は【実験4】の「<b>条件2と条件3は発芽し</b>」と、オの「<b>最後に当てた光の色</b>」。条件1〜4の横に最後の光を直して書く → 発芽した2つは、どちらも赤色光で終わっていると決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>2つの条件で結果が分かれたら、<b>ちがう所</b>が原因の候補。同じ所（最初の光など）は原因にならない。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>【実験2】赤色光で発芽、【実験3】赤外線で発芽しない → アは○。イは×。ウ「どんな色の光でもよい」は赤外線で発芽しないので×。</li>
-    <li>【実験4】を表にする。
-      <table><tr><th>条件</th><th>最初の光</th><th>最後の光</th><th>結果</th></tr>
-      <tr><td>1</td><td>赤色光</td><td>赤外線</td><td>発芽しない</td></tr>
-      <tr><td>2</td><td>赤外線</td><td>赤色光</td><td>発芽</td></tr>
-      <tr><td>3</td><td>赤色光</td><td>赤色光</td><td>発芽</td></tr>
-      <tr><td>4</td><td>赤外線</td><td>赤外線</td><td>発芽しない</td></tr></table>
-      最初が同じ赤色光の条件1と3で結果が分かれる → エは×。最後の光がそろうと結果もそろう → <b>オは○</b>。</li>
-    <li>まとめると、最後に当てた光が赤色光なら発芽する。落としやすい所: 「すべて」なのでアを入れ忘れないこと。</li>
-  </ol>
-  <div class="ans">答え：ア・オ</div>
-</section>
-
-<section class="card">
-  <h2><span class="qid">3 問3</span> もやしの伸び方と因子A・B <span class="type">B・3点（完答）｜変異体のくらべ方</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品は表の行「<b>もやしが伸びる</b>」と、因子を「<b>失った</b>」変異体。4つの植物を「A有・B有」に直して書き、光ごとに伸びた植物と見比べる → 赤外線はA、赤色光はBで伸び方が決まる。</div>
-  <h3>📚 前提知識（あれば答え合わせに使う）</h3>
-  <ul><li>ある因子を失った植物だけがちがう結果になれば、その因子がその結果にかかわっている。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>図表を整理する。
-      <table><tr><th>植物</th><th>因子</th><th>暗所</th><th>赤色光</th><th>赤外線</th></tr>
-      <tr><td>通常</td><td>A有・B有</td><td>伸びる</td><td>伸びない</td><td>伸びない</td></tr>
-      <tr><td>変異体A</td><td>A無・B有</td><td>伸びる</td><td>伸びない</td><td>伸びる</td></tr>
-      <tr><td>変異体B</td><td>A有・B無</td><td>伸びる</td><td>伸びる</td><td>伸びない</td></tr>
-      <tr><td>二重変異体</td><td>A無・B無</td><td>伸びる</td><td>伸びる</td><td>伸びる</td></tr></table></li>
-    <li>暗所ではすべて伸び、光を当てると伸びない植物が出る → オは○、カは×。</li>
-    <li>赤外線では<b>Aを失った</b>植物（変異体A・二重変異体）だけが伸びる → Aは赤外線を受けて伸びをおさえている → アは○、ウは×。</li>
-    <li>赤色光では<b>Bを失った</b>植物（変異体B・二重変異体）だけが伸びる → Bは赤色光を受けて伸びをおさえている → イは○、エは×。落としやすい所: 「伸びる＝因子がはたらいていない」と向きを逆にしないこと。</li>
-  </ol>
-  <div class="ans">答え：ア・イ・オ</div>
-</section>
-
-<section class="card">
-  <h2><span class="qid">3 問4</span> 葉の色と因子A・B <span class="type">B・3点（完答）｜変異体のくらべ方</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品は表の行「<b>葉が黄色</b>」の3つのらん「すべて／当てはまるものはない／すべて」。どの光でも変異体で分かれていないことに丸 → 葉の色を決めるのは因子ではなく光と決まる。</div>
-  <h3>📚 前提知識（あれば答え合わせに使う）</h3>
-  <ul><li>暗い所で育てたもやしは黄色。光に当たると緑色になる。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>赤色光ではAもBも失った二重変異体まで<b>すべて緑色</b> → 因子が無くても緑になる → ア・イは×。黄色にもしていないのでウも×。因子は葉の色に関係がない → エは○。</li>
-    <li>暗所と赤外線では黄色、赤色光では緑色 → 赤色光に当たると緑色になる → カは○。</li>
-    <li>オ「赤外線に当たることで黄色になる」は、光の無い暗所でも黄色になっているので言えない → ×。赤外線では緑色にならなかっただけ。</li>
-  </ol>
-  <div class="ans">答え：エ・カ</div>
-</section>
-
-<section class="card">
-  <h2><span class="qid">4 問1</span> 1時間後の金星と火星の動き <span class="type">A・2点（完答）｜星の動く向き</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>西の空に金星</b>」と「<b>南東の空</b>」の火星。図1は南を向いた図（左が東・右が西）と1行書く → 東から南を通って西へ動くので、場所ごとに矢印の向きが決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>火星や金星も、太陽や星と同じように<b>東からのぼり、南の空高くを通って西にしずむ</b>（地球の自転による見かけの動き）。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>火星は南東の空。これから南の高い所へ向かうので、右（西）へ進みながら上がる → <b>イ</b>。</li>
-    <li>金星は西の空。これからしずむので、右（西）へ進みながら下がる → ウ。落としやすい所: 図1は南向きなので、東が左・西が右。北向きの地図と左右を取りちがえないこと。</li>
-  </ol>
-  <div class="ans">答え：金星…ウ・火星…イ</div>
-</section>
-
-<section class="card">
-  <h2><span class="qid">4 問2図2・問2図3</span> この日の金星の位置と望遠鏡で見た形 <span class="type">A/B・2点＋2点｜金星の満ち欠け</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>午後8時</b>」と図1の「<b>西の空</b>」。図2の地球に、夕方の側と明け方の側を直して書く → 日がしずんだあと西に見える金星は、夕方の側にあるcと決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>金星は地球より内側を回るので、夕方の西の空か明け方の東の空にしか見えない。太陽と同じ方向（b・d）にあると見えない。</li>
-    <li>普通の天体望遠鏡では、<b>上下左右が逆</b>になった像が見える。</li>
+  <h3>発芽の条件と、成長の条件</h3>
+  <ul class="pt">
+    <li><b>発芽</b>するとき → <b>適度な温度・空気・水</b>の3つ</li>
+    <li>発芽したあと、成長するとき → 上の3つに加えて、光・肥料分</li>
   </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>図2は地球の公転の向きが左回り。地球の自転も同じ向きなので、太陽に向いた左側が昼、下側が夕方、右側が真夜中、上側が明け方になる。
-      <svg viewBox="0 0 360 240" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" font-size="11" font-family="sans-serif">
-  <line x1="20" y1="120" x2="345" y2="120" stroke="#999" stroke-width="1"/>
-  <circle cx="120" cy="120" r="70" fill="none" stroke="#222" stroke-dasharray="3 3"/>
-  <circle cx="120" cy="120" r="14" fill="#ffe0b2" stroke="#222"/>
-  <text x="120" y="124" text-anchor="middle">太陽</text>
-  <line x1="120" y1="120" x2="169.5" y2="169.5" stroke="#1565c0" stroke-dasharray="4 3" stroke-width="1.5"/>
-  <line x1="230" y1="120" x2="169.5" y2="169.5" stroke="#d32f2f" stroke-width="2"/>
-  <circle cx="169.5" cy="70.5" r="5" fill="#fff" stroke="#999"/><text x="176" y="66" fill="#777">a</text>
-  <circle cx="190" cy="120" r="5" fill="#fff" stroke="#999"/><text x="193" y="110" fill="#777">b</text>
-  <circle cx="50" cy="120" r="5" fill="#fff" stroke="#999"/><text x="38" y="112" fill="#777">d</text>
-  <circle cx="169.5" cy="169.5" r="7" fill="#555" stroke="#222"/>
-  <path d="M164.55,174.45 A7,7 0 0 1 174.45,164.55 Z" fill="#fff" stroke="#222"/>
-  <text x="150" y="192" fill="#d32f2f" font-weight="bold">c</text>
-  <circle cx="230" cy="120" r="9" fill="#fff" stroke="#222"/>
-  <path d="M230,111 A9,9 0 0 1 230,129 Z" fill="#555"/>
-  <circle cx="234.5" cy="127.8" r="3" fill="#d32f2f"/>
-  <text x="243" y="116">地球</text>
-  <text x="240" y="146" fill="#d32f2f">午後8時の</text>
-  <text x="240" y="159" fill="#d32f2f">ひろしくん</text>
-  <text x="200" y="22" fill="#1565c0">上側＝明け方に見える側</text>
-  <text x="200" y="230" fill="#1565c0">下側＝夕方に見える側</text>
-  <text x="182" y="186" fill="#d32f2f">およそ90度</text>
-</svg></li>
-    <li>午後8時のひろしくんから見えるのは、夕方の側にあるcの金星だけ → 図2はc。aは明け方の側、bとdは太陽と同じ方向。</li>
-    <li>cでは、太陽―金星―地球のつくる角が<b>およそ90度</b>。金星は太陽に向いた側だけが光るので、地球からはちょうど半分が光って見える。肉眼では右半分が光る。</li>
-    <li>声教の解説は、望遠鏡では上下左右が逆になるので左半分が光る形、として図3はウを選んでいる。</li>
-  </ol>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:24%">選択肢</th><th style="width:69%">発芽に必要か</th></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ア　適度な温度</b></td><td>寒すぎても暑すぎても発芽しないよ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>イ　空気</b></td><td>種子も呼吸をするので、空気（酸素）が要るよ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ウ　水</b></td><td>かわいたままの種子は発芽しないよ。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　土</td><td>しめらせただっし綿の上でも発芽する。土は条件ではないよ。</td></tr>
+  <tr><td class="c ng">×</td><td>オ　肥料分</td><td>発芽には、種子の中にたくわえた養分を使う。肥料分が要るのは、正しくは発芽したあとの成長のときだよ。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　光発芽種子は光も必要とする特別な種子。でも、ここで聞いているのは「植物が発芽するため」のふつうの条件なので、3つだけを選ぼう。</div>
+</section>
+
+<section class="card sg">
+  <h2><span class="qid">3 問2</span> 赤色光と赤外線の実験からいえること <span class="type">B・3点（完答）｜条件のくらべ方</span></h2>
+  <div class="ans">答え：ア・オ</div>
+  <h3>【実験4】を「最初の光」と「最後の光」で整理</h3>
+  <table><tr><th style="width:16%">条件</th><th style="width:28%">最初の光</th><th style="width:28%">最後の光</th><th style="width:28%">結果</th></tr>
+  <tr><td>1</td><td>赤色光</td><td>赤外線</td><td>発芽しない</td></tr>
+  <tr class="hit"><td>2</td><td>赤外線</td><td><b>赤色光</b></td><td><b>発芽</b></td></tr>
+  <tr class="hit"><td>3</td><td>赤色光</td><td><b>赤色光</b></td><td><b>発芽</b></td></tr>
+  <tr><td>4</td><td>赤外線</td><td>赤外線</td><td>発芽しない</td></tr></table>
+  <p>条件3と4は、間にもう1回ちがう光を当てている（条件3は赤外線、条件4は赤色光）。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:33%">選択肢</th><th style="width:60%">なぜ○か・どこがちがうか</th></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ア　発芽には赤色光が必要</b></td><td>【実験1】暗所では発芽しない。【実験2】赤色光で発芽。【実験3】赤外線では発芽しない。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　発芽には赤外線が必要</td><td>【実験3】で、赤外線を当てても発芽しなかった。正しくは「赤色光が必要」。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　どんな色の光でもよい</td><td>赤外線では発芽しないので、どんな光でもよいとはいえない。正しくは「赤色光のとき」。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　初めに当てた光の色で決まる</td><td>条件1と3は、初めが同じ赤色光なのに結果が分かれた。正しくは「最後に当てた光」。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>オ　最後に当てた光の色で決まる</b></td><td>最後が赤色光の条件2・3は発芽し、最後が赤外線の条件1・4は発芽しない。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　「すべて」選ぶ問だよ。オを見つけて安心して、アを入れ忘れないようにしよう。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　2つの条件で結果が分かれたら、<b>ちがう所</b>が原因の候補。同じ所（条件1と3の最初の光など）は原因にならないよ。</div>
+</section>
+
+<section class="card sg">
+  <h2><span class="qid">3 問3</span> もやしの伸び方と因子A・Bのはたらき <span class="type">B・3点（完答）｜変異体のくらべ方</span></h2>
+  <div class="ans">答え：ア・イ・オ</div>
+  <h3>図表を「因子があるか・無いか」で整理</h3>
+  <table><tr><th style="width:22%">植物</th><th style="width:21%">因子</th><th style="width:19%">暗所</th><th style="width:19%">赤色光</th><th style="width:19%">赤外線</th></tr>
+  <tr><td>通常</td><td>A有・B有</td><td>伸びる</td><td>伸びない</td><td>伸びない</td></tr>
+  <tr><td>変異体A</td><td>A無・B有</td><td>伸びる</td><td>伸びない</td><td><b>伸びる</b></td></tr>
+  <tr><td>変異体B</td><td>A有・B無</td><td>伸びる</td><td><b>伸びる</b></td><td>伸びない</td></tr>
+  <tr><td>二重変異体</td><td>A無・B無</td><td>伸びる</td><td><b>伸びる</b></td><td><b>伸びる</b></td></tr></table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:36%">選択肢</th><th style="width:57%">なぜ○か・どこがちがうか</th></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ア　因子Aは赤外線を受けて、伸びをおさえる</b></td><td>赤外線では、Aを失った変異体A・二重変異体だけが伸びた。Aがあると伸びない。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>イ　因子Bは赤色光を受けて、伸びをおさえる</b></td><td>赤色光では、Bを失った変異体B・二重変異体だけが伸びた。Bがあると伸びない。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　因子Aは赤外線を受けて、伸びを進める</td><td>向きが逆。Aを持つ通常・変異体Bは、赤外線で伸びなかった。正しくは「おさえる」。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　因子Bは赤色光を受けて、伸びを進める</td><td>向きが逆。Bを持つ通常・変異体Aは、赤色光で伸びなかった。正しくは「おさえる」。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>オ　光が当たらないと長くなる</b></td><td>暗所では4つとも伸びた。</td></tr>
+  <tr><td class="c ng">×</td><td>カ　光が当たると長くなる</td><td>光を当てると、伸びない植物が出てくる。正しくは「光が当たらないと長くなる」。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　選択肢の「抑制」はおさえること、「促進」は進めること。因子を<b>失った</b>植物が伸びたのだから、因子は伸びを<b>おさえる</b>役目だよ。「伸びる＝因子がはたらいている」と向きを逆にしないこと。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　ある因子を失った植物だけがちがう結果になれば、その因子がその結果にかかわっているよ。</div>
+</section>
+
+<section class="card sg">
+  <h2><span class="qid">3 問4</span> 葉の色を決めているのは何？ <span class="type">B・3点（完答）｜変異体のくらべ方</span></h2>
+  <div class="ans">答え：エ・カ</div>
+  <h3>育てた光と葉の色（表の「葉が黄色」の行）</h3>
+  <table><tr><th style="width:24%">育てた所</th><th style="width:38%">葉が黄色の植物</th><th style="width:38%">わかること</th></tr>
+  <tr><td>暗所</td><td>すべて</td><td>4つとも黄色</td></tr>
+  <tr class="hit"><td><b>赤色光</b></td><td>当てはまるものはない</td><td><b>4つとも緑色</b>（因子を失った変異体も）</td></tr>
+  <tr><td>赤外線</td><td>すべて</td><td>4つとも黄色</td></tr></table>
+  <p>どの光でも、4つの植物で葉の色が分かれていないね。だから、葉の色を決めるのは因子ではなく<b>光</b>だよ。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:36%">選択肢</th><th style="width:57%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　因子Aによって葉を緑にできる</td><td>赤色光では、Aを失った変異体A・二重変異体も緑色。Aが無くても緑になる。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　因子Bによって葉を緑にできる</td><td>赤色光では、Bを失った変異体B・二重変異体も緑色。Bが無くても緑になる。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　因子AとBは葉を黄色にする</td><td>AもBも失った二重変異体も、暗所・赤外線で黄色。因子が黄色にしているのではない。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>エ　因子AとBは葉の色に関係がない</b></td><td>因子があっても無くても、葉の色は同じになった。</td></tr>
+  <tr><td class="c ng">×</td><td>オ　赤外線に当たると黄色になる</td><td>光の無い暗所でも黄色。正しくは「赤外線では緑色に<b>ならなかった</b>」だけ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>カ　赤色光に当たると緑色になる</b></td><td>暗所と赤外線では黄色、赤色光のときだけ緑色。</td></tr></table>
+  <div class="memo know"><b class="t">つながる知識</b>　暗い所で育てたもやしは黄色。光に当たると緑色になるよ。この実験では、その光が赤色光だとわかるね。</div>
+</section>
+
+<section class="card sg">
+  <h2><span class="qid">4 問1</span> 1時間後、金星と火星はどちらへ動く？ <span class="type">A・2点（完答）｜星の動く向き</span></h2>
+  <div class="ans">答え：金星…ウ・火星…イ</div>
+  <ul class="pt"><li>火星や金星も、太陽や星と同じように<b>東からのぼり、南の空高くを通って、西にしずむ</b>（地球の自転による見かけの動き）。</li>
+  <li>図1は南を向いた図。<b>左が東・右が西</b>だから、どの星も左から右へ進む。</li>
+  <li>南より東側にある星は上がりながら、西側にある星は下がりながら進む。</li></ul>
+  <h3 class="sel">矢印を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:28%">矢印</th><th style="width:65%">当てはまる星</th></tr>
+  <tr><td class="c ng">×</td><td>ア　左上（東へ・上へ）</td><td>どちらもちがう。星は西から東へはもどらないよ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>イ　右上（西へ・上へ）</b></td><td><b>火星</b>。南東の空にあるので、これから南の高い所へ向かう。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ウ　右下（西へ・下へ）</b></td><td><b>金星</b>。西の空にあるので、これからしずんでいく。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　左下（東へ・下へ）</td><td>どちらもちがう。東へもどる動きはないよ。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　図1は南向きなので、東が左・西が右。北を上にした地図と左右を取りちがえないこと。答えは「金星・火星」の順に書くよ。</div>
+</section>
+
+<section class="card sg">
+  <h2><span class="qid">4 問2図2・問2図3</span> 午後8時に見えた金星の位置と形 <span class="type">A/B・2点＋2点｜金星の満ち欠け</span></h2>
   <div class="ans">答え：c（図2）・ウ（図3）</div>
-  <div class="tip">コツ：問題文のただし書き「ア〜クの向きは肉眼で見たときと同じ方向になるようにえがかれている」をそのまま読むと、右半分が光るエとも読める。声教の解答はウ。どちらで考えても、決め手は「cでは半分が光り、肉眼で光って見えるのは太陽のある右側」。</div>
+  <p>図2は公転が左回り。地球の自転も同じ向きなので、地球の<b>下側が夕方</b>、右側が真夜中、<b>上側が明け方</b>になるよ。</p>
+  <svg class="fig" viewBox="0 0 350 215" width="80mm" font-size="11">
+    <line x1="20" y1="110" x2="335" y2="110" stroke="#000" stroke-width="0.5"/>
+    <circle cx="120" cy="110" r="70" fill="none" stroke="#000" stroke-dasharray="3 3"/>
+    <circle cx="120" cy="110" r="14" fill="#fff" stroke="#000"/>
+    <text x="120" y="114" text-anchor="middle">太陽</text>
+    <line x1="120" y1="110" x2="169.5" y2="159.5" stroke="#1a6fb5" stroke-dasharray="4 3"/>
+    <line x1="234.5" y1="117.8" x2="169.5" y2="159.5" stroke="#d40000" stroke-width="1.5"/>
+    <circle cx="169.5" cy="60.5" r="4" fill="#fff" stroke="#000"/><text x="177" y="57">a</text>
+    <circle cx="190" cy="110" r="4" fill="#fff" stroke="#000"/><text x="194" y="103">b</text>
+    <circle cx="50" cy="110" r="4" fill="#fff" stroke="#000"/><text x="36" y="103">d</text>
+    <circle cx="169.5" cy="159.5" r="6" fill="#d40000" stroke="#000"/><text x="152" y="180" fill="#d40000">c</text>
+    <circle cx="230" cy="110" r="9" fill="#fff" stroke="#000"/>
+    <circle cx="234.5" cy="117.8" r="3" fill="#d40000"/>
+    <text x="244" y="106">地球</text>
+    <text x="242" y="134" fill="#d40000">午後8時の人</text>
+    <text x="205" y="22" fill="#1a6fb5">上側＝明け方に見える</text>
+    <text x="205" y="205" fill="#1a6fb5">下側＝夕方に見える</text>
+    <text x="180" y="176" fill="#d40000">およそ90度</text>
+  </svg>
+  <h3 class="sel">図2　a〜dを1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:10%"></th><th style="width:83%">午後8時に見えるか</th></tr>
+  <tr><td class="c ng">×</td><td>a</td><td>明け方の側。見えるのは日の出前の東の空だよ。</td></tr>
+  <tr><td class="c ng">×</td><td>b</td><td>太陽と地球の間。太陽と同じ方向なので見えない。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>c</b></td><td><b>夕方の側</b>。日がしずんだあとの西の空に見える。</td></tr>
+  <tr><td class="c ng">×</td><td>d</td><td>太陽の向こう側。太陽と同じ方向なので見えない。</td></tr></table>
+  <h3 class="sel">図3　ア〜クを1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:30%">形</th><th style="width:63%">cの金星とくらべると</th></tr>
+  <tr><td class="c ng">×</td><td>ア　左が細く光る</td><td>細い形は、cよりもbに近い所（地球に近い所）のとき。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　右が細く光る</td><td>アと同じで、細すぎる。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ウ　左半分が光る</b></td><td>cは太陽―金星―地球の角がおよそ90度なので<b>半分</b>が光る。肉眼では太陽のある右側。ふつうの天体望遠鏡は<b>上下左右が逆</b>に見えるので左半分。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　右半分が光る</td><td>肉眼で見たときの向き。望遠鏡では左右が逆になる。</td></tr>
+  <tr><td class="c ng">×</td><td>オ　半分より太い（左寄り）</td><td>太い形は、cよりもdに近い所（地球から遠い所）のとき。</td></tr>
+  <tr><td class="c ng">×</td><td>カ　半分より太い（右寄り）</td><td>オと同じで、太すぎる。</td></tr>
+  <tr><td class="c ng">×</td><td>キ　まん丸</td><td>光る面を正面から見るのは、dのあたりのとき。</td></tr>
+  <tr><td class="c ng">×</td><td>ク　見えない</td><td>見えないのは、太陽と同じ方向のb・dのとき。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　ただし書き「ア〜クの向きは肉眼で見たときと同じ方向」をそのまま読むと、右半分のエとも読める。解答はウ（望遠鏡で逆になると考える）。どちらでも決め手は「cでは半分が光り、肉眼で光って見えるのは太陽のある右側」だよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">4 問3</span> 図4の×の日の金星 <span class="type">B・2点｜グラフの読み取り</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品はグラフの正体「<b>金星の出，金星の入り，日の出，日の入りの時刻</b>」と×の線。×の線上で●（金星の出）と○（日の出）の上下に丸 → どちらが先にのぼるかで、明け方か夕方かが決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>金星は地球より太陽に近い軌道を回るので、<b>日の入り後の西の空</b>（よいの明星）か、<b>日の出前の東の空</b>（明けの明星）に見える。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>図4はたて軸の上ほど早い時刻。×の線上では●（金星の出）が○（日の出）より上にある（声教の読みでは金星の出は4時ごろ、日の出は6時ごろ）→ 金星は太陽より先にのぼる。</li>
-    <li>太陽より先にのぼった金星は、日の出前の東の空に見える → <b>ア</b>。西の空（イ）は、のぼったばかりの星が見える方向ではない。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">4 問3</span> 図4の×の日、金星はいつ・どこに見えた？ <span class="type">B・2点｜グラフの読み取り</span></h2>
   <div class="ans">答え：ア</div>
+  <h3>金星が見える2つの場合</h3>
+  <table><tr><th style="width:24%">よび名</th><th style="width:38%">金星の出・入り</th><th style="width:38%">見える時と方角</th></tr>
+  <tr class="hit"><td><b>明けの明星</b></td><td>太陽より<b>早い</b></td><td><b>日の出前の東の空</b></td></tr>
+  <tr><td>よいの明星</td><td>太陽より遅い</td><td>日の入り後の西の空</td></tr></table>
+  <p>図4はたて軸の<b>上ほど早い時刻</b>。×の線の上では、●（金星の出）が○（日の出）より上にある（金星の出は4時ごろ、日の出は6時ごろ）。金星が太陽より先にのぼるので、明けの明星だよ。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:36%">選択肢</th><th style="width:57%">なぜ○か・どこがちがうか</th></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ア　日の出前に、東の空</b></td><td>太陽より先に東からのぼり、日の出まで東の空に見える。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　日の出前に、西の空</td><td>のぼったばかりの金星は東の空にある。正しくは「東の空」。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　日の入り後に、東の空</td><td>×の日は▲（金星の入り）も△（日の入り）より上で、金星が先にしずむ。日の入り後には見えない。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　日の入り後に、西の空</td><td>よいの明星の見え方。金星が太陽よりあとにしずむ日のことで、×の日は逆。</td></tr></table>
+  <div class="memo know"><b class="t">つながる知識</b>　金星は地球より太陽に近い所を回るので、太陽から大きくはなれて見えることがない。だから真夜中には見えず、明け方の東か夕方の西だけに見えるよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">4 問4</span> 金星の太陽面通過 <span class="type">B・2点｜グラフの読み取り</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品は「<b>太陽の表面を金星が通過</b>」。金星と太陽が同じ方向に重なる日なので、●と○、▲と△が<b>入れかわる線</b>に丸 → 入れかわる向きでA〜Dから1つに決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>惑星の公転速度（一定時間に公転する角度）は内側ほど速い。金星は地球より速いので、太陽の前を<b>東から西の向き</b>に動いて見える。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>通過の前と後で、金星と太陽の位置関係を整理する。
-      <table><tr><th></th><th>通過の直前</th><th>通過の直後</th></tr>
-      <tr><td>金星の位置</td><td>太陽より東側</td><td>太陽より西側</td></tr>
-      <tr><td>金星の出・入り</td><td>太陽より遅い</td><td>太陽より早い</td></tr></table></li>
-    <li>グラフでは、直前に●が○より下・▲が△より下、直後に●が○より上・▲が△より上になる線をさがす → <b>C</b>。</li>
-    <li>Aでも●と○が入れかわるが、向きが逆（太陽より早い→遅い）。落としやすい所: 重なる線を見つけたら、入れかわる向きまで確かめること。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">4 問4</span> 金星が太陽の前を通ったのはいつ？ <span class="type">B・2点｜グラフの読み取り</span></h2>
   <div class="ans">答え：C</div>
+  <p>太陽の表面を通るとき、金星は太陽と同じ方向に重なる。だから、出・入りの時刻が太陽と<b>入れかわる線</b>をさがすよ。金星は地球より速く公転する（内側の惑星ほど速い）ので、太陽の前を<b>東から西へ</b>動いて見える。</p>
+  <h3>通過の前と後</h3>
+  <table><tr><th style="width:28%"></th><th style="width:36%">通過の直前</th><th style="width:36%">通過の直後</th></tr>
+  <tr><td>金星の位置</td><td>太陽より東側</td><td>太陽より西側</td></tr>
+  <tr><td>金星の出・入り</td><td>太陽より遅い（●▲が下）</td><td>太陽より早い（●▲が上）</td></tr></table>
+  <h3 class="sel">A〜Dを1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:8%"></th><th style="width:85%">グラフの●と○、▲と△</th></tr>
+  <tr><td class="c ng">×</td><td>A</td><td>入れかわるが、向きが逆（太陽より早い → 遅い）。金星が太陽の<b>向こう側</b>を通るときだよ。</td></tr>
+  <tr><td class="c ng">×</td><td>B</td><td>●▲が○△より大きく下。金星が太陽からはなれて、よいの明星として見えるころ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>C</b></td><td>●▲が、下（太陽より遅い）から<b>上（太陽より早い）</b>へ入れかわる。</td></tr>
+  <tr><td class="c ng">×</td><td>D</td><td>●▲が○△より大きく上。金星が太陽からはなれて、明けの明星として見えるころ。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　A〜Dのうち、線が重なる所はAとCの2つある。重なる線を見つけたら、<b>入れかわる向き</b>まで確かめよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">4 問5</span> 天動説で見えない金星の形 <span class="type">C・3点（完答）｜模型で考える</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品はただし書きの「<b>太陽と金星軌道の公転周期が等しい</b>」。図5を「金星はいつも地球と太陽の間」と直して書く → 光る側がいつも地球の反対を向くので、見える形が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>金星は太陽に照らされた側だけが光る。地球から光る側が多く見えるほど、丸に近い形になる。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>公転周期が等しいので、地球から見た太陽と金星は<b>いつも同じ方向</b>。金星は太陽と地球の間を回るだけになる。
-      <svg viewBox="0 0 360 230" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" font-size="11" font-family="sans-serif">
-  <line x1="180" y1="200" x2="180" y2="40" stroke="#1565c0" stroke-dasharray="4 3"/>
-  <circle cx="180" cy="30" r="14" fill="#ffe0b2" stroke="#222"/>
-  <text x="200" y="34">太陽</text>
-  <circle cx="180" cy="105" r="32" fill="none" stroke="#222" stroke-dasharray="3 3"/>
-  <circle cx="180" cy="73" r="7" fill="#555" stroke="#222"/><path d="M173,73 A7,7 0 0 1 187,73 Z" fill="#fff" stroke="#222"/>
-  <circle cx="148" cy="105" r="7" fill="#555" stroke="#222"/><path d="M141,105 A7,7 0 0 1 155,105 Z" fill="#fff" stroke="#222"/>
-  <circle cx="212" cy="105" r="7" fill="#555" stroke="#222"/><path d="M205,105 A7,7 0 0 1 219,105 Z" fill="#fff" stroke="#222"/>
-  <circle cx="180" cy="137" r="7" fill="#555" stroke="#222"/><path d="M173,137 A7,7 0 0 1 187,137 Z" fill="#fff" stroke="#222"/>
-  <text x="224" y="100">金星（どの位置でも</text>
-  <text x="224" y="114">光る側は太陽を向く）</text>
-  <circle cx="180" cy="205" r="10" fill="#fff" stroke="#222"/>
-  <text x="196" y="209">地球</text>
-  <text x="20" y="160" fill="#d32f2f">地球から見えるのは</text>
-  <text x="20" y="174" fill="#d32f2f">金星のかげの側が中心</text>
-  <text x="20" y="188" fill="#d32f2f">→ 細い形か、見えない</text>
-</svg></li>
-    <li>光る側は太陽を向き、地球からはかげの側が中心に見える → 見えないか、細く光った形（ア・イ・ク）だけ。</li>
-    <li>半分以上が光った形（ウ・エ・オ・カ・キ）は観測できない。実際にはこれらが見えたので、天動説では説明できない。落としやすい所: 半月の形（ウ・エ）も入れること。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">4 問5</span> 天動説だと見えないはずの金星の形 <span class="type">C・3点（完答）｜模型で考える</span></h2>
   <div class="ans">答え：ウ・エ・オ・カ・キ</div>
+  <p>ただし書きの「太陽と金星軌道の公転周期が等しい」から、図5では地球から見た太陽と金星が<b>いつも同じ方向</b>。金星はいつも<b>地球と太陽の間</b>にあることになるよ。</p>
+  <svg class="fig" viewBox="0 0 300 200" width="62mm" font-size="11">
+    <line x1="150" y1="178" x2="150" y2="36" stroke="#1a6fb5" stroke-dasharray="4 3"/>
+    <circle cx="150" cy="24" r="13" fill="#fff" stroke="#000"/><text x="168" y="28">太陽</text>
+    <circle cx="150" cy="95" r="30" fill="none" stroke="#000" stroke-dasharray="3 3"/>
+    <circle cx="150" cy="65" r="5" fill="#d40000"/><circle cx="120" cy="95" r="5" fill="#d40000"/><circle cx="180" cy="95" r="5" fill="#d40000"/><circle cx="150" cy="125" r="5" fill="#d40000"/>
+    <text x="190" y="92" fill="#d40000">金星（光る面は</text><text x="190" y="106" fill="#d40000">いつも太陽の側）</text>
+    <circle cx="150" cy="185" r="9" fill="#fff" stroke="#000"/><text x="165" y="189">地球</text>
+  </svg>
+  <h3 class="sel">ア〜キを1つずつ見ると（観測できないもの＝×をさがす）</h3>
+  <table><tr><th style="width:7%"></th><th style="width:33%">形</th><th style="width:60%">天動説（図5）では</th></tr>
+  <tr><td class="c ok">○</td><td>ア　左が細く光る</td><td>観測<b>できる</b>。地球からは、かげの面が中心に見えるので細い形になる。</td></tr>
+  <tr><td class="c ok">○</td><td>イ　右が細く光る</td><td>観測<b>できる</b>。アと同じ。</td></tr>
+  <tr class="hit"><td class="c ng">×</td><td><b>ウ　左半分が光る</b></td><td>観測できない。光る面を半分も見られる位置に、金星が来ない。</td></tr>
+  <tr class="hit"><td class="c ng">×</td><td><b>エ　右半分が光る</b></td><td>観測できない。ウと同じ。</td></tr>
+  <tr class="hit"><td class="c ng">×</td><td><b>オ　半分より太い（左寄り）</b></td><td>観測できない。金星が太陽より遠くに行かないと見えない形。</td></tr>
+  <tr class="hit"><td class="c ng">×</td><td><b>カ　半分より太い（右寄り）</b></td><td>観測できない。オと同じ。</td></tr>
+  <tr class="hit"><td class="c ng">×</td><td><b>キ　まん丸</b></td><td>観測できない。金星が太陽の向こう側にあるときの形。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　半月の形（ウ・エ）も入れること。実際にはウ〜キの形も見えたので、天動説では説明できず、地動説の強い証拠になったよ。</div>
 </section>
 </div>
