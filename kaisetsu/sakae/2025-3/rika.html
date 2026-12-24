@@ -10,171 +10,237 @@
   <p>取り方：<b>大問1は「抵抗を数にする」だけで全問が1本の計算になる</b>。大問2は知識問題が多いので短時間で片づける。問4（中和でできる水の特徴）は選択肢5つすべてに○×をつける問で、水だと気づけば手を付ける価値がある。</p>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問1</span> 電球2個の直列 <span class="type">A・2点｜回路と電流</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>電球および電池はすべて同じもの</b>」。電球1個の抵抗を1と書き直す → 図2は1本道に電球2個＝抵抗2なので、電流は図1の半分と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>電池が同じなら、流れる電流は回路全体の抵抗に反比例する（電流＝1÷抵抗）。直列は抵抗をたし算する。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>図1：抵抗1 → 電球Aの電流を1とする。</li>
-    <li>図2：電球B・Cは1本道（直列）→ 抵抗1＋1＝2 → 電流は1÷2＝<b>0.5</b>。</li>
-    <li>落としやすい所：直列の電球はどれも同じ電流。Bだけ・Cだけで考えない。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問1</span> 直列の電球Bの電流はAの何倍？ <span class="type">A・2点｜回路と電流</span></h2>
   <div class="ans">答え：ア</div>
+<h3>わかっていること</h3>
+  <ul class="pt"><li>電球と電池はすべて同じもの。電球1個の電流の流れにくさ（抵抗）を <b>1</b> とおく。</li><li>図1は電球Aが1個 → 抵抗1。このときの電流を <b>1</b> とする。</li><li>図2は電球B・Cが1本道につながっている（<b>直列</b>）。</li></ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st"><li>直列の抵抗は、たし算で出す。<span class="eq">1 ＋ 1 ＝ 2</span></li><li>電池が同じなら、電流は抵抗に反比例する。<span class="eq">1 ÷ 2 ＝ 0.5</span></li><li>直列ではどの電球にも同じ電流が流れるから、電球Bの電流は <b>0.5倍</b>。</li></ol>
+  <table><tr><th style="width:7%"></th><th style="width:22%">選択肢</th><th style="width:71%">なぜ○か・どこがちがうか</th></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ア　0.5倍</b></td><td>抵抗が2倍になるので、電流は半分だよ。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　1倍</td><td>図1と同じ、と考えた数。正しくは、電球が2個ならんで流れにくくなるので半分。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　1.5倍</td><td>直列で電流がふえることはないよ。正しくは0.5倍。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　2倍</td><td>「電球が2個だから2倍」は逆。2倍になるのは抵抗で、電流は半分。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　直列の電球は、Bだけ・Cだけで考えないこと。1本道にならんだ電球を<b>全部たして</b>から電流を出そう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問2</span> 電球2個の並列 <span class="type">A・2点｜回路と電流</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は図3の「<b>電球D</b>」が電池から別の道で「<b>電球E</b>」と並ぶ形。並列なら1個ずつが電池に直接つながったのと同じ → 電球Dの電流は電球Aと等しい。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>並列につないだ電球には、それぞれ電池1個分の電圧がかかる。だから1個ずつの電流は電球1個だけの回路と同じ。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>電球Dを通る道には電球がD1個だけ → 電流は図1の電球Aと同じ<b>1倍</b>。</li>
-    <li>落としやすい所：電池から出る電流（D＋E＝2）と、電球D1個の電流（1）を取りちがえない。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問2</span> 並列の電球Dの電流はAの何倍？ <span class="type">A・2点｜回路と電流</span></h2>
   <div class="ans">答え：イ</div>
+<h3>わかっていること</h3>
+  <ul class="pt"><li>図3は、電球Dと電球Eが別べつの道にある（<b>並列</b>）。</li><li>並列の電球には、それぞれ電池1個分の電圧（電流を流そうとするはたらき）がそのままかかる。</li></ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st"><li>電球Dの道にある電球は、D1個だけ。抵抗は <span class="eq">1</span></li><li>電球Dの電流は <span class="eq">1 ÷ 1 ＝ 1</span>　→　図1の電球Aと同じ <b>1倍</b>。</li><li>電球Eにも1流れるので、電池から出る電流は <span class="eq">1 ＋ 1 ＝ 2</span>（問3で使う）</li></ol>
+  <table><tr><th style="width:7%"></th><th style="width:22%">選択肢</th><th style="width:71%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　0.5倍</td><td>「電池の電流1を、DとEで半分ずつ分ける」と考えた数。正しくは、電池から2出て、1ずつに分かれる。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>イ　1倍</b></td><td>Dは、電池に1個だけつないだのと同じ。だからAと同じだよ。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　1.5倍</td><td>並列の電球1個の電流は、1個だけのときと変わらない。正しくは1倍。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　2倍</td><td>これは<b>電池から出る電流</b>（D＋E）の数。聞かれているのは電球D1個の電流で、1倍。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　「電球1個に流れる電流」と「電池から出る電流」は別のもの。並列では、電池から出る電流は<b>合計</b>になるよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問3</span> 電池が早く消耗する順 <span class="type">A・2点｜電池の長もち</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>電池から流れる電流が大きいほど</b>」「<b>消耗は早く</b>」。電球の電流ではなく電池から出る電流に直して書く → A＝1、B＝0.5、D＝2 を並べれば順番が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>電池から出る電流が大きいほど、電池は早く使い切られる。並列は電池から出る電流が合計になる。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>図1の電池の電流＝1、図2＝0.5（問1）、図3＝D1＋E1＝<b>2</b>。</li>
-    <li>電流が大きいほど早く消える → D（2）→ A（1）→ B（0.5）。</li>
-    <li>落としやすい所：電球Dの電流（1）だけ見ると「A＝D」と考えてキを選んでしまう。聞かれているのは電池の電流。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問3</span> あかりが早く消える順（A・B・D） <span class="type">A・2点｜電池の長もち</span></h2>
   <div class="ans">答え：オ</div>
+<h3>電池から出る電流をくらべる</h3>
+  <table><tr><th style="width:16%">回路</th><th style="width:34%">電池から出る電流</th><th style="width:50%">電池のへり方</th></tr>
+  <tr><td>図1（電球A）</td><td>1</td><td>2番目に早い</td></tr>
+  <tr><td>図2（電球B）</td><td>0.5（問1）</td><td>いちばんおそい＝長もち</td></tr>
+  <tr class="hit"><td>図3（電球D）</td><td>D 1 ＋ E 1 ＝ <b>2</b></td><td><b>いちばん早い</b></td></tr>
+  </table>
+  <p>電池から出る電流が大きいほど、電池は早く使い切られる。だから消える順は <b>D → A → B</b>。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:22%">選択肢</th><th style="width:71%">どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　A→B→D</td><td>Dが最後になっている。正しくは、Dの電池は電流2でいちばん早い。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　A→D→B</td><td>Aが最初になっている。正しくは、D（2）のほうがA（1）より早い。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　B→A→D</td><td>長もちする順（おそい順）になっている。聞かれているのは短い順。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　B→D→A</td><td>Bが最初になっている。正しくは、Bの電池は電流0.5でいちばん長もち。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>オ　D→A→B</b></td><td>電池の電流が 2 → 1 → 0.5 の順。大きい順にならんでいるね。</td></tr>
+  <tr><td class="c ng">×</td><td>カ　D→B→A</td><td>AとBが逆。正しくは、A（1）のほうがB（0.5）より早い。</td></tr>
+  <tr><td class="c ng">×</td><td>キ　A＝D→B</td><td>電球1個の電流（AもDも1）でくらべた答え。正しくは、電池の電流でくらべるのでDは2。</td></tr>
+  <tr><td class="c ng">×</td><td>ク　B→A＝D</td><td>キと同じ取りちがえのうえに、Bを最初にしている。</td></tr>
+  <tr><td class="c ng">×</td><td>ケ　A＝B＝D</td><td>電池が同じなら同時、と考えた答え。正しくは、出ていく電流がちがうので時間もちがう。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　電球Dの電流（1）だけを見ると「A＝D」と考えて、キを選んでしまう。問題文の「<b>電池から流れる電流</b>が大きいほど」に合わせて、電池の電流でくらべよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問4</span> 並列パーツ2つを直列 <span class="type">A・2点｜合成抵抗</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は求めるもの「<b>電池から流れる電流</b>」と、図4のF・G、H・Iがそれぞれ並列の組になっている形。1組の抵抗を0.5に直して図に書く → <b>0.5の組が2つ直列で抵抗1</b>、電流は図1と同じになる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>同じ電球2個の並列は、抵抗が1個の半分（0.5）になる。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>F・Gの組＝0.5、H・Iの組＝0.5。2組は1本道でつながる → 0.5＋0.5＝1。</li>
-    <li>電池から流れる電流＝1÷1＝<b>1倍</b>。</li>
-    <li>落としやすい所：電球が4個あるから電流が大きい（小さい）と見た目で決めない。抵抗を数にしてから比べる。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問4</span> 並列の組2つを直列にした回路の電流 <span class="type">A・2点｜合成抵抗</span></h2>
   <div class="ans">答え：イ</div>
+<h3>わかっていること</h3>
+  <ul class="pt"><li>図4は、F・Gの並列の組と、H・Iの並列の組が、1本道でつながっている。</li><li>同じ電球2個の並列は、道が2本になるので、抵抗は1個の半分（<b>0.5</b>）。</li><li>聞かれているのは「<b>電池から流れる電流</b>」。</li></ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st"><li>F・Gの組の抵抗は <span class="eq">1 ÷ 2 ＝ 0.5</span>　H・Iの組も <span class="eq">0.5</span></li><li>2つの組は直列だから、たす。<span class="eq">0.5 ＋ 0.5 ＝ 1</span></li><li>電池から流れる電流は <span class="eq">1 ÷ 1 ＝ 1</span>　→　図1の電球Aと同じ <b>1倍</b>。</li></ol>
+  <table><tr><th style="width:7%"></th><th style="width:22%">選択肢</th><th style="width:71%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　0.5倍</td><td>電球2個の直列（図2）と同じに見た数。正しくは、1組が0.5なので全体の抵抗は1。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>イ　1倍</b></td><td>全体の抵抗が1で、電球1個のときと同じになるよ。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　1.5倍</td><td>抵抗0.5を2つたすと1。1.5にはならないよ。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　2倍</td><td>並列の組が1つだけ（図3）のときの数。正しくは、同じ組がもう1つ直列に入るので半分の1倍。</td></tr>
+  </table>
+  <p class="def"><b>確かめ</b>＝電池から1出て、F・Gで0.5ずつに分かれ、また1にまとまって、H・Iで0.5ずつに分かれる。どの電球も0.5だよ。</p>
+  <div class="memo"><b class="t">ここに注意</b>　「電球が4個もあるから電流は大きい（小さい）」と見た目で決めないこと。抵抗を数にしてからくらべよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問5</span> 電球Nを外したときの電球J <span class="type">B・2点｜合成抵抗の変化</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>電球Nを取り外して</b>」。M・N・Oの3個並列が、M・Oの2個並列に変わると書き直す → 3個並列（1/3）より2個並列（1/2）の方が抵抗が大きく、全体の電流が減る。分数の計算に慣れていれば手を付ける。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>同じ電球の並列は、n個なら抵抗が1/n。並ぶ電球が減るほど抵抗は大きくなる。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>図5は J（1）→ K・Lの並列（1/2）→ M・N・Oの並列（1/3）が1本道。</li>
-    <li>外す前の抵抗：1＋1/2＋1/3＝11/6 → 電流は 6/11。</li>
-    <li>外した後の抵抗：1＋1/2＋1/2＝2 → 電流は 1/2。6/11（約0.55）より小さいので、電池から1本道でつながる電球Jは<b>暗くなる</b>。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問5</span> 電球Nを外すと電球Jはどうなる？ <span class="type">B・2点｜合成抵抗の変化</span></h2>
   <div class="ans">答え：ウ</div>
+<h3>わかっていること</h3>
+  <ul class="pt"><li>図5は、J（1個）→ K・Lの並列 → M・N・Oの並列が、1本道でつながっている。</li><li>同じ電球の並列は、2個なら抵抗が2分の1、3個なら3分の1。ならぶ電球がへるほど、抵抗は<b>大きく</b>なる。</li><li>電球Jは枝分かれしていない所にあるので、Jの電流＝電池から出る電流。</li></ul>
+  <h3>電球Nを外す前と後</h3>
+  <ul class="pt"><li>外す前：M・N・Oは3個の並列（3分の1）。全体の抵抗は <span class="eq">1 ＋ 2分の1 ＋ 3分の1 ＝ 6分の11</span>　→　電流は 11分の6（約0.55）</li><li>外した後：M・Oは2個の並列（2分の1）。全体の抵抗は <span class="eq">1 ＋ 2分の1 ＋ 2分の1 ＝ 2</span>　→　電流は <b>2分の1（0.5）</b></li></ul>
+  <p>電流が 約0.55 → 0.5 とへるので、電球Jは<b>暗くなる</b>。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:22%">選択肢</th><th style="width:71%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　点灯しなくなる</td><td>Nを外しても、M・Oの道が残っている。回路は切れないので、Jはつくよ。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　明るくなる</td><td>「電球がへると電流がふえる」は直列のときの話。並列の道がへると、抵抗は大きくなって電流はへる。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ウ　暗くなる</b></td><td>全体の抵抗が 6分の11 → 2 と大きくなり、電流がへるから。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　変化しない</td><td>JはNからはなれているけれど、同じ1本道の上にある。全体の電流が変わるので、Jも変わるよ。</td></tr>
+  </table>
+  <div class="memo know"><b class="t">つながる知識</b>　計算しなくても向きは決まるよ。並列の道が1本へる → そこが流れにくくなる → 全体の電流がへる → 1本道にあるJは暗くなる。</div>
 </section>
 
-<section class="card">
+<section class="card sg">
   <h2><span class="qid">1 問6</span> 電球Nを外した後の電球Jの電流 <span class="type">B・2点｜合成抵抗</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>電球Nを取り外した後</b>」と「<b>電球J</b>」。Jは電池と1本道なので、Jの電流＝電池から出る電流と書き直す → 問5の抵抗2から1÷2で決まる。問5で抵抗2が出ていれば1行で終わるので、問5とセットで手を付ける。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>枝分かれしていない所を流れる電流は、電池から出る電流と同じ。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>外した後の全体の抵抗＝1＋1/2＋1/2＝2（問5）。</li>
-    <li>電球Jの電流＝1÷2＝<b>0.5倍</b>。</li>
-  </ol>
   <div class="ans">答え：イ</div>
+<h3>わかっていること</h3>
+  <ul class="pt"><li>電球Nを外した後は、J（1）→ K・Lの並列（2分の1）→ M・Oの並列（2分の1）の1本道（問5）。</li><li>電球Jは枝分かれしていない所にあるので、Jの電流＝電池から出る電流。</li></ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st"><li>全体の抵抗を出す。<span class="eq">1 ＋ 0.5 ＋ 0.5 ＝ 2</span></li><li>電球Jの電流は <span class="eq">1 ÷ 2 ＝ 0.5</span>　→　図1の電球Aの <b>0.5倍</b>。</li></ol>
+  <table><tr><th style="width:7%"></th><th style="width:22%">選択肢</th><th style="width:71%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　0倍</td><td>0倍は、回路が切れたときの数。M・Oの道が残っているので、電流は流れるよ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>イ　0.5倍</b></td><td>全体の抵抗が2だから、電流は半分。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　1倍</td><td>全体の抵抗が1のときの数。正しくは、Jのあとに並列の組が2つ入るので抵抗は2。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　1.5倍</td><td>電球Aより多く流れるのは、全体の抵抗が1より小さいときだけ。ここはJだけで抵抗1あるので、1倍をこえないよ。</td></tr>
+  <tr><td class="c ng">×</td><td>オ　2倍</td><td>抵抗の数（2）をそのまま答えたもの。電流は 1 ÷ 2 で0.5倍。</td></tr>
+  </table>
+  <div class="memo know"><b class="t">つながる知識</b>　K・L・M・Oには、0.5が2つに分かれた 0.25 ずつが流れるよ。枝分かれした先の電流は、分かれる前より小さくなる。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問7</span> 教室の蛍光灯のつながり方 <span class="type">A・2点｜並列と直列のちがい</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>1本だけ</b>」取り外しても「<b>他の蛍光灯の明るさは変わりません</b>」。1本外しても残りの電流が変わらない＝6本すべてが電池に並列、と書き直す → 並列パーツが3つ並列のアに決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>直列の電球は1個外すと回路が切れて、同じ道の電球も消える。並列なら外した1個の道だけが切れる。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>ウ・エ：直列パーツの1本を外すと、組の相手も消える → ×。</li>
-    <li>イ：並列パーツが直列につながる → 1本外すとその組の抵抗が変わり、全体の電流が変わって明るさが変わる → ×。</li>
-    <li>ア：6本とも電池に並列 → 1本外しても他の<b>明るさは変わらない</b>。</li>
-    <li>落としやすい所：「並列パーツ」の文字だけでイを選ばない。パーツどうしのつなぎ方まで見る。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問7</span> 1本外しても明るさが変わらないつなぎ方 <span class="type">A・2点｜並列と直列のちがい</span></h2>
   <div class="ans">答え：ア</div>
+<h3>電球を1個外すとどうなるか</h3>
+  <ul class="pt"><li>直列（1本道）：道が切れるので、同じ道の電球は<b>全部消える</b>。</li><li>電池に並列（別べつの道）：外した電球の道だけが切れる。ほかの電球の電流は変わらず、<b>明るさも変わらない</b>。</li></ul>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:33%">つなぎ方</th><th style="width:60%">蛍光灯を1本外すと</th></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ア　並列パーツ3つを並列</b></td><td>6本とも電池に並列。外した1本の道が切れるだけで、<b>ほかの5本は変わらない</b>。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　並列パーツ3つを直列</td><td>外した組の抵抗が0.5から1に変わるので、全体の電流が変わる。ほかの蛍光灯の明るさが変わってしまう。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　直列パーツ3つを並列</td><td>同じ直列パーツの相手の1本も消える（ほかの2組は変わらない）。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　直列パーツ3つを直列</td><td>6本が全部1本道。1本外すと、6本とも消える。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　「並列パーツ」の文字だけでイを選ばないこと。パーツの中のつなぎ方と、<b>パーツどうしのつなぎ方</b>の両方を見よう。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　家や学校の電気器具は、どれも電源に並列につながっているよ。だから、1つ消してもほかは消えないし、明るさも変わらない。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">2 問1</span> 青色リトマス紙を赤色にする水溶液 <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">青色リトマス紙が赤くなるのは酸性。塩酸（塩化水素の水溶液）と炭酸水（二酸化炭素の水溶液）が酸性。水酸化ナトリウム水溶液・アンモニア水はアルカリ性、食塩水は中性。「すべて選び」なので2つとも書く。</div>
+<section class="card sg">
+  <h2><span class="qid">2 問1</span> 青色リトマス紙を赤くする水溶液 <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：ア・オ</div>
+<h3>水溶液の性質と指示薬の色</h3>
+  <table><tr><th style="width:24%"></th><th style="width:26%">酸性</th><th style="width:24%">中性</th><th style="width:26%">アルカリ性</th></tr>
+  <tr class="hit"><td>リトマス紙</td><td><b>青色 → 赤色</b></td><td>どちらも変わらない</td><td>赤色 → 青色</td></tr>
+  <tr><td>BTB溶液</td><td>黄色</td><td>緑色</td><td>青色</td></tr>
+  <tr><td>フェノールフタレイン溶液</td><td>無色</td><td>無色</td><td>赤色</td></tr>
+  </table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:33%">水溶液</th><th style="width:60%">性質と、青色リトマス紙の色</th></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ア　塩酸</b></td><td>塩化水素がとけた水溶液で、<b>酸性</b>。赤色に変わる。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　水酸化ナトリウム水溶液</td><td>アルカリ性。青色のまま（赤色リトマス紙を青色にする）。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　食塩水</td><td>中性。どちらのリトマス紙も変わらない。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　アンモニア水</td><td>アルカリ性。青色のまま。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>オ　炭酸水</b></td><td>二酸化炭素がとけた水溶液で、<b>酸性</b>（弱い酸性）。赤色に変わる。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　「<b>すべて選び</b>」なので、2つとも書いて正解。炭酸水をぬかさないようにしよう。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">2 問2</span> フェノールフタレイン溶液の色 <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">フェノールフタレイン溶液はアルカリ性でだけ赤色になり、酸性・中性では無色のまま。酸性と中性の区別はできない指示薬、と覚えておくと表の行がすぐ決まる。</div>
+<section class="card sg">
+  <h2><span class="qid">2 問2</span> フェノールフタレイン溶液の色の組み合わせ <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：エ</div>
+<p class="def"><b>フェノールフタレイン溶液</b>＝アルカリ性のときだけ赤色になる指示薬。酸性と中性では無色のままなので、酸性と中性は見分けられない。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:31%">酸性・中性・アルカリ性</th><th style="width:62%">どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　赤色・紫色・黄色</td><td>正しくは、酸性と中性は無色、アルカリ性は赤色。アは、ムラサキキャベツの液の色に近いならびだよ（酸性で赤っぽく、中性で紫、アルカリ性で緑っぽく、強いアルカリ性で黄色っぽくなる）。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　緑色・黄色・赤色</td><td>酸性と中性にも色がついている。正しくは、どちらも無色。（BTB溶液なら 黄色・緑色・青色）</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　白色・白色・赤色</td><td>「白色」ではなく「<b>無色</b>」。白くにごるのではなく、色がつかず、すきとおったままだよ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>エ　無色・無色・赤色</b></td><td>アルカリ性のときだけ赤色。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　ウとエのちがいは「白色」と「無色」だけ。色がないことは「無色」と書くよ。記述で書くときも同じ。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">2 問3</span> 中和していくときのBTB溶液の色 <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">BTB溶液は酸性で黄色、中性で緑色、アルカリ性で青色。酸性の水溶液に「中性になるまで」加えるので、黄色→緑色で止まる。青色まで進むウは加えすぎたとき。</div>
+<section class="card sg">
+  <h2><span class="qid">2 問3</span> 酸性から中性にしていくときのBTB溶液の色 <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：オ</div>
+<ul class="pt"><li>BTB溶液は、酸性で<b>黄色</b>、中性で<b>緑色</b>、アルカリ性で青色。</li><li>はじめは酸性 → 黄色。アルカリ性の水溶液を加えるのは「<b>中性になるまで</b>」→ 緑色で止まる。</li></ul>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:22%">選択肢</th><th style="width:71%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　黄色→うすい黄色</td><td>液がふえて色がうすまるだけ、と考えたもの。正しくは、中和して中性になるので緑色に変わる。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　青色→うすい青色</td><td>はじめが青色＝アルカリ性になっている。正しくは、はじめは酸性の黄色。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　黄色→緑色→青色</td><td>青色まで進むのは、アルカリ性の水溶液を加えすぎたとき。中性で止めるので緑色まで。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　青色→緑色→黄色</td><td>アルカリ性の水溶液に、酸性の水溶液を加えすぎたときの変化。向きが逆。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>オ　黄色→緑色</b></td><td>酸性（黄色）から中性（緑色）まで。</td></tr>
+  <tr><td class="c ng">×</td><td>カ　青色→緑色</td><td>アルカリ性の水溶液に、酸性の水溶液を中性になるまで加えたときの変化。向きが逆。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　見る所は2つ。「はじめは何性か」（酸性＝黄色から始まる）と「どこで止めるか」（中性＝緑色まで）。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 問4</span> 中和でできるものの特徴 <span class="type">B・2点｜中和・水の性質</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】設問は空らんの物質の特徴を「<b>すべて選び</b>」。手がかりの言葉「<b>塩化ナトリウムと</b>」に丸 → 塩酸と水酸化ナトリウムの中和でできるもう1つ＝水と決まる。空らんが水と分かれば手を付ける。5つの文に水として○×をつける。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>酸性とアルカリ性の水溶液が中和すると、塩（ここでは塩化ナトリウム）と水ができる。</li>
-    <li>水はこおると体積が大きくなるので、氷は水より密度が小さい（氷は水にうく）。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>ア：鉄＋塩酸で出る気体は水素。水素が燃えると<b>水</b>ができる → ○。</li>
-    <li>イ：室温で気体で弱い酸性 → 二酸化炭素などの話 → ×。オ：岩塩・調味料 → 塩化ナトリウムの話 → ×。</li>
-    <li>ウ：液体の水が固体の氷になると密度が小さくなる → ○。エ：雲は小さな水のつぶ（水滴）でできている → ○。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 問4</span> 中和でできる水の特徴（すべて選ぶ） <span class="type">B・2点｜中和・水の性質</span></h2>
   <div class="ans">答え：ア・ウ・エ</div>
+<p class="def"><b>中和</b>＝酸性の水溶液とアルカリ性の水溶液が、たがいの性質を打ち消し合う反応。<b>塩（えん）と水</b>ができる。塩酸＋水酸化ナトリウム水溶液 → 塩化ナトリウム（食塩）＋<b>水</b>。</p>
+  <p>空らんに入るのは<b>水</b>。5つの文が水に当てはまるかを見るよ。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:36%">文</th><th style="width:57%">水に当てはまるか</th></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ア　鉄を塩酸に入れて出る気体を燃やすと得られる</b></td><td>鉄＋塩酸で出る気体は<b>水素</b>。水素が燃える（酸素と結びつく）と水ができる。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　弱い酸性を示し、室温で気体</td><td>水は中性で、室温では液体。これは二酸化炭素（水にとけると弱い酸性）などの話だよ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ウ　液体から固体になると密度が小さくなる</b></td><td>水はこおると体積が大きくなる。重さは同じなので、氷は水より密度が小さい（氷は水にうく）。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>エ　雲の主な成分</b></td><td>雲は、小さな水のつぶ（水滴）や氷のつぶの集まり。</td></tr>
+  <tr><td class="c ng">×</td><td>オ　岩塩の主な成分で、調味料になる</td><td>これは、いっしょにできる<b>塩化ナトリウム</b>（食塩）の話。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　ウは水のめずらしい性質。ほとんどのものは、液体から固体になると体積が小さくなり、密度は大きくなるよ。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">2 問5</span> 未知の水溶液をあつかうときの注意 <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">①は×。突沸を防ぐには沸騰石を入れる。水溶液を多く入れても突沸は防げず、ふき出しやすくなる。②も×。においは鼻を近づけず、手であおいでかぐ。どちらもまちがいなのでエ。</div>
+<section class="card sg">
+  <h2><span class="qid">2 問5</span> 水溶液をあつかうときの注意（①②の正誤） <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：エ</div>
+<h3 class="sel">文を1つずつ見ると（どちらも×だからエ）</h3>
+  <table><tr><th style="width:7%"></th><th style="width:38%">文</th><th style="width:55%">どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>①　量が少ないと突沸するので、試験管の半分以上入れる</td><td>突沸（急にわき立ってふき出すこと）を防ぐには、<b>沸騰石</b>を入れる。液を多く入れても防げず、かえってふき出しやすい。正しくは、液は少なめ（多くても試験管の4分の1くらい）にする。</td></tr>
+  <tr><td class="c ng">×</td><td>②　鼻をできるだけ近づけてにおいをかぐ</td><td>体に害のある気体を一度に吸いこむと危ない。正しくは、鼻を近づけず、<b>手であおいで</b>かぐ。</td></tr>
+  </table>
+  <ul class="pt"><li>ア（○・○）、イ（○・×）、ウ（×・○）は、どれも1つ以上を○にしているので合わない。</li></ul>
+  <div class="memo know"><b class="t">つながる知識</b>　試験管を熱するときは、口を人のいるほうに向けない。軽くふりながら熱するよ。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">2 問6</span> 固体が溶けている水溶液 <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">食塩水は塩化ナトリウム、石灰水は水酸化カルシウムが溶けていて、どちらも固体。炭酸水は二酸化炭素、塩酸は塩化水素、アンモニア水はアンモニアで、どれも気体。水を蒸発させると固体が残るのが食塩水と石灰水、何も残らないのが気体の3つ。</div>
+<section class="card sg">
+  <h2><span class="qid">2 問6</span> 固体がとけている水溶液（すべて選ぶ） <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：イ・エ</div>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:19%">水溶液</th><th style="width:30%">とけているもの</th><th style="width:14%">室温では</th><th style="width:30%">水を蒸発させると</th></tr>
+  <tr><td class="c ng">×</td><td>ア　炭酸水</td><td>二酸化炭素</td><td>気体</td><td>何も残らない</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>イ　食塩水</b></td><td>塩化ナトリウム（食塩）</td><td><b>固体</b></td><td>白い固体が残る</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　塩酸</td><td>塩化水素</td><td>気体</td><td>何も残らない</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>エ　石灰水</b></td><td>水酸化カルシウム（消石灰）</td><td><b>固体</b></td><td>白い固体が残る</td></tr>
+  <tr><td class="c ng">×</td><td>オ　アンモニア水</td><td>アンモニア</td><td>気体</td><td>何も残らない</td></tr>
+  </table>
+  <div class="memo know"><b class="t">覚え方</b>　気体がとけた水溶液は「<b>炭酸水・塩酸・アンモニア水</b>」の3つを先に覚えよう。塩酸とアンモニア水は、においがある。</div>
+  <div class="memo"><b class="t">ここに注意</b>　「塩酸」は名前に「塩」があるけれど、とけているのは気体の塩化水素。食塩とは別のものだよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 問7</span> 冷たい水によく溶けるもの <span class="type">A・2点｜溶解度のグラフ</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】資料の正体は「<b>水100gに溶けるものの限度量</b>・g・温度0〜60℃」。聞かれ方は「<b>冷たい水に溶かす方が溶けやすい</b>」＝右下がりの線 → 知識がなくてもグラフだけで決まる。</div>
-  <h3>📚 前提知識（あれば答え合わせに使う）</h3>
-  <ul><li>多くの固体は温度が高いほどよく溶けるが、温度が上がると溶ける量が減るものもある。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>りゅう酸銅・炭酸水素ナトリウムは右上がり → 温かい水の方が溶ける → ×。</li>
-    <li>りゅう酸リチウムだけが<b>右下がり</b>（0℃の点より60℃の点が低い）→ 冷たい水の方が溶ける → ○。</li>
-    <li>塩化ナトリウムの線はこの本の紙面ではうすくて見えにくい。選ぶのは1つなので、右下がりがはっきり読めるりゅう酸リチウムに決まる。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 問7</span> 冷たい水のほうがとけやすいもの <span class="type">A・2点｜溶解度のグラフ</span></h2>
   <div class="ans">答え：ウ</div>
+<p>グラフは、横が温度、たてが「水100gにとける限度の量」。<b>右下がりの線</b>＝温度が低いほどたくさんとける、だよ。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:26%">とかすもの</th><th style="width:67%">グラフの線と、読み取れること</th></tr>
+  <tr><td class="c ng">×</td><td>ア　りゅう酸銅</td><td>右上がり（急に上がる）。温かい水ほどよくとける。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　塩化ナトリウム</td><td>この本の紙面では線がうすくて見えにくい。塩化ナトリウムは、温度が変わってもとける量がほとんど変わらない（少しだけふえる）ので、当てはまらない。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ウ　りゅう酸リチウム</b></td><td><b>右下がり</b>。0℃の点より60℃の点のほうが低い。冷たい水ほどよくとける。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　炭酸水素ナトリウム</td><td>右上がり（ゆるやか）。温かい水ほどよくとける。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　りゅう酸リチウムを知らなくても、グラフだけで決まるよ。名前ではなく、線の<b>向き</b>を見よう。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　固体はふつう、温度が高いほどよくとける。逆になるものは少なくて、入試では水酸化カルシウム（石灰水のもと）がよく出る。気体も、冷たい水ほどよくとけるよ。</div>
 </section>
 
 <section class="card card-summary">
@@ -196,149 +262,204 @@
   <p>取り方：<b>大問3の問1〜5と大問4の問1〜3（Aの8問）を先に確実に</b>。Bの3問（3 問6・問7、4 問4）は、どれも問題文と図表に材料がそろっているので、読み取りの手順どおりに進めれば取れる。</p>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">3 問1</span> ヘビの分類となかま <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">ヘビはハ虫類。なかまはカメ（ハ虫類）。サンショウウオは両生類、ウナギは魚類なので、残る組み合わせは「ハ虫類・カメ」だけ。両生類（カエル・イモリ・サンショウウオ）とハ虫類（ヘビ・トカゲ・カメ・ワニ）を、名前がイモリ／ヤモリのように似たものから区別して覚える。</div>
+<section class="card sg">
+  <h2><span class="qid">3 問1</span> ヘビの分類と、同じなかまは？ <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：イ</div>
+  <h3>出てくる4つの動物の分類</h3>
+  <table><tr><th style="width:18%">分類</th><th style="width:34%">出てくる動物</th><th style="width:48%">ほかのなかま</th></tr>
+  <tr><td>魚類</td><td>ウナギ</td><td>フナ・メダカ・サメ</td></tr>
+  <tr><td>両生類</td><td>サンショウウオ</td><td>カエル・イモリ</td></tr>
+  <tr class="hit"><td><b>ハ虫類</b></td><td><b>ヘビ・カメ</b></td><td>トカゲ・ヤモリ・ワニ</td></tr></table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:33%">分類／なかま</th><th style="width:60%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　ハ虫類／サンショウウオ</td><td>ヘビはハ虫類で合っているよ。でもサンショウウオは両生類。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>イ　ハ虫類／カメ</b></td><td>ヘビもカメも<b>ハ虫類</b>。分類もなかまも合っているよ。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　ハ虫類／ウナギ</td><td>ウナギは細長くてヘビに似ているけれど、えらで呼吸する魚類。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　両生類／サンショウウオ</td><td>サンショウウオは両生類だけれど、ヘビが両生類ではない。正しくはハ虫類。</td></tr>
+  <tr><td class="c ng">×</td><td>オ　両生類／カメ</td><td>ヘビもカメも両生類ではない。正しくはどちらもハ虫類。</td></tr>
+  <tr><td class="c ng">×</td><td>カ　両生類／ウナギ</td><td>ヘビはハ虫類、ウナギは魚類。どちらもちがうよ。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　名前が似ている<b>イモリ（両生類）</b>と<b>ヤモリ（ハ虫類）</b>はよく出るよ。両生類は「子は水中でえら呼吸、親は肺と皮ふで呼吸」。ハ虫類は一生、肺で呼吸するよ。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">3 問2</span> 鳥類の一般的な特徴 <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">鳥類は気温が変わっても体温を一定に保つ恒温動物で、アが正しい。イ：母乳で育てるのはほ乳類。ウ：鳥の体の表面は羽毛でおおわれ、ウロコでおおわれてはいない。エ：鳥の卵には殻がある。</div>
+<section class="card sg">
+  <h2><span class="qid">3 問2</span> 鳥類の特徴として正しいのは？ <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：ア</div>
+  <h3>背骨のある動物　5つのなかまのくらべ</h3>
+  <table><tr><th style="width:16%">なかま</th><th style="width:22%">体温</th><th style="width:26%">体の表面</th><th style="width:36%">子の生まれ方</th></tr>
+  <tr><td>魚類</td><td>変わる（変温）</td><td>うろこ</td><td>殻のない卵を水中に産む</td></tr>
+  <tr><td>両生類</td><td>変わる（変温）</td><td>しめった皮ふ</td><td>殻のない卵を水中に産む</td></tr>
+  <tr><td>ハ虫類</td><td>変わる（変温）</td><td>うろこ・こうら</td><td>殻のある卵を陸に産む</td></tr>
+  <tr class="hit"><td><b>鳥類</b></td><td><b>一定（恒温）</b></td><td><b>羽毛</b></td><td><b>かたい殻のある卵</b>を陸に産む</td></tr>
+  <tr><td>ほ乳類</td><td>一定（恒温）</td><td>毛</td><td>親に似た子を産み、乳で育てる</td></tr></table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:38%">選択肢</th><th style="width:55%">なぜ○か・どこがちがうか</th></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ア　体温を一定に保つ恒温動物</b></td><td>鳥類とほ乳類は<b>恒温動物</b>。気温が変わっても体温はほぼ同じだよ。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　子を母乳で育てる</td><td>母乳で育てるのは<b>ほ乳類</b>。鳥は母乳を出さないよ。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　体の表面はウロコ、背骨をもつ</td><td>背骨をもつのは正しい。でも体の表面は、正しくは<b>羽毛</b>。体がうろこでおおわれるのは魚類・ハ虫類。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　殻のない卵から生まれる</td><td>鳥の卵には<b>かたい殻がある</b>よ。殻のない卵は魚類・両生類。</td></tr></table>
+  <div class="memo know"><b class="t">覚え方</b>　恒温動物は「<b>鳥類とほ乳類</b>」の2つだけ。残りの魚類・両生類・ハ虫類は、まわりの温度で体温が変わる変温動物だよ（問7でも使う）。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">3 問3</span> 節足動物の説明 <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">トンボは幼虫（ヤゴ）のとき水中ですごし、さなぎにならずに成虫になる（不完全変態）ので、エが正しい。アのカタツムリは軟体動物、イのクモの体は頭胸部と腹部の2つ、ウのバッタの羽は2対（4枚）。クモと昆虫の「体の分かれ方・足の数」はセットで区別する。</div>
+<section class="card sg">
+  <h2><span class="qid">3 問3</span> 節足動物の説明で正しいのは？ <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：エ</div>
+  <p class="def"><b>節足動物</b>＝背骨がなく、体がかたい殻でおおわれ、足に節がある動物。昆虫・クモ・エビやカニなど。</p>
+  <h3>節足動物のなかまのくらべ</h3>
+  <table><tr><th style="width:16%">なかま</th><th style="width:30%">体の分かれ方</th><th style="width:24%">足</th><th style="width:30%">はね</th></tr>
+  <tr><td>昆虫</td><td>頭・胸・腹の3つ</td><td>3対（6本）</td><td>ふつう2対（4枚）</td></tr>
+  <tr><td>クモ</td><td>頭胸部・腹部の2つ</td><td>4対（8本）</td><td>ない</td></tr>
+  <tr><td>エビ・カニ</td><td>頭胸部・腹部の2つ</td><td>5対（10本）</td><td>ない</td></tr></table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:38%">選択肢</th><th style="width:55%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　カタツムリはうずまき形の貝殻をもち、陸にすむ</td><td>文の中身は合っているよ。でもカタツムリは貝のなかまで<b>軟体動物</b>。節足動物ではないから選べない。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　クモは体が頭・胸・腹、足は4対（8本）</td><td>足の数は正しい。体は、正しくは<b>頭胸部と腹部の2つ</b>。頭・胸・腹の3つは昆虫だよ。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　バッタは葉を食べる口、羽は1対（2枚）</td><td>口は正しい。羽は、正しくは<b>2対（4枚）</b>。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>エ　トンボの幼虫は水中、さなぎにならずに成虫になる</b></td><td>トンボの幼虫は<b>ヤゴ</b>で、水の中でくらすよ。さなぎの時期がない育ち方（不完全変態）だね。</td></tr></table>
+  <div class="memo know"><b class="t">つながる知識</b>　さなぎにならない昆虫＝トンボ・バッタ・セミ・カマキリ・コオロギ。さなぎになる昆虫＝チョウ・カブトムシ・ハチ・アリ・ハエ。</div>
+  <div class="memo"><b class="t">ここに注意</b>　アのように「文は正しいけれど、問いの条件（節足動物）に合わない」選択肢があるよ。文の正しさだけで選ばないようにしよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">3 問4</span> 共生の例 <span class="type">A・2点｜共生の定義にあてはめる</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】問題文の定義に部品が2つある。「<b>異なる種類の生物</b>」と「<b>たがいに利益をあたえ合う</b>」に丸をつけ、選択肢ごとに2つの丸がそろうかだけを見る。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>アリとアブラムシは、アブラムシが甘露という排せつ物をアリにあたえ、アリが天敵を追い払う関係。カッコウがほかの鳥の巣に卵を産んで育てさせるのは「托卵」。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>イ：ペンギンの雄と雌は<b>同じ種類</b>なので、1つ目の丸からはずれる。</li>
-    <li>ア：「アブラムシはアリに食われる」では、アブラムシの利益にならない。ウ：オオヨシキリはヒナを育てさせられるだけで、利益がない（托卵）。</li>
-    <li>エ：クマノミはかくれ場所を、イソギンチャクは天敵の追い払いを得る。<b>2つの丸がそろう</b>のはエだけ。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">3 問4</span> 共生の例として正しいのは？ <span class="type">A・2点｜共生の定義にあてはめる</span></h2>
   <div class="ans">答え：エ</div>
+  <p class="def"><b>共生</b>＝<b>異なる種類</b>の生物が、<b>たがいに利益をあたえ合う</b>関係（問題文の決まり）。2つの条件が両方そろうかを、選択肢ごとに確かめるよ。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:30%">選択肢</th><th style="width:63%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　アリは天敵を追い払い、アブラムシはアリに食われる</td><td>「食われる」のでは、アブラムシの利益にならない。正しくは、アブラムシはおしりから出すあまいしる（甘露）をアリにあたえるよ。その形なら共生。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　ペンギンの雄はヒナを守り、雌はエサを探す</td><td>雄と雌は<b>同じ種類</b>の生物。「異なる種類」に合わない。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　カッコウはオオヨシキリの巣に卵を産み、育てさせる</td><td>得をするのはカッコウだけ。オオヨシキリには利益がないよ。これは<b>托卵</b>（たくらん）という。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>エ　クマノミはイソギンチャクにかくれ、イソギンチャクは天敵を追い払ってもらう</b></td><td>種類がちがう。クマノミは<b>かくれ場所</b>、イソギンチャクは<b>天敵を追い払ってもらう</b>という利益。両方そろうね。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　アリとアブラムシは、本当は共生の代表だよ。でもアは文の後半が書きかえられている。生き物の名前の組み合わせだけで選ばず、<b>文の終わりまで読もう</b>。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　共生の例＝ミツバチと花（みつをもらう⇔受粉を助ける）、アリとアブラムシ、クマノミとイソギンチャク。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">3 問5</span> ヒトの消化に関わる器官 <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">正しいのはイ（大腸は消化液を出さず、水分を吸収）とカ（だ液のアミラーゼがデンプンを分解）。アの小腸は消化も吸収も行う。ウの胆汁は肝臓でつくられ、胆のうはためる所。エのすい液はデンプン・タンパク質・脂肪のすべてにはたらく。オのペプシンが分解するのはタンパク質。「つくる所」と「ためる所」、「何を分解するか」の言いかえに注意する。2つ選ぶ。</div>
+<section class="card sg">
+  <h2><span class="qid">3 問5</span> ヒトの消化器官の説明で正しい2つは？ <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：イ・カ</div>
+  <h3>消化液のくらべ</h3>
+  <table><tr><th style="width:16%">消化液</th><th style="width:30%">つくる所</th><th style="width:54%">はたらく相手</th></tr>
+  <tr class="hit"><td><b>だ液</b></td><td>口（だ液せん）</td><td><b>デンプン</b>（アミラーゼ）</td></tr>
+  <tr><td>胃液</td><td>胃</td><td>タンパク質（ペプシン）</td></tr>
+  <tr><td>胆汁</td><td><b>肝臓</b>（ためるのが胆のう）</td><td>脂肪の分解を助ける（消化酵素はふくまない）</td></tr>
+  <tr><td>すい液</td><td>すい臓</td><td>デンプン・タンパク質・脂肪の<b>全部</b></td></tr></table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:36%">選択肢</th><th style="width:57%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　小腸はひだが多く、消化は行わず吸収だけ</td><td>ひだが多いのは正しい。でも小腸は<b>消化もする</b>よ。すい液や小腸のかべの消化酵素で最後まで分解して、それから吸収する。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>イ　大腸は消化液を出さず、水分を吸収する</b></td><td>大腸のおもな仕事は<b>水分の吸収</b>。消化液は出さないよ。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　胆のうで胆汁が作られ、脂肪の分解を助ける</td><td>はたらきは正しい。作る所は、正しくは<b>肝臓</b>。胆のうはためておく所。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　すい液は脂肪以外の成分の分解を促進する</td><td>すい臓で作るのは正しい。でもすい液は<b>脂肪にも</b>はたらく。正しくは、デンプン・タンパク質・脂肪の全部。</td></tr>
+  <tr><td class="c ng">×</td><td>オ　胃液のペプシンでアミノ酸が分解される</td><td>ペプシンが分解するのは、正しくは<b>タンパク質</b>。アミノ酸は、タンパク質が最後まで分解されて<b>できるもの</b>だよ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>カ　だ液のアミラーゼでデンプンが分解される</b></td><td>だ液にふくまれるアミラーゼが、デンプンを分解するよ。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　「2つ選ぶ」問題だよ。まちがいの文は、「作る所」と「ためる所」、「分解されるもの」と「できるもの」が入れかえてある。前半が正しくても、後半まで確かめよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">3 問6</span> 実験と図1だけから言えること <span class="type">B・2点｜判断できるかどうか</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品は聞かれ方「<b>実験と図1だけから</b>」。手順3は各温度で1時間置くだけで、BとCの「<b>30℃にもどしても</b>」という操作は実験に無い → BとCは判断できない、と決まる。手順に操作が書いてあるかを見るだけなので、手を付ける。</div>
-  <h3>📚 前提知識（あれば答え合わせに使う）</h3>
-  <ul><li>酵素は高温で性質が変わると、温度をもどしても働きはもどらない、と習う。しかしこの問題は「この実験から言えるか」を聞いている。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>A：図1の山のいちばん高い所は<b>30℃前後</b>。最適な温度は約30℃と言える → 正しい。</li>
-    <li>B・C：温度を変えたあと30℃にもどす手順は【実験】のどこにも無い。知識では正しそうに見えても、<b>この実験からは判断できない</b>。</li>
-    <li>正しい文はAだけ → ア。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">3 問6</span> 実験と図1だけから言えるのは？ <span class="type">B・2点｜判断できるかどうか</span></h2>
   <div class="ans">答え：ア</div>
+  <h3>実験でしたこと</h3>
+  <ul class="pt"><li>変えた条件＝試験管の<b>温度</b>だけ。酵素の液 10mL とタンパク質の液 10mL はどれも同じ。</li><li>手順3＝それぞれの温度のまま<b>1時間置く</b>。手順4＝できたものの量をはかる。</li><li><b>とちゅうで温度を変える（30℃にもどす）操作は、どこにも無い。</b></li></ul>
+  <h3 class="sel">A〜Cを1つずつ見ると（○＝実験と図1だけから言える）</h3>
+  <table><tr><th style="width:7%"></th><th style="width:38%">文</th><th style="width:55%">実験と図1から言えるか</th></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>A　最適な温度は約30℃</b></td><td>図1の山のいちばん高い所が<b>30℃のあたり</b>。「最もよく働く温度」だから言えるよ。</td></tr>
+  <tr><td class="c ng">×</td><td>B　高温で働きを失い、30℃にもどしても元にもどらない</td><td>高温で働きが弱いことは図1で分かる。でも<b>30℃にもどす実験をしていない</b>から、もどるかどうかは判断できない。</td></tr>
+  <tr><td class="c ng">×</td><td>C　低温で働きを失い、30℃にもどしても元にもどらない</td><td>Bと同じ。低温から30℃にもどす実験をしていないから、判断できない。</td></tr></table>
+  <p>言えるのはAだけ。「A」だけの組み合わせは<b>ア</b>だよ。</p>
+  <div class="memo"><b class="t">ここに注意</b>　問いは「<b>実験と図1だけから</b>判断できること」。知っている知識で正しそうでも、実験で確かめていないことは選ばないよ。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　習う知識では、消化酵素は高温にするとこわれて、温度を下げても働きはもどらない。低温では働きが弱まるだけで、温度を上げるとまた働くよ。つまり知識で考えてもCはまちがい。Bは知識では正しいけれど、この実験からは言えないね。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">3 問7</span> ヒメマスの体温と消化酵素 <span class="type">B・2点｜2つのグラフを結ぶ</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品は図2の正体「<b>ある湖の1年間の水温</b>」と、「<b>魚類やヒトの特徴</b>」。魚は変温動物なので体温＝水温と直して書く → 水温の最高（8月）と図1の最適温度をくらべればよい。図2の最高の水温が読めれば手を付ける。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>魚類は変温動物で、体温はまわりの水温とほぼ同じ。ヒトは恒温動物。</li>
-    <li>ヒトの消化酵素がよく働くのは、体温に近い40℃ぐらい。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>図1より、ヒメマスの酵素の最適温度は30℃前後。ヒトの40℃ぐらいより低い。これでウかエにしぼれる。</li>
-    <li>図2で水温がいちばん高いのは8月で<b>22℃程度</b>。ヒメマスの体温は1年中、最適温度の30℃前後より低い → ウ。</li>
-    <li>アは体温30℃前後が図2と合わない。イの「最適温度が変化」は、実験からは分からない。オ・カの「周囲の温度変化が小さい」は、図2で水温が冬と夏で大きく変わっていることと合わない。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">3 問7</span> ヒメマスの体温と消化酵素の関係は？ <span class="type">B・2点｜2つのグラフを結ぶ</span></h2>
   <div class="ans">答え：ウ</div>
+  <h3>どこを見て、何が分かるか</h3>
+  <table><tr><th style="width:30%">見る所</th><th style="width:70%">読み取れること</th></tr>
+  <tr><td>図1の山の頂上</td><td>ヒメマスの消化酵素の最適温度は<b>30℃前後</b></td></tr>
+  <tr><td>ヒトの特徴（知識）</td><td>恒温動物。消化酵素は体温に近い40℃ぐらいでよく働く → ヒメマスのほうが<b>低い</b></td></tr>
+  <tr><td>魚類の特徴（知識）</td><td>変温動物。<b>体温＝まわりの水温</b>とほぼ同じ</td></tr>
+  <tr><td>図2の水温</td><td>いちばん高い8月でも22℃ぐらい。1年中、30℃より<b>低い</b>。冬と夏の差は大きい</td></tr></table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:36%">選択肢</th><th style="width:57%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　体温は30℃前後で、酵素はその温度で最も働く</td><td>体温は水温とほぼ同じ。図2で水温は最高でも22℃ぐらいで、30℃にはならない。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　体温に合わせて最適温度が変化している</td><td>実験で分かった最適温度は30℃前後の1つだけ。体温（水温）に合わせて変わるかは調べていないよ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ウ　最適温度はヒトより低いが、体温はその最適温度より低い</b></td><td>30℃前後はヒトの40℃ぐらいより低い。体温（水温）は最高でも22℃ぐらいで、<b>30℃より低い</b>。両方合うね。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　最適温度はヒトより低いが、体温は最適温度より高い</td><td>前半は正しい。後半は、正しくは「低い」。水温が30℃をこえる月はないよ。</td></tr>
+  <tr><td class="c ng">×</td><td>オ　周囲の温度変化が小さいため、ヒトより活発に働く</td><td>図2で水温は冬と夏で大きく変わる。「変化が小さい」が合わない。ヒトとくらべて活発かどうかも、実験では調べていない。</td></tr>
+  <tr><td class="c ng">×</td><td>カ　周囲の温度変化が小さいため、ヒトより活発に働かない</td><td>オと同じく「変化が小さい」が図2と合わないよ。</td></tr></table>
+  <div class="memo know"><b class="t">つながる知識</b>　図2は「水温」のグラフだけれど、魚は変温動物だから<b>「ヒメマスの体温」のグラフとして読める</b>よ。これで図1（温度と酵素の働き）とつながるね。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">4 問1</span> 緊急地震速報の説明 <span class="type">A・2点｜まちがっているもの</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】聞かれ方「<b>まちがっているもの</b>」に線。部品はイの「<b>震源から離れるほど</b>」→「S波は遠いほどおそく着く」と直して書けば、残り時間は長くなるので、イが逆と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>緊急地震速報は、先に着く<b>P波</b>を震源近くの地震計でとらえ、震源やマグニチュードを予想して、ゆれの大きいS波が来る前に知らせるしくみ。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>速報が出る時刻はどこでも同じ。S波は震源から遠い所ほどおそく着く。だから遠いほど「速報からS波までの時間」は<b>長くなる</b> → イがまちがい。</li>
-    <li>ア（P波で予想）・ウ（小さい地震では出さない）・エ（震源に近い所では間に合わない）はどれも正しい。エは、イを逆にした内容と同じ考え方で確かめられる。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">4 問1</span> 緊急地震速報の説明でまちがいは？ <span class="type">A・2点｜まちがっているもの</span></h2>
   <div class="ans">答え：イ</div>
+  <h3>P波とS波のくらべ</h3>
+  <table><tr><th style="width:14%">波</th><th style="width:22%">速さ</th><th style="width:30%">起こすゆれ</th><th style="width:34%">緊急地震速報では</th></tr>
+  <tr><td>P波</td><td>速い（先に着く）</td><td>初期微動（小さいゆれ）</td><td>震源の近くの地震計でとらえる</td></tr>
+  <tr><td>S波</td><td>おそい（後から着く）</td><td>主要動（大きいゆれ）</td><td>着く前に知らせたい相手</td></tr></table>
+  <h3 class="sel">選択肢を1つずつ見ると（まちがっているもの＝×をさがす）</h3>
+  <table><tr><th style="width:7%"></th><th style="width:38%">選択肢</th><th style="width:55%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ok">○</td><td>ア　P波を検知して発表し、震源やマグニチュードなどを予想する</td><td>先に着くP波をとらえて、すぐに計算して知らせるしくみだよ。</td></tr>
+  <tr class="hit"><td class="c ng">×</td><td><b>イ　震源から離れるほど、速報からS波到達までの時間は短くなる</b></td><td>速報が出る時刻はどこでも同じ。S波は遠い所ほど<b>おそく着く</b>。だから正しくは「離れるほど<b>長くなる</b>」。逆だね。</td></tr>
+  <tr><td class="c ok">○</td><td>ウ　予想される地震の大きさによっては発表されない</td><td>テレビやスマートフォンで広く知らせる速報は、最大震度5弱以上などの<b>強いゆれ</b>が予想されるときに出されるよ（高いビルを大きくゆらす、ゆっくりしたゆれの基準もある）。予想されるゆれが小さければ出ない。</td></tr>
+  <tr><td class="c ok">○</td><td>エ　地点によっては、S波の到達に間に合わない</td><td>震源に近い所は、P波のすぐ後にS波が着く。速報より先にゆれが来ることがあるよ。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　「まちがっているもの」を選ぶ問題。イとエは同じしくみの表と裏だよ。「遠いほど時間のよゆうがある・近いほど間に合わない」とセットで覚えよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">4 問2</span> S波の速さと地震の発生時刻 <span class="type">A・2点｜2地点の差で速さを出す</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は表の「<b>36km・84km</b>」とS波の「<b>43秒・55秒</b>」。2地点の差（48km、12秒）に直して書く → S波の速さが決まり、そこからA地点の43秒を逆にたどれば発生時刻が出る。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>速さ＝道のり÷時間。発生時刻が分からなくても、<b>2地点の差</b>を使えば速さが出る。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>
-      <table><tr><th></th><th>震源からの距離</th><th>S波の到達時刻</th></tr>
-      <tr><td>A地点</td><td>36km</td><td>9時15分43秒</td></tr>
-      <tr><td>B地点</td><td>84km</td><td>9時15分55秒</td></tr>
-      <tr><td>差</td><td><b>48km</b></td><td><b>12秒</b></td></tr></table>
-    </li>
-    <li>(1) S波の速さ＝48÷12＝<b>秒速4km</b> → ア。</li>
-    <li>(2) A地点までS波は 36÷4＝9秒かかる。9時15分43秒の9秒前＝<b>9時15分34秒</b> → エ。</li>
-    <li>落としやすい所：(2)で36÷4の9秒を「足して」しまうこと。発生はA地点に着くより前なので引く。P波でも 48÷8＝秒速6km、36÷6＝6秒、40秒−6秒＝34秒と同じ時刻になり、検算に使える。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">4 問2</span> S波の速さと地震の発生時刻は？ <span class="type">A・2点｜2地点の差で速さを出す</span></h2>
   <div class="ans">答え：(1)…ア・(2)…エ</div>
+  <h3>わかっていること</h3>
+  <table><tr><th style="width:16%"></th><th style="width:26%">震源からの距離</th><th style="width:29%">P波の到達時刻</th><th style="width:29%">S波の到達時刻</th></tr>
+  <tr><td>A地点</td><td>36km</td><td>9時15分40秒</td><td>9時15分43秒</td></tr>
+  <tr><td>B地点</td><td>84km</td><td>9時15分48秒</td><td>9時15分55秒</td></tr>
+  <tr class="hit"><td>差</td><td><b>48km</b></td><td>8秒</td><td><b>12秒</b></td></tr></table>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>(1) AとBの差を使う。S波は 48km 進むのに 12秒かかる。<span class="eq">48 ÷ 12 ＝ 秒速4km</span>　→　<b>ア</b></li>
+    <li>(2) S波が震源からA地点まで進む時間を出す。<span class="eq">36 ÷ 4 ＝ 9秒</span></li>
+    <li>A地点に着いた時刻から 9秒<b>もどす</b>。<span class="eq">9時15分43秒 − 9秒 ＝ 9時15分34秒</span>　→　<b>エ</b></li>
+  </ol>
+  <p class="def"><b>確かめ</b>＝P波でも同じ時刻になるよ。48 ÷ 8 ＝ 秒速6km、36 ÷ 6 ＝ 6秒、9時15分40秒 − 6秒 ＝ 9時15分34秒。</p>
+  <ul class="pt"><li>(1)のほかの選択肢：イ 秒速6km は<b>P波</b>の速さ。ウ 秒速12km の12は、S波の時刻の差（秒）の数。エ 秒速16km は 48 ÷ 12 と合わない。</li><li>(2)のほかの選択肢：イ 31秒 は、P波の40秒からS波の9秒を引いた数。オ 37秒 は、S波の43秒からP波の6秒を引いた数。ア 28秒・ウ 32秒 も、34秒と合わない。</li></ul>
+  <div class="memo"><b class="t">ここに注意</b>　(1)でP波の列（40秒・48秒）を使うと、イになってしまう。表の列を指でおさえよう。(2)は、9秒を足さないこと。地震が起きたのは、A地点に波が着くより<b>前</b>だよ。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　発生時刻が分からなくても、<b>2地点の「距離の差 ÷ 時刻の差」</b>で波の速さが出せるよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">4 問3</span> 浅い海での津波の速さ <span class="type">A・2点｜深さと速さの決まり</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は下線部②の決まり「<b>4倍、9倍、16倍…になると、津波の速さは2倍、3倍、4倍</b>」。深さの比を「同じ数を2回かけた数」に直して書く → 300÷4800＝1/16、速さは1/4倍と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>深さが16倍なら速さは4倍。逆に深さが1/16倍なら速さは<b>1/4倍</b>。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>深さの比：300m÷4800m＝1/16。</li>
-    <li>速さは1/4倍 → 時速800km×1/4＝<b>時速200km</b> → ウ。</li>
-    <li>落としやすい所：深さが1/16だから速さも1/16（時速50km＝ア）としてしまうこと。決まりの「4倍→2倍」を先に余白に書いておく。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">4 問3</span> 深さ300mでの津波の速さは？ <span class="type">A・2点｜深さと速さの決まり</span></h2>
   <div class="ans">答え：ウ</div>
+  <h3>下線部②の決まり（深さと速さ）</h3>
+  <table><tr><th style="width:28%">海の深さ</th><th style="width:18%">4倍</th><th style="width:18%">9倍</th><th style="width:18%">16倍</th><th style="width:18%">25倍</th></tr>
+  <tr><td>津波の速さ</td><td>2倍</td><td>3倍</td><td>4倍</td><td>5倍</td></tr>
+  <tr><td>深さの数は</td><td>2×2</td><td>3×3</td><td>4×4</td><td>5×5</td></tr></table>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>深さが何倍ちがうかを出す。<span class="eq">4800 ÷ 300 ＝ 16倍</span></li>
+    <li>16 ＝ 4×4 だから、速さは 4倍ちがう。浅いほうがおそいので、深さ300mでは <b>4分の1</b>。</li>
+    <li><span class="eq">時速800km ÷ 4 ＝ 時速200km</span>　→　<b>ウ</b></li>
+  </ol>
+  <div class="memo"><b class="t">ここに注意</b>　深さが16分の1だからといって、速さも16分の1（800 ÷ 16 ＝ 時速50km＝ア）にしないこと。イの時速100kmは8分の1で、これも決まりと合わない。エ・オ・カは時速800kmより速い。浅くなると津波は<b>おそくなる</b>から、はじめから選べないよ。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　津波は、深い海ではジェット機なみに速く、岸に近づいて浅くなるとおそくなるよ。問題文の決まりの表に 25倍→5倍 を足してあるのは、問4で使うから。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">4 問4</span> 5つの速さの順番 <span class="type">B・2点｜単位をそろえてくらべる</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>4番目に速い</b>」と、時速と秒速がまざった5つの速さ。すべて秒速kmに直して書く → 下から2番目が答え。光が1番、浅い海の津波が最下位はすぐ決まるので、手を付ける価値がある。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>光の速さは秒速30万km。時速を秒速に直すには<b>÷3600</b>。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>P波：(84−36)÷(48−40)＝48÷8＝秒速6km。S波は問2より秒速4km。</li>
-    <li>オ：7500÷300＝25＝5×5 なので、深さ300mのときの<b>5倍</b> → 時速200km×5＝時速1000km。÷3600で約秒速0.278km。エは時速200km（約秒速0.056km）。</li>
-    <li>
-      <table><tr><th>順位</th><th>もの</th><th>秒速</th></tr>
-      <tr><td>1</td><td>ア 光</td><td>30万km</td></tr>
-      <tr><td>2</td><td>イ P波</td><td>6km</td></tr>
-      <tr><td>3</td><td>ウ S波</td><td>4km</td></tr>
-      <tr><td>4</td><td>オ 深さ7500mの津波</td><td><b>約0.278km</b></td></tr>
-      <tr><td>5</td><td>エ 深さ300mの津波</td><td>約0.056km</td></tr></table>
-      4番目はオ。津波は時速1000kmでも、秒速にすると地震の波よりずっとおそい。
-    </li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">4 問4</span> 5つの速さで4番目に速いのは？ <span class="type">B・2点｜単位をそろえてくらべる</span></h2>
   <div class="ans">答え：オ</div>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>P波の速さ（表の差から）。<span class="eq">(84 − 36) ÷ (48 − 40) ＝ 48 ÷ 8 ＝ 秒速6km</span>　S波は問2より秒速4km。</li>
+    <li>深さ300mの津波は、問3より時速200km。</li>
+    <li>深さ7500mの津波。<span class="eq">7500 ÷ 300 ＝ 25倍</span>　25 ＝ 5×5 だから速さは5倍。<span class="eq">時速200km × 5 ＝ 時速1000km</span></li>
+    <li>津波を秒速に直す（1時間＝3600秒）。<span class="eq">1000 ÷ 3600 ＝ 秒速 約0.278km</span>　<span class="eq">200 ÷ 3600 ＝ 秒速 約0.056km</span></li>
+  </ol>
+  <h3>速い順にならべると</h3>
+  <table><tr><th style="width:12%">順位</th><th style="width:46%">選択肢</th><th style="width:42%">秒速</th></tr>
+  <tr><td>1</td><td>ア　光（速報の通信）</td><td>30万km</td></tr>
+  <tr><td>2</td><td>イ　P波</td><td>6km</td></tr>
+  <tr><td>3</td><td>ウ　S波</td><td>4km</td></tr>
+  <tr class="hit"><td><b>4</b></td><td><b>オ　深さ7500mの津波</b></td><td><b>約0.278km</b></td></tr>
+  <tr><td>5</td><td>エ　深さ300mの津波</td><td>約0.056km</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　地震の波は<b>秒速</b>、津波は<b>時速</b>で出ているよ。単位をそろえずに 1000 と 6 をくらべると、津波がいちばん速く見えてしまう。「4番目に速い」＝おそいほうから2番目、も確かめよう。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　逆に地震の波を時速に直してもいいよ。S波は 4 × 3600 ＝ 時速14400km。津波（時速1000km）よりずっと速いね。光の速さは秒速30万km（1秒で地球を7周半）。</div>
 </section>
 
 <section class="card card-summary">
