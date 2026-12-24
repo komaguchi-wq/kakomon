@@ -361,30 +361,29 @@ table.grade-table { border-collapse: collapse; width: 100%; }
     font-size: 0; /* inline-block間の隙間除去 */
   }
   .print-page:last-child { page-break-after: auto; break-after: auto; }
+  /* ★2026-12-24 印刷ダイアログの余白を「なし／最小／既定」のどれにしても1画像=1枚に収める。
+     以前は物理mm固定（横 348×241・縦 241×348＝B4の余白8mmぴったり）で、既定の余白だと丸めで白紙が1枚はさまり、
+     A4 や余白なしでもはみ出した。面を「幅100%＋縦横比固定の箱」にして画像を contain で収める（下の .a4 と同じ方式）。
+     横 1000/680: 余白 0〜10mm の A4横・B4横に収まる ／ 縦 1000/1400: 余白 0mm から収まる（紙は 1.414） */
   /* B4横 2面付け: 2ページはJSがcanvasで1枚のB4横画像に事前合成済み（iPad対策） */
-  .print-page.duo { text-align: center; }
-  .print-page.duo img {
-    display: inline-block;
-    max-width: 348mm;   /* B4横の印刷可能幅（364-余白16） */
-    max-height: 241mm;  /* 257-余白16 */
-    width: auto; height: auto;
-    vertical-align: top;
-  }
+  .print-page.duo, .print-page.solo { text-align: center; overflow: hidden; break-inside: avoid; page-break-inside: avoid; }
+  .print-page.duo { aspect-ratio: 1000 / 680; }
   /* B4縦 1面（解答用紙のB5→B4拡大） */
-  .print-page.solo { text-align: center; }
-  .print-page.solo img {
-    display: inline-block;
-    width: 241mm;       /* B4縦の印刷可能幅いっぱいに拡大 */
-    max-height: 348mm;
-    height: auto;
-    vertical-align: top;
+  .print-page.solo { aspect-ratio: 1000 / 1400; }
+  .print-page.duo img, .print-page.solo img {
+    display: block;
+    width: 100%; height: 100%;
+    max-width: none; max-height: none;
+    object-fit: contain; object-position: 50% 0;
+    margin: 0;
   }
   /* A4縦 1面（解答解説: 解答一覧HTML＋教科範囲にクリップした解説画像）
      ★2026-12-20 幅 194mm・高さ上限 281mm の物理mm固定だと、用紙を B4 にしても A4 の大きさのままだった（ユーザー指摘）。
      画像の面は印刷可能領域と同じ縦横比の箱（余白8mmで A4 194×281・B4 241×348＝高さ/幅 1.448/1.444 → 少し低めの 1.435）にして
-     画像を contain で収める。箱の幅は用紙の印刷幅に追随するので A4/B4 どちらでも紙いっぱいになる（国語・理社v2 と同じ方式） */
+     画像を contain で収める。箱の幅は用紙の印刷幅に追随するので A4/B4 どちらでも紙いっぱいになる（国語・理社v2 と同じ方式）
+     ★2026-12-24 1.435 は余白なし（紙 1.414）ではみ出したので 1.400 に下げた */
   .print-page.a4 { text-align: center; }
-  .print-page.a4:not(.a4-html) { aspect-ratio: 1000 / 1435; overflow: hidden; break-inside: avoid; page-break-inside: avoid; }
+  .print-page.a4:not(.a4-html) { aspect-ratio: 1000 / 1400; overflow: hidden; break-inside: avoid; page-break-inside: avoid; }
   .print-page.a4 img {
     display: block;
     width: 100%; height: 100%;
