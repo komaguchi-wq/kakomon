@@ -6,159 +6,227 @@
   <table>
     <tr><th>大問</th><th>題材</th><th>配点</th><th>入口の合図</th></tr>
     <tr><td>1</td><td>植物Xの発芽・開花の条件（気温と昼の長さ）／花をさかせる物質の通り道</td><td>5点×5</td><td>「<b>15℃以上で発芽 → 60日 → 12時間以上が15日</b>」の3段階を日付の線に置く</td></tr>
-    <tr><td>2</td><td>物質Aの水へのとけ方（比例）／水と油への分かれ方</td><td>5点×5</td><td>関係式を「<b>油と水の量の比が4倍・体積で割る</b>」と読みかえる</td></tr>
+    <tr><td>2</td><td>物質Aの水へのとけ方（比例）／水と油への分かれ方</td><td>5点×5</td><td>関係式を「<b>1mLあたりにとけている重さは、油が水の4倍</b>」と読みかえる</td></tr>
   </table>
   <p>取り方: 大問は2つだけで、どれも条件を図や比に直せば決まる。1 (1)〜(4)と2 (1)〜(4)は手順が短いので<b>先に確実に</b>取り、手間のかかる1 (5)（場合の数）と2 (5)（くり返し）は残り時間で取りにいく。</p>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 (1)</span> 温室で2月1日にまいた種子 <span class="type">A・5点｜条件文・日付</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>気温が常に20℃に保たれた温室</b>」と「2月1日にまきました」。15℃以上はいつも満たされる → まいた日に発芽した、と日付の線に置く。残るのは「60日」と「昼の長さ」だけ。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>植物Xは「発芽（15℃以上）→ 60日たつと昼の長さを感じる → 12時間以上の日が15日続くと花」の3段階。どこかで条件が満たされないと、そこで待つ。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>2月1日に発芽 → 60日（2か月）たった<b>4月1日ごろ</b>に昼の長さを感じ取れるようになる。</li>
-    <li>図2を見ると、4月1日以降は昼の長さが12時間以上。そこから15日たった<b>4月15日ごろ</b>に花がさき始める → 2。</li>
-    <li>落としやすい所: 温室で変えたのは気温だけ。昼の長さは図2のまま使う。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 (1)</span> 温室で2月1日にまくと花はいつ？ <span class="type">A・5点｜記号選択・日付</span></h2>
   <div class="ans">答え：2</div>
+  <h3>花がさくまでの3つの段階（温室で2月1日にまいたとき）</h3>
+  <table>
+    <tr><th style="width:24%">段階</th><th style="width:36%">進むための条件</th><th style="width:40%">温室ではいつ？</th></tr>
+    <tr><td>① 発芽する</td><td>一日の平均気温が15℃以上</td><td>いつも20℃ → <b>2月1日</b>にすぐ発芽</td></tr>
+    <tr><td>② 葉で昼の長さを感じ取れる</td><td>発芽して60日（約2か月）たつ</td><td><b>4月1日ごろ</b></td></tr>
+    <tr class="hit"><td>③ 花がさく</td><td>昼の長さ12時間以上の日が15日続く</td><td>図2で4月1日ごろからは12時間以上 → <b>4月15日ごろ</b></td></tr>
+  </table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:7%"></th><th style="width:23%">選択肢</th><th style="width:70%">なぜ○か・どこがちがうか</th></tr>
+    <tr><td class="c ng">×</td><td>1　4月1日</td><td>発芽して60日たった日だよ。ここから15日続かないと花はさかない。正しくは15日あとの4月15日ごろ。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>2　4月15日</b></td><td>2月1日＋60日＋15日。まいてから<b>75日（2か月半）</b>あとだよ。</td></tr>
+    <tr><td class="c ng">×</td><td>3　5月1日</td><td>まいてから3か月あと。待つ理由がないので、正しくは4月15日ごろ。</td></tr>
+    <tr><td class="c ng">×</td><td>4　5月15日</td><td>まいてから3か月半あと。おそすぎるよ。</td></tr>
+    <tr><td class="c ng">×</td><td>5　6月1日</td><td>畑にまいたとき（(3)）に、昼の長さを感じ取り始める日だよ。温室では発芽を待たない。</td></tr>
+    <tr><td class="c ng">×</td><td>6　6月15日</td><td>畑にまいたとき（(3)）の答え。温室は気温がいつも20℃だから、もっと早い。</td></tr>
+    <tr><td class="c ng">×</td><td>7　7月1日</td><td>まいてから5か月あと。おそすぎるよ。</td></tr>
+    <tr><td class="c ng">×</td><td>8　7月15日</td><td>まいてから5か月半あと。おそすぎるよ。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　温室で変えたのは<b>気温だけ</b>。「日当たりが良い」温室だから、昼の長さは図2をそのまま使うよ。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　植物Xのように、昼が長くなると花をさかせる植物を<b>長日植物</b>（アブラナ・ホウレンソウ・コムギなど）、昼が短くなるとさかせる植物を<b>短日植物</b>（アサガオ・キク・コスモス・イネなど）というよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 (2)</span> 9月1日に花がさいたときの種まき <span class="type">A・5点｜条件文・逆算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>(1)と同じ条件の温室</b>」と「<b>9月1日に花をさかせました</b>」。気温も昼の長さも待たずに進む → 60＋15＝75日と直して書き、9月1日からさかのぼる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>条件がずっと満たされていれば、種をまいてから花がさくまで「発芽までの0日＋60日＋15日」で一定。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>まいてから花まで <b>60＋15＝75日</b>（2か月半）。</li>
-    <li>9月1日の75日（2か月半）前 → <b>6月15日ごろ</b> → 6。</li>
-    <li>確かめ: 6月15日から60日後の8月中ごろも、図2で昼の長さは12時間以上。待つ期間は生まれない。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 (2)</span> 9月1日に花がさいた温室の種まきの日 <span class="type">A・5点｜記号選択・逆算</span></h2>
   <div class="ans">答え：6</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>(1)と同じ温室。気温はいつも20℃だから、まいた日にすぐ発芽する。</li>
+    <li>発芽から60日＋15日で、まいてから花まで <span class="eq">60 ＋ 15 ＝ 75日</span>（2か月半）。</li>
+    <li>ただし、昼の長さが12時間以上の間だけ。図2では4月1日ごろから夏の間はずっと12時間以上だよ。</li>
+  </ul>
+  <h3 class="sel">選択肢を1つずつ見ると（まいた日から2か月半あとを出す）</h3>
+  <table>
+    <tr><th style="width:7%"></th><th style="width:23%">まいた日</th><th style="width:70%">花がさくのは</th></tr>
+    <tr><td class="c ng">×</td><td>1　4月1日</td><td>6月15日ごろ。9月1日より2か月半も早くさいてしまう。</td></tr>
+    <tr><td class="c ng">×</td><td>2　4月15日</td><td>7月1日ごろ。早すぎるよ。</td></tr>
+    <tr><td class="c ng">×</td><td>3　5月1日</td><td>7月15日ごろ。早すぎるよ。</td></tr>
+    <tr><td class="c ng">×</td><td>4　5月15日</td><td>8月1日ごろ。早すぎるよ。</td></tr>
+    <tr><td class="c ng">×</td><td>5　6月1日</td><td>8月15日ごろ。9月1日の3か月前で、15日早い。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>6　6月15日</b></td><td>60日あとの8月15日ごろに昼の長さを感じ取り、15日あとの<b>9月1日</b>にさく。</td></tr>
+    <tr><td class="c ng">×</td><td>7　7月1日</td><td>9月1日は、やっと60日たった日。15日を足し忘れた答えだよ。</td></tr>
+    <tr><td class="c ng">×</td><td>8　7月15日</td><td>9月1日はまだ45日ほど。昼の長さを感じ取ることもできない。</td></tr>
+  </table>
+  <p class="def"><b>確かめ</b>＝6月15日にまくと、昼の長さを感じ取り始める8月の中ごろも、図2では12時間以上。だから待つ期間はできないよ。</p>
+  <div class="memo"><b class="t">ここに注意</b>　さかのぼるのは60日ではなく<b>75日</b>。「発芽→60日→15日」を先に1つの数にまとめてから、9月1日からもどろう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 (3)</span> 畑で2月1日にまいた種子 <span class="type">B・5点｜まざり型・グラフ読み取り</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【まざり型→資料問題】部品は(1)との違い「<b>日当たりの良い畑</b>」。気温が自然のまま → 図1で<b>15℃の横線</b>をこえる日を読み、そこを発芽の日として日付の線に置く。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>種をまいても、15℃に届くまでは発芽しないで待つ。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>図1で一日の平均気温が15℃以上になるのは<b>4月1日以降</b> → 4月1日ごろ発芽。</li>
-    <li>60日たった6月1日ごろに昼の長さを感じ取れるようになる。図2ではこのころ昼の長さは12時間以上。</li>
-    <li>そこから15日 → <b>6月15日ごろ</b>に花がさき始める → 6。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 (3)</span> 畑で2月1日にまくと花はいつ？ <span class="type">B・5点｜記号選択・グラフの読み取り</span></h2>
   <div class="ans">答え：6</div>
+  <h3>図1・図2のどこを見るか（畑＝気温は自然のまま）</h3>
+  <table>
+    <tr><th style="width:24%">段階</th><th style="width:38%">見る所</th><th style="width:38%">読み取れること</th></tr>
+    <tr><td>① 発芽する</td><td>図1で、15℃の横線をこえる日</td><td>4月1日ごろ。それまで種子は<b>発芽しないで待つ</b></td></tr>
+    <tr><td>② 昼の長さを感じ取れる</td><td>発芽の日から60日あと</td><td>6月1日ごろ</td></tr>
+    <tr class="hit"><td>③ 花がさく</td><td>図2で、6月1日ごろの昼の長さ</td><td>もう12時間以上 → 15日あとの<b>6月15日ごろ</b></td></tr>
+  </table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:7%"></th><th style="width:23%">選択肢</th><th style="width:70%">なぜ○か・どこがちがうか</th></tr>
+    <tr><td class="c ng">×</td><td>1　4月1日</td><td>畑で<b>発芽する</b>日だよ。花はまだ先。</td></tr>
+    <tr><td class="c ng">×</td><td>2　4月15日</td><td>温室（(1)）の答え。畑は2月・3月の気温が15℃より低く、発芽できない。</td></tr>
+    <tr><td class="c ng">×</td><td>3　5月1日</td><td>発芽してまだ30日ほど。60日たっていない。</td></tr>
+    <tr><td class="c ng">×</td><td>4　5月15日</td><td>発芽してまだ45日ほど。60日たっていない。</td></tr>
+    <tr><td class="c ng">×</td><td>5　6月1日</td><td>発芽して60日。昼の長さを感じ取り始める日で、あと15日いる。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>6　6月15日</b></td><td>4月1日ごろ発芽 → 60日 → 15日。</td></tr>
+    <tr><td class="c ng">×</td><td>7　7月1日</td><td>6月1日ごろにはもう昼が12時間以上だから、待たずに6月15日ごろさく。</td></tr>
+    <tr><td class="c ng">×</td><td>8　7月15日</td><td>7と同じ。おそすぎるよ。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　(1)とちがうのは「温室」が「畑」になったことだけ。場所が変わると<b>気温の条件</b>が変わるので、図1を見直そう。数えはじめは「まいた日」ではなく「<b>発芽した日</b>」だよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 (4)</span> 4本の茎のうち花がさく茎の数 <span class="type">B・5点｜まざり型・実験の読み取り</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【まざり型→素材文】部品は実験の結果2つ「<b>Bは茎の先に花がさきませんでした</b>」（葉が必要）と「葉のついていない茎(<b>C2</b>)」にも花がさいたこと（葉の無い茎にも物質が届けばよい）。この2つを図5の通り道に当てはめる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>実験1: 花をさかせる物質は葉でつくられる。実験2: その物質は茎の通り道（皮の部分）を通って運ばれ、葉の無い茎の先でも届けば花がさく。皮をはぐと、そこから先へは運ばれない。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>E1とE3は自分の葉で物質をつくるので、花がさく。E1の根元の皮をはいでも、E1の葉の物質はE1の先へ行ける。</li>
-    <li>E2とE4は葉が無いが、<b>E3の葉の物質</b>が根元側を回って届く（E2の根元は皮をはいでいない）→ 花がさく。</li>
-    <li>4本すべてで花がさく → 4。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 (4)</span> 4本の茎のうち花がさくのは何本？ <span class="type">B・5点｜記号選択・実験の読み取り</span></h2>
   <div class="ans">答え：4</div>
+  <h3>実験1・2からわかること</h3>
+  <ul class="pt">
+    <li>実験1：葉を全部取ったBはさかない → 花をさかせる物質は<b>葉でつくられる</b>。</li>
+    <li>実験2のC：葉のないC2もさいた → 物質は茎の通り道を通って、<b>葉のない茎の先にも届く</b>。</li>
+    <li>実験2のD：根元の皮をはいだD2はさかない → <b>皮をはいだ所は通れない</b>。</li>
+  </ul>
+  <h3>図5の4本の茎（皮をはいだのはE1の根元だけ）</h3>
+  <table>
+    <tr><th style="width:12%">茎</th><th style="width:14%">葉</th><th style="width:60%">物質はどこから来るか</th><th style="width:14%">花</th></tr>
+    <tr><td>E1</td><td>ある</td><td>自分の葉。葉は皮をはいだ所より先にあるので、そのまま先へ届く</td><td>さく</td></tr>
+    <tr><td>E2</td><td>ない</td><td>E3の葉から。E3を下り、根元側を回ってE2を上る（とちゅうに皮をはいだ所はない）</td><td>さく</td></tr>
+    <tr><td>E3</td><td>ある</td><td>自分の葉</td><td>さく</td></tr>
+    <tr><td>E4</td><td>ない</td><td>となりのE3の葉から</td><td>さく</td></tr>
+  </table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:7%"></th><th style="width:27%">選択肢</th><th style="width:66%">なぜ○か・どこがちがうか</th></tr>
+    <tr><td class="c ng">×</td><td>1　1本のみ</td><td>葉のあるE1とE3は自分の葉でさくから、少なくとも2本。</td></tr>
+    <tr><td class="c ng">×</td><td>2　2本</td><td>葉のある茎だけを数えた答え。実験2のC2のように、葉のない茎にも物質は届くよ。</td></tr>
+    <tr><td class="c ng">×</td><td>3　3本</td><td>E2に届かないと考えた答え。E1の葉からは届かないけれど、<b>E3の葉から</b>届く。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>4　4本</b></td><td>4本とも、葉から先まで切れていない道が1本はある。</td></tr>
+    <tr><td class="c ng">×</td><td>5　すべてさかない</td><td>葉のある茎があり、12時間以上の光を15日当てているから、さく茎はある。</td></tr>
+  </table>
+  <div class="memo know"><b class="t">つながる知識</b>　葉でつくられたものの通り道は<b>師管</b>で、茎の外側（皮に近いほう）にあるよ。だから皮をはぐと切れる。根から水を運ぶ<b>道管</b>は内側にあるので、皮をはいでも水は上がるよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 (5)</span> F1の先で花がさかなくなる皮のはぎ方 <span class="type">B・5点｜条件文・場合の数</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>ア〜カのうち2カ所</b>」と「<b>F1の茎の先で花がさかなくなる</b>」。F1に物質が届く道は、F2の葉からとF4の葉からの2本 → 道を図に描き、2本とも切れる組を数える。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>F1の先で花がさかない ＝ どの葉の物質もF1の先まで届かない。1本でも道が残ればさく。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>道を図に置く。F2から: イ→分かれ目→ア。F4から: エ→カ→オ→ア。<svg viewBox="0 0 360 222" style="max-width:360px;width:100%;height:auto;display:block" font-family="sans-serif" font-size="13"><g fill="none" stroke="#222" stroke-width="5" stroke-linecap="round"><path d="M180 200 V170"/><path d="M90 170 H270"/><path d="M90 170 V110"/><path d="M270 170 V110"/><path d="M40 110 H140"/><path d="M220 110 H320"/><path d="M40 110 V40"/><path d="M140 110 V40"/><path d="M220 110 V40"/><path d="M320 110 V40"/></g><g fill="#c8e6c9" stroke="#2e7d32"><ellipse cx="158" cy="50" rx="14" ry="8"/><ellipse cx="158" cy="68" rx="14" ry="8"/><ellipse cx="338" cy="50" rx="14" ry="8"/><ellipse cx="338" cy="68" rx="14" ry="8"/></g><g fill="#222" text-anchor="middle"><text x="40" y="30">F1</text><text x="140" y="30">F2（葉）</text><text x="220" y="30">F3</text><text x="320" y="30">F4（葉）</text></g><g stroke="#d32f2f" stroke-width="3"><path d="M30 92 L50 84"/><path d="M130 92 L150 84"/><path d="M210 92 L230 84"/><path d="M310 92 L330 84"/><path d="M80 143 L100 135"/><path d="M260 143 L280 135"/></g><g fill="#d32f2f" font-weight="bold"><text x="8" y="100">ア</text><text x="104" y="100">イ</text><text x="184" y="100">ウ</text><text x="284" y="100">エ</text><text x="56" y="152">オ</text><text x="290" y="152">カ</text></g><path d="M140 60 V110 H55 V60" fill="none" stroke="#1565c0" stroke-width="2" stroke-dasharray="5 4"/><path d="M320 60 V118 H275 V178 H95 V118 H48 V60" fill="none" stroke="#1565c0" stroke-width="2" stroke-dasharray="2 4"/><text x="180" y="215" text-anchor="middle" fill="#1565c0" font-size="12">青線＝F1へ物質が届く2本の道（F2から／F4から）</text></svg></li>
-    <li>アをはぐと、どちらの道もF1の手前で切れる。もう1か所は残り5か所のどれでもよい → (ア,イ)(ア,ウ)(ア,エ)(ア,オ)(ア,カ)の<b>5通り</b>。</li>
-    <li>アをはがないときは、F2の道を切るイが要る。さらにF4の道をエ・オ・カのどれかで切る → (イ,エ)(イ,オ)(イ,カ)の3通り。</li>
-    <li>合わせて <b>5＋3＝8通り</b>。落としやすい所: アをふくむ組でウ（葉の無いF3）を数え忘れない。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 (5)</span> F1に花がさかなくなる皮のはぎ方は何通り？ <span class="type">B・5点｜場合の数</span></h2>
   <div class="ans">答え：8通り</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>F1の先でさかない ＝ <b>どの葉の物質もF1の先に届かない</b>。道が1本でも残ればさく。</li>
+    <li>F2の葉からの道：イ → 分かれ目 → <b>ア</b> → F1の先。</li>
+    <li>F4の葉からの道：エ → カ → オ → <b>ア</b> → F1の先。（ウはF3への道で、F1への道にはない）</li>
+  </ul>
+  <svg class="fig" viewBox="0 0 220 150" width="62mm"><g fill="none" stroke="#000" stroke-width="4"><path d="M110 145 V125"/><path d="M50 125 H170"/><path d="M50 125 V85"/><path d="M170 125 V85"/><path d="M50 85 L22 35"/><path d="M50 85 L78 35"/><path d="M170 85 L142 35"/><path d="M170 85 L198 35"/></g><g stroke="#d40000" stroke-width="2"><path d="M26 64 L42 56"/><path d="M58 56 L74 64"/><path d="M146 64 L162 56"/><path d="M178 56 L194 64"/><path d="M40 105 H60"/><path d="M160 105 H180"/></g><g fill="#d40000" font-size="10"><text x="14" y="62">ア</text><text x="77" y="62">イ</text><text x="134" y="62">ウ</text><text x="197" y="62">エ</text><text x="27" y="109">オ</text><text x="183" y="109">カ</text></g><g fill="#000" font-size="10" text-anchor="middle"><text x="22" y="28">F1</text><text x="78" y="28">F2</text><text x="142" y="28">F3</text><text x="198" y="28">F4</text></g><g fill="#1a6fb5" font-size="9" text-anchor="middle"><text x="78" y="16">葉あり</text><text x="198" y="16">葉あり</text></g></svg>
+  <h3 class="sel">式と考え方の順（アをはぐか、はがないかで分ける）</h3>
+  <ol class="st">
+    <li><b>アをはぐとき</b>：どちらの道もアで切れる。もう1か所は、残りの<b>どれでもよい</b>（イ・ウ・エ・オ・カ）。<span class="eq">（ア,イ）（ア,ウ）（ア,エ）（ア,オ）（ア,カ）＝ 5通り</span></li>
+    <li><b>アをはがないとき</b>：F2からの道を切るには<b>イ</b>しかない。もう1か所は、F4からの道をエ・オ・カのどれかで切る。<span class="eq">（イ,エ）（イ,オ）（イ,カ）＝ 3通り</span></li>
+    <li>2つの場合を合わせる。<span class="eq">5 ＋ 3 ＝ 8通り</span></li>
+  </ol>
+  <p class="def"><b>確かめ</b>＝6か所から2か所の選び方は全部で15通り。残りの7通り（イ,ウ）（ウ,エ）（ウ,オ）（ウ,カ）（エ,オ）（エ,カ）（オ,カ）は、どれもF2かF4からの道が1本残るよ。</p>
+  <div class="memo"><b class="t">ここに注意</b>　アをふくむ組で、<b>ウ</b>（葉のないF3の根元）を数え忘れやすいよ。ウは道に関係ないけれど、「2か所選ぶ」のもう1か所にはなれる。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 (1)</span> 20℃の水100mLにとける最大量 <span class="type">A・5点｜条件文・範囲</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>200mLに…18.2g</b>」で「すべてとけた」と、「<b>300mLに…28.2g</b>」で「とけ残りができた」。どちらも100mLあたりに直して書く → 最大量の下限と上限が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>同じ温度なら、とける最大量は水の体積に比例する。すべてとけた＝最大量以上は入っていない、とけ残り＝最大量をこえて入れた。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>実験1: 18.2×100/200＝<b>9.1g</b> はとける → 最大量は9.1g以上。</li>
-    <li>実験2: 28.2×100/300＝<b>9.4g</b> ではとけ残る → 最大量は9.4gより少ない。</li>
-    <li>9.1g以上9.4g未満がすっぽり入るのは「9g以上で9.5gより少ない」→ 3。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 (1)</span> 20℃の水100mLにとける最大量のはんい <span class="type">A・5点｜記号選択・比例</span></h2>
   <div class="ans">答え：3</div>
+  <h3>実験1・2を水100mLあたりに直す</h3>
+  <table>
+    <tr><th style="width:16%">実験</th><th style="width:22%">結果</th><th style="width:30%">100mLあたり</th><th style="width:32%">最大量についてわかること</th></tr>
+    <tr><td>1（200mLに18.2g）</td><td>すべてとけた</td><td><span class="eq">18.2 ÷ 2 ＝ 9.1g</span></td><td><b>9.1g以上</b>（9.1gはとける）</td></tr>
+    <tr><td>2（300mLに28.2g）</td><td>とけ残りができた</td><td><span class="eq">28.2 ÷ 3 ＝ 9.4g</span></td><td><b>9.4gより少ない</b>（9.4gはとけきれない）</td></tr>
+  </table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:7%"></th><th style="width:33%">選択肢</th><th style="width:60%">なぜ○か・どこがちがうか</th></tr>
+    <tr><td class="c ng">×</td><td>1　8.5gより少ない</td><td>実験1で9.1gがとけているので、合わない。</td></tr>
+    <tr><td class="c ng">×</td><td>2　8.5g以上で9gより少ない</td><td>これも実験1に合わない。最大量は9.1g以上。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>3　9g以上で9.5gより少ない</b></td><td>「9.1g以上で9.4gより少ない」が、すっぽり入るよ。</td></tr>
+    <tr><td class="c ng">×</td><td>4　9.5g以上で10gより少ない</td><td>9.5gとけるなら、300mLに28.5gとけるはず。28.2gでとけ残った実験2に合わない。</td></tr>
+    <tr><td class="c ng">×</td><td>5　10g以上</td><td>300mLに30g以上とけることになり、実験2に合わない。</td></tr>
+  </table>
+  <div class="memo know"><b class="t">覚え方</b>　温度が同じなら、とける最大量は<b>水の量に比例</b>するよ。「すべてとけた」は最大量の<b>下のはし</b>、「とけ残った」は<b>上のはし</b>を教えてくれる。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 (2)</span> 60mLまで蒸発させたときの結晶 <span class="type">A・5点｜条件文・比例</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>体積が80mLになったときに</b>」「<b>結晶ができ始めた</b>」。80mLでちょうどとけきれる限度＝40℃の水80mLに11.2g、と直して書く → 減らした20mL分が出てくる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>結晶ができ始めた瞬間は、とける限度ちょうど（ほう和）。そこから水を減らすと、減らした水にとけていた分が結晶になる。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>40℃の水80mLにとける限度＝11.2g。</li>
-    <li>80→60mLで、蒸発させた水は <b>80−60＝20mL</b>。</li>
-    <li>その20mLにとけていた分：11.2×20/80＝<b>2.8g</b> が結晶になる。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 (2)</span> 60mLまで蒸発させると出る結晶の重さ <span class="type">A・5点｜計算・比例</span></h2>
   <div class="ans">答え：2.8g</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>実験3：40℃の水100mLに物質Aを11.2gとかした。</li>
+    <li>40℃のまま水を蒸発させ、<b>80mLで結晶ができ始めた</b> → 40℃の水80mLにとける最大量が、ちょうど11.2g。</li>
+    <li>さらに60mLまで蒸発させる（物質がとけても体積は変わらない、と問題文にある）。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>80mLから先で蒸発させた水を出す。<span class="eq">80 − 60 ＝ 20mL</span></li>
+    <li>その20mLにとけていた分が結晶になる。<span class="eq">11.2 × 20/80 ＝ 2.8g</span></li>
+  </ol>
+  <p class="def"><b>確かめ</b>＝60mLにとける最大量は 11.2 × 60/80 ＝ 8.4g。出てくるのは 11.2 − 8.4 ＝ 2.8g。</p>
+  <div class="memo"><b class="t">ここに注意</b>　減らした水を 100 − 60 ＝ 40mL としないこと。100mLから80mLまでは、まだとけきっていて結晶は出ないよ。数え始めは<b>結晶ができ始めた80mL</b>から。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 (3)</span> 水100mLと油100mLに分かれる量 <span class="type">A・5点｜条件文・比</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は関係式の分母「<b>油の体積</b>」「水の体積」と「<b>＝4</b>」。油も水も100mLなら体積は消える → 油の重さ：水の重さ＝4：1 と直して書き、8gを分ける。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>関係式は「油1mLあたりにとけている重さが、水1mLあたりの4倍」という意味。図1の例（水2g・油8g）でも 8/100÷2/100＝4 で合う。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>油の重さを□g、水の重さを△gとすると、□/100÷△/100＝4 → □＝4×△ → <b>□：△＝4：1</b>。</li>
-    <li>水にとけている重さ：8×1/(4＋1)＝<b>1.6g</b>。</li>
-    <li>確かめ: 油に6.4g。6.4/100÷1.6/100＝4。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 (3)</span> 水100mL・油100mLで水に残る重さ <span class="type">A・5点｜計算・比</span></h2>
   <div class="ans">答え：1.6g</div>
+  <p class="def"><b>関係式の意味</b>＝「油1mLあたりにとけている重さ」は、「水1mLあたりにとけている重さ」の<b>4倍</b>。図1の例でも、油 8/100 ÷ 水 2/100 ＝ 4 で合うよ。</p>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>物質Aは全部で8g。すべてとけて、水と油に分かれる。</li>
+    <li>水100mL、油100mL（<b>体積が同じ</b>）。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>体積が同じなので、重さの比も1mLあたりの比と同じ。<span class="eq">油：水 ＝ 4：1</span></li>
+    <li>8gを4：1に分けて、水のほうを出す。<span class="eq">8 × 1/(4＋1) ＝ 1.6g</span></li>
+  </ol>
+  <p class="def"><b>確かめ</b>＝油には 8 − 1.6 ＝ 6.4g。6.4/100 ÷ 1.6/100 ＝ 4。</p>
+  <div class="memo"><b class="t">ここに注意</b>　聞かれているのは<b>水</b>にとけている重さ。油の6.4gを答えないようにしよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 (4)</span> 水200mLと油100mLに分かれる量 <span class="type">A・5点｜条件文・比</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】(3)と変わった部品は「<b>水200mL</b>」。体積が消えなくなる → 関係式に100と200を入れ直して、重さの比を直して書く。4：1のまま使わない。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>1mLあたりで油が水の4倍でも、水が2倍の量あるので、重さの比は 4÷2＝2倍 になる。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>□/100÷△/200＝4 → □/100×200/△＝4 → □/△＝2 → <b>□：△＝2：1</b>。</li>
-    <li>水にとけている重さ：6×1/(2＋1)＝<b>2g</b>。</li>
-    <li>落としやすい所: (3)の4：1をそのまま使うと 6×1/5＝1.2g になってしまう。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 (4)</span> 水200mL・油100mLで水に残る重さ <span class="type">A・5点｜計算・比</span></h2>
   <div class="ans">答え：2g</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>物質Aは全部で6g。</li>
+    <li>水<b>200mL</b>、油100mL（(3)とちがい、体積が同じではない）。</li>
+    <li>1mLあたりにとけている重さは、油が水の4倍。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>1mLあたりの重さに体積をかけて、重さの比にする。<span class="eq">油：水 ＝ 4×100：1×200 ＝ 2：1</span></li>
+    <li>6gを2：1に分けて、水のほうを出す。<span class="eq">6 × 1/(2＋1) ＝ 2g</span></li>
+  </ol>
+  <p class="def"><b>確かめ</b>＝油には 6 − 2 ＝ 4g。4/100 ÷ 2/200 ＝ 0.04 ÷ 0.01 ＝ 4。</p>
+  <div class="memo"><b class="t">ここに注意</b>　(3)の4：1をそのまま使うと 6 × 1/5 ＝ 1.2g になってしまうよ。水の量が2倍あるので、重さの比は<b>2：1</b>に変わる。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 (5)</span> 油で3回取り除いたあとの0.4g <span class="type">B・5点｜条件文・くり返し</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>水200mLに油100mL</b>」（(4)と同じ組み合わせ）と「<b>3回くり返した</b>」。(4)より1回で水に残るのは1/3と直して書く → 1/3を3回かけて、0.4gから逆にたどる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>(4)の比 油：水＝2：1 は、とけている量が何gでも同じ。だから1回の操作で、水に残る重さはいつも「そのときの1/3」。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>(4)で6g→2g。1回で水に残るのは 2/6＝<b>1/3</b>。</li>
-    <li>3回で 1/3×1/3×1/3＝1/27 になる。</li>
-    <li>はじめの重さ：0.4÷1/27＝<b>10.8g</b>。確かめ: 10.8→3.6→1.2→0.4。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 (5)</span> 3回くり返して0.4g残ったときのはじめの重さ <span class="type">B・5点｜計算・くり返し</span></h2>
   <div class="ans">答え：10.8g</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>1回の操作は「水200mLに油100mL」。(4)と同じ組み合わせだから、油：水 ＝ 2：1 に分かれる。</li>
+    <li>この比は、とけている重さが何gでも同じ。だから1回で水に残るのは、いつも<b>そのときの1/3</b>（(4)でも 6g → 2g）。</li>
+    <li>3回くり返したあと、水に残ったのは0.4g。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>3回で水に残る割合を出す。<span class="eq">1/3 × 1/3 × 1/3 ＝ 1/27</span></li>
+    <li>はじめの重さにもどす。<span class="eq">0.4 ÷ 1/27 ＝ 0.4 × 27 ＝ 10.8g</span></li>
+  </ol>
+  <p class="def"><b>確かめ</b>＝10.8g → 3.6g → 1.2g → 0.4g（1回ごとに3で割る）。</p>
+  <div class="memo"><b class="t">ここに注意</b>　3回くり返すと「1/3 × 3」ではなく、<b>1/3を3回かける</b>よ。逆にたどるときは、0.4gに3を3回かければよい。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　油にうつった物質Aは、油といっしょに捨てられるよ。だから新しい油にかえるたびに、水の中の物質Aは、その前の1/3になっていく。</div>
 </section>
 </div>
