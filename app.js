@@ -498,7 +498,7 @@ function renderDetail() {
       html += sub.sheetPages.map((p, i) => pageImg(p, i, '解答用紙')).join('');
     }
   } else if (state.view === 'kaisetsu') {
-    note.textContent = `${sub.name}の解説です（👀 まず見るところ → 📚 前提知識 → 🔍 こう読み解く → 答え）。○×表の 📖 でその問題の解説へ。`;
+    note.textContent = `${sub.name}の解説です。○×表の 📖 でその問題の解説へ。`;
     html += renderKaisetsuView();
   } else {
     note.textContent = state.exam.ansOnly
