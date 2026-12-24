@@ -670,3 +670,8 @@ table.grade-table { border-collapse: collapse; width: 100%; }
 :is(.kaisetsu,#k5) .k5 .cd{white-space:nowrap}:is(.kaisetsu,#k5) .k5 .cd span{white-space:normal}@media print{:is(.kaisetsu,#k5) .k5 h2{display:block!important;break-inside:avoid!important}:is(.kaisetsu,#k5) .k5 h2 .type{margin-left:.5em}:is(.kaisetsu,#k5) .k5 .q{break-after:avoid}:is(.kaisetsu,#k5) .k5 .bx{break-inside:avoid}}
 
 /* kaisetsu-css:end */
+
+/* 解き直し（理科・社会アプリの総仕上げ問題で解いた○×） */
+.redo-cell { white-space: nowrap; font-weight: 700; text-align: center; }
+.redo-o { color: #e60012; margin: 0 2px; }
+.redo-x { color: #1a4fb5; margin: 0 2px; }

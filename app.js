@@ -121,6 +121,12 @@ function examGroupsOf(data) {
 
 // ---- 試験カードの正誤棒グラフ（全教科の小問を合算。緑=正答率50%以上 / 黄=50%未満 / 灰=未） ----
 const GOOD_RATE = 0.5;   // ★2026-10-05 ユーザー確定 50%に変更（旧0.6=2026-08-23）・全アプリ共通
+// ★2026-12-24 解き直しの記録 g.redo[q] = [{d, r:'o'|'x'}]: 理科・社会アプリ「総仕上げ問題」で同じ問題を解いた○×（1〜3回目の列とは別）
+function redoOf(g, q) { return (g && g.redo && Array.isArray(g.redo[q])) ? g.redo[q] : []; }
+function redoCellHTML(g, q) {
+  const l = redoOf(g, q);
+  return `<td class="redo-cell">${l.map((e) => `<span class="redo-${e.r}" title="${String(e.d).slice(0, 10)}">${e.r === 'o' ? '○' : '×'}</span>`).join('')}</td>`;
+}
 function examBarStats(schoolId, ex) {
   let total = 0, attempted = 0, good = 0;
   for (const sub of ex.subjects || []) {
@@ -136,6 +142,7 @@ function examBarStats(schoolId, ex) {
         const m = a && a.marks ? a.marks[q] : '';
         if (m === 'o') { n++; ok++; } else if (m === 'x') { n++; }
       }
+      for (const e of redoOf(g, q)) { n++; if (e.r === 'o') ok++; }
       if (n > 0) { attempted++; if (ok / n >= GOOD_RATE) good++; }
     }
   }
@@ -745,6 +752,7 @@ function questionRate(g, q) {
     const v = a.marks[q];
     if (v === 'o' || v === 'x') { attempts++; if (v === 'o') correct++; }
   }
+  for (const e of redoOf(g, q)) { attempts++; if (e.r === 'o') correct++; }   // 総仕上げ問題での解き直し
   return { attempts, correct, pct: attempts ? Math.round(correct / attempts * 100) : null };
 }
 // モードの対象になる小問か（below50/below67=解答済みのみ・below50u=未解答も含む。他アプリの xyzSubMatchesMode と同じ判定）
@@ -1188,6 +1196,8 @@ function renderGrading() {
   const qs = state.subject.questions || [];
   if (!qs.length) return '';
   const g = loadGrades();
+  const hasRedo = !!g.redo && qs.some((q) => redoOf(g, q).length);
+  const redoTd = hasRedo ? '<td></td>' : '';
   const counts = g.attempts.map((a) => {
     const marks = Object.values(a.marks).filter((v) => v);
     const o = marks.filter((v) => v === 'o').length;
@@ -1211,12 +1221,13 @@ function renderGrading() {
       const v = g.attempts[t].marks[q] || '';
       rows += `<td><button class="mark-btn ${v}" data-q="${q}" data-t="${t}">${v === 'o' ? '○' : v === 'x' ? '×' : '・'}</button></td>`;
     }
+    if (hasRedo) rows += redoCellHTML(g, q);
     rows += '</tr>';
   }
   let aRow = '';
   if (hasNanido) {
     aRow = `<tr class="a-row"><td class="q-label">A帯の正解</td>`
-      + g.attempts.map((a) => aCellHTML(a, qs)).join('') + '</tr>';
+      + g.attempts.map((a) => aCellHTML(a, qs)).join('') + redoTd + '</tr>';
   }
   let dateCells = '';
   for (let t = 0; t < 3; t++) {
@@ -1238,12 +1249,12 @@ function renderGrading() {
       <div class="grade-table-wrap" ${open ? '' : 'hidden'}>
         ${nanidoBarHTML()}
         <table class="grade-table">
-          <thead><tr><th>問題</th><th>1回目</th><th>2回目</th><th>3回目</th></tr></thead>
+          <thead><tr><th>問題</th><th>1回目</th><th>2回目</th><th>3回目</th>${hasRedo ? '<th title="理科・社会アプリの総仕上げ問題で解き直した○×">解き直し</th>' : ''}</tr></thead>
           <tbody>
-            <tr><td class="q-label">取り組んだ日</td>${dateCells}</tr>
+            <tr><td class="q-label">取り組んだ日</td>${dateCells}${redoTd}</tr>
             ${rows}
             ${aRow}
-            <tr><td class="q-label">合計点${state.subject.maxScore ? `（/${state.subject.maxScore}）` : ''}</td>${scoreCells}</tr>
+            <tr><td class="q-label">合計点${state.subject.maxScore ? `（/${state.subject.maxScore}）` : ''}</td>${scoreCells}${redoTd}</tr>
           </tbody>
         </table>
       </div>
@@ -1291,7 +1302,8 @@ function bindGrading() {
       const aRow = document.querySelector('.a-row');
       if (aRow) {
         aRow.innerHTML = '<td class="q-label">A帯の正解</td>'
-          + g.attempts.map((a) => aCellHTML(a, qsAll)).join('');
+          + g.attempts.map((a) => aCellHTML(a, qsAll)).join('')
+          + (document.querySelector('.redo-cell') ? '<td></td>' : '');
       }
       const tr = document.querySelector(`tr[data-row="${CSS.escape(q)}"]`);
       const d = nanidoOf(q);
