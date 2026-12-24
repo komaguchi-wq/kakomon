@@ -10,260 +10,265 @@
   <p>取り方: <b>Aの(1)(2)(4)(8)を先に確実に</b>。(3)は「直列なら1本はずすと止まる」が言えれば5点。(5)(6)は図4に矢印を書けば取れる。(7)は書き直し図が要るので後回し。受験者平均55.6点（この回全体）。</p>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 (1)</span> 「このような回路」はどれか <span class="type">A・3点｜会話文から回路図を選ぶ</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】部品は先生の「<b>電池をもう1つ増やした</b>」と生徒の「<b>豆電球の明るさは変わりません</b>」に丸 → 電池が2つで明るさが同じ＝電池の<b>並列</b>と決まる。回路図は「並列か直列か」「向きが同じか」の2つだけ見る。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>電池を<b>並列</b>（＋どうし・−どうしをつなぐ）にしても、豆電球にかかる電池の力は1個分のまま → 明るさは変わらない。直列なら2個分で明るくなる。</li>
-    <li>電池の記号は長い線が＋極、短い線が−極。向きがそろっていないと電流は流れない。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>ウ・エは電池が1本の道に2個並ぶ直列。ウは2個分で明るくなり、エは向きが逆でつかない → どちらも×。</li>
-    <li>ア・イは並列。イは上の電池だけ向きが逆（長い線が右）で、電池どうしで打ち消し合う → ×。</li>
-    <li>アは2個とも長い線が左で向きがそろった並列 → 明るさは1個のときと同じ → ○。</li>
-    <li>落としやすい所: アとイは形が同じなので、<b>長い線の向き</b>を2個とも見比べてから選ぶ。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 (1)</span> 電池2つで明るさが同じ回路は？ <span class="type">A・3点｜会話文から回路図を選ぶ</span></h2>
   <div class="ans">答え：ア</div>
+  <p>先生は「電池をもう1つ増やした」、生徒は「豆電球の明るさは変わりません」と言っているね。電池が2つで明るさが同じなのは、電池の<b>並列つなぎ</b>だよ。</p>
+  <h3>電池2つのつなぎ方くらべ</h3>
+  <table>
+    <tr><th style="width:24%">くらべる所</th><th style="width:38%">直列つなぎ</th><th style="width:38%">並列つなぎ</th></tr>
+    <tr><td>つなぎ方</td><td>＋極と−極をつなぐ（1本の道にならぶ）</td><td>＋極どうし・−極どうしをつなぐ（道が分かれる）</td></tr>
+    <tr class="hit"><td>豆電球の明るさ</td><td>1つのときより明るい</td><td><b>1つのときと同じ</b></td></tr>
+    <tr><td>電池のもち</td><td>1つのときより短い</td><td>1つのときより長い</td></tr>
+    <tr><td>1本はずすと</td><td>道が切れて消える</td><td>残りの1本でつく</td></tr>
+  </table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:8%"></th><th style="width:30%">回路</th><th style="width:62%">なぜ○か・どこがちがうか</th></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>ア</b>　並列・2つとも長い線が左</td><td>向きがそろった並列つなぎ。明るさは電池1つのときと同じだよ。</td></tr>
+    <tr><td class="c ng">×</td><td>イ　並列の形・上の電池だけ長い線が右</td><td>上の電池だけ向きが逆。電池の＋極と−極が導線だけでつながり、豆電球を通らない道に大きな電流が流れる（ショート）。豆電球はつかず、電池が熱くなってあぶない。正しくは、アのように向きをそろえる。</td></tr>
+    <tr><td class="c ng">×</td><td>ウ　1本の道に電池が2つ（向きは同じ）</td><td>直列つなぎ。豆電球は電池1つのときより明るくなるので、「明るさは変わりません」に合わない。</td></tr>
+    <tr><td class="c ng">×</td><td>エ　1本の道に電池が2つ（向きが逆）</td><td>＋極どうしが向き合っていて、電池のはたらきが打ち消し合う。電流が流れず、豆電球はつかない。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　電池の記号は、長い線が＋極、短い線が−極。アとイは形がそっくりなので、<b>長い線の向きを2つとも</b>見くらべてから選ぼう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 (2)</span> 並列にして変わったこと（あ） <span class="type">A・3点｜すべて選ぶ</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】部品は先生の「<b>明るさは変化していないが</b>」「<b>何も変わっていないわけではない</b>」に丸 → 「変わらないもの＝豆電球の電流」「変わるもの＝電池のもち」の2語で書く。電流の選択肢（オ・カ）は変わらない側なので先に消せる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>電池2個の並列では、豆電球に流れる電流は1個のときと同じ。その電流を2個の電池が<b>半分ずつ</b>出すので、1個あたりの減りが半分になり<b>長持ち</b>する。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>「明るさは変化していない」＝電流は変わらない → オ「大きくなる」・カ「小さくなる」は×。</li>
-    <li>変わるのは電池のもち。1個ずつは半分の電流しか出さないので、電池は長持ち → ア ○、イ ×。</li>
-    <li>電池が長持ちすれば、豆電球がついている時間も長い → ウ ○、エ ×。「すべて選ぶ」なので<b>ア・ウの2つ</b>を書く。</li>
-    <li>落としやすい所: アだけ書いて終わらない。ウは「電池が長持ち」の言いかえなので同時に○。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 (2)</span> 電池を並列にすると変わること <span class="type">A・3点｜すべて選ぶ</span></h2>
   <div class="ans">答え：ア・ウ</div>
+  <h3>電池2つを並列にしたときの電流</h3>
+  <ul class="pt">
+    <li>豆電球に流れる電流 → 電池1つのときと<b>同じ</b>（だから明るさも同じ）</li>
+    <li>電池1つが出す電流 → 2つで分け合うので<b>半分ずつ</b> → 電池のへり方がおそくなる</li>
+  </ul>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:8%"></th><th style="width:36%">選択肢</th><th style="width:56%">なぜ○か・どこがちがうか</th></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>ア</b>　電池が長持ちする</td><td>電池1つが出す電流が半分になるので、長持ちするよ。</td></tr>
+    <tr><td class="c ng">×</td><td>イ　電池が長持ちしなくなる</td><td>アの反対。長持ちしなくなるのは直列つなぎのとき（大きな電流を出すから）。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>ウ</b>　豆電球の点灯時間が長くなる</td><td>電池が長持ちすれば、豆電球がついている時間も長くなる。アの言いかえだよ。</td></tr>
+    <tr><td class="c ng">×</td><td>エ　豆電球の点灯時間が短くなる</td><td>ウの反対。正しくは長くなる。</td></tr>
+    <tr><td class="c ng">×</td><td>オ　豆電球に流れる電流が大きくなる</td><td>明るさが変わらない＝電流は変わらない。大きくなるのは直列つなぎのとき。</td></tr>
+    <tr><td class="c ng">×</td><td>カ　豆電球に流れる電流が小さくなる</td><td>電流が小さくなれば暗くなるはず。正しくは、電流は変わらない。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　「すべて選びなさい」なので、アだけで終わらない。<b>アとウはセット</b>（電池が長持ち＝点灯時間が長い）だよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 (3)</span> リモコンの電池のつなぎ方を確かめる文（い） <span class="type">B・5点｜記述（操作→結果）</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】設問の条件は「<b>ある操作をすると、ある結果が得られる</b>」。部品は先生の「<b>違うつなぎ方</b>」に丸 → 直前まで並列の話なので、リモコンは<b>直列</b>と決まる。「直列だと何をすれば止まるか」を書けば5点なので、手を付ける価値がある。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>直列つなぎは電池が1本の道に並ぶ。<b>1本はずすと道が切れて</b>電流が流れない。並列なら1本はずしても残りの1本で流れる。</li>
-  </ul>
-  <h3 class="h-read">✍️ 答案の組み立て</h3>
-  <ol>
-    <li>操作: 「電池を1本はずす」。並列と直列で結果が分かれる操作を選ぶのがコツ。</li>
-    <li>結果: 「リモコンは作動しなくなる」。直列だから道が切れる、という理由は文の中に入れなくてよい。</li>
-    <li>文の形: 「〜すると、〜なる」の形にそろえて、空らんの後ろの「ことからすぐに確かめられる」につながるようにする。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 (3)</span> リモコンの電池が直列だと確かめる方法 <span class="type">B・5点｜記述（操作→結果）</span></h2>
   <div class="model">模範解答：電池を1本はずすと，リモコンは作動しなくなる</div>
-  <div class="tip">コツ：「電池を1本逆向きに入れると動かない」も直列の性質だが、設問は「違うつなぎ方＝直列」を確かめる文なので、解答例のように「はずす」が最も短くて確実。</div>
+  <p>直前まで並列つなぎの話をしていて、先生は「リモコンに入っている電池は違うつなぎ方」と言っている。だから、リモコンの電池は<b>直列つなぎ</b>だよ。直列と並列で結果が分かれる操作を書こう。</p>
+  <h3>入れる言葉</h3>
+  <table>
+    <tr><th style="width:34%">言葉</th><th style="width:66%">なぜ要るか</th></tr>
+    <tr><td>操作：電池を1本はずすと</td><td>設問に「ある操作をすると」とある。直列か並列かで結果が分かれる操作を選ぶ。</td></tr>
+    <tr><td>結果：リモコンは作動しなくなる</td><td>設問に「ある結果が得られる」とある。直列だから起きる結果を書く。</td></tr>
+    <tr><td>文の形：「〜すると、〜なる」</td><td>空らんのあとの「ことからすぐに確かめられるね」につながる形にする。</td></tr>
+  </table>
+  <h3>電池を1本はずしたとき</h3>
+  <ul class="pt">
+    <li><b>直列</b>つなぎ → 電池は1本の道にならんでいる → 1本はずすと道が切れる → 電流が流れず、<b>作動しない</b></li>
+    <li>並列つなぎ → 道が分かれている → 1本はずしても、残りの1本で電流が流れて作動する</li>
+  </ul>
+  <div class="memo"><b class="t">ここに注意</b>　「電池を1本逆向きに入れる」は、直列でも並列でもうまく動かなくなるので、つなぎ方の見分けには向かない。「1本はずす」がいちばん短くて確実だよ。「直列だから」という理由は、文の中に入れなくてよい。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 (4)</span> スイッチ1だけでつかない豆電球 <span class="type">A・3点｜回路図・すべて選ぶ</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【まざり型→資料問題】部品は「<b>スイッチ1だけを入れて</b>」→ 図4に置く＝開いたままの<b>スイッチ2・3に×</b>を書く。×の先は行き止まりなので、行き止まりにしか通じない豆電球が「つかない」と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>電流は電池の＋から出て−にもどる<b>一回りの道</b>があるときだけ流れる。開いたスイッチの先に進んでも、もどる道が無ければその枝には流れない。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>図4で、スイッチ2・3に×を書く。左下の点につながる線は C・E・スイッチ3の3本で、E とスイッチ3は×で切れている → 左下の点は行き止まり。</li>
-    <li>行き止まりにしか通じない <b>C と E</b> には電流が流れない → つかない。
-      <svg id="q1_4_fig" viewBox="-60 0 440 380" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block;background:#fff">
-<line x1="50" y1="40" x2="330" y2="40" stroke="#d32f2f" stroke-width="2.5"/>
-<circle cx="190" cy="40" r="14" fill="#fff" stroke="#d32f2f" stroke-width="2.5"/><line x1="180" y1="30" x2="200" y2="50" stroke="#d32f2f" stroke-width="2"/><line x1="180" y1="50" x2="200" y2="30" stroke="#d32f2f" stroke-width="2"/><text x="190" y="20" font-size="17" font-weight="bold" fill="#d32f2f" text-anchor="middle">A</text>
-<line x1="50" y1="40" x2="50" y2="110" stroke="#d32f2f" stroke-width="2.5"/>
-<line x1="330" y1="40" x2="330" y2="110" stroke="#d32f2f" stroke-width="2.5"/>
-<line x1="50" y1="110" x2="330" y2="110" stroke="#222" stroke-width="2.5"/>
-<line x1="122" y1="92" x2="122" y2="128" stroke="#222" stroke-width="3"/><line x1="138" y1="101" x2="138" y2="119" stroke="#222" stroke-width="3"/><rect x="121" y="107" width="18" height="6" fill="#fff"/><text x="116" y="86" font-size="12" fill="#222" text-anchor="middle">+</text>
-<rect x="225" y="107" width="30" height="6" fill="#fff"/><line x1="226" y1="110" x2="254" y2="110" stroke="#222" stroke-width="2.5"/><text x="240" y="132" font-size="12" fill="#222" text-anchor="middle">スイッチ1</text>
-<line x1="330" y1="110" x2="330" y2="300" stroke="#222" stroke-width="2.5"/>
-<line x1="50" y1="110" x2="50" y2="300" stroke="#aaa" stroke-width="2.5"/>
-<rect x="47" y="190" width="6" height="30" fill="#fff"/><line x1="50" y1="191" x2="36" y2="217" stroke="#aaa" stroke-width="2.5"/><text x="30" y="210" font-size="12" fill="#aaa" text-anchor="end">スイッチ3</text>
-<line x1="50" y1="110" x2="190" y2="205" stroke="#d32f2f" stroke-width="2.5"/><circle cx="120.0" cy="157.5" r="14" fill="#fff" stroke="#d32f2f" stroke-width="2.5"/><line x1="110" y1="148" x2="130" y2="167" stroke="#d32f2f" stroke-width="2"/><line x1="110" y1="167" x2="130" y2="148" stroke="#d32f2f" stroke-width="2"/><text x="94.0" y="163.5" font-size="17" font-weight="bold" fill="#d32f2f" text-anchor="middle">B</text>
-<line x1="190" y1="205" x2="330" y2="300" stroke="#d32f2f" stroke-width="2.5"/><circle cx="260.0" cy="252.5" r="14" fill="#fff" stroke="#d32f2f" stroke-width="2.5"/><line x1="250" y1="243" x2="270" y2="262" stroke="#d32f2f" stroke-width="2"/><line x1="250" y1="262" x2="270" y2="243" stroke="#d32f2f" stroke-width="2"/><text x="286.0" y="258.5" font-size="17" font-weight="bold" fill="#d32f2f" text-anchor="middle">D</text>
-<line x1="190" y1="205" x2="50" y2="300" stroke="#aaa" stroke-width="2.5"/><circle cx="120.0" cy="252.5" r="14" fill="#fff" stroke="#aaa" stroke-width="2.5"/><line x1="110" y1="243" x2="130" y2="262" stroke="#aaa" stroke-width="2"/><line x1="110" y1="262" x2="130" y2="243" stroke="#aaa" stroke-width="2"/><text x="94.0" y="258.5" font-size="17" font-weight="bold" fill="#aaa" text-anchor="middle">C</text>
-<line x1="50" y1="300" x2="330" y2="300" stroke="#aaa" stroke-width="2.5"/>
-<circle cx="150" cy="300" r="14" fill="#fff" stroke="#aaa" stroke-width="2.5"/><line x1="140" y1="290" x2="160" y2="310" stroke="#aaa" stroke-width="2"/><line x1="140" y1="310" x2="160" y2="290" stroke="#aaa" stroke-width="2"/><text x="150" y="332" font-size="17" font-weight="bold" fill="#aaa" text-anchor="middle">E</text>
-<rect x="245" y="297" width="30" height="6" fill="#fff"/><line x1="246" y1="300" x2="272" y2="286" stroke="#aaa" stroke-width="2.5"/><text x="260" y="322" font-size="12" fill="#aaa" text-anchor="middle">スイッチ2</text>
-<circle cx="50" cy="110" r="4" fill="#222"/>
-<circle cx="330" cy="110" r="4" fill="#222"/>
-<circle cx="50" cy="300" r="4" fill="#222"/>
-<circle cx="330" cy="300" r="4" fill="#222"/>
-<circle cx="190" cy="205" r="4" fill="#222"/>
-<line x1="178" y1="56" x2="202" y2="56" stroke="#d32f2f" stroke-width="2.5"/><polygon points="202,56 195,61 195,51" fill="#d32f2f"/>
-<line x1="101" y1="164" x2="121" y2="177" stroke="#d32f2f" stroke-width="2.5"/><polygon points="121,177 112,178 118,169" fill="#d32f2f"/>
-<line x1="241" y1="259" x2="261" y2="272" stroke="#d32f2f" stroke-width="2.5"/><polygon points="261,272 252,273 258,264" fill="#d32f2f"/>
-<text x="160" y="370" font-size="13" fill="#d32f2f" text-anchor="middle">赤＝電流の道。灰色のC・Eは行き止まり</text>
-</svg></li>
-    <li>残りは A（電池に直結）と B→D（直列で一回り）に流れる → つく。</li>
-    <li>落としやすい所: 「すべて選ぶ」なので C だけで終わらず、E も書く。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 (4)</span> スイッチ1だけでつかない豆電球は？ <span class="type">A・3点｜回路図・すべて選ぶ</span></h2>
   <div class="ans">答え：C・E</div>
+  <p class="def"><b>電流が流れる条件</b>＝電池の＋極から出て−極にもどる、ひと回りの道があること。切れたスイッチの先が行き止まりなら、その道には流れない。</p>
+  <p>図4で、入れていないスイッチ2・3に×を書こう。左下の点につながる線は C・E・スイッチ3の3本。E の先（スイッチ2）とスイッチ3は切れているので、左下の点は行き止まりになる。</p>
+  <h3 class="sel">豆電球を1つずつ見ると（つかないもの＝×をさがす）</h3>
+  <table>
+    <tr><th style="width:8%"></th><th style="width:14%">豆電球</th><th style="width:78%">スイッチ1だけを入れたとき</th></tr>
+    <tr><td class="c ok">○</td><td>A</td><td>つく。電池→A→スイッチ1→電池 と、ひと回りできる。</td></tr>
+    <tr><td class="c ok">○</td><td>B</td><td>つく。電池→B→D→スイッチ1→電池 と、ひと回りできる（BとDの直列）。</td></tr>
+    <tr class="hit"><td class="c ng">×</td><td><b>C</b></td><td>つかない。まん中の点からCへ進んでも、左下の点が行き止まり。</td></tr>
+    <tr><td class="c ok">○</td><td>D</td><td>つく。Bと同じ道の上にある。</td></tr>
+    <tr class="hit"><td class="c ng">×</td><td><b>E</b></td><td>つかない。右どなりのスイッチ2が切れている。</td></tr>
+  </table>
+  <svg class="fig" viewBox="-60 0 440 380" width="62mm">
+<line x1="50" y1="40" x2="330" y2="40" stroke="#d40000" stroke-width="2.5"/>
+<circle cx="190" cy="40" r="14" fill="#fff" stroke="#d40000" stroke-width="2.5"/><line x1="180" y1="30" x2="200" y2="50" stroke="#d40000" stroke-width="2"/><line x1="180" y1="50" x2="200" y2="30" stroke="#d40000" stroke-width="2"/><text x="190" y="20" font-size="17" font-weight="bold" fill="#d40000" text-anchor="middle">A</text>
+<line x1="50" y1="40" x2="50" y2="110" stroke="#d40000" stroke-width="2.5"/>
+<line x1="330" y1="40" x2="330" y2="110" stroke="#d40000" stroke-width="2.5"/>
+<line x1="50" y1="110" x2="330" y2="110" stroke="#000" stroke-width="2.5"/>
+<line x1="122" y1="92" x2="122" y2="128" stroke="#000" stroke-width="3"/><line x1="138" y1="101" x2="138" y2="119" stroke="#000" stroke-width="3"/><rect x="124" y="107" width="12" height="6" fill="#fff"/><text x="116" y="86" font-size="12" fill="#000" text-anchor="middle">+</text>
+<rect x="225" y="107" width="30" height="6" fill="#fff"/><line x1="226" y1="110" x2="254" y2="110" stroke="#000" stroke-width="2.5"/><text x="240" y="132" font-size="12" fill="#000" text-anchor="middle">スイッチ1</text>
+<line x1="330" y1="110" x2="330" y2="300" stroke="#000" stroke-width="2.5"/>
+<line x1="50" y1="110" x2="50" y2="300" stroke="#000" stroke-dasharray="4 4" stroke-width="2.5"/>
+<rect x="47" y="190" width="6" height="30" fill="#fff"/><line x1="50" y1="191" x2="36" y2="217" stroke="#000" stroke-dasharray="4 4" stroke-width="2.5"/><text x="30" y="210" font-size="12" fill="#000" text-anchor="end">スイッチ3</text>
+<line x1="50" y1="110" x2="190" y2="205" stroke="#d40000" stroke-width="2.5"/><circle cx="120.0" cy="157.5" r="14" fill="#fff" stroke="#d40000" stroke-width="2.5"/><line x1="110" y1="148" x2="130" y2="167" stroke="#d40000" stroke-width="2"/><line x1="110" y1="167" x2="130" y2="148" stroke="#d40000" stroke-width="2"/><text x="94.0" y="163.5" font-size="17" font-weight="bold" fill="#d40000" text-anchor="middle">B</text>
+<line x1="190" y1="205" x2="330" y2="300" stroke="#d40000" stroke-width="2.5"/><circle cx="260.0" cy="252.5" r="14" fill="#fff" stroke="#d40000" stroke-width="2.5"/><line x1="250" y1="243" x2="270" y2="262" stroke="#d40000" stroke-width="2"/><line x1="250" y1="262" x2="270" y2="243" stroke="#d40000" stroke-width="2"/><text x="286.0" y="258.5" font-size="17" font-weight="bold" fill="#d40000" text-anchor="middle">D</text>
+<line x1="190" y1="205" x2="50" y2="300" stroke="#000" stroke-dasharray="4 4" stroke-width="2.5"/><circle cx="120.0" cy="252.5" r="14" fill="#fff" stroke="#000" stroke-dasharray="4 4" stroke-width="2.5"/><line x1="110" y1="243" x2="130" y2="262" stroke="#000" stroke-dasharray="4 4" stroke-width="2"/><line x1="110" y1="262" x2="130" y2="243" stroke="#000" stroke-dasharray="4 4" stroke-width="2"/><text x="94.0" y="258.5" font-size="17" font-weight="bold" fill="#000" text-anchor="middle">C</text>
+<line x1="50" y1="300" x2="330" y2="300" stroke="#000" stroke-dasharray="4 4" stroke-width="2.5"/>
+<circle cx="150" cy="300" r="14" fill="#fff" stroke="#000" stroke-dasharray="4 4" stroke-width="2.5"/><line x1="140" y1="290" x2="160" y2="310" stroke="#000" stroke-dasharray="4 4" stroke-width="2"/><line x1="140" y1="310" x2="160" y2="290" stroke="#000" stroke-dasharray="4 4" stroke-width="2"/><text x="150" y="332" font-size="17" font-weight="bold" fill="#000" text-anchor="middle">E</text>
+<rect x="245" y="297" width="30" height="6" fill="#fff"/><line x1="246" y1="300" x2="272" y2="286" stroke="#000" stroke-dasharray="4 4" stroke-width="2.5"/><text x="260" y="322" font-size="12" fill="#000" text-anchor="middle">スイッチ2</text>
+<circle cx="50" cy="110" r="4" fill="#000"/>
+<circle cx="330" cy="110" r="4" fill="#000"/>
+<circle cx="50" cy="300" r="4" fill="#000"/>
+<circle cx="330" cy="300" r="4" fill="#000"/>
+<circle cx="190" cy="205" r="4" fill="#000"/>
+<line x1="178" y1="56" x2="202" y2="56" stroke="#d40000" stroke-width="2.5"/><polygon points="202,56 195,61 195,51" fill="#d40000"/>
+<line x1="101" y1="164" x2="121" y2="177" stroke="#d40000" stroke-width="2.5"/><polygon points="121,177 112,178 118,169" fill="#d40000"/>
+<line x1="241" y1="259" x2="261" y2="272" stroke="#d40000" stroke-width="2.5"/><polygon points="261,272 252,273 258,264" fill="#d40000"/>
+<text x="160" y="370" font-size="13" fill="#d40000" text-anchor="middle">赤＝電流の道。点線のC・Eは行き止まり</text>
+</svg>
+  <div class="memo"><b class="t">ここに注意</b>　「すべて選びなさい」なので、Cだけで終わらず、Eも書く。Cを通る道は、かならずEかスイッチ3を通ることを図で確かめよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 (5)</span> スイッチ1・2で2番目に明るい豆電球 <span class="type">B・3点｜回路図・明るさの順</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【まざり型→資料問題】部品は「<b>スイッチ2も入れて</b>」「<b>2番目に明るい</b>」→ 図に置く＝電池の＋から矢印で道をたどる。A は電池に直結、残りは<b>B を通ってから D と C→E に分かれる</b>と見えれば、順番が決まる。矢印が書けたら3点なので取りにいく。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>豆電球が多く並ぶ道ほど電流は流れにくい（直列は抵抗が増える）。枝分かれの手前の豆電球には、枝の電流を<b>合わせた分</b>が流れる。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>スイッチ1・2を線にして矢印を書く。A は電池だけと一回りするので、豆電球1個分の道＝いちばん明るい。
-      <svg id="q1_5_fig" viewBox="-60 0 440 380" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block;background:#fff">
-<line x1="50" y1="40" x2="330" y2="40" stroke="#d32f2f" stroke-width="2.5"/>
-<circle cx="190" cy="40" r="14" fill="#fff" stroke="#d32f2f" stroke-width="2.5"/><line x1="180" y1="30" x2="200" y2="50" stroke="#d32f2f" stroke-width="2"/><line x1="180" y1="50" x2="200" y2="30" stroke="#d32f2f" stroke-width="2"/><text x="190" y="20" font-size="17" font-weight="bold" fill="#d32f2f" text-anchor="middle">A</text>
-<line x1="50" y1="40" x2="50" y2="110" stroke="#d32f2f" stroke-width="2.5"/>
-<line x1="330" y1="40" x2="330" y2="110" stroke="#d32f2f" stroke-width="2.5"/>
-<line x1="50" y1="110" x2="330" y2="110" stroke="#222" stroke-width="2.5"/>
-<line x1="122" y1="92" x2="122" y2="128" stroke="#222" stroke-width="3"/><line x1="138" y1="101" x2="138" y2="119" stroke="#222" stroke-width="3"/><rect x="121" y="107" width="18" height="6" fill="#fff"/><text x="116" y="86" font-size="12" fill="#222" text-anchor="middle">+</text>
-<rect x="225" y="107" width="30" height="6" fill="#fff"/><line x1="226" y1="110" x2="254" y2="110" stroke="#222" stroke-width="2.5"/><text x="240" y="132" font-size="12" fill="#222" text-anchor="middle">スイッチ1</text>
-<line x1="330" y1="110" x2="330" y2="300" stroke="#222" stroke-width="2.5"/>
-<line x1="50" y1="110" x2="50" y2="300" stroke="#aaa" stroke-width="2.5"/>
-<rect x="47" y="190" width="6" height="30" fill="#fff"/><line x1="50" y1="191" x2="36" y2="217" stroke="#aaa" stroke-width="2.5"/><text x="30" y="210" font-size="12" fill="#aaa" text-anchor="end">スイッチ3</text>
-<line x1="50" y1="110" x2="190" y2="205" stroke="#d32f2f" stroke-width="2.5"/><circle cx="120.0" cy="157.5" r="14" fill="#fff" stroke="#d32f2f" stroke-width="2.5"/><line x1="110" y1="148" x2="130" y2="167" stroke="#d32f2f" stroke-width="2"/><line x1="110" y1="167" x2="130" y2="148" stroke="#d32f2f" stroke-width="2"/><text x="94.0" y="163.5" font-size="17" font-weight="bold" fill="#d32f2f" text-anchor="middle">B</text>
-<line x1="190" y1="205" x2="330" y2="300" stroke="#222" stroke-width="2.5"/><circle cx="260.0" cy="252.5" r="14" fill="#fff" stroke="#222" stroke-width="2.5"/><line x1="250" y1="243" x2="270" y2="262" stroke="#222" stroke-width="2"/><line x1="250" y1="262" x2="270" y2="243" stroke="#222" stroke-width="2"/><text x="286.0" y="258.5" font-size="17" font-weight="bold" fill="#222" text-anchor="middle">D</text>
-<line x1="190" y1="205" x2="50" y2="300" stroke="#222" stroke-width="2.5"/><circle cx="120.0" cy="252.5" r="14" fill="#fff" stroke="#222" stroke-width="2.5"/><line x1="110" y1="243" x2="130" y2="262" stroke="#222" stroke-width="2"/><line x1="110" y1="262" x2="130" y2="243" stroke="#222" stroke-width="2"/><text x="94.0" y="258.5" font-size="17" font-weight="bold" fill="#222" text-anchor="middle">C</text>
-<line x1="50" y1="300" x2="330" y2="300" stroke="#222" stroke-width="2.5"/>
-<circle cx="150" cy="300" r="14" fill="#fff" stroke="#222" stroke-width="2.5"/><line x1="140" y1="290" x2="160" y2="310" stroke="#222" stroke-width="2"/><line x1="140" y1="310" x2="160" y2="290" stroke="#222" stroke-width="2"/><text x="150" y="332" font-size="17" font-weight="bold" fill="#222" text-anchor="middle">E</text>
-<rect x="245" y="297" width="30" height="6" fill="#fff"/><line x1="246" y1="300" x2="274" y2="300" stroke="#222" stroke-width="2.5"/><text x="260" y="322" font-size="12" fill="#222" text-anchor="middle">スイッチ2</text>
-<circle cx="50" cy="110" r="4" fill="#222"/>
-<circle cx="330" cy="110" r="4" fill="#222"/>
-<circle cx="50" cy="300" r="4" fill="#222"/>
-<circle cx="330" cy="300" r="4" fill="#222"/>
-<circle cx="190" cy="205" r="4" fill="#222"/>
-<line x1="178" y1="56" x2="202" y2="56" stroke="#d32f2f" stroke-width="2.5"/><polygon points="202,56 195,61 195,51" fill="#d32f2f"/>
-<line x1="101" y1="164" x2="121" y2="177" stroke="#d32f2f" stroke-width="2.5"/><polygon points="121,177 112,178 118,169" fill="#d32f2f"/>
-<line x1="241" y1="259" x2="261" y2="272" stroke="#1565c0" stroke-width="2.5"/><polygon points="261,272 252,273 258,264" fill="#1565c0"/>
-<line x1="121" y1="233" x2="101" y2="246" stroke="#1565c0" stroke-width="2.5"/><polygon points="101,246 104,238 110,246" fill="#1565c0"/>
-<line x1="178" y1="316" x2="202" y2="316" stroke="#1565c0" stroke-width="2.5"/><polygon points="202,316 195,321 195,311" fill="#1565c0"/>
-<text x="160" y="370" font-size="13" fill="#d32f2f" text-anchor="middle">Bの電流が、Dの道と C→E の道に分かれる</text>
-</svg></li>
-    <li>もう1本の道は B を通ったあと、D の道と C→E の道に分かれる。この道全体は豆電球1個分より流れにくいので、B の電流は A より小さい。</li>
-    <li>B の電流は D と C・E に分かれるので、D も C も E も B より小さい → 2番目は <b>B</b>。順は A＞B＞D＞C＝E。</li>
-    <li>数で確かめるなら: A の電流を1とすると、もう1本の道は 1＋2/3＝5/3 個分なので B＝3/5。D は豆電球1個の道、C→E は2個の道なので 2:1 に分かれて D＝2/5、C＝E＝1/5。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 (5)</span> スイッチ1・2で2番目に明るいのは？ <span class="type">B・3点｜回路図・明るさの順</span></h2>
   <div class="ans">答え：B</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>スイッチ1・2を入れる（スイッチ3は切れたまま）。豆電球は全部つく。</li>
+    <li>道は2本。①A だけを通る道。②B を通ってから、「D の道」と「C→E の道」に分かれる道。</li>
+    <li>豆電球が多くならぶ道ほど、電流は流れにくい。枝分かれの手前の豆電球には、枝の電流を<b>合わせた分</b>が流れる。</li>
+  </ul>
+  <svg class="fig" viewBox="-60 0 440 380" width="62mm">
+<line x1="50" y1="40" x2="330" y2="40" stroke="#d40000" stroke-width="2.5"/>
+<circle cx="190" cy="40" r="14" fill="#fff" stroke="#d40000" stroke-width="2.5"/><line x1="180" y1="30" x2="200" y2="50" stroke="#d40000" stroke-width="2"/><line x1="180" y1="50" x2="200" y2="30" stroke="#d40000" stroke-width="2"/><text x="190" y="20" font-size="17" font-weight="bold" fill="#d40000" text-anchor="middle">A</text>
+<line x1="50" y1="40" x2="50" y2="110" stroke="#d40000" stroke-width="2.5"/>
+<line x1="330" y1="40" x2="330" y2="110" stroke="#d40000" stroke-width="2.5"/>
+<line x1="50" y1="110" x2="330" y2="110" stroke="#000" stroke-width="2.5"/>
+<line x1="122" y1="92" x2="122" y2="128" stroke="#000" stroke-width="3"/><line x1="138" y1="101" x2="138" y2="119" stroke="#000" stroke-width="3"/><rect x="124" y="107" width="12" height="6" fill="#fff"/><text x="116" y="86" font-size="12" fill="#000" text-anchor="middle">+</text>
+<rect x="225" y="107" width="30" height="6" fill="#fff"/><line x1="226" y1="110" x2="254" y2="110" stroke="#000" stroke-width="2.5"/><text x="240" y="132" font-size="12" fill="#000" text-anchor="middle">スイッチ1</text>
+<line x1="330" y1="110" x2="330" y2="300" stroke="#000" stroke-width="2.5"/>
+<line x1="50" y1="110" x2="50" y2="300" stroke="#000" stroke-dasharray="4 4" stroke-width="2.5"/>
+<rect x="47" y="190" width="6" height="30" fill="#fff"/><line x1="50" y1="191" x2="36" y2="217" stroke="#000" stroke-dasharray="4 4" stroke-width="2.5"/><text x="30" y="210" font-size="12" fill="#000" text-anchor="end">スイッチ3</text>
+<line x1="50" y1="110" x2="190" y2="205" stroke="#d40000" stroke-width="2.5"/><circle cx="120.0" cy="157.5" r="14" fill="#fff" stroke="#d40000" stroke-width="2.5"/><line x1="110" y1="148" x2="130" y2="167" stroke="#d40000" stroke-width="2"/><line x1="110" y1="167" x2="130" y2="148" stroke="#d40000" stroke-width="2"/><text x="94.0" y="163.5" font-size="17" font-weight="bold" fill="#d40000" text-anchor="middle">B</text>
+<line x1="190" y1="205" x2="330" y2="300" stroke="#000" stroke-width="2.5"/><circle cx="260.0" cy="252.5" r="14" fill="#fff" stroke="#000" stroke-width="2.5"/><line x1="250" y1="243" x2="270" y2="262" stroke="#000" stroke-width="2"/><line x1="250" y1="262" x2="270" y2="243" stroke="#000" stroke-width="2"/><text x="286.0" y="258.5" font-size="17" font-weight="bold" fill="#000" text-anchor="middle">D</text>
+<line x1="190" y1="205" x2="50" y2="300" stroke="#000" stroke-width="2.5"/><circle cx="120.0" cy="252.5" r="14" fill="#fff" stroke="#000" stroke-width="2.5"/><line x1="110" y1="243" x2="130" y2="262" stroke="#000" stroke-width="2"/><line x1="110" y1="262" x2="130" y2="243" stroke="#000" stroke-width="2"/><text x="94.0" y="258.5" font-size="17" font-weight="bold" fill="#000" text-anchor="middle">C</text>
+<line x1="50" y1="300" x2="330" y2="300" stroke="#000" stroke-width="2.5"/>
+<circle cx="150" cy="300" r="14" fill="#fff" stroke="#000" stroke-width="2.5"/><line x1="140" y1="290" x2="160" y2="310" stroke="#000" stroke-width="2"/><line x1="140" y1="310" x2="160" y2="290" stroke="#000" stroke-width="2"/><text x="150" y="332" font-size="17" font-weight="bold" fill="#000" text-anchor="middle">E</text>
+<rect x="245" y="297" width="30" height="6" fill="#fff"/><line x1="246" y1="300" x2="274" y2="300" stroke="#000" stroke-width="2.5"/><text x="260" y="322" font-size="12" fill="#000" text-anchor="middle">スイッチ2</text>
+<circle cx="50" cy="110" r="4" fill="#000"/>
+<circle cx="330" cy="110" r="4" fill="#000"/>
+<circle cx="50" cy="300" r="4" fill="#000"/>
+<circle cx="330" cy="300" r="4" fill="#000"/>
+<circle cx="190" cy="205" r="4" fill="#000"/>
+<line x1="178" y1="56" x2="202" y2="56" stroke="#d40000" stroke-width="2.5"/><polygon points="202,56 195,61 195,51" fill="#d40000"/>
+<line x1="101" y1="164" x2="121" y2="177" stroke="#d40000" stroke-width="2.5"/><polygon points="121,177 112,178 118,169" fill="#d40000"/>
+<line x1="241" y1="259" x2="261" y2="272" stroke="#1a6fb5" stroke-width="2.5"/><polygon points="261,272 252,273 258,264" fill="#1a6fb5"/>
+<line x1="121" y1="233" x2="101" y2="246" stroke="#1a6fb5" stroke-width="2.5"/><polygon points="101,246 104,238 110,246" fill="#1a6fb5"/>
+<line x1="178" y1="316" x2="202" y2="316" stroke="#1a6fb5" stroke-width="2.5"/><polygon points="202,316 195,321 195,311" fill="#1a6fb5"/>
+<text x="160" y="370" font-size="13" fill="#d40000" text-anchor="middle">Bの電流が、Dの道と C→E の道に分かれる</text>
+</svg>
+  <h3 class="sel">豆電球ごとの電流（Aを1とする）</h3>
+  <table>
+    <tr><th style="width:12%">順</th><th style="width:16%">豆電球</th><th style="width:16%">電流</th><th style="width:56%">理由</th></tr>
+    <tr><td>1番目</td><td>A</td><td>1</td><td>電池と豆電球1個だけでひと回りする道。いちばん流れやすい。</td></tr>
+    <tr class="hit"><td>2番目</td><td><b>B</b></td><td>3/5</td><td>②の道は豆電球1個分より流れにくいので、Aより小さい。枝分かれの手前なので、D・C・Eより大きい。</td></tr>
+    <tr><td>3番目</td><td>D</td><td>2/5</td><td>Bの電流が分かれたうち、豆電球1個の道。流れやすいほうなので多く流れる。</td></tr>
+    <tr><td>4番目</td><td>C・E</td><td>1/5ずつ</td><td>Bの電流が分かれたうち、豆電球2個（直列）の道。流れにくいので少ない。</td></tr>
+  </table>
+  <p class="def"><b>確かめ</b>＝D（1個）と C→E（2個）の並列は豆電球 2/3 個分。②の道は <span class="eq">1 ＋ 2/3 ＝ 5/3 個分</span> なので、Bの電流は <span class="eq">1 ÷ 5/3 ＝ 3/5</span>。これが 2：1 に分かれて、Dが 2/5、C・Eが 1/5。</p>
+  <div class="memo know"><b class="t">覚え方</b>　数を出さなくても決まるよ。「Aは電池に直結だから1番」「Bは分かれる前だから、D・C・Eより大きい」→ 2番目はB。明るい順は A ＞ B ＞ D ＞ C ＝ E。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 (6)</span> スイッチ3で電流の向きが変わる豆電球 <span class="type">B・3点｜回路図・電流の向き</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【まざり型→資料問題】部品は「<b>スイッチ3を入れる</b>」「<b>電流の流れる向きが変わる</b>」→ 図に置く＝スイッチ3を線にすると、<b>左下の点が電池の＋側の点と同じ点</b>になる。(5)の矢印と見比べて、向きが逆になった豆電球を探す。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>スイッチを閉じて導線だけでつながった2つの点は、<b>同じ点</b>とみなしてよい。同じ点の間にある豆電球には電流が流れない（今回はその枝は無い）。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>(5)では C は真ん中の点から左下へ流れていた（B→C→E の道）。</li>
-    <li>スイッチ3を入れると左下の点は＋側につながるので、C には左下の点から真ん中の点へ、つまり<b>下から上へ</b>流れる。向きが逆になるのは C。
-      <svg id="q1_6_fig" viewBox="-60 0 440 380" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block;background:#fff">
-<line x1="50" y1="40" x2="330" y2="40" stroke="#222" stroke-width="2.5"/>
-<circle cx="190" cy="40" r="14" fill="#fff" stroke="#222" stroke-width="2.5"/><line x1="180" y1="30" x2="200" y2="50" stroke="#222" stroke-width="2"/><line x1="180" y1="50" x2="200" y2="30" stroke="#222" stroke-width="2"/><text x="190" y="20" font-size="17" font-weight="bold" fill="#222" text-anchor="middle">A</text>
-<line x1="50" y1="40" x2="50" y2="110" stroke="#222" stroke-width="2.5"/>
-<line x1="330" y1="40" x2="330" y2="110" stroke="#222" stroke-width="2.5"/>
-<line x1="50" y1="110" x2="330" y2="110" stroke="#222" stroke-width="2.5"/>
-<line x1="122" y1="92" x2="122" y2="128" stroke="#222" stroke-width="3"/><line x1="138" y1="101" x2="138" y2="119" stroke="#222" stroke-width="3"/><rect x="121" y="107" width="18" height="6" fill="#fff"/><text x="116" y="86" font-size="12" fill="#222" text-anchor="middle">+</text>
-<rect x="225" y="107" width="30" height="6" fill="#fff"/><line x1="226" y1="110" x2="254" y2="110" stroke="#222" stroke-width="2.5"/><text x="240" y="132" font-size="12" fill="#222" text-anchor="middle">スイッチ1</text>
-<line x1="330" y1="110" x2="330" y2="300" stroke="#222" stroke-width="2.5"/>
-<line x1="50" y1="110" x2="50" y2="300" stroke="#1565c0" stroke-width="2.5"/>
-<rect x="47" y="190" width="6" height="30" fill="#fff"/><line x1="50" y1="191" x2="50" y2="219" stroke="#1565c0" stroke-width="2.5"/><text x="30" y="210" font-size="12" fill="#1565c0" text-anchor="end">スイッチ3</text>
-<line x1="50" y1="110" x2="190" y2="205" stroke="#222" stroke-width="2.5"/><circle cx="120.0" cy="157.5" r="14" fill="#fff" stroke="#222" stroke-width="2.5"/><line x1="110" y1="148" x2="130" y2="167" stroke="#222" stroke-width="2"/><line x1="110" y1="167" x2="130" y2="148" stroke="#222" stroke-width="2"/><text x="94.0" y="163.5" font-size="17" font-weight="bold" fill="#222" text-anchor="middle">B</text>
-<line x1="190" y1="205" x2="330" y2="300" stroke="#222" stroke-width="2.5"/><circle cx="260.0" cy="252.5" r="14" fill="#fff" stroke="#222" stroke-width="2.5"/><line x1="250" y1="243" x2="270" y2="262" stroke="#222" stroke-width="2"/><line x1="250" y1="262" x2="270" y2="243" stroke="#222" stroke-width="2"/><text x="286.0" y="258.5" font-size="17" font-weight="bold" fill="#222" text-anchor="middle">D</text>
-<line x1="190" y1="205" x2="50" y2="300" stroke="#d32f2f" stroke-width="2.5"/><circle cx="120.0" cy="252.5" r="14" fill="#fff" stroke="#d32f2f" stroke-width="2.5"/><line x1="110" y1="243" x2="130" y2="262" stroke="#d32f2f" stroke-width="2"/><line x1="110" y1="262" x2="130" y2="243" stroke="#d32f2f" stroke-width="2"/><text x="94.0" y="258.5" font-size="17" font-weight="bold" fill="#d32f2f" text-anchor="middle">C</text>
-<line x1="50" y1="300" x2="330" y2="300" stroke="#222" stroke-width="2.5"/>
-<circle cx="150" cy="300" r="14" fill="#fff" stroke="#222" stroke-width="2.5"/><line x1="140" y1="290" x2="160" y2="310" stroke="#222" stroke-width="2"/><line x1="140" y1="310" x2="160" y2="290" stroke="#222" stroke-width="2"/><text x="150" y="332" font-size="17" font-weight="bold" fill="#222" text-anchor="middle">E</text>
-<rect x="245" y="297" width="30" height="6" fill="#fff"/><line x1="246" y1="300" x2="274" y2="300" stroke="#222" stroke-width="2.5"/><text x="260" y="322" font-size="12" fill="#222" text-anchor="middle">スイッチ2</text>
-<circle cx="50" cy="110" r="4" fill="#222"/>
-<circle cx="330" cy="110" r="4" fill="#222"/>
-<circle cx="50" cy="300" r="4" fill="#222"/>
-<circle cx="330" cy="300" r="4" fill="#222"/>
-<circle cx="190" cy="205" r="4" fill="#222"/>
-<line x1="178" y1="56" x2="202" y2="56" stroke="#222" stroke-width="2.5"/><polygon points="202,56 195,61 195,51" fill="#222"/>
-<line x1="101" y1="164" x2="121" y2="177" stroke="#222" stroke-width="2.5"/><polygon points="121,177 112,178 118,169" fill="#222"/>
-<line x1="119" y1="272" x2="139" y2="259" stroke="#d32f2f" stroke-width="2.5"/><polygon points="139,259 136,267 130,259" fill="#d32f2f"/>
-<line x1="241" y1="259" x2="261" y2="272" stroke="#222" stroke-width="2.5"/><polygon points="261,272 252,273 258,264" fill="#222"/>
-<line x1="178" y1="316" x2="202" y2="316" stroke="#222" stroke-width="2.5"/><polygon points="202,316 195,321 195,311" fill="#222"/>
-<line x1="34" y1="193" x2="34" y2="217" stroke="#1565c0" stroke-width="2.5"/><polygon points="34,217 29,210 39,210" fill="#1565c0"/>
-<text x="160" y="370" font-size="13" fill="#d32f2f" text-anchor="middle">左下の点が＋側につながり、Cは下から上へ</text>
-</svg></li>
-    <li>A・B・D・E は(5)と同じ向きのまま。E は＋側から直接流れるようになるが、向きは右向きで変わらない。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 (6)</span> スイッチ3で電流の向きが変わるのは？ <span class="type">B・3点｜回路図・電流の向き</span></h2>
   <div class="ans">答え：C</div>
+  <p class="def"><b>導線だけでつながった2つの点</b>＝同じ点と考えてよい。スイッチ3を入れると、左下の点は、電池の＋極側の点（左上の点）と同じ点になる。</p>
+  <h3 class="sel">豆電球ごとの電流の向き</h3>
+  <table>
+    <tr><th style="width:12%">豆電球</th><th style="width:33%">スイッチ3を入れる前（(5)）</th><th style="width:33%">スイッチ3を入れたあと</th><th style="width:22%">向き</th></tr>
+    <tr><td>A</td><td>左 → 右</td><td>左 → 右</td><td>同じ</td></tr>
+    <tr><td>B</td><td>左上の点 → まん中の点</td><td>左上の点 → まん中の点</td><td>同じ</td></tr>
+    <tr class="hit"><td><b>C</b></td><td>まん中の点 → 左下の点</td><td>左下の点 → まん中の点</td><td><b>逆になる</b></td></tr>
+    <tr><td>D</td><td>まん中の点 → 右下の点</td><td>まん中の点 → 右下の点</td><td>同じ</td></tr>
+    <tr><td>E</td><td>左 → 右</td><td>左 → 右</td><td>同じ</td></tr>
+  </table>
+  <svg class="fig" viewBox="-60 0 440 380" width="62mm">
+<line x1="50" y1="40" x2="330" y2="40" stroke="#000" stroke-width="2.5"/>
+<circle cx="190" cy="40" r="14" fill="#fff" stroke="#000" stroke-width="2.5"/><line x1="180" y1="30" x2="200" y2="50" stroke="#000" stroke-width="2"/><line x1="180" y1="50" x2="200" y2="30" stroke="#000" stroke-width="2"/><text x="190" y="20" font-size="17" font-weight="bold" fill="#000" text-anchor="middle">A</text>
+<line x1="50" y1="40" x2="50" y2="110" stroke="#000" stroke-width="2.5"/>
+<line x1="330" y1="40" x2="330" y2="110" stroke="#000" stroke-width="2.5"/>
+<line x1="50" y1="110" x2="330" y2="110" stroke="#000" stroke-width="2.5"/>
+<line x1="122" y1="92" x2="122" y2="128" stroke="#000" stroke-width="3"/><line x1="138" y1="101" x2="138" y2="119" stroke="#000" stroke-width="3"/><rect x="124" y="107" width="12" height="6" fill="#fff"/><text x="116" y="86" font-size="12" fill="#000" text-anchor="middle">+</text>
+<rect x="225" y="107" width="30" height="6" fill="#fff"/><line x1="226" y1="110" x2="254" y2="110" stroke="#000" stroke-width="2.5"/><text x="240" y="132" font-size="12" fill="#000" text-anchor="middle">スイッチ1</text>
+<line x1="330" y1="110" x2="330" y2="300" stroke="#000" stroke-width="2.5"/>
+<line x1="50" y1="110" x2="50" y2="300" stroke="#1a6fb5" stroke-width="2.5"/>
+<rect x="47" y="190" width="6" height="30" fill="#fff"/><line x1="50" y1="191" x2="50" y2="219" stroke="#1a6fb5" stroke-width="2.5"/><text x="30" y="210" font-size="12" fill="#1a6fb5" text-anchor="end">スイッチ3</text>
+<line x1="50" y1="110" x2="190" y2="205" stroke="#000" stroke-width="2.5"/><circle cx="120.0" cy="157.5" r="14" fill="#fff" stroke="#000" stroke-width="2.5"/><line x1="110" y1="148" x2="130" y2="167" stroke="#000" stroke-width="2"/><line x1="110" y1="167" x2="130" y2="148" stroke="#000" stroke-width="2"/><text x="94.0" y="163.5" font-size="17" font-weight="bold" fill="#000" text-anchor="middle">B</text>
+<line x1="190" y1="205" x2="330" y2="300" stroke="#000" stroke-width="2.5"/><circle cx="260.0" cy="252.5" r="14" fill="#fff" stroke="#000" stroke-width="2.5"/><line x1="250" y1="243" x2="270" y2="262" stroke="#000" stroke-width="2"/><line x1="250" y1="262" x2="270" y2="243" stroke="#000" stroke-width="2"/><text x="286.0" y="258.5" font-size="17" font-weight="bold" fill="#000" text-anchor="middle">D</text>
+<line x1="190" y1="205" x2="50" y2="300" stroke="#d40000" stroke-width="2.5"/><circle cx="120.0" cy="252.5" r="14" fill="#fff" stroke="#d40000" stroke-width="2.5"/><line x1="110" y1="243" x2="130" y2="262" stroke="#d40000" stroke-width="2"/><line x1="110" y1="262" x2="130" y2="243" stroke="#d40000" stroke-width="2"/><text x="94.0" y="258.5" font-size="17" font-weight="bold" fill="#d40000" text-anchor="middle">C</text>
+<line x1="50" y1="300" x2="330" y2="300" stroke="#000" stroke-width="2.5"/>
+<circle cx="150" cy="300" r="14" fill="#fff" stroke="#000" stroke-width="2.5"/><line x1="140" y1="290" x2="160" y2="310" stroke="#000" stroke-width="2"/><line x1="140" y1="310" x2="160" y2="290" stroke="#000" stroke-width="2"/><text x="150" y="332" font-size="17" font-weight="bold" fill="#000" text-anchor="middle">E</text>
+<rect x="245" y="297" width="30" height="6" fill="#fff"/><line x1="246" y1="300" x2="274" y2="300" stroke="#000" stroke-width="2.5"/><text x="260" y="322" font-size="12" fill="#000" text-anchor="middle">スイッチ2</text>
+<circle cx="50" cy="110" r="4" fill="#000"/>
+<circle cx="330" cy="110" r="4" fill="#000"/>
+<circle cx="50" cy="300" r="4" fill="#000"/>
+<circle cx="330" cy="300" r="4" fill="#000"/>
+<circle cx="190" cy="205" r="4" fill="#000"/>
+<line x1="178" y1="56" x2="202" y2="56" stroke="#000" stroke-width="2.5"/><polygon points="202,56 195,61 195,51" fill="#000"/>
+<line x1="101" y1="164" x2="121" y2="177" stroke="#000" stroke-width="2.5"/><polygon points="121,177 112,178 118,169" fill="#000"/>
+<line x1="119" y1="272" x2="139" y2="259" stroke="#d40000" stroke-width="2.5"/><polygon points="139,259 136,267 130,259" fill="#d40000"/>
+<line x1="241" y1="259" x2="261" y2="272" stroke="#000" stroke-width="2.5"/><polygon points="261,272 252,273 258,264" fill="#000"/>
+<line x1="178" y1="316" x2="202" y2="316" stroke="#000" stroke-width="2.5"/><polygon points="202,316 195,321 195,311" fill="#000"/>
+<line x1="34" y1="193" x2="34" y2="217" stroke="#1a6fb5" stroke-width="2.5"/><polygon points="34,217 29,210 39,210" fill="#1a6fb5"/>
+<text x="160" y="370" font-size="13" fill="#d40000" text-anchor="middle">左下の点が＋側につながり、Cは下から上へ</text>
+</svg>
+  <div class="memo"><b class="t">ここに注意</b>　Eも変わりそうに見えるけれど、向きは左→右のまま。変わるのは、電流のもと（前はBとCを通ってきた電流、あとはスイッチ3から直接くる電流）と、明るさだよ。向きは、(5)の図の矢印と1つずつ見くらべよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 (7)</span> 全部入れたとき同じ明るさの組み合わせ <span class="type">C・4点｜回路図・書き直し</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【まざり型→資料問題】本番では後回し。合図は「<b>スイッチ3を入れる</b>」＝左下の点と＋側の点が同じ点 → 図に置く＝回路を電池に3本の道が並ぶ形に書き直せたときだけ手を付ける。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>同じ点どうしをくっつけて書き直すと、A と E は電池に直結、B と C は並列、その先に D が直列、の3本の道になる。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>書き直し図では、A と E はどちらも電池と一回りする道 → 同じ電流で同じ明るさ＝<b>(AE)</b>。
-      <svg id="q1_7_fig" viewBox="0 0 380 270" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto;display:block;background:#fff">
-<line x1="60" y1="40" x2="320" y2="40" stroke="#222" stroke-width="2.5"/>
-<line x1="182" y1="22" x2="182" y2="58" stroke="#222" stroke-width="3"/><line x1="198" y1="31" x2="198" y2="49" stroke="#222" stroke-width="3"/><rect x="181" y="37" width="18" height="6" fill="#fff"/><text x="176" y="16" font-size="12" fill="#222" text-anchor="middle">+</text>
-<line x1="60" y1="40" x2="60" y2="220" stroke="#222" stroke-width="2.5"/>
-<line x1="320" y1="40" x2="320" y2="220" stroke="#222" stroke-width="2.5"/>
-<line x1="60" y1="90" x2="320" y2="90" stroke="#d32f2f" stroke-width="2.5"/>
-<circle cx="190" cy="90" r="14" fill="#fff" stroke="#d32f2f" stroke-width="2.5"/><line x1="180" y1="80" x2="200" y2="100" stroke="#d32f2f" stroke-width="2"/><line x1="180" y1="100" x2="200" y2="80" stroke="#d32f2f" stroke-width="2"/><text x="190" y="70" font-size="17" font-weight="bold" fill="#d32f2f" text-anchor="middle">A</text>
-<line x1="60" y1="220" x2="320" y2="220" stroke="#d32f2f" stroke-width="2.5"/>
-<circle cx="190" cy="220" r="14" fill="#fff" stroke="#d32f2f" stroke-width="2.5"/><line x1="180" y1="210" x2="200" y2="230" stroke="#d32f2f" stroke-width="2"/><line x1="180" y1="230" x2="200" y2="210" stroke="#d32f2f" stroke-width="2"/><text x="190" y="252" font-size="17" font-weight="bold" fill="#d32f2f" text-anchor="middle">E</text>
-<line x1="60" y1="155" x2="110" y2="155" stroke="#1565c0" stroke-width="2.5"/>
-<line x1="110" y1="130" x2="110" y2="180" stroke="#1565c0" stroke-width="2.5"/>
-<line x1="110" y1="130" x2="190" y2="130" stroke="#1565c0" stroke-width="2.5"/>
-<line x1="110" y1="180" x2="190" y2="180" stroke="#1565c0" stroke-width="2.5"/>
-<line x1="190" y1="130" x2="190" y2="180" stroke="#1565c0" stroke-width="2.5"/>
-<circle cx="150" cy="130" r="14" fill="#fff" stroke="#1565c0" stroke-width="2.5"/><line x1="140" y1="120" x2="160" y2="140" stroke="#1565c0" stroke-width="2"/><line x1="140" y1="140" x2="160" y2="120" stroke="#1565c0" stroke-width="2"/><text x="150" y="110" font-size="17" font-weight="bold" fill="#1565c0" text-anchor="middle">B</text>
-<circle cx="150" cy="180" r="14" fill="#fff" stroke="#1565c0" stroke-width="2.5"/><line x1="140" y1="170" x2="160" y2="190" stroke="#1565c0" stroke-width="2"/><line x1="140" y1="190" x2="160" y2="170" stroke="#1565c0" stroke-width="2"/><text x="150" y="212" font-size="17" font-weight="bold" fill="#1565c0" text-anchor="middle">C</text>
-<line x1="190" y1="155" x2="320" y2="155" stroke="#1565c0" stroke-width="2.5"/>
-<circle cx="250" cy="155" r="14" fill="#fff" stroke="#222" stroke-width="2.5"/><line x1="240" y1="145" x2="260" y2="165" stroke="#222" stroke-width="2"/><line x1="240" y1="165" x2="260" y2="145" stroke="#222" stroke-width="2"/><text x="250" y="135" font-size="17" font-weight="bold" fill="#222" text-anchor="middle">D</text>
-<circle cx="60" cy="90" r="4" fill="#222"/>
-<circle cx="320" cy="90" r="4" fill="#222"/>
-<circle cx="60" cy="155" r="4" fill="#222"/>
-<circle cx="320" cy="155" r="4" fill="#222"/>
-<circle cx="110" cy="155" r="4" fill="#222"/>
-<circle cx="190" cy="155" r="4" fill="#222"/>
-<text x="30" y="98" font-size="12" fill="#d32f2f" text-anchor="middle">同じ</text>
-<text x="30" y="228" font-size="12" fill="#d32f2f" text-anchor="middle">同じ</text>
-</svg></li>
-    <li>B と C は同じ2点の間に並列 → 同じ電流で同じ明るさ＝<b>(BC)</b>。D は B と C を合わせた電流なので別。</li>
-    <li>解答例の形にそろえて (AE)，(BC) と書く。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 (7)</span> スイッチ全部で同じ明るさの組は？ <span class="type">C・4点｜回路図・書き直し</span></h2>
   <div class="ans">答え：（AE）・（BC）</div>
+  <p>スイッチ3でつながった左上の点と左下の点を1つにまとめて書き直すと、電池に3本の道がならぶ形になるよ。</p>
+  <svg class="fig" viewBox="0 0 380 270" width="62mm">
+<line x1="60" y1="40" x2="320" y2="40" stroke="#000" stroke-width="2.5"/>
+<line x1="182" y1="22" x2="182" y2="58" stroke="#000" stroke-width="3"/><line x1="198" y1="31" x2="198" y2="49" stroke="#000" stroke-width="3"/><rect x="184" y="37" width="12" height="6" fill="#fff"/><text x="176" y="16" font-size="12" fill="#000" text-anchor="middle">+</text>
+<line x1="60" y1="40" x2="60" y2="220" stroke="#000" stroke-width="2.5"/>
+<line x1="320" y1="40" x2="320" y2="220" stroke="#000" stroke-width="2.5"/>
+<line x1="60" y1="90" x2="320" y2="90" stroke="#d40000" stroke-width="2.5"/>
+<circle cx="190" cy="90" r="14" fill="#fff" stroke="#d40000" stroke-width="2.5"/><line x1="180" y1="80" x2="200" y2="100" stroke="#d40000" stroke-width="2"/><line x1="180" y1="100" x2="200" y2="80" stroke="#d40000" stroke-width="2"/><text x="190" y="70" font-size="17" font-weight="bold" fill="#d40000" text-anchor="middle">A</text>
+<line x1="60" y1="220" x2="320" y2="220" stroke="#d40000" stroke-width="2.5"/>
+<circle cx="190" cy="220" r="14" fill="#fff" stroke="#d40000" stroke-width="2.5"/><line x1="180" y1="210" x2="200" y2="230" stroke="#d40000" stroke-width="2"/><line x1="180" y1="230" x2="200" y2="210" stroke="#d40000" stroke-width="2"/><text x="190" y="252" font-size="17" font-weight="bold" fill="#d40000" text-anchor="middle">E</text>
+<line x1="60" y1="155" x2="110" y2="155" stroke="#1a6fb5" stroke-width="2.5"/>
+<line x1="110" y1="130" x2="110" y2="180" stroke="#1a6fb5" stroke-width="2.5"/>
+<line x1="110" y1="130" x2="190" y2="130" stroke="#1a6fb5" stroke-width="2.5"/>
+<line x1="110" y1="180" x2="190" y2="180" stroke="#1a6fb5" stroke-width="2.5"/>
+<line x1="190" y1="130" x2="190" y2="180" stroke="#1a6fb5" stroke-width="2.5"/>
+<circle cx="150" cy="130" r="14" fill="#fff" stroke="#1a6fb5" stroke-width="2.5"/><line x1="140" y1="120" x2="160" y2="140" stroke="#1a6fb5" stroke-width="2"/><line x1="140" y1="140" x2="160" y2="120" stroke="#1a6fb5" stroke-width="2"/><text x="150" y="110" font-size="17" font-weight="bold" fill="#1a6fb5" text-anchor="middle">B</text>
+<circle cx="150" cy="180" r="14" fill="#fff" stroke="#1a6fb5" stroke-width="2.5"/><line x1="140" y1="170" x2="160" y2="190" stroke="#1a6fb5" stroke-width="2"/><line x1="140" y1="190" x2="160" y2="170" stroke="#1a6fb5" stroke-width="2"/><text x="150" y="212" font-size="17" font-weight="bold" fill="#1a6fb5" text-anchor="middle">C</text>
+<line x1="190" y1="155" x2="320" y2="155" stroke="#1a6fb5" stroke-width="2.5"/>
+<circle cx="250" cy="155" r="14" fill="#fff" stroke="#000" stroke-width="2.5"/><line x1="240" y1="145" x2="260" y2="165" stroke="#000" stroke-width="2"/><line x1="240" y1="165" x2="260" y2="145" stroke="#000" stroke-width="2"/><text x="250" y="135" font-size="17" font-weight="bold" fill="#000" text-anchor="middle">D</text>
+<circle cx="60" cy="90" r="4" fill="#000"/>
+<circle cx="320" cy="90" r="4" fill="#000"/>
+<circle cx="60" cy="155" r="4" fill="#000"/>
+<circle cx="320" cy="155" r="4" fill="#000"/>
+<circle cx="110" cy="155" r="4" fill="#000"/>
+<circle cx="190" cy="155" r="4" fill="#000"/>
+<text x="30" y="98" font-size="12" fill="#d40000" text-anchor="middle">同じ</text>
+<text x="30" y="228" font-size="12" fill="#d40000" text-anchor="middle">同じ</text>
+</svg>
+  <h3 class="sel">書き直した3本の道（Aの電流を1とする）</h3>
+  <table>
+    <tr><th style="width:26%">道</th><th style="width:18%">豆電球</th><th style="width:16%">電流</th><th style="width:40%">明るさ</th></tr>
+    <tr class="hit"><td>電池に直結の道</td><td><b>A</b></td><td>1</td><td>電池と豆電球1個だけの道</td></tr>
+    <tr class="hit"><td>電池に直結の道</td><td><b>E</b></td><td>1</td><td>Aと同じ形の道 → Aと<b>同じ</b></td></tr>
+    <tr class="hit"><td>3本目の道の前半（並列）</td><td><b>B・C</b></td><td>1/3ずつ</td><td>同じ2点の間にならぶ → <b>同じ</b></td></tr>
+    <tr><td>3本目の道の後半</td><td>D</td><td>2/3</td><td>BとCを合わせた電流が流れる → どれともちがう</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　答えは解答例の形にそろえて、(AE)，(BC) と書く。書き直しの図に時間がかかるので、本番ではあと回しでよい問題だよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 (8)</span> フィラメントをばねの形にする理由 <span class="type">A・4点｜会話文の理由選択</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】部品は下線⑤の直前「<b>2000℃から3000℃まで高温になって</b>」に丸 → 理由は「熱」の話と決まる。電流の流れやすさ（ア・イ）や光の向き（ウ）は、この一文と結びつかないので消せる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>金属は熱すると<b>のびる（膨張する）</b>。細い金属線がのびると形がくずれて切れやすい。ばねの形なら、のびた分を巻きの中で受け止められる。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>「高温になって光を放っている。だから、ばねの形にしておくと都合がいい」→ 高温が原因で起きる困りごとを選ぶ。</li>
-    <li>ア・イ: 形を変えても金属線の長さ・太さは同じなので、電流の流れやすさの話ではない → ×。ウ: 光の向きは明かりの目的と関係ない → ×。</li>
-    <li>エ: 熱でのびる変形をやわらげる → ○。</li>
-    <li>落としやすい所: 「ばね＝電流」と思いこんでアやイを選ばない。直前の一文に「高温」とあるかを確かめてから選ぶ。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 (8)</span> フィラメントがばねの形だと都合がいい理由 <span class="type">A・4点｜会話文の理由選択</span></h2>
   <div class="ans">答え：エ</div>
+  <p>下線⑤の直前に「2000℃から3000℃まで高温になって光を放っているんだよ。だから」とある。理由は<b>高温（熱）</b>で起きるこまりごとの話だよ。</p>
+  <p class="def"><b>金属の膨張</b>＝金属は熱するとのびる（体積が大きくなる）。細い金属線がのびると、形がくずれて切れやすい。ばねの形なら、のびた分を巻きの中で受け止められる。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:8%"></th><th style="width:38%">選択肢</th><th style="width:54%">なぜ○か・どこがちがうか</th></tr>
+    <tr><td class="c ng">×</td><td>ア　電流を流しにくくできるから</td><td>電流の流れにくさは、金属線の長さと太さで決まる。同じ線を巻いても変わらない。「高温」の話ともつながらない。</td></tr>
+    <tr><td class="c ng">×</td><td>イ　電流を流しやすくできるから</td><td>アと同じ。巻いても長さ・太さは同じなので、流れやすさは変わらない。</td></tr>
+    <tr><td class="c ng">×</td><td>ウ　光がいろいろな方向に向かうから</td><td>光は、ばねの形でなくてもまわりに広がる。「高温になる。だから」とつながらない。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>エ</b>　熱によるフィラメントの変形をやわらげるから</td><td>高温でのびても、ばねの形なら変形をやわらげて、形がくずれにくい。</td></tr>
+  </table>
+  <div class="memo know"><b class="t">つながる知識</b>　フィラメントは<b>タングステン</b>という金属でできている。金属が熱でのびる例には、夏にのびる鉄道のレール（つなぎ目にすき間をあけておく）もあるよ。</div>
 </section>
 
 <section class="card card-summary">
@@ -285,197 +290,191 @@
   <p>取り方: <b>Aの6問（2(1)(2)(5)(7)・3(1)(2)）を先に確実に</b>。Bは 2(3)(4)(6)・3(3)(5)(6) で、どれも表の数字か本文の1文に答えがある。3(4)は図3の表を使う計算が長いので、時間が残ったら。受験者平均は55.6点。</p>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">2 (1)</span> アルミニウムと塩酸・水酸化ナトリウム水溶液から出る気体 <span class="type">A・3点｜知識問題</span></h2>
-  <div class="fact">水素。アルミニウムは塩酸にも水酸化ナトリウム水溶液にもとけて、どちらからも水素が出る。設問の「すべて同じ気体」がその合図。金属がとけて出る気体は水素、と結びつけて覚える。</div>
+<section class="card sg">
+  <h2><span class="qid">2 (1)</span> アルミニウムがとけて出る気体は？ <span class="type">A・3点｜知識問題</span></h2>
   <div class="ans">答え：水素</div>
+  <h3>金属と水溶液の組み合わせ（出る気体はどれも水素）</h3>
+  <table><tr><th style="width:22%">金属</th><th style="width:39%">塩酸に入れると</th><th style="width:39%">水酸化ナトリウム水溶液に入れると</th></tr>
+  <tr class="hit"><td><b>アルミニウム</b></td><td>とけて<b>水素</b>が出る</td><td>とけて<b>水素</b>が出る</td></tr>
+  <tr><td>鉄</td><td>とけて水素が出る</td><td>とけない（気体は出ない）</td></tr>
+  <tr><td>銅</td><td>とけない</td><td>とけない</td></tr></table>
+  <p>実験1は塩酸Aでも水酸化ナトリウム水溶液Bでも気体が出ているね。実験2で出る気体も、あまったAかBがアルミニウムをとかして出る水素だよ。</p>
+  <div class="memo know"><b class="t">つながる知識</b>　水素は、気体の中でいちばん軽く、水にとけにくい。火を近づけると、ポンと音を立てて燃えて水ができるよ。「金属がとけて出る気体＝水素」と結びつけて覚えよう。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">2 (2)</span> 気体を集めた器具X <span class="type">A・3点｜知識問題</span></h2>
-  <div class="fact">メスシリンダー。図1の器具Xは目盛りのついた筒を水の中にさかさに立てたもので、水と置きかえて気体を集める（水上置換）。ふだんは液体の体積をはかる器具だが、こうして気体の体積もはかれる。</div>
+<section class="card sg">
+  <h2><span class="qid">2 (2)</span> 気体を集めた器具Xの名前 <span class="type">A・3点｜知識問題</span></h2>
   <div class="ans">答え：メスシリンダー</div>
+  <p class="def"><b>メスシリンダー</b>＝目盛りのついた細長い筒。ふだんは液体の体積をはかる器具だよ。</p>
+  <p>図1では、水を満たしてさかさに立て、中の水と置きかえて気体を集めている（水上置換）。目盛りがあるので、集まった気体の体積もそのまま読めるんだ。</p>
+  <h3>にた使い方の器具とのくらべ</h3>
+  <table><tr><th style="width:24%">器具</th><th style="width:20%">目盛り</th><th style="width:56%">おもな使い道</th></tr>
+  <tr class="hit"><td><b>メスシリンダー</b></td><td><b>ある</b></td><td>体積を正しくはかる</td></tr>
+  <tr><td>集気びん</td><td>ない</td><td>気体を集めて、性質を調べる</td></tr>
+  <tr><td>試験管</td><td>ない</td><td>少しの量の薬品を入れて反応させる。気体を少し集める</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　図の器具Xには、横に細かい目盛りがかいてあるね。「体積を調べる実験」で「目盛りつきの筒」ならメスシリンダーだよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 (3)</span> フラスコ内の空気が混ざっても問題ない理由 <span class="type">B・5点｜記述・理由</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】設問の部品は「<b>三角フラスコ内の空気も一緒に集めてしまいます</b>」と「<b>発生量を調べる上で問題ありません</b>」に丸。集め方は図1の水上置換 → 水上置換で正しくはかれる条件＝「水にとけにくい」を、発生した気体と空気の<b>両方</b>について書く。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>水上置換は、気体が水にとけないことを前提にした集め方。水素も空気も水にとけにくいので、集まった体積がそのまま気体の体積になる。</li>
-    <li>フラスコから押し出される空気の体積は、発生した気体の体積と同じ。だから空気が混ざっても、メスシリンダーに集まった体積＝発生した気体の体積とみなせる。</li>
-  </ul>
-  <h3 class="h-read">✍️ 答案の組み立て</h3>
-  <ol>
-    <li>要素A：<b>どちらの気体も</b>（水素も空気も）と、2つを主語にする。片方だけだと「空気はとけるかもしれない」が残る。</li>
-    <li>要素B：<b>水にとけにくい</b>から。設問が「理由」なので文末は「〜から。」。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 (3)</span> 空気がまざっても困らない理由 <span class="type">B・5点｜記述・理由</span></h2>
   <div class="model">模範解答：どちらの気体も水にとけにくいから。</div>
-  <div class="tip">コツ：「空気は出てくる分と同じ体積が押し出されるだけ」まで書けるとより丁寧だが、模範解答は水にとけにくい点だけ。まず要素A・Bを1文で。</div>
+  <h3>入れる言葉</h3>
+  <ul class="pt"><li><b>どちらの気体も</b>（水素も空気も）：2つとも書く。片方だけだと「もう片方は水にとけるかもしれない」が残ってしまうよ。</li><li><b>水にとけにくいから</b>：水上置換で体積を正しくはかれる条件。「理由」を聞かれているので「〜から。」で終える。</li></ul>
+  <h3>気体の集め方3つ</h3>
+  <table><tr><th style="width:20%">集め方</th><th style="width:42%">向いている気体</th><th style="width:38%">例</th></tr>
+  <tr class="hit"><td><b>水上置換</b></td><td><b>水にとけにくい</b>気体</td><td>水素・酸素・ちっ素（空気のほとんど）</td></tr>
+  <tr><td>上方置換</td><td>水にとけやすく、空気より軽い気体</td><td>アンモニア</td></tr>
+  <tr><td>下方置換</td><td>水にとけやすく、空気より重い気体</td><td>塩化水素</td></tr></table>
+  <p>水素ができると、同じ体積の気体がフラスコからおし出される。はじめに出てくるのはフラスコの中の空気だけれど、<b>おし出された体積＝できた水素の体積</b>だよ。どちらも水にとけにくいので、メスシリンダーに集まった体積をそのまま水素の体積と考えてよいんだ。</p>
+  <div class="memo"><b class="t">ここに注意</b>　もし水にとけやすい気体だったら、集めるとちゅうで水にとけて、体積が少なく出てしまうよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 (4)</span> 水面をそろえないときの気体の体積 <span class="type">B・3点｜条件文・組み合わせ</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>水面をそろえました</b>」（図2が正しいはかり方）と「<b>正しく表示されているとはかぎりません</b>」。図3・図4で、筒の中の水面が外の水面より<b>上か下か</b>に丸 → 中の水が「下がろうとする／上がろうとする」で、気体がのびるか縮むかが決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>内外の水面が同じ高さのとき、中の気体の圧力＝外の空気の圧力。これが「正しい体積」。</li>
-    <li>気体は、押す力（気圧）が下がるとふくらみ、上がると縮む。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>図3：筒を持ち上げたので、中の水面が外より高い。中の水は下がろうとする → 中の気体を引っぱる形になり、気圧が下がって気体はふくらむ → 図2より<b>大きくなる</b>。</li>
-    <li>図4：筒を押しこんだので、中の水面が外より低い。中の水は上がろうとして気体を押す → 気圧が上がって縮む → 図2より<b>小さくなる</b>。</li>
-    <li>図3「大きくなる」・図4「小さくなる」の組み合わせはエ。手を付けるかどうかの目安：図2と図3・図4の水面の高さのちがいを見分けられれば、知識は上の2行だけで決まる。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 (4)</span> 水面をそろえないと体積はどうなる？ <span class="type">B・3点｜組み合わせ</span></h2>
   <div class="ans">答え：エ</div>
+  <h3>図2・図3・図4のくらべ</h3>
+  <table><tr><th style="width:10%">図</th><th style="width:30%">筒の中の水面</th><th style="width:36%">中の気体にかかる力</th><th style="width:24%">気体の体積</th></tr>
+  <tr><td>図2</td><td>外の水面と同じ高さ</td><td>外の空気がおす力と同じ</td><td>正しい体積</td></tr>
+  <tr class="hit"><td>図3</td><td>外より<b>高い</b>（筒を持ち上げた）</td><td>中の水が下がろうとして、気体が引っぱられる → おす力が弱い</td><td>ふくらんで<b>大きくなる</b></td></tr>
+  <tr class="hit"><td>図4</td><td>外より<b>低い</b>（筒をおしこんだ）</td><td>中の水が上がろうとして、気体をおす → おす力が強い</td><td>ちぢんで<b>小さくなる</b></td></tr></table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:33%">図3／図4</th><th style="width:60%">どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　小さくなる／小さくなる</td><td>図4は合っている。図3は、正しくは「大きくなる」。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　小さくなる／大きくなる</td><td>2つとも反対。正しくは図3が大きく、図4が小さくなる。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　変わらない／変わらない</td><td>気体はおす力が変わると体積が変わる。だから、わざわざ水面をそろえてはかるんだよ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>エ　大きくなる／小さくなる</b></td><td>図3はおす力が弱くなってふくらむ。図4はおす力が強くなってちぢむ。</td></tr>
+  <tr><td class="c ng">×</td><td>オ　大きくなる／大きくなる</td><td>図3は合っている。図4は、正しくは「小さくなる」。</td></tr></table>
+  <div class="memo know"><b class="t">覚え方</b>　気体は、おされるとちぢみ、おす力が弱まるとふくらむ（注射器に空気をとじこめておすのと同じ）。「中の水面が高い＝気体はふくらんでいる」と覚えよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 (5)</span> 0.3gのアルミニウムを入れたあとの状態 <span class="type">A・3点｜資料問題・選択</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】正体を1行：表1＝「A・Bそれぞれ100cm³に入れたアルミニウムの重さ（g）と気体の体積（cm³）」。部品は設問の「<b>0.3g</b>」。表1で気体が<b>増えなくなる重さ</b>に丸 → そこが「水溶液を使い切る重さ」で、それより重いアルミニウムは残る。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>気体の体積が頭打ちになった所から先は、水溶液が先になくなり、アルミニウムがとけ残っている。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>Aの行：60→120→120→120→120。<b>0.1gで120cm³が上限</b>。A100cm³とちょうど反応するアルミニウムは0.1g。</li>
-    <li>Bの行：60→120→240→360→360。<b>0.3gで360cm³が上限</b>。B100cm³とちょうど反応するのは0.3g。</li>
-    <li>0.3gを入れると、Aは0.1gしかとかせないので残る。Bはちょうど使い切るので残らない → ウ。落としやすい所：「増えなくなった所」でなく「最大値360の列」だけを見て、Bも残ると思わないこと。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 (5)</span> 0.3g入れたあと、アルミニウムは残る？ <span class="type">A・3点｜表の読み取り・選択</span></h2>
   <div class="ans">答え：ウ</div>
+  <h3>表1で見る所</h3>
+  <table><tr><th style="width:12%">水溶液</th><th style="width:38%">気体の体積（0.05g→0.4g）</th><th style="width:50%">読み取れること</th></tr>
+  <tr><td>A 100cm³</td><td>60・120・<b>120</b>・120・120</td><td>0.1gから先はふえない → Aがとかせるのは<b>0.1gまで</b></td></tr>
+  <tr><td>B 100cm³</td><td>60・120・240・<b>360</b>・360</td><td>0.3gから先はふえない → Bがとかせるのは<b>0.3gまで</b></td></tr></table>
+  <p>0.3gを入れると、Aでは 0.3−0.1＝0.2g がとけ残る。Bでは 0.3g がちょうど全部とける。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:43%">選択肢</th><th style="width:50%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　A、Bともに残っている</td><td>Bは0.3gをちょうどとかし切る。正しくは、Bには残っていない。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　A、Bともに残っていない</td><td>Aは0.1gしかとかせない。正しくは、Aには残っている。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ウ　Aには残っているが、Bには残っていない</b></td><td>Aは0.1gまで、Bは0.3gまでとかせるから。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　Bには残っているが、Aには残っていない</td><td>AとBが反対。たくさんとかせるのはBのほう。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　気体がふえなくなったら、水溶液のほうが先になくなって、アルミニウムが残っているしるし。Bの0.3gは「360になった最初の所」なので、ちょうどぴったりで残らないよ。0.4gなら残る。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 (6)</span> 表2の①②（AとBを混ぜた溶液） <span class="type">B・6点｜資料問題・計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】正体を1行：表2＝「混ぜたA・Bの体積と、アルミニウム<b>0.2g</b>を入れて出た気体」。部品は溶液cの「<b>0</b>」に丸 → A50cm³とB50cm³で気体が出ない＝同じ体積でちょうど中和。これで b・d の「余る方と余る量」が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>中和してできた食塩水はアルミニウムと反応しない。気体を出すのは、<b>余った塩酸か余った水酸化ナトリウム水溶液</b>だけ。</li>
-    <li>表1から：A100cm³はアルミニウム0.1gと、B100cm³は0.3gとちょうど反応し、アルミニウム0.1gあたり気体120cm³。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>c：A50＝B50で気体0 → AとBは同じ体積でちょうど中和。余白に「A：B＝1：1」と書く。</li>
-    <li>b（①）：A25とB25が中和し、Bが 75−25＝50cm³ 余る。B50cm³がとかせるアルミニウムは 0.3×50/100＝0.15g。入れたのは0.2gなので水溶液の方が先になくなる → 気体は 120×0.15/0.1＝<b>180cm³</b> → オ。</li>
-    <li>d（②）：A25とB25が中和し、Aが 75−25＝50cm³ 余る。A50cm³がとかせるのは 0.1×50/100＝0.05g（0.2gあれば足りる）→ 気体は 120×0.05/0.1＝<b>60cm³</b> → ウ。</li>
-    <li>検算：aはB100だけ → 表1の0.2gの値240（表と一致）。eはA100だけ → 120（一致）。手を付ける目安：cの0に気づけたら6点を取りに行く価値がある。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 (6)</span> AとBをまぜた液から出る気体の体積 <span class="type">B・6点｜表の読み取り・計算</span></h2>
   <div class="ans">答え：①オ　②ウ</div>
+  <h3>わかっていること</h3>
+  <ul class="pt"><li>表1：A 100cm³はアルミニウム 0.1gまで、B 100cm³は 0.3gまでとかせる。アルミニウム 0.1gがとけると気体は 120cm³。</li><li>表2のc：A 50cm³とB 50cm³で気体が 0 → <b>AとBは同じ体積でちょうど中和</b>して、食塩水になる。食塩水はアルミニウムをとかさない。</li><li>入れたアルミニウムはどれも 0.2g。</li></ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st"><li>b：A 25とB 25が中和する。あまるのはB。<span class="eq">75 − 25 ＝ 50cm³</span></li><li>B 50cm³がとかせるアルミニウム。<span class="eq">0.3 × 50 ÷ 100 ＝ 0.15g</span>（0.2gより少ないので、0.15gだけとける）</li><li>①の気体。<span class="eq">120 × 0.15 ÷ 0.1 ＝ 180cm³</span>　→　<b>オ</b></li><li>d：A 25とB 25が中和する。あまるのはA。<span class="eq">75 − 25 ＝ 50cm³</span>　とかせるのは <span class="eq">0.1 × 50 ÷ 100 ＝ 0.05g</span></li><li>②の気体。<span class="eq">120 × 0.05 ÷ 0.1 ＝ 60cm³</span>　→　<b>ウ</b></li></ol>
+  <p class="def"><b>確かめ</b>＝aはB 100cm³だけ。0.3gまでとかせるので0.2gが全部とけて 120 × 2 ＝ 240cm³。eはA 100cm³だけ。0.1gしかとけず 120cm³。どちらも表2と合う。</p>
+  <div class="memo"><b class="t">ここに注意</b>　bを「B 75cm³」のまま計算すると 240（カ）になってしまう。先に中和で消える分を引いて、<b>あまった液だけ</b>で考えよう。「水溶液がとかせる重さ」と「入れた 0.2g」の少ないほうまでしかとけないよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 (7)</span> 水を蒸発させて2種類の結晶が出る溶液 <span class="type">A・4点｜資料問題・選択</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品は「<b>アルミニウムを入れる前に</b>」と「<b>2種類の結晶</b>」に丸。a〜eを「中和でできた食塩」と「余った方の溶質」の2つで数える → 余りが固体（水酸化ナトリウム）になるのはBが余る溶液だけ。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>塩酸＋水酸化ナトリウム水溶液 → 食塩水。水を蒸発させると<b>食塩</b>の結晶。</li>
-    <li>塩酸の溶質（塩化水素）は気体なので、蒸発させると何も残らない。水酸化ナトリウムは固体なので結晶として残る。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>(6)より A：B＝1：1 で中和。a＝Bだけ → 水酸化ナトリウムの1種。c＝ちょうど中和 → 食塩の1種。e＝Aだけ → 何も残らない。</li>
-    <li>b＝食塩＋余ったB（水酸化ナトリウム）→ <b>2種類</b>。d＝食塩＋余ったA → 塩化水素は飛ぶので食塩の1種。</li>
-    <li>落としやすい所：dも「2種類」と数えないこと。余った塩酸は蒸発で消える。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 (7)</span> 水を蒸発させて結晶が2種類出る液 <span class="type">A・4点｜表の読み取り・選択</span></h2>
   <div class="ans">答え：b</div>
+  <h3>水を蒸発させたときに残るもの</h3>
+  <table><tr><th style="width:32%">水溶液</th><th style="width:30%">とけているもの</th><th style="width:38%">蒸発させると</th></tr>
+  <tr><td>塩酸</td><td>塩化水素（気体）</td><td>空気中ににげて、何も残らない</td></tr>
+  <tr><td>水酸化ナトリウム水溶液</td><td>水酸化ナトリウム（固体）</td><td>水酸化ナトリウムが残る</td></tr>
+  <tr><td>食塩水（中和でできる）</td><td>食塩（固体）</td><td>食塩が残る</td></tr></table>
+  <h3 class="sel">a〜eを1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:25%">液（A／B）</th><th style="width:34%">中身</th><th style="width:34%">残る結晶</th></tr>
+  <tr><td class="c ng">×</td><td>a（0／100）</td><td>Bだけ</td><td>水酸化ナトリウムの1種類</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>b（25／75）</b></td><td>食塩水＋あまったB 50cm³</td><td><b>食塩と水酸化ナトリウムの2種類</b></td></tr>
+  <tr><td class="c ng">×</td><td>c（50／50）</td><td>ちょうど中和した食塩水</td><td>食塩の1種類</td></tr>
+  <tr><td class="c ng">×</td><td>d（75／25）</td><td>食塩水＋あまったA 50cm³</td><td>食塩の1種類（あまった塩酸の塩化水素はにげる）</td></tr>
+  <tr><td class="c ng">×</td><td>e（100／0）</td><td>Aだけ</td><td>何も残らない</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　dも「食塩＋あまり」で2種類と数えやすい。あまったのが<b>塩酸</b>なら、蒸発で消えるよ。2種類になるのは、<b>水酸化ナトリウム水溶液があまった液</b>だけ。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">3 (1)</span> 石や砂を積もらせるはたらき <span class="type">A・3点｜知識問題</span></h2>
-  <div class="fact">たい積作用。流れる水のはたらきは、けずる「しん食作用」・運ぶ「運ぱん作用」・積もらせる「たい積作用」の3つ。設問の「積もらせる」がそのまま答えの語になる。</div>
+<section class="card sg">
+  <h2><span class="qid">3 (1)</span> 石や砂を積もらせるはたらきの名前 <span class="type">A・3点｜知識問題</span></h2>
   <div class="ans">答え：たい積作用</div>
+  <h3>流れる水の3つのはたらき</h3>
+  <table><tr><th style="width:24%">はたらき</th><th style="width:36%">すること</th><th style="width:40%">強くなるのは</th></tr>
+  <tr><td>しん食作用</td><td>地面や川岸をけずる</td><td>流れが速い所</td></tr>
+  <tr><td>運ぱん作用</td><td>けずった石や砂を運ぶ</td><td>流れが速い所</td></tr>
+  <tr class="hit"><td><b>たい積作用</b></td><td>運んできた石や砂を<b>積もらせる</b></td><td>流れがおそい所</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　問題文の「積もらせる」が、そのまま「たい積」の意味だよ。「運んできた」に引っぱられて運ぱん作用と書かないようにしよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">3 (2)</span> 石や砂が積もりはじめる川の状態 <span class="type">A・4点｜記述・短文</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】設問の部品は「<b>川の流れがどのような状態になると</b>」に丸 → 答える中身は流れの「速さ」。速いときは運ばれ、<b>おそくなる</b>と積もる、の1文で決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>流れが速いほど運ぱん作用が強い。流れがおそくなると運びきれなくなり、重い石から順にしずんで積もる（河口や川が曲がる内側で積もるのはこのため）。</li>
-  </ul>
-  <h3 class="h-read">✍️ 答案の組み立て</h3>
-  <ol>
-    <li>要素A：<b>川の流れ</b>を主語に。</li>
-    <li>要素B：<b>おそくなった</b>とき。設問が「どのような状態になると」なので「〜とき。」で結ぶ。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">3 (2)</span> 石や砂が積もりはじめるのはいつ？ <span class="type">A・4点｜記述・短文</span></h2>
   <div class="model">模範解答：川の流れがおそくなったとき。</div>
+  <h3>入れる言葉</h3>
+  <ul class="pt"><li><b>川の流れが</b>：「川の流れがどのような状態になると」と聞かれているので、流れを主語にする。</li><li><b>おそくなったとき</b>：答える中身は流れの「速さ」。「〜とき。」で終える。</li></ul>
+  <p>流れが速い間は、石や砂は運ばれ続ける。流れがある速さよりおそくなると、運びきれなくなって底にしずむよ。大きくて重い石から先に積もるんだ。</p>
+  <h3>流れがおそくなる所と、そこにできる地形</h3>
+  <table><tr><th style="width:42%">流れがおそくなる所</th><th style="width:58%">積もってできるもの</th></tr>
+  <tr><td>山から平地に出る所</td><td>扇状地（大きめの石や砂が積もる）</td></tr>
+  <tr><td>河口（海や湖に出る所）</td><td>三角州（細かい砂やどろが積もる）</td></tr>
+  <tr><td>川が曲がっている所の内側</td><td>川原</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　「水の量がへったとき」「下流に来たとき」では、状態の答えとして足りないよ。<b>流れの速さ</b>で答えよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">3 (3)</span> 地点O〜Rと表1の①〜④の組み合わせ <span class="type">B・3点｜資料問題・組み合わせ</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品は本文の「<b>チャートに対する泥岩の割合はB川の方が大きい</b>」と、表1の「<b>れきの平均の大きさ</b>」の行に丸 → 泥岩÷チャートでA川・B川を分け、れきの大きさで上流・下流を分ける。知識は「上流ほどれきが大きい」だけ。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>上流ほど流れが速く、大きなれきが残る。下流ほど小さく丸いれきになる。</li>
-    <li>「チャートに対する泥岩の割合」＝泥岩÷チャート。本文の言葉どおりの順番で割る。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>泥岩÷チャート：①10÷5＝2、②12÷4＝3、③9÷3＝3、④8÷4＝2 → 大きい<b>②③がB川</b>、①④がA川。</li>
-    <li>れきの平均の大きさ：A川は④15cm＞①5cm → 上流のO＝④、下流のP＝①。B川は③10cm＞②5cm → 上流のQ＝③、下流のR＝②。</li>
-    <li>O④・P①・Q③・R② の行はキ。手を付ける目安：本文の「泥岩の割合」の1文を見つけたら、割り算4回で決まる。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">3 (3)</span> 地点O〜Rは表1の①〜④のどれ？ <span class="type">B・3点｜表の読み取り・組み合わせ</span></h2>
   <div class="ans">答え：キ</div>
+  <h3>表1で見る所（川を分ける → 上流・下流を分ける）</h3>
+  <table><tr><th style="width:8%"></th><th style="width:30%">泥岩 ÷ チャート</th><th style="width:16%">どちらの川</th><th style="width:24%">れきの平均の大きさ</th><th style="width:22%">地点</th></tr>
+  <tr><td class="c">①</td><td>10 ÷ 5 ＝ 2</td><td>A川</td><td>5cm（小さい）</td><td>下流の<b>P</b></td></tr>
+  <tr><td class="c">②</td><td>12 ÷ 4 ＝ 3</td><td>B川</td><td>5cm（小さい）</td><td>下流の<b>R</b></td></tr>
+  <tr><td class="c">③</td><td>9 ÷ 3 ＝ 3</td><td>B川</td><td>10cm（大きい）</td><td>上流の<b>Q</b></td></tr>
+  <tr><td class="c">④</td><td>8 ÷ 4 ＝ 2</td><td>A川</td><td>15cm（大きい）</td><td>上流の<b>O</b></td></tr></table>
+  <p>本文の「チャートに対する泥岩の割合はB川の方が大きい」から、割合が3の②③がB川。上流ほどれきは大きいよ。</p>
+  <h3 class="sel">選択肢を1つずつ見ると（O・P・Q・Rの順）</h3>
+  <table><tr><th style="width:7%"></th><th style="width:25%">選択肢</th><th style="width:68%">どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　①③②④</td><td>A川に①と③が入っている。③はB川。正しくはA川は①と④。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　①④②③</td><td>川の分け方は合っているが、上流と下流が両方とも反対。正しくは大きい④がO、③がQ。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　②③①④</td><td>A川とB川が反対で、上流と下流も反対。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　②④①③</td><td>A川に②が入っている。②はB川。</td></tr>
+  <tr><td class="c ng">×</td><td>オ　③①④②</td><td>A川に③が入っている。③はB川。</td></tr>
+  <tr><td class="c ng">×</td><td>カ　③②④①</td><td>上流のれきが大きいのは合っているが、A川とB川が反対。正しくは②③がB川。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>キ　④①③②</b></td><td>A川は上流O＝④・下流P＝①、B川は上流Q＝③・下流R＝②。</td></tr>
+  <tr><td class="c ng">×</td><td>ク　④②③①</td><td>OとQは合っているが、PとRが反対。正しくはA川のPが①、B川のRが②。</td></tr></table>
+  <div class="memo know"><b class="t">確かめ</b>　表1で、石灰岩があるのは①と④だけ、玄武岩と花崗岩があるのは②と③だけ。同じ川の上流と下流は、れきの種類がにているね。割り算の結果と合っているよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">3 (4)</span> 標高が1m変わるのはどちらの川が先か <span class="type">C・4点｜条件文・計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】本番では後回し。部品は「<b>1マスは100m</b>」と図3の表「底辺の長さを1としたときの斜辺の長さ」→ 図1のマス目で、O→P・Q→Rの直角三角形（横・たて）を数えて斜辺＝川沿いの長さに直して書く。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>川沿いの長さは地図上の直線（斜辺）。標高差は表2の引き算。「1m下がるのに何m進むか」＝斜辺÷標高差。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>A川 O→P：マス目で 300m：600m＝1：2 → 図3より斜辺は 300×2.2＝660m。標高差 35.0−31.7＝3.3m → 660÷3.3＝<b>200m</b>で1m下がる。</li>
-    <li>B川 Q→R：300m：300m＝1：1 → 斜辺 300×1.4＝420m。標高差 52.2−48.0＝4.2m → 420÷4.2＝<b>100m</b>。</li>
-    <li>先に1m変わるのは100mで足りるB川。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">3 (4)</span> 標高が先に1m変わる川と、進む長さ <span class="type">C・4点｜計算</span></h2>
   <div class="ans">答え：B川・100m</div>
+  <h3>わかっていること</h3>
+  <ul class="pt"><li>図1の1マスは 100m。OからPは「たて3マス・横6マス」、QからRは「たて3マス・横3マス」。</li><li>図3：直角三角形の底辺を1とすると、高さ1で斜辺 1.4、高さ2で斜辺 2.2。</li><li>表2の標高：O 35.0m・P 31.7m、Q 52.2m・R 48.0m。</li></ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st"><li>A川のO→Pの長さ。300m：600m ＝ 1：2 なので <span class="eq">300 × 2.2 ＝ 660m</span></li><li>A川が1m下がるのに進む長さ。標高差は <span class="eq">35.0 − 31.7 ＝ 3.3m</span>　→　<span class="eq">660 ÷ 3.3 ＝ 200m</span></li><li>B川のQ→Rの長さ。300m：300m ＝ 1：1 なので <span class="eq">300 × 1.4 ＝ 420m</span></li><li>B川が1m下がるのに進む長さ。標高差は <span class="eq">52.2 − 48.0 ＝ 4.2m</span>　→　<span class="eq">420 ÷ 4.2 ＝ 100m</span></li><li>短い長さで1m下がる <b>B川</b>が先。進む長さは <b>100m</b>。</li></ol>
+  <div class="memo"><b class="t">ここに注意</b>　図3の表は「底辺を1としたとき」の数。短いほうの 300m を1として、斜辺は 300m にかけよう（600 × 2.2 にしない）。川のかたむきは、2つの地点の間でずっと同じと考えて計算するよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">3 (5)</span> 地点Sが隆起する速さ <span class="type">B・4点｜条件文・計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は本文の「<b>地表から10m下</b>」と設問の「<b>10万年前は海水面から50m</b>」「10年あたり何cm」に丸。れきの層の今の高さ＝表2のSの標高−10m に直して書く → 「今の高さ−50m」が10万年分の隆起。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>れきの層は、昔そこを川が流れていた高さにできる。今その層が高い所にあるぶんだけ土地が隆起した（海水面は変わらないという条件）。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>れきの層の今の標高：183.4−10＝<b>173.4m</b>。</li>
-    <li>10万年の隆起：173.4−50＝123.4m＝12340cm。</li>
-    <li>10年あたり：12340÷100000×10＝<b>1.234cm</b>。手を付ける目安：表2のSの値と「10m下」を見つけたら引き算2回と割り算1回。単位の cm と「10年あたり」を答える直前に見直す。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">3 (5)</span> 地点Sの土地が隆起する速さ <span class="type">B・4点｜計算</span></h2>
   <div class="ans">答え：1.234cm</div>
+  <h3>わかっていること</h3>
+  <ul class="pt"><li>表2：地点Sの標高は 183.4m。れきの地層は、その地表から 10m下にある。</li><li>このれきは、10万年前は海水面から 50m の高さにあった。</li><li>海水面の高さは変わらない。だから、高くなった分がそのまま土地の隆起だよ。</li></ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st"><li>れきの地層の今の高さ。<span class="eq">183.4 − 10 ＝ 173.4m</span></li><li>10万年で隆起した高さ。<span class="eq">173.4 − 50 ＝ 123.4m ＝ 12340cm</span></li><li>10年あたりに直す。10万年は10年の1万倍なので <span class="eq">12340 ÷ 10000 ＝ 1.234cm</span></li></ol>
+  <div class="memo"><b class="t">ここに注意</b>　183.4m は地表の高さ。れきの地層はそれより 10m 低いので、先に10を引こう。答えは「cm」で「10年あたり」。m を cm に直すこと（×100）と、1年あたりにしないことを、答える前に見直そう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">3 (6)</span> 地層中に玄武岩が見られる理由 <span class="type">B・5点｜記述・20字以内</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】部品は本文の「<b>玄武岩や花崗岩は火山の近くでマグマが冷え固まってできた岩石</b>」と「<b>10万年前に川によって運ばれた</b>」に丸 → れきは川が運んだもの＋その中に火山の岩 → 昔この近くに火山活動があった、が20字で決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>れきの層にふくまれる石は、上流から川が運んできたもの。玄武岩がふくまれる＝上流（近く）にマグマが固まった場所、つまり火山があった。</li>
-  </ul>
-  <h3 class="h-read">✍️ 答案の組み立て</h3>
-  <ol>
-    <li>要素A：<b>大昔に</b>（10万年前のれきの話なので「昔」を入れる）。</li>
-    <li>要素B：<b>近くで火山活動があった</b>から。本文の「火山の近くで」をそのまま使う。</li>
-    <li>字数：「大昔に近くで火山活動があったから。」で17字（句点をふくむ）。20字以内に収まる。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">3 (6)</span> れきの地層に玄武岩がある理由 <span class="type">B・5点｜記述・20字以内</span></h2>
   <div class="model">模範解答：大昔に近くで火山活動があったから。</div>
+  <h3>入れる言葉</h3>
+  <table><tr><th style="width:30%">言葉</th><th style="width:70%">なぜ要るか</th></tr>
+  <tr><td><b>大昔に</b></td><td>10万年前に運ばれたれきの話。今のことではないよ。</td></tr>
+  <tr><td><b>近くで</b></td><td>れきは川が運んだもの。その川が流れていた所（上流）に、もとの岩があった。</td></tr>
+  <tr><td><b>火山活動があった</b></td><td>本文に、玄武岩や花崗岩は「<b>火山の近くで</b>マグマが冷え固まってできた岩石」とある。玄武岩がある → 近くに火山があった、とつながる。</td></tr></table>
+  <h3>表1の岩石のでき方</h3>
+  <table><tr><th style="width:30%">岩石</th><th style="width:70%">でき方</th></tr>
+  <tr><td>砂岩・泥岩</td><td>砂やどろが積もって固まった</td></tr>
+  <tr><td>石灰岩・チャート</td><td>おもに生物の遺骸（いがい）が固まった（本文）</td></tr>
+  <tr class="hit"><td><b>玄武岩</b>・花崗岩</td><td><b>マグマが冷え固まった</b>（本文）。玄武岩は地表近くで急に、花崗岩は地下深くでゆっくり冷えてできる</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　「川が運んだから」だけでは、なぜ<b>玄武岩</b>なのかに答えていないよ。「マグマの岩がある → 火山があった」までつなげよう。模範解答は句点もふくめて17字で、20字以内に入る。</div>
 </section>
 
 <section class="card card-summary">
@@ -495,111 +494,150 @@
   <p>取り方: 知らない話（抗原検査）でも、<b>Aの(1)(2)(3)(6)を先に確実に</b>。(4)は図5の文「捕捉抗体Tは…抗原に結合します」が見つかれば3点、(5)はその次の文を逆に言うだけで5点。受験者平均55.6点（この回全体）。</p>
 </section>
 
-<section class="card">
-  <h2><span class="qid">4 (1)</span> ウイルスの大きさの範囲 <span class="type">A・3点｜説明文から大きさの順を決める</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】設問は「ウイルスは図1のどの範囲か」。部品は本文の「<b>細胞や細菌に侵入して</b>」に丸 → 中に入れる＝相手より小さい。図1でいちばん小さいのが「<b>乳酸菌（細菌）</b>」なので、その右側の範囲と決まる。</div>
-  <h3>📚 前提知識（あれば答え合わせに使う）</h3>
-  <ul>
-    <li>ウイルスは細菌よりずっと小さく、自分だけでは増えられない。細胞の中に入って、その細胞にコピーを作らせる（本文の「作らせて」がこの意味）。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>図1は左が大きく右が小さい並び（ミジンコ→ゾウリムシ→ミドリムシ→ヒトの肝臓の細胞→乳酸菌）。矢印の向きで範囲を読む。</li>
-    <li>ウイルスは「細胞や細菌に侵入する」ので、細胞（エの境）よりも細菌（乳酸菌）よりも小さい → 乳酸菌の右の<b>カ</b>。</li>
-    <li>落としやすい所: 「細胞より小さい」で止めるとオ（細胞と細菌の間）を選んでしまう。本文は「細胞<b>や細菌</b>に」なので、細菌よりも小さい側まで行く。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">4 (1)</span> ウイルスは図1のどの大きさ？ <span class="type">A・3点｜説明文から大きさの順を決める</span></h2>
   <div class="ans">答え：カ</div>
+  <p>本文に「ウイルスは、ヒトなどの<b>細胞や細菌に侵入して</b>」とあるね。中に入れるのは、相手より<b>小さい</b>からだよ。図1は左ほど大きく、右ほど小さいならび方になっている。</p>
+  <h3>図1の5つと、ウイルス</h3>
+  <table>
+    <tr><th style="width:30%">もの</th><th style="width:70%">どんなものか</th></tr>
+    <tr><td>ミジンコ</td><td>たくさんの細胞でできた動物（エビやカニのなかま）。5つの中でいちばん大きい。</td></tr>
+    <tr><td>ゾウリムシ・ミドリムシ</td><td>体が1つの細胞でできた生き物。けんび鏡で見る。</td></tr>
+    <tr><td>ヒトの肝臓の細胞</td><td>ヒトの体をつくる細胞の1つ。</td></tr>
+    <tr><td>乳酸菌（細菌）</td><td>細菌。ヒトの細胞より小さい。自分で分かれてふえる。</td></tr>
+    <tr class="hit"><td><b>ウイルス</b></td><td><b>細菌よりもさらに小さい</b>。自分だけではふえられず、細胞や細菌の中に入って、コピーを作らせてふえる。</td></tr>
+  </table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:8%"></th><th style="width:40%">範囲</th><th style="width:52%">なぜ○か・どこがちがうか</th></tr>
+    <tr><td class="c ng">×</td><td>ア　ミジンコより大きい</td><td>ミジンコは細胞がたくさん集まった動物。細胞に入るウイルスが、それより大きいはずがないよ。</td></tr>
+    <tr><td class="c ng">×</td><td>イ　ミジンコとゾウリムシの間</td><td>ゾウリムシ（1つの細胞）より大きいことになる。細胞に入れない。</td></tr>
+    <tr><td class="c ng">×</td><td>ウ　ゾウリムシとミドリムシの間</td><td>ミドリムシ（1つの細胞）より大きいことになる。細胞に入れない。</td></tr>
+    <tr><td class="c ng">×</td><td>エ　ミドリムシとヒトの肝臓の細胞の間</td><td>ヒトの細胞より大きいことになる。「ヒトなどの細胞に侵入」に合わない。</td></tr>
+    <tr><td class="c ng">×</td><td>オ　ヒトの肝臓の細胞と乳酸菌の間</td><td>細胞よりは小さいが、細菌より大きいことになる。本文は「細胞<b>や細菌</b>に侵入」。正しくは、細菌よりも小さい。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>カ　乳酸菌より小さい</b></td><td>細胞にも細菌にも入れる大きさ。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　「細胞より小さい」で止めるとオを選んでしまうよ。本文の「<b>や細菌</b>」まで読んで、細菌より小さい側まで進もう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">4 (2)</span> PCR法で10回反応させたときの倍率 <span class="type">A・3点｜条件文・倍の計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>1回の反応で…2倍</b>」と「<b>10回繰り返す</b>」に丸。「2倍を10回」は 2+2+… でなく 2×2×… に直して書く → 2を10回かけた数に最も近い選択肢と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>「1回ごとに2倍」は、1→2→4→8→16… と前の数を2倍にしていく増え方。回数をかけ算（2×10）にしてはいけない。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>余白に 2×2×2×2×2×2×2×2×2×2 と2を10個書く。</li>
-    <li>5個ずつ区切ると 32×32＝<b>1024</b>。設問は「最も近い数値」なので、選択肢の1000（オ）。</li>
-    <li>落としやすい所: 2×10＝20（イ）は、増え方を「たし算」で読んだときの答え。「2倍に増幅」を「×2」に直してから回数を見る。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">4 (2)</span> 2倍を10回くり返すと何倍？ <span class="type">A・3点｜倍の計算</span></h2>
   <div class="ans">答え：オ</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>PCR法は、1回の反応で目的の核酸を<b>2倍</b>にふやす。</li>
+    <li>この反応を<b>10回</b>くり返す。</li>
+    <li>聞かれているのは「<b>最も近い数値</b>」。ぴったりの数でなくてよい。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>1回ごとに前の数の2倍になる。1 → 2 → 4 → 8 → 16 → 32 →…とふえる。</li>
+    <li>5回で何倍か。<span class="eq">2 × 2 × 2 × 2 × 2 ＝ 32倍</span></li>
+    <li>10回は「5回」を2度くり返す。<span class="eq">32 × 32 ＝ 1024倍</span></li>
+    <li>1024 にいちばん近いのは 1000。だからオ。</li>
+  </ol>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:8%"></th><th style="width:20%">数</th><th style="width:72%">なぜ○か・どこがちがうか</th></tr>
+    <tr><td class="c ng">×</td><td>ア　10</td><td>くり返した回数の10をそのまま答えた数。3回で8倍、4回でもう16倍になるよ。</td></tr>
+    <tr><td class="c ng">×</td><td>イ　20</td><td>2 × 10 ＝ 20 と、たし算のふえ方（2倍を10個分）で考えた数。正しくは、2を10回かける。</td></tr>
+    <tr><td class="c ng">×</td><td>ウ　100</td><td>6回で 64倍、7回で 128倍。100 は7回目でもうこえてしまう。</td></tr>
+    <tr><td class="c ng">×</td><td>エ　500</td><td>9回で 512倍。1回足りないときの数に近い。10回目でさらに2倍になる。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>オ　1000</b></td><td>10回で 1024倍。いちばん近い。</td></tr>
+  </table>
+  <div class="memo know"><b class="t">覚え方</b>　2を10回かけると 1024（およそ1000）。2倍、2倍…とふえるものは、回数が少なくてもとても大きくなるよ。だから、ほんの少しの核酸でも PCR 法なら調べられる量にふやせるんだね。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">4 (3)</span> アルコールはウイルスのどこに働くか <span class="type">A・3点｜図2の2種類のちがいから決める</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【まざり型→資料問題】図2の正体を1行＝「<b>エンベロープの有る・無しだけがちがう2種類</b>」。本文の「<b>エンベロープウイルスには有効…ノンエンベロープウイルスには効果が薄い</b>」に丸 → 効く・効かないの差は、有る・無しの差と同じ部分（エンベロープ）だと決まる。</div>
-  <h3>📚 前提知識（あれば答え合わせに使う）</h3>
-  <ul>
-    <li>図2の注記どおり、エンベロープは脂質（あぶら）、スパイクとカプシドはタンパク質。アルコールは脂質をとかす性質があるので、脂質の膜（エンベロープ）をこわす。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>図2の2つを見比べる。スパイク・核酸・カプシドは<b>両方にある</b>。無いのはエンベロープだけ。</li>
-    <li>アルコールが「片方に効き、片方に効かない」なら、働く相手は片方にしかない部分＝エンベロープ → イ。</li>
-    <li>ア・ウ・エは両方のウイルスにある部分。それを壊せるならノンエンベロープにも効くはずなので×。オ「全体を包む」は本文の「不活化（感染力がなくなる）」の説明にならない。</li>
-    <li>落としやすい所: 「スパイクは感染に必要」のただし書きにつられてアを選ばない。ただし書きは「エンベロープを壊す→その上のスパイクも使えなくなる」という解説の筋道を助けるためのもの。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">4 (3)</span> アルコールはウイルスのどこをこわす？ <span class="type">A・3点｜図2の2種類のちがいから決める</span></h2>
   <div class="ans">答え：イ</div>
+  <p>アルコールは「エンベロープウイルスには有効、ノンエンベロープウイルスには効果がうすい」。効く・効かないの差は、2種類の<b>つくりの差</b>から来るはずだよ。図2で、あるもの・ないものをくらべよう。</p>
+  <h3>図2の2種類のウイルスのつくり</h3>
+  <table>
+    <tr><th style="width:28%">つくり（材料）</th><th style="width:36%">エンベロープウイルス<br>（新型コロナウイルス）</th><th style="width:36%">ノンエンベロープウイルス<br>（アデノウイルス）</th></tr>
+    <tr class="hit"><td><b>エンベロープ（脂質）</b></td><td><b>ある</b>（いちばん外側の膜）</td><td><b>ない</b></td></tr>
+    <tr><td>スパイク（タンパク質）</td><td>ある（エンベロープについている）</td><td>ある（カプシドに直接ついている）</td></tr>
+    <tr><td>カプシド（タンパク質）</td><td>ある</td><td>ある</td></tr>
+    <tr><td>核酸</td><td>ある</td><td>ある</td></tr>
+    <tr><td>アルコール消毒</td><td>有効</td><td>効果がうすい</td></tr>
+  </table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:8%"></th><th style="width:30%">選択肢</th><th style="width:62%">なぜ○か・どこがちがうか</th></tr>
+    <tr><td class="c ng">×</td><td>ア　スパイクを壊す</td><td>スパイクは両方にある。これを壊せるなら、ノンエンベロープウイルスにも効くはず。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>イ　エンベロープを壊す</b></td><td>片方にしかないつくり。脂質（あぶら）の膜なので、あぶらをとかすアルコールで壊れる。膜が壊れると、そこについていたスパイクも使えなくなり、細胞に感染できなくなる。</td></tr>
+    <tr><td class="c ng">×</td><td>ウ　核酸を壊す</td><td>核酸は両方にある。アと同じ理由で、効き方に差が出ない。</td></tr>
+    <tr><td class="c ng">×</td><td>エ　カプシドを壊す</td><td>カプシドも両方にある。効き方に差が出ない。</td></tr>
+    <tr><td class="c ng">×</td><td>オ　ウイルス全体を包む</td><td>包むだけなら、どちらのウイルスも同じように包める。効き方の差を説明できない。正しくは、脂質の膜を壊す。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　ただし書きの「スパイクは感染に必要」につられてアを選ばないこと。このただし書きは、「エンベロープを壊す → その上のスパイクも使えなくなる → 感染力がなくなる」という流れをつなぐためのものだよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">4 (4)</span> テストライン⑤での結合のしかた <span class="type">B・3点｜図5の説明文から結合の順を決める</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】設問は「標識抗体・着色粒子・抗原がどんな状態で捕捉抗体Tと結合しているか」。部品は図5の前の文「<b>抗原は標識抗体と結合し</b>」と「<b>捕捉抗体Tが…標識抗体と結合している抗原に結合します</b>」に丸 → つながる順は「捕捉抗体T−抗原−標識抗体（着色粒子つき）」の3語で書く。この2文が見つかれば手を付ける価値がある。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>抗体は、可変部の形に合う相手（特定のタンパク質）にだけ結合する（本文「可変部の構造によって特定のタンパク質とのみ結合」）。捕捉抗体Tの相手は<b>抗原</b>であって、標識抗体や着色粒子ではない。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>順番を決める。検体の中で先に「抗原＋標識抗体」ができる。それがテストラインに来ると、捕捉抗体Tが<b>抗原のほう</b>をつかむ。</li>
-    <li>選択肢で、点線の捕捉抗体Tの先に直接ついているものを見る。○（抗原）が直接ついているのは<b>エだけ</b>。エは「T−○−Y（★つき）」の順になっている。</li>
-    <li>ア・イ・ウ・オはTに標識抗体（Y）が直接ついている。これは抗原を通さない結合で、本文の「抗原に結合します」に合わない。カは○（抗原）がいちばん上にあり、Tの先には抗原がない → ×。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">4 (4)</span> テストラインでのつながり方 <span class="type">B・3点｜図5の説明文から結合の順を決める</span></h2>
   <div class="ans">答え：エ</div>
-  <div class="tip">コツ：図5の3段目（⑤）を見ると、Tの上に「Y＋★」が乗っているように見えるが、間に○がはさまっているかは小さくて読めない。図でなく<b>文の「抗原に結合します」</b>で決める。</div>
+  <h3>抗原検査に出てくるものと役わり（本文と図5から）</h3>
+  <table>
+    <tr><th style="width:24%">もの</th><th style="width:76%">何と結合して、何をするか</th></tr>
+    <tr><td>抗原（○）</td><td>ウイルスがもつ特有のタンパク質。検体の中にある。</td></tr>
+    <tr><td>標識抗体（Y）</td><td><b>抗原</b>と結合する。着色粒子（★）がついていて、いっしょに右へ移動する。</td></tr>
+    <tr class="hit"><td><b>捕捉抗体T</b></td><td>テストライン上にある。「標識抗体と結合している<b>抗原に</b>結合」する。</td></tr>
+    <tr><td>捕捉抗体C</td><td>コントロールライン上にある。テストラインで結合しなかった<b>標識抗体</b>と結合する。</td></tr>
+  </table>
+  <p>つながる順は、<b>捕捉抗体T － 抗原 － 標識抗体（着色粒子つき）</b>。抗原が、2つの抗体にはさまれる形だよ。</p>
+  <h3 class="sel">選択肢を1つずつ見ると（点線の捕捉抗体Tの先に、何が直接ついているか）</h3>
+  <table>
+    <tr><th style="width:8%"></th><th style="width:36%">図のようす</th><th style="width:56%">なぜ○か・どこがちがうか</th></tr>
+    <tr><td class="c ng">×</td><td>ア　Tに標識抗体が直接。抗原なし</td><td>抗原がどこにもない。抗原がなくても線が出ることになり、検査にならない。正しくは、Tは抗原と結合する。</td></tr>
+    <tr><td class="c ng">×</td><td>イ　Tに標識抗体が直接。抗原なし（★の位置だけアとちがう）</td><td>アと同じで、抗原がない。</td></tr>
+    <tr><td class="c ng">×</td><td>ウ　Tに標識抗体が直接。抗原は標識抗体の先</td><td>抗原はあるが、Tがつかんでいるのは標識抗体。正しくは、Tがつかむのは抗原。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>エ　Tに抗原が直接。その抗原に標識抗体（★つき）</b></td><td>T － 抗原 － 標識抗体の順。本文の「標識抗体と結合している抗原に結合します」のとおり。</td></tr>
+    <tr><td class="c ng">×</td><td>オ　Tに標識抗体が直接。抗原は上の先</td><td>ウと同じで、Tが標識抗体をつかんでいる。</td></tr>
+    <tr><td class="c ng">×</td><td>カ　Tの先に★と標識抗体。抗原はいちばん上</td><td>Tの先に抗原がない。Tは着色粒子とは結合しない。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　図5のいちばん下の図では、テストラインの所が⑤でかくされている。見えているのはコントロールラインで、捕捉抗体Cに標識抗体が直接ついているよ。これをTにもあてはめて、ア・イ・ウ・オを選ばないこと。Tのほうは、本文の「<b>抗原に結合します</b>」で決めよう。抗体は、決まった相手（特定のタンパク質）とだけ結合する。Tの相手は抗原で、標識抗体や着色粒子ではないよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">4 (5)</span> 偽陰性が出る原因 <span class="type">B・5点｜記述・本文の文を逆向きに使う</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】設問は「感染しているのに陰性になる原因」、ただし書きは「<b>検体の取り方には問題がなかった</b>」。部品は図5の説明の最後の文「<b>結合した標識抗体の量が多くなると着色粒子も多くなり、判定線が見える</b>」に丸 → これを逆にした「量が少ないと線が見えない」が答えの骨になる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>テストラインの線は、Tにつかまった「抗原＋標識抗体」の着色粒子が集まって見える。つかまる抗原が少なければ、粒子が集まらず線が出ない＝陰性と判断される。</li>
-    <li>ただし書きの意味: 「取り方が悪くて抗原が入らなかった」という答えは使えない。検体はきちんと取れている前提で、<b>中の抗原そのものが少ない</b>と書く。</li>
-  </ul>
-  <h3 class="h-read">✍️ 答案の組み立て</h3>
-  <ol>
-    <li>要素A（何が）: 検体にふくまれる<b>抗原の数（量）</b>。</li>
-    <li>要素B（どうだった）: 少なすぎた → テストラインで結合する標識抗体が少なく、判定線がはっきり出ない。</li>
-    <li>解答らんは1行なので、「検体にふくまれる抗原の数が少なすぎたため。」のように<b>理由の形（〜ため。）</b>で短く。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">4 (5)</span> 感染しているのに陰性になる原因 <span class="type">B・5点｜記述・本文の文を逆向きに使う</span></h2>
   <div class="model">模範解答：検体にふくまれる抗原の数が少なすぎたため。</div>
-  <div class="tip">コツ：原因を聞かれたら、本文で「〜なると〜になる」と書かれた文をさがし、逆向きにする（多い→少ない、見える→見えない）。本文の言葉を使えば、知らない話でも書ける。</div>
+  <p class="def"><b>偽陰性</b>＝ほんとうは感染しているのに、検査の結果が陰性と出ること。</p>
+  <h3>図4の判定線の3つの出方</h3>
+  <table>
+    <tr><th style="width:22%">結果</th><th style="width:20%">Cの線</th><th style="width:20%">Tの線</th><th style="width:38%">意味</th></tr>
+    <tr><td>陽性</td><td>見える</td><td>見える</td><td>抗原がある</td></tr>
+    <tr class="hit"><td><b>陰性</b></td><td>見える</td><td><b>見えない</b></td><td>抗原がない（または、線が見えるほど多くない）</td></tr>
+    <tr><td>再検査（無効）</td><td>見えない</td><td>見える</td><td>検査がうまくいっていない</td></tr>
+  </table>
+  <p>本文の最後に「ライン上で結合した標識抗体の量が<b>多くなると</b>着色粒子も多くなり、判定線が<b>見える</b>」とある。これを逆にすると、理由の流れができるよ。</p>
+  <ul class="pt">
+    <li>検体の中の抗原が少ない → Tにつかまる「抗原＋標識抗体」が少ない</li>
+    <li>→ テストラインに集まる着色粒子が少ない → Tの線が<b>見えない</b> → 陰性と判断される</li>
+  </ul>
+  <h3 class="sel">入れる言葉</h3>
+  <table>
+    <tr><th style="width:30%">言葉</th><th style="width:70%">なぜ要るか</th></tr>
+    <tr><td>検体にふくまれる<b>抗原</b></td><td>何が足りなかったのかを、はっきり書く。線のもとは抗原だよ。</td></tr>
+    <tr><td><b>数（量）が少なすぎた</b></td><td>「ない」ではなく「少ない」。感染しているので、抗原は入っている。</td></tr>
+    <tr><td><b>〜ため。</b></td><td>「原因は何ですか」と聞かれているので、理由の形で終わる。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　ただし書きに「検体の取り方には問題がなかった」とあるね。「取り方が悪くて抗原が入らなかった」とは書けない。きちんと取れた検体の<b>中の抗原そのものが少ない</b>と書こう。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　ウイルスは体の中でふえていく。感染したばかりで、まだあまりふえていない時期は、検体に入る抗原も少ないよ。原因を聞かれたら、本文の「〜なると〜になる」の文をさがして逆向き（多い→少ない、見える→見えない）にすると、知らない話でも書ける。</div>
 </section>
 
-<section class="card">
+<section class="card sg">
   <h2><span class="qid">4 (6)</span> 抵抗力をつける・高める対策 <span class="type">A・5点｜記述・設問の2つの要求に答える</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】設問の最後「<b>新たに抵抗力をつけること</b>」と「<b>抵抗力を高める</b>」に丸 → 答えは「つける＝予防接種」「高める＝栄養・睡眠」の2つで書く。「マスク」「手洗い」は本文の冒頭にある感染経路への対策で、抵抗力の話ではない。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>抵抗力（免疫力）を新たにつける方法が予防接種（ワクチン）。弱めた病原体やその一部を体に入れて、かかる前に抗体を作れるようにする。</li>
-    <li>抵抗力を高めるのは体の調子を整えること: バランスのよい食事・十分な睡眠・適度な運動。</li>
-  </ul>
-  <h3 class="h-read">✍️ 答案の組み立て</h3>
-  <ol>
-    <li>要素A（新たにつける）: <b>予防接種を受ける</b>。本文の「これまで感染したことがなかった」子どもたち＝まだ抵抗力がない、という設定に合う。</li>
-    <li>要素B（高める）: <b>栄養や睡眠を十分にとる</b>（運動を足してもよい）。</li>
-    <li>落としやすい所: 「マスクをつける」「手指を消毒する」「換気」は、ウイルスを体に入れない対策。設問の「抵抗力」とは別の話なので、書いても得点にならない（解答解説にも同じ注意がある）。</li>
-  </ol>
   <div class="model">模範解答：栄養や睡眠を十分にとり，予防接種を受ける。</div>
+  <p>聞かれていることは2つあるよ。「<b>新たに抵抗力をつける</b>こと」と「<b>抵抗力を高める</b>こと」。それぞれに1つずつ答えよう。</p>
+  <h3>感染症への対策を、ねらいで分けると</h3>
+  <table>
+    <tr><th style="width:27%">ねらい</th><th style="width:33%">対策</th><th style="width:40%">しくみ</th></tr>
+    <tr class="hit"><td><b>新たに抵抗力をつける</b></td><td><b>予防接種（ワクチン）を受ける</b></td><td>弱めた病原体やその一部を体に入れて、かかる前に抗体を作れるようにする。</td></tr>
+    <tr class="hit"><td><b>抵抗力を高める</b></td><td><b>栄養（バランスのよい食事）・十分な睡眠</b>・適度な運動</td><td>体の調子を整えて、病原体とたたかう力を強くする。</td></tr>
+    <tr><td>ウイルスを体に入れない<br>（抵抗力の話ではない）</td><td>マスク・手洗いや消毒・換気</td><td>飛沫感染・接触感染・空気感染の道をふさぐ。マスク・消毒・換気は、本文にも出てくる対策。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　「マスクをつける」「手指を消毒する」「換気をする」は、大切な予防だけれど、<b>自分の抵抗力</b>を上げるものではないよ。この問では答えにならない。問題文の「抵抗力」という言葉に合う対策を選ぼう。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　抵抗力は「免疫力」ともいうよ。問題文の「これまで感染したことがなかった」子どもは、まだその病気への抵抗力を持っていない。だから「新たにつける」＝予防接種が合うんだね。</div>
 </section>
 
 <section class="card card-summary">
