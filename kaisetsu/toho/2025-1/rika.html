@@ -11,159 +11,214 @@
   <p>どちらも問題文の決まりを使う計算で、知識はほとんどいらない。<b>大問1は2×2の表、大問2は「自然長1cmあたり」の伸び</b>を先に書けば、5問ずつ同じ手順でたどれる。</p>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 (1)</span> A型どうしの両親から生まれる子 <span class="type">A・5点｜遺伝の組み合わせ</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は表1の「<b>AA，AO</b>」＝A型と、「<b>2つの遺伝子から1つずつ</b>」。A型をAAかAOの2通りに直して書き、AOどうしの表を作る→ OOが出るかどうかで決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>Oの遺伝子は、AやBといっしょだと血液型に表れない。AOはA型、OOのときだけO型になる。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>両親がAAなら子はAAだけ。AAとAOでも子はAAかAOで、A型だけ。</li>
-    <li>両親ともAOのとき、2×2の表を書く。
-      <table><tr><th></th><th>A</th><th>O</th></tr><tr><th>A</th><td>AA</td><td>AO</td></tr><tr><th>O</th><td>AO</td><td><b>OO</b></td></tr></table>
-      OOが出るので<b>O型の子</b>も生まれうる。</li>
-    <li>A型かO型の2つ。落としやすい所：両親をAAだけと決めつけて「A型のみ」を選ぶこと。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 (1)</span> A型どうしの両親の子の血液型は？ <span class="type">A・5点｜遺伝の組み合わせ</span></h2>
   <div class="ans">答え：2（A型またはO型）</div>
+  <p>A型の遺伝子の組み合わせは <b>AA か AO</b> の2通り（表1）。子は、父と母から遺伝子を1つずつ受け取るよ。</p>
+  <h3>両親の組み合わせごとの子</h3>
+  <table>
+    <tr><th style="width:26%">両親</th><th style="width:40%">子の遺伝子の組み合わせ</th><th style="width:34%">子の血液型</th></tr>
+    <tr><td>AA と AA</td><td>AA だけ</td><td>A型だけ</td></tr>
+    <tr><td>AA と AO</td><td>AA・AO</td><td>A型だけ</td></tr>
+    <tr class="hit"><td>AO と AO</td><td>AA・AO・AO・<b>OO</b></td><td>A型か<b>O型</b></td></tr>
+  </table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:7%"></th><th style="width:36%">選択肢</th><th style="width:57%">なぜ○か・どこがちがうか</th></tr>
+    <tr><td class="c ng">×</td><td>1　A型のみ</td><td>両親ともAOだと、Oを1つずつ受け取ったOOの子も生まれる。正しくは「A型またはO型」。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>2　A型またはO型</b></td><td>AA・AOならA型、OOならO型。考えられるのはこの2つだけ。</td></tr>
+    <tr><td class="c ng">×</td><td>3　A型またはB型</td><td>両親のどちらもBの遺伝子をもたないので、B型（BB・BO）は生まれない。O型もぬけている。</td></tr>
+    <tr><td class="c ng">×</td><td>4　A型またはB型またはO型</td><td>O型は合っているけれど、Bの遺伝子が無いのでB型は生まれない。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　A型を「AAだけ」と決めつけると1を選んでしまうよ。Oの遺伝子は、AやBといっしょだと血液型に表れない。<b>A型はAAとAOの2通り</b>を、必ず両方書いてから考えよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 (2)</span> O型の母とA型の子から父の血液型 <span class="type">A・5点｜遺伝の逆算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>母親がO型</b>」と「<b>子の血液型がA型</b>」。母はOOなので子に渡すのはO、子はAOと直して書く→ Aは父から来たと決まり、Aをもつ父を数える。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>子の遺伝子2つのうち、1つは母から、もう1つは父から来ている。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>母はOOなので、子に渡すのはOだけ。子はOを1つもつ。A型の子は <b>AO</b>。</li>
-    <li>Aは父から受け取った。Aをもつ父の組み合わせはAA・AO・AB。</li>
-    <li>血液型にするとA型（AA・AO）とAB型の<b>2種類</b>。組み合わせの数3と取りちがえないこと。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 (2)</span> 母がO型・子がA型のとき、父の血液型は何種類？ <span class="type">A・5点｜遺伝の逆算</span></h2>
   <div class="ans">答え：2（2種類）</div>
+  <ul class="pt">
+    <li>母はO型＝OO。子にわたすのは O だけ。</li>
+    <li>子はA型で、Oを1つもつ　→　子は <b>AO</b>。</li>
+    <li>子のAは<b>父から</b>来た　→　父はAの遺伝子をもつ人。</li>
+  </ul>
+  <h3 class="sel">父の血液型を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:7%"></th><th style="width:18%">父の血液型</th><th style="width:25%">遺伝子の組み合わせ</th><th style="width:50%">Aをわたせるか</th></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>A型</b></td><td>AA・AO</td><td>どちらもAをもつので、わたせる。</td></tr>
+    <tr><td class="c ng">×</td><td>B型</td><td>BB・BO</td><td>Aをもたない。子はB型かO型になる。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>AB型</b></td><td>AB</td><td>Aをもつので、わたせる。</td></tr>
+    <tr><td class="c ng">×</td><td>O型</td><td>OO</td><td>Aをもたない。子はO型だけになる。</td></tr>
+  </table>
+  <p>○はA型とAB型の2つ。だから選択肢は「2　2種類」。1（1種類）は、AB型を見落としたときの数。3（3種類）・4（4種類）は、AをわたせないB型やO型まで数えたときの数だよ。</p>
+  <div class="memo"><b class="t">ここに注意</b>　父の遺伝子の<b>組み合わせ</b>は AA・AO・AB の3通りあるよ。でも聞かれているのは<b>血液型の種類</b>。AAとAOはどちらもA型なので、3ではなく2と答えよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 (3)</span> 母親アの遺伝子の組み合わせ <span class="type">A・5点｜家系図の読み取り</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は図1の「<b>B型の兄ウ</b>」。兄のBは父イ（AB）から、もう1つは母アから来る。A型の母はBをもたないので、母が渡したのはO→ 母はAOと決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>B型はBBかBO。A型の人はBの遺伝子をもたない（AAかAO）。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>父イはAB型なので、子に渡すのはAかB。兄ウはB型なので、父からは<b>B</b>を受け取った。</li>
-    <li>母アからはBが来ないので、兄ウはBBではなく <b>BO</b>。このOは母アから来た。</li>
-    <li>母アはA型でOをもつ → AO。答えは2。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 (3)</span> 母親アの遺伝子の組み合わせは？ <span class="type">A・5点｜家系図の読み取り</span></h2>
   <div class="ans">答え：2（AO）</div>
+  <ul class="pt">
+    <li>父イはAB型　→　子にわたすのは A か B。</li>
+    <li>母アはA型（AAかAO）　→　Bの遺伝子をもたない。</li>
+    <li>兄ウはB型。Bは父から来た。母からBは来ないので、兄ウは BB ではなく <b>BO</b>。</li>
+    <li>兄ウの O は<b>母アから</b>来た　→　母アは A型で O をもつ　→　<b>AO</b>。</li>
+  </ul>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:7%"></th><th style="width:15%">選択肢</th><th style="width:78%">なぜ○か・どこがちがうか</th></tr>
+    <tr><td class="c ng">×</td><td>1　AA</td><td>A型ではあるけれど、子にAしかわたせない。子はAAかABになり、B型の兄ウは生まれない。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>2　AO</b></td><td>A型で、兄ウにOをわたせる。父のBと合わせて BO（B型）になる。</td></tr>
+    <tr><td class="c ng">×</td><td>3　AB</td><td>これはAB型。図1の母アはA型なので合わない。</td></tr>
+    <tr><td class="c ng">×</td><td>4　BB</td><td>これはB型。母アはA型なので合わない。</td></tr>
+    <tr><td class="c ng">×</td><td>5　BO</td><td>これもB型。母アはA型なので合わない。</td></tr>
+    <tr><td class="c ng">×</td><td>6　OO</td><td>これはO型。母アはA型なので合わない。</td></tr>
+  </table>
+  <div class="memo know"><b class="t">つながる知識</b>　まず「母アはA型」で、候補を AA と AO の2つにしぼろう。そのあと<b>子の血液型</b>（兄ウがB型）で1つに決める。親の組み合わせは、子から逆にたどって決められるよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 (4)</span> 邦子さんの血液型 <span class="type">A・5点｜遺伝の組み合わせ</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は(3)で決めた母アの「<b>AO</b>」と、父イの「<b>AB型</b>」。2人の遺伝子を表のたてと横に置く→ 4マスの組み合わせから血液型を読むだけになる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>邦子さんは兄ウと同じ両親の子なので、(3)で決めた母アの組み合わせがそのまま使える。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>たてに母のA・O、横に父のA・Bを置く。
-      <table><tr><th></th><th>A</th><th>B</th></tr><tr><th>A</th><td>AA</td><td>AB</td></tr><tr><th>O</th><td>AO</td><td>BO</td></tr></table></li>
-    <li>AA・AO＝A型、AB＝AB型、BO＝B型。O型（OO）は出ない。</li>
-    <li>A型・B型・AB型の3つ → <b>8</b>。落としやすい所：兄がB型だから邦子さんもB型、と決めないこと。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 (4)</span> 邦子さんの血液型として考えられるものは？ <span class="type">A・5点｜遺伝の組み合わせ</span></h2>
   <div class="ans">答え：8（A型またはB型またはAB型）</div>
+  <p>邦子さんは兄ウと同じ両親の子。(3)で決めた母ア（<b>AO</b>）と、父イ（<b>AB</b>）の遺伝子を、表のたてと横に置くよ。</p>
+  <h3>母ア（AO）と父イ（AB）の子</h3>
+  <table>
+    <tr><th style="width:34%"></th><th style="width:33%">父から A</th><th style="width:33%">父から B</th></tr>
+    <tr><th>母から A</th><td>AA（A型）</td><td>AB（AB型）</td></tr>
+    <tr><th>母から O</th><td>AO（A型）</td><td>BO（B型）</td></tr>
+  </table>
+  <p>出てくるのは <b>A型・B型・AB型</b>の3つ。父がOをもたないので、OO（O型）は出ない。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:7%"></th><th style="width:40%">選択肢</th><th style="width:53%">なぜ○か・どこがちがうか</th></tr>
+    <tr><td class="c ng">×</td><td>1　A型</td><td>B型（BO）とAB型（AB）がぬけている。</td></tr>
+    <tr><td class="c ng">×</td><td>2　AB型</td><td>A型（AA・AO）とB型（BO）がぬけている。</td></tr>
+    <tr><td class="c ng">×</td><td>3　A型またはB型</td><td>AB型（母のAと父のB）がぬけている。</td></tr>
+    <tr><td class="c ng">×</td><td>4　A型またはAB型</td><td>B型（母のOと父のB）がぬけている。兄ウがそのB型だよ。</td></tr>
+    <tr><td class="c ng">×</td><td>5　B型またはAB型</td><td>A型（AA・AO）がぬけている。</td></tr>
+    <tr><td class="c ng">×</td><td>6　AB型またはO型</td><td>O型は生まれない。A型・B型もぬけている。</td></tr>
+    <tr><td class="c ng">×</td><td>7　A型またはB型またはO型</td><td>O型は生まれない。正しくはO型ではなくAB型。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>8　A型またはB型またはAB型</b></td><td>表の4ますに出てくる血液型が、ちょうどこの3つ。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　「兄がB型だから邦子さんもB型」とは決まらないよ。きょうだいでも、受け取る遺伝子は1人ずつちがう。<b>表の4ますを全部</b>見て答えよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 (5)</span> O型の男性と邦子さんの子がA型の割合 <span class="type">B・5点｜割合の計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は例の文の「<b>2通りが考えられる</b>」。邦子さんは(4)の表の4通り（AA・AO・BO・AB）なので、それぞれに表を作り、全部で4×4＝16マスと直して書く→ A型のマスを数えて割合が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>問題文の例（AOどうしでA型75%）のように、表の1マスを1通りと数え、全部のマスの中のA型の割合を出す。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>O型の男性はOOなので、子に渡すのはOだけ。子がA型（AO）になるのは、邦子さんからAを受け取ったとき。</li>
-    <li>邦子さんの組み合わせごとに、A型のマスは4マス中 AA→4、AO→2、BO→0、AB→2。
-      <table><tr><th>邦子さん</th><th>AA</th><th>AO</th><th>BO</th><th>AB</th></tr><tr><th>A型のマス</th><td>4</td><td>2</td><td>0</td><td>2</td></tr></table></li>
-    <li>（4＋2＋0＋2）÷（4×4）×100＝<b>50%</b>。落としやすい所：邦子さんの4通りをどれか1つに決めてしまうこと。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 (5)</span> O型の男性と邦子さんの子がA型になる割合は？ <span class="type">B・5点｜割合の計算</span></h2>
   <div class="ans">答え：50%</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>邦子さんの遺伝子の組み合わせは、(4)の表の4ます＝<b>AA・AO・BO・AB</b> の4通り。</li>
+    <li>O型の男性は OO。子にわたすのは O だけ　→　子がA型（AO）になるのは、<b>邦子さんからAを受け取ったとき</b>。</li>
+    <li>問題文の例（AOどうしでA型75%）と同じように、表の1ますを1通りと数える。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <table>
+    <tr><th style="width:28%">邦子さん</th><th style="width:18%">AA</th><th style="width:18%">AO</th><th style="width:18%">BO</th><th style="width:18%">AB</th></tr>
+    <tr><td>子の4ます</td><td>AO・AO・AO・AO</td><td>AO・AO・OO・OO</td><td>BO・BO・OO・OO</td><td>AO・AO・BO・BO</td></tr>
+    <tr class="hit"><td>A型のます</td><td><b>4</b></td><td><b>2</b></td><td><b>0</b></td><td><b>2</b></td></tr>
+  </table>
+  <ol class="st">
+    <li>ますの数は全部で <span class="eq">4 × 4 ＝ 16ます</span></li>
+    <li>A型のますは <span class="eq">4 ＋ 2 ＋ 0 ＋ 2 ＝ 8ます</span></li>
+    <li>割合は <span class="eq">8 ÷ 16 × 100 ＝ 50%</span></li>
+  </ol>
+  <p class="def"><b>確かめ</b>＝邦子さんの4通りがもつ遺伝子は全部で8つ。そのうち A は AA の2つ・AO の1つ・AB の1つで4つ。4 ÷ 8 ＝ 半分なので 50%。</p>
+  <div class="memo"><b class="t">ここに注意</b>　邦子さんをどれか1通り（たとえば AO）に決めて計算しないこと。問題文は「組み合わせを<b>すべて</b>考えると」と言っているので、4通りを全部ならべて数えよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 (1)</span> 自然長25cmのばねAの伸び <span class="type">A・5点｜比例の計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品は表1の「<b>自然長5・10・20</b>」と「<b>伸び1・2・4</b>」。自然長が2倍で伸びも2倍→ 10gで伸びは自然長に比例すると決まり、25cmは5cmの5倍で計算できる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>同じばねの材料なら、長く切り出したばねほど同じ重さでよく伸びる（1巻きずつが少しずつ伸びて足し算になるから）。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>表1で自然長5cmのとき伸び1cm。25cmは5cmの5倍。</li>
-    <li>伸びも5倍で 1×25÷5＝<b>5cm</b>。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 (1)</span> 自然長25cmのばねAは10gで何cm伸びる？ <span class="type">A・5点｜比例の計算</span></h2>
   <div class="ans">答え：5cm</div>
+  <h3>表1・表2からわかる決まり（おもりは10g）</h3>
+  <table>
+    <tr><th style="width:16%">ばね</th><th style="width:40%">自然長 → 伸び</th><th style="width:44%">10gでの伸びは</th></tr>
+    <tr class="hit"><td><b>ばねA</b></td><td>5cm→1cm、10cm→2cm、20cm→4cm</td><td>自然長の <b>5分の1</b>（自然長1cmあたり0.2cm）</td></tr>
+    <tr><td>ばねB</td><td>5cm→2.5cm、10cm→5cm、20cm→10cm</td><td>自然長の<b>半分</b>（自然長1cmあたり0.5cm）</td></tr>
+  </table>
+  <p>どちらのばねも、自然長が2倍になると伸びも2倍。同じ重さなら、<b>伸びは自然長に比例</b>するよ。</p>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>25cmが5cmの何倍かを出す。<span class="eq">25 ÷ 5 ＝ 5倍</span></li>
+    <li>伸びも5倍になる。<span class="eq">1 × 5 ＝ 5cm</span></li>
+  </ol>
+  <div class="memo know"><b class="t">つながる知識</b>　長く切り出したばねほど、同じ重さでよく伸びるよ。ばねの1巻き1巻きが少しずつ伸びて、その足し算が全体の伸びになるからだね。表の3行目の「1cm伸ばすのに必要な重さ」は、逆に自然長が2倍になると半分になる（反比例）。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 (2)</span> 5gで4cm伸びたばねBの自然長 <span class="type">A・5点｜比例の計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>重さ5g</b>」と「<b>4cm伸びました</b>」。表2は10gの結果なので、10gなら8cm伸びると直して書く→ 表2の「自然長5cmで2.5cm」と比べて自然長が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>ばねの伸びはおもりの重さに比例する（問題文の「ただし」の条件）。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>5gで4cmなので、10gなら 4×2＝8cm 伸びる。</li>
-    <li>表2で、10gのとき自然長5cmで2.5cm。8cmは2.5cmの 8÷2.5＝3.2倍。</li>
-    <li>自然長も3.2倍で 5×3.2＝<b>16cm</b>。</li>
-    <li>声教の解説の見方：このばねを1cm伸ばす重さは 5÷4＝1.25g。表2の3行目は自然長と反比例するので、5÷（1.25÷4）＝16cm。同じ答えになる。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 (2)</span> 5gで4cm伸びたばねBの自然長は？ <span class="type">A・5点｜比例の計算</span></h2>
   <div class="ans">答え：16cm</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>このばねBは、5gで4cm伸びた。</li>
+    <li>ばねの伸びは、おもりの重さに比例する（問題文の「ただし」）。</li>
+    <li>表2は<b>10g</b>の結果。ばねBは10gで、自然長の半分だけ伸びる（自然長5cmで2.5cm）。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>表2とくらべられるように、10gのときの伸びに直す。<span class="eq">4 × 2 ＝ 8cm</span></li>
+    <li>10gでの伸びは自然長の半分なので、自然長は伸びの2倍。<span class="eq">8 × 2 ＝ 16cm</span></li>
+  </ol>
+  <p class="def"><b>確かめ</b>＝このばねを1cm伸ばす重さは 5 ÷ 4 ＝ 1.25g。表2の3行目は自然長と反比例で、自然長5cmのとき4g。4 ÷ 1.25 ＝ 3.2倍なので、自然長は 5 × 3.2 ＝ 16cm。</p>
+  <div class="memo"><b class="t">ここに注意</b>　表2は10gの結果だよ。<b>5gの4cmをそのまま表2とくらべない</b>こと（そのままくらべると自然長8cmになってしまう）。先に重さを10gにそろえよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 (3)</span> 直列のばねA1・B1の全体の長さ <span class="type">A・5点｜直列のばね</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>一列につなぎ</b>」と「<b>重さ20g</b>」。一列なら上のA1にも下のB1にも20gずつかかる、と図に書きこむ→ 伸びから自然長を逆算する問題に決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>ばねを一列につなぐと、どのばねにもおもりの重さがそのままかかる（ばねの重さは考えない）。</li><li>全体の長さ＝自然長＋伸び。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>20gは10gの2倍。A1は10gなら2cm伸びるばね → 表1で伸び2cmは<b>自然長10cm</b>。</li>
-    <li>B1は10gなら4cm伸びるばね → 表2は自然長5cmで2.5cmなので、自然長は 5×4÷2.5＝<b>8cm</b>。</li>
-    <li>合計：（10＋4）＋（8＋8）＝30cm。落としやすい所：伸びだけ（4＋8）や自然長だけを足すこと。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 (3)</span> 一列につないだA1・B1の全体の長さの合計は？ <span class="type">A・5点｜直列のばね</span></h2>
   <div class="ans">答え：30cm</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>一列につなぐと、上のA1にも下のB1にも、おもりの<b>20gがそのまま</b>かかる（ばねの重さは考えない）。</li>
+    <li>20gで、A1は4cm、B1は8cm伸びた。</li>
+    <li>全体の長さ＝自然長＋伸び。自然長はまだわからないので、伸びから逆に出す。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>10gのときの伸びに直す。A1は <span class="eq">4 ÷ 2 ＝ 2cm</span>、B1は <span class="eq">8 ÷ 2 ＝ 4cm</span></li>
+    <li>A1の自然長：ばねAは10gで自然長の5分の1伸びる。<span class="eq">2 × 5 ＝ 10cm</span></li>
+    <li>B1の自然長：ばねBは10gで自然長の半分伸びる。<span class="eq">4 × 2 ＝ 8cm</span></li>
+    <li>全体の長さを足す。<span class="eq">（10 ＋ 4）＋（8 ＋ 8）＝ 30cm</span></li>
+  </ol>
+  <div class="memo"><b class="t">ここに注意</b>　伸びだけ（4＋8＝12cm）や、自然長だけ（10＋8＝18cm）を足して終わりにしないこと。聞かれているのは<b>全体の長さ</b>なので、4つの数を全部足すよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 (4)</span> おもりXの重さ <span class="type">B・5点｜直列のばね</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は図3の「<b>おもりXとY</b>」のつなぎ方と、合計の「<b>41.4cm</b>」。B2にはYの10gだけ、A2にはX＋10gがかかる、と図に書きこむ→ B2から先に自然長が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>ばねは、自分より下にあるおもりの重さを全部ささえる。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>B2は10gで6cm伸びた → 表2から自然長は 5×6÷2.5＝<b>12cm</b>。B2の全体は12＋6＝18cm。</li>
-    <li>A2の全体は 41.4−18＝23.4cm。自然長は 23.4−8.4＝15cm。</li>
-    <li>自然長15cmのばねAは、10gで 2×15÷10＝3cm 伸びる。8.4cm伸ばす重さは 10×8.4÷3＝<b>28g</b>（声教は1cm伸ばす重さ 10/3g×8.4 で同じ28g）。</li>
-    <li>A2の28gはX＋Yなので、X＝28−10＝18g。落としやすい所：28gをそのままXと答えること。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 (4)</span> おもりXの重さは？ <span class="type">B・5点｜直列のばね</span></h2>
   <div class="ans">答え：18g</div>
+  <h3>ばねにかかる重さ（図3）</h3>
+  <table>
+    <tr><th style="width:18%">ばね</th><th style="width:44%">かかる重さ</th><th style="width:38%">伸び</th></tr>
+    <tr><td>A2（上）</td><td><b>X＋Y</b>（下にあるおもり全部）</td><td>8.4cm</td></tr>
+    <tr><td>B2（下）</td><td>Y の 10g だけ</td><td>6cm</td></tr>
+  </table>
+  <p>全体の長さの合計は 41.4cm。重さがわかっている<b>B2から先に</b>調べるよ。</p>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>B2の自然長：10gで自然長の半分伸びる。<span class="eq">6 × 2 ＝ 12cm</span>　全体は <span class="eq">12 ＋ 6 ＝ 18cm</span></li>
+    <li>A2の全体の長さ。<span class="eq">41.4 － 18 ＝ 23.4cm</span></li>
+    <li>A2の自然長。<span class="eq">23.4 － 8.4 ＝ 15cm</span></li>
+    <li>自然長15cmのばねAが10gで伸びる長さ。<span class="eq">15 ÷ 5 ＝ 3cm</span></li>
+    <li>8.4cm伸ばす重さ。<span class="eq">10 × 8.4 ÷ 3 ＝ 28g</span></li>
+    <li>28gは X＋Y なので、<span class="eq">X ＝ 28 － 10 ＝ 18g</span></li>
+  </ol>
+  <div class="memo"><b class="t">ここに注意</b>　5番目で出た28gをそのまま答えにしないこと。上のばねは、<b>自分より下にあるおもりを全部</b>ささえている。28gはXとYの合計なので、Yの10gを引こう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 (5)</span> 並列のばねB3の自然長 <span class="type">B・5点｜並列のばね</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>棒の真ん中</b>」と、2本とも「<b>28cm</b>」。真ん中につるすので、A3とB3は同じ重さずつ分けてささえる→ A3から重さを出せば、B3にかかる重さも決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>軽い棒の真ん中におもりをつるし、棒が水平なら、左右のばねには同じ重さがかかる（てこのつり合い）。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>A3は自然長20cmで、伸びは 28−20＝8cm。自然長20cmのばねAは10gで4cm伸びる（表1）ので、かかる重さは 10×8÷4＝<b>20g</b>。</li>
-    <li>B3にも20gがかかる。ばねBは20g（10gの2倍）で、自然長と同じ長さだけ伸びる（表2で10gなら伸びは自然長の半分）。</li>
-    <li>全体28cm＝自然長＋伸び＝自然長の2倍 → 自然長は 28÷2＝<b>14cm</b>。</li>
-    <li>声教の解説の見方：自然長5cmのばねBに20gをつるすと全体は5＋5＝10cm。重さが同じなら全体の長さも自然長に比例するので、5×28÷10＝14cm。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 (5)</span> 並べてつるしたばねB3の自然長は？ <span class="type">B・5点｜並列のばね</span></h2>
   <div class="ans">答え：14cm</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>A3の自然長は20cm。A3もB3も、全体の長さは28cm。</li>
+    <li>おもりは軽い棒の<b>真ん中</b>につるした　→　A3とB3には<b>同じ重さ</b>がかかる（てこのつり合い）。</li>
+    <li>おもりの重さは書かれていない　→　自然長がわかっているA3から出す。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>A3の伸び。<span class="eq">28 － 20 ＝ 8cm</span></li>
+    <li>自然長20cmのばねAは10gで4cm伸びる（表1）。A3にかかる重さは <span class="eq">10 × 8 ÷ 4 ＝ 20g</span></li>
+    <li>B3にも20gかかる。ばねBは10gで自然長の半分伸びるので、20gでは<b>自然長と同じ長さ</b>だけ伸びる。</li>
+    <li>全体28cm＝自然長＋伸び＝自然長の2倍。<span class="eq">28 ÷ 2 ＝ 14cm</span></li>
+  </ol>
+  <p class="def"><b>確かめ</b>＝自然長14cmのばねBは、10gで7cm、20gで14cm伸びる。14 ＋ 14 ＝ 28cm で合っている。</p>
+  <div class="memo know"><b class="t">つながる知識</b>　重さが同じなら、伸びだけでなく<b>全体の長さ（自然長＋伸び）も自然長に比例</b>するよ。自然長5cmのばねBに20gをつるすと全体は 5＋5＝10cm。だから 5 × 28 ÷ 10 ＝ 14cm と出すこともできる。</div>
 </section>
 </div>
