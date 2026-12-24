@@ -10,189 +10,183 @@
   <p>大問1は「抵抗1・電流0.3A」の基準を決めれば、実験Ⅰ・Ⅱは表をうめるだけ。実験Ⅲは、豆電球をよけて導線だけを通る道と、電池の向きを見る。大問2は「液体→気体は熱を吸収」「液体→固体は熱を放出」の2本で問1・問3・問4が決まり、問2だけが計算。</p>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問1</span> 直列と並列の豆電球の明るさ <span class="type">A・2点｜直列・並列</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>1.5V－0.3A</b>」と「<b>1.5Vの電圧をかけたら0.3A</b>」。電池1個に豆電球1個＝0.3Aを基準として図の横に書く → 回路Aは÷2、回路Bは豆電球1個ずつが電池に直接つながる形と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>豆電球を<b>直列</b>に2個つなぐと電流の流れにくさ（抵抗）が2倍になり、流れる電流は半分。<b>並列</b>の豆電球は、1個ずつが電池に直接つながっているのと同じで、それぞれに0.3A流れる。</li>
-    <li>流れる電流が大きいほど豆電球は明るい。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>回路A: A1とA2は直列 → 0.3×1/2＝<b>0.15A</b>ずつ。</li>
-    <li>回路B: B1とB2は並列 → それぞれ0.3A。</li>
-    <li>A1・A2はB1・B2より電流が小さい → 暗い → エ。落としやすい所: アを選ぶこと。A1とA2どうし、B1とB2どうしは同じ明るさだが、AとBでは明るさがちがう。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問1</span> 直列と並列で明るいのはどっち？ <span class="type">A・2点｜直列・並列</span></h2>
   <div class="ans">答え：エ</div>
+  <p class="def"><b>1.5V－0.3A</b>＝乾電池1個（1.5V）に豆電球1個をつなぐと、0.3Aの電流が流れるという意味。これを基準にするよ。</p>
+  <h3>豆電球2個のつなぎ方と、1個に流れる電流</h3>
+  <table><tr><th style="width:24%">つなぎ方</th><th style="width:46%">電流</th><th style="width:30%">明るさ</th></tr>
+  <tr><td>回路A　直列（A1・A2）</td><td>流れにくさ（抵抗）が2倍 → <span class="eq">0.3 × 1/2 ＝ 0.15A</span> ずつ</td><td>基準より<b>暗い</b></td></tr>
+  <tr><td>回路B　並列（B1・B2）</td><td>1個ずつが電池に直接つながるのと同じ → <span class="eq">0.3A</span> ずつ</td><td>基準と同じ</td></tr></table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:38%">選択肢</th><th style="width:55%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　A1・A2・B1・B2はどれも同じ明るさ</td><td>Aは0.15A、Bは0.3A。正しくは、AとBで明るさがちがうよ。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　どれも異なる明るさ</td><td>A1とA2どうし、B1とB2どうしは電流が同じ。正しくは、同じ回路の2個は同じ明るさだよ。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　A1・A2はB1・B2より明るい</td><td>明るさが逆。正しくは、電流の小さいA1・A2のほうが暗いよ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>エ　A1・A2はB1・B2より暗い</b></td><td>A1・A2は<b>0.15A</b>、B1・B2は<b>0.3A</b>。電流が小さいほど暗いね。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　アを選びやすいよ。「同じ回路の中の2個」は同じ明るさだけれど、「回路Aと回路B」をくらべると明るさがちがうんだ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問2記号・問2明るさ</span> いちばん明るい豆電球とC1との比 <span class="type">A・2点×2｜回路全体の抵抗</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>一番明るくなる</b>」と「<b>C1に流れる電流の大きさを1</b>」。豆電球1個の抵抗を1として、回路C〜Fの全体の抵抗を図の横に書く → 豆電球1個ずつの電流を表にすれば、いちばん大きいものとC1との比が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>豆電球1個の抵抗を1とすると、直列2個は1＋1＝2、並列2個は<b>1/2</b>。電池1個から出る電流は 0.3÷（全体の抵抗）A。</li>
-    <li>並列の部分では、電流が同じ豆電球の数で等しく分かれる。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>回路ごとに全体の抵抗と電流を表にする。
-      <table><tr><th>回路</th><th>全体の抵抗</th><th>電池から出る電流</th><th>豆電球1個の電流</th></tr>
-      <tr><td>C（直列2個）</td><td>1＋1＝2</td><td>0.3÷2＝0.15A</td><td>C1・C2 0.15A</td></tr>
-      <tr><td>D（D1＋並列2個）</td><td>1＋1/2＝3/2</td><td>0.3×2/3＝0.2A</td><td><b>D1 0.2A</b>／D2・D3 0.2÷2＝0.1A</td></tr>
-      <tr><td>E（並列2個＋並列2個）</td><td>1/2＋1/2＝1</td><td>0.3A</td><td>E1〜E4 0.3÷2＝0.15A</td></tr>
-      <tr><td>F（直列2個の列が2本）</td><td>各列2</td><td>各列0.15A</td><td>F1〜F4 0.15A</td></tr></table>
-    </li>
-    <li>いちばん大きいのはD1の0.2A → いちばん明るいのはD1。</li>
-    <li>C1の電流0.15Aを1とすると、0.2÷0.15＝4/3＝<b>1 1/3</b>。落としやすい所: 回路Eは豆電球が4個あるので暗いと決めつけること。全体の抵抗は1なので、1個あたりはC1と同じ0.15A。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問2記号・問2明るさ</span> いちばん明るい豆電球と、C1の何倍か <span class="type">A・2点×2｜回路全体の抵抗</span></h2>
   <div class="ans">答え：記号 D1　明るさ 1 1/3</div>
+  <p>豆電球1個の抵抗を1とするよ。直列2個は 1＋1＝2、並列2個は 1/2。電池から出る電流は <span class="eq">0.3 ÷ 全体の抵抗</span> で出せるね。</p>
+  <h3 class="sel">回路C〜Fの抵抗と電流（○＝いちばん明るい豆電球がある回路）</h3>
+  <table><tr><th style="width:7%"></th><th style="width:25%">回路</th><th style="width:17%">全体の抵抗</th><th style="width:21%">電池から出る電流</th><th style="width:30%">豆電球1個の電流</th></tr>
+  <tr><td class="c ng">×</td><td>C（直列2個）</td><td>1＋1＝2</td><td>0.3÷2＝0.15A</td><td>C1・C2　0.15A</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td>D（D1に、並列のD2・D3が直列）</td><td>1＋1/2＝3/2</td><td>0.3×2/3＝0.2A</td><td><b>D1　0.2A</b>／D2・D3　0.2÷2＝0.1A</td></tr>
+  <tr><td class="c ng">×</td><td>E（並列2個が2組、直列）</td><td>1/2＋1/2＝1</td><td>0.3A</td><td>E1〜E4　0.3÷2＝0.15A</td></tr>
+  <tr><td class="c ng">×</td><td>F（直列2個の列が2本、並列）</td><td>1列が2</td><td>1列に0.15A（合わせて0.3A）</td><td>F1〜F4　0.15A</td></tr></table>
+  <h3>式と考え方の順</h3>
+  <ol class="st">
+    <li>表でいちばん電流が大きい豆電球をさがす。0.2AのD1だね。　→　いちばん明るいのは <b>D1</b></li>
+    <li>C1の電流0.15Aを1として、D1が何倍かを出す。<span class="eq">0.2 ÷ 0.15 ＝ 4/3 ＝ 1 1/3</span></li>
+  </ol>
+  <div class="memo"><b class="t">ここに注意</b>　回路EやFは豆電球が4個もあるから暗い、と決めつけないでね。Eは全体の抵抗が1、Fは1列が回路Cと同じ形だから、どれもC1と同じ0.15Aだよ。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　回路Dでは、D1を通った電流がD2とD3に半分ずつ分かれるよ。だから、分かれる前のD1がいちばん明るいんだ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問3</span> 明かりがつかない豆電球 <span class="type">B・3点（完答）｜導線との並列・電池の向き</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>明かりがつかない</b>」と「<b>すべて選び</b>」。豆電球をよけて導線だけを通れる道に線を引き、電池の＋極・－極の向きを図に書く → G・Iは導線の道、H・Jは電池の向きで決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>導線には抵抗がないので、豆電球と導線が並列になっていると、電流は<b>すべて導線のほう</b>へ流れ、豆電球には流れない。</li>
-    <li>2個の電池の同じ極どうしをつなぐと、電流をおし出す向きが反対になり、同じ数ならおし合って流れない。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>回路G: G1の下に、G1と並列の導線がある → 電流は導線だけを通り、<b>G1はつかない</b>。
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230" style="max-width:360px;width:100%;height:auto;display:block">
-        <line x1="60" y1="40" x2="158" y2="40" stroke="#222" stroke-width="2"/>
-        <line x1="202" y1="40" x2="300" y2="40" stroke="#222" stroke-width="2"/>
-        <circle cx="180" cy="40" r="22" fill="#fff" stroke="#222" stroke-width="2"/>
-        <line x1="164" y1="24" x2="196" y2="56" stroke="#222" stroke-width="2"/>
-        <line x1="196" y1="24" x2="164" y2="56" stroke="#222" stroke-width="2"/>
-        <text x="180" y="14" font-size="14" text-anchor="middle" fill="#222">G1</text>
-        <line x1="60" y1="40" x2="60" y2="120" stroke="#222" stroke-width="2"/>
-        <line x1="300" y1="40" x2="300" y2="120" stroke="#222" stroke-width="2"/>
-        <line x1="60" y1="120" x2="60" y2="190" stroke="#d32f2f" stroke-width="4"/>
-        <line x1="300" y1="120" x2="300" y2="190" stroke="#d32f2f" stroke-width="4"/>
-        <line x1="60" y1="120" x2="300" y2="120" stroke="#d32f2f" stroke-width="4"/>
-        <line x1="60" y1="190" x2="172" y2="190" stroke="#d32f2f" stroke-width="4"/>
-        <line x1="188" y1="190" x2="300" y2="190" stroke="#d32f2f" stroke-width="4"/>
-        <line x1="172" y1="168" x2="172" y2="212" stroke="#222" stroke-width="3"/>
-        <line x1="188" y1="178" x2="188" y2="202" stroke="#222" stroke-width="5"/>
-        <text x="180" y="112" font-size="13" text-anchor="middle" fill="#d32f2f">電流はこの導線だけを通る</text>
-        <text x="180" y="82" font-size="13" text-anchor="middle" fill="#1565c0">G1には流れない</text>
-      </svg>
-    </li>
-    <li>回路I: I1の下にも導線がある → I1はつかない。I2・I3は並列で、電流が流れるのでつく。</li>
-    <li>回路H: 2個の電池が同じ極どうしでつながっている → 回路に電流が流れず、<b>H1・H2はつかない</b>。</li>
-    <li>回路J: 同じ極どうしが向かい合うが、左は電池1個、右は電池2個の直列 → 右がおし勝ち、時計回りに電流が流れてJ1はつく。落としやすい所: 「同じ極どうし」だけを見てJ1も入れること。電池の数を数えてから決める。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問3</span> 明かりがつかない豆電球をすべて選ぶ <span class="type">B・3点（完答）｜導線との並列・電池の向き</span></h2>
   <div class="ans">答え：G1・H1・H2・I1</div>
+  <h3>豆電球がつかない2つの場合</h3>
+  <ul class="pt">
+    <li>豆電球と<b>導線が並列</b>になっている → 導線には抵抗がないので、電流は<b>すべて導線のほう</b>へ流れる → 豆電球には流れない</li>
+    <li>2個の電池が<b>同じ極どうし</b>でつながっている → 電流をおし出す向きが反対 → 電池の数が同じなら、おし合って流れない</li>
+  </ul>
+  <h3 class="sel">豆電球を1つずつ見ると（○＝つかないので選ぶ）</h3>
+  <table><tr><th style="width:7%"></th><th style="width:16%">豆電球</th><th style="width:77%">つくか、つかないか</th></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>G1</b></td><td>G1の下に、G1と並列の導線がある。電流は導線だけを通るので、<b>つかない</b>。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>H1・H2</b></td><td>2個の電池が＋極どうしでつながっている。1個と1個でおし合うので電流が流れず、<b>2個ともつかない</b>。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>I1</b></td><td>I1の下にも、I1と並列の導線がある。電流は導線を通るので、<b>つかない</b>。</td></tr>
+  <tr><td class="c ng">×</td><td>I2・I3</td><td>I1のわきの導線を通った電流が、並列のI2とI3に分かれて流れる。正しくは、2個ともつくよ。</td></tr>
+  <tr><td class="c ng">×</td><td>J1</td><td>同じ極どうしが向かい合っているけれど、左は電池1個、右は電池2個の直列。右がおし勝って、時計回りに電流が流れる。正しくは、つくよ。</td></tr></table>
+  <svg class="fig" viewBox="0 0 240 150" width="62mm">
+    <line x1="40" y1="25" x2="106" y2="25" stroke="#000" stroke-width="1.5"/>
+    <line x1="134" y1="25" x2="200" y2="25" stroke="#000" stroke-width="1.5"/>
+    <circle cx="120" cy="25" r="14" fill="none" stroke="#000" stroke-width="1.5"/>
+    <line x1="110" y1="15" x2="130" y2="35" stroke="#000" stroke-width="1.5"/>
+    <line x1="130" y1="15" x2="110" y2="35" stroke="#000" stroke-width="1.5"/>
+    <text x="150" y="14" font-size="10" fill="#000">G1</text>
+    <line x1="40" y1="25" x2="40" y2="75" stroke="#000" stroke-width="1.5"/>
+    <line x1="200" y1="25" x2="200" y2="75" stroke="#000" stroke-width="1.5"/>
+    <line x1="40" y1="75" x2="200" y2="75" stroke="#d40000" stroke-width="3"/>
+    <line x1="40" y1="75" x2="40" y2="120" stroke="#d40000" stroke-width="3"/>
+    <line x1="200" y1="75" x2="200" y2="120" stroke="#d40000" stroke-width="3"/>
+    <line x1="40" y1="120" x2="115" y2="120" stroke="#d40000" stroke-width="3"/>
+    <line x1="125" y1="120" x2="200" y2="120" stroke="#d40000" stroke-width="3"/>
+    <line x1="115" y1="104" x2="115" y2="136" stroke="#000" stroke-width="1.5"/>
+    <line x1="125" y1="111" x2="125" y2="129" stroke="#000" stroke-width="3"/>
+    <text x="120" y="68" font-size="10" text-anchor="middle" fill="#d40000">電流はこの導線だけを通る</text>
+    <text x="120" y="52" font-size="10" text-anchor="middle" fill="#1a6fb5">G1には流れない</text>
+    <text x="120" y="148" font-size="10" text-anchor="middle" fill="#000">回路G</text>
+  </svg>
+  <div class="memo"><b class="t">ここに注意</b>　「同じ極どうし」だけを見てJ1も選ばないでね。<b>電池の数を数えてから</b>決めよう。HとJのちがいは、おし合う電池の数が同じか、ちがうかだよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問4回路・問4回路の名称</span> 危険な回路とそのつなぎ方 <span class="type">A・2点×2｜ショート回路</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>大量の電流が流れる</b>」と「<b>発熱</b>」。問3で導線だけの道を引いた回路のうち、電池の＋極から－極まで豆電球を1個も通らずにもどれるものに丸 → 回路Gと決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>乾電池の＋極と－極が抵抗のない導線だけで直接つながることを<b>ショート（短絡）</b>という。大量の電流が流れて導線が発熱し、やけどなどのおそれがある。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>回路G: 電池の両はしが、G1と並列の導線でそのままつながっている → 電池→導線→電池で、抵抗が何もない → <b>回路G</b>。</li>
-    <li>回路I: I1はよけられるが、電流はI2・I3を通る → 抵抗があるのでショートではない。落としやすい所: 「豆電球がつかない回路」と「電池がショートしている回路」を同じにすること。Iはショートではない。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問4回路・問4回路の名称</span> 大量の電流が流れる危険な回路と、その名前 <span class="type">A・2点×2｜ショート回路</span></h2>
   <div class="ans">答え：回路G　回路の名称 ショート</div>
+  <p class="def"><b>ショート（短絡）</b>＝乾電池の＋極と－極が、抵抗のない導線だけで直接つながること。大量の電流が流れて導線が発熱し、やけどなどのおそれがあって危険。</p>
+  <h3 class="sel">回路を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:14%">回路</th><th style="width:79%">＋極から－極まで、豆電球を1個も通らずにもどれるか</th></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>回路G</b></td><td><b>もどれる。</b>電池の両はしが、G1と並列の導線でそのままつながっている。電池→導線→電池で、抵抗が何もないね。</td></tr>
+  <tr><td class="c ng">×</td><td>回路H</td><td>導線だけの道はないよ。電池が＋極どうしでおし合って、電流が流れないだけ。</td></tr>
+  <tr><td class="c ng">×</td><td>回路I</td><td>もどれない。I1は導線でよけられるけれど、そのあと必ずI2かI3を通る。抵抗があるので、ショートではないよ。</td></tr>
+  <tr><td class="c ng">×</td><td>回路J</td><td>もどれない。電流は必ずJ1を通るよ。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　「豆電球がつかない回路」と「ショートしている回路」は同じではないよ。回路Iは、I1がつかないけれどショートではない。電池から出た電流が、<b>豆電球を1個も通らない</b>ときだけがショートだよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 問1</span> 0℃のまま温度が変わらない理由 <span class="type">A・3点｜記述・状態変化と熱</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>「放出」「吸収」のうち</b>」と書き出し「<b>水が氷に変わるとき，</b>」。冷やされて熱をうばわれているのに温度が下がらない → 水が氷になりながら熱を出している、と矢印で書く → 「放出」が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>水が氷に変わるときは、まわりに<b>熱を放出</b>する。氷が水に変わるときは、まわりから熱を吸収する。</li>
-    <li>そのため、水が氷に変化している間は、冷やし続けても温度がほとんど変わらない。</li>
-  </ul>
-  <h3 class="h-read">✍️ 答案の組み立て</h3>
-  <ol>
-    <li>要素1: 書き出し「水が氷に変わるとき，」に続けて、熱の向き＝<b>まわりに熱を放出</b>している。</li>
-    <li>要素2: 文末は「なぜですか」に合わせて「〜から。」で結ぶ。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 問1</span> 冷やし続けても0℃のままなのはなぜ？ <span class="type">A・3点｜記述・状態変化と熱</span></h2>
   <div class="model">模範解答：（水が氷に変わるとき，）まわりに熱を放出しているから。</div>
+  <h3>水の状態変化と、熱の向き</h3>
+  <table><tr><th style="width:34%">変化</th><th style="width:28%">熱</th><th style="width:38%">身のまわりの例</th></tr>
+  <tr class="hit"><td><b>水 → 氷</b>（液体→固体）</td><td>まわりに<b>放出</b>する</td><td>この問の、0℃のままの時間</td></tr>
+  <tr><td>氷 → 水（固体→液体）</td><td>まわりから吸収する</td><td>氷で飲み物が冷える</td></tr>
+  <tr><td>水 → 水蒸気（液体→気体）</td><td>まわりから吸収する</td><td>ジーアポット、打ち水</td></tr>
+  <tr><td>水蒸気 → 水（気体→液体）</td><td>まわりに放出する</td><td>―</td></tr></table>
+  <p>寒剤に熱をうばわれても、水がこおりながら熱を出しているね。だから、水が氷に変わっている間は、温度がほとんど変わらないんだ。</p>
+  <h3 class="sel">入れる言葉</h3>
+  <table><tr><th style="width:30%">言葉</th><th style="width:70%">なぜ要るか</th></tr>
+  <tr><td>「放出」</td><td>問題文の決まり。「放出」「吸収」のうち合うほうを使う。水→氷は放出だよ。</td></tr>
+  <tr><td>「まわりに熱を」</td><td>何を、どちらへ出すのかをはっきりさせる。</td></tr>
+  <tr><td>文末「〜から。」</td><td>「なぜですか」と聞かれているので、理由の形で結ぶ。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　解答用紙には「水が氷に変わるとき，」という書き出しがあるよ。その続きから書こう。「冷やしているのだから吸収」と考えると逆になる。熱を出すのは<b>水</b>、うばうのは寒剤だよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 問2</span> 20℃の水に0℃の氷を入れたあとの温度 <span class="type">A・3点｜熱量の計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>20℃の水100g</b>」「<b>0℃の氷20g</b>」と「80カロリー」。水が0℃まで下がるときに出せる熱と、氷をとかすのに使う熱を、カロリーに直して並べて書く → 残りの熱で120gの水を温める計算が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>熱量（カロリー）＝重さ（g）×温度の変化（℃）。0℃の氷1gを0℃の水にするには<b>80カロリー</b>（問題文の条件）。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>20℃の水100gが持つ熱量（0℃を基準）: 100×20＝2000カロリー。</li>
-    <li>0℃の氷20gをすべて水にする熱量: 80×20＝1600カロリー。</li>
-    <li>残りは 2000−1600＝400カロリー。これで0℃の水 100＋20＝<b>120g</b>を温める。</li>
-    <li>400÷120＝3.333… → 小数第3位を四捨五入して<b>3.33℃</b>。落としやすい所: 400÷100として4℃にすること。とけた氷20gも水になって一緒に温まる。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 問2</span> 20℃の水100gに0℃の氷20gを入れた後の温度 <span class="type">A・3点｜熱量の計算</span></h2>
   <div class="ans">答え：3.33℃</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>熱量（カロリー）＝水の重さ（g）× 温度の変化（℃）</li>
+    <li>20℃の水100gに、0℃の氷20gを入れる。氷はすべてとける。</li>
+    <li>0℃の氷1gを0℃の水にするのに、80カロリーが要る。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>20℃の水100gが、0℃になるまでに出せる熱量。<span class="eq">100 × 20 ＝ 2000カロリー</span></li>
+    <li>0℃の氷20gを、すべて0℃の水にする熱量。<span class="eq">80 × 20 ＝ 1600カロリー</span></li>
+    <li>残った熱量。<span class="eq">2000 － 1600 ＝ 400カロリー</span></li>
+    <li>この熱で、0℃の水 <span class="eq">100 ＋ 20 ＝ 120g</span> をあたためる。<span class="eq">400 ÷ 120 ＝ 3.333…℃</span></li>
+    <li>小数第3位を四捨五入する。　→　<b>3.33℃</b></li>
+  </ol>
+  <div class="memo"><b class="t">ここに注意</b>　400÷100＝4℃としないでね。とけた氷20gも水になって、いっしょにあたたまるよ。割る数は<b>120g</b>。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　氷は、とけるだけで1600カロリーも使うよ。0℃の「水」20gを入れたときより、ずっとよく冷えるのはこのためなんだ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 問3</span> 状態変化で温度が変わる現象 <span class="type">B・2点（完答）｜状態変化と熱</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】部品は「<b>温度が変わる原因が物質の状態変化</b>」と「<b>すべて選び</b>」。ア〜オそれぞれ「何が・何から・何に」を3語で書く → 液体→気体の変化があるイ・エだけが残る。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>液体が蒸発して気体になるときは、まわりから<b>熱を吸収</b>する（ジーアポットと同じしくみ）。</li>
-    <li>物質が酸素と結びつくこと（カイロ）、電流が流れること、熱がふれたものに移ることは、状態変化ではない。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>イ: 手についたアルコールが液体→気体になり、手から熱をうばう → ○。</li>
-    <li>エ: 湿球のガーゼの水が液体→気体になり、熱をうばうので低い値になる → ○。</li>
-    <li>ア: カイロの中の鉄粉が空気中の酸素と結びついて熱が出る → ×。ウ: 電流のはたらき → ×。オ: 手から鉄棒へ熱が移る → ×。落としやすい所: オの「冷たく感じる」をイと同じにすること。オは<b>何も状態が変わっていない</b>。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 問3</span> 状態変化が原因で温度が変わる現象は？ <span class="type">B・2点（完答）｜状態変化と熱</span></h2>
   <div class="ans">答え：イ・エ</div>
+  <p>ジーアポットは、水が水蒸気になるとき（液体→気体）に、まわりから熱を吸収するしくみだね。ア〜オのそれぞれで、「何が・何から・何に」変わったかを考えよう。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:34%">選択肢</th><th style="width:59%">温度が変わる原因</th></tr>
+  <tr><td class="c ng">×</td><td>ア　カイロをよく振るとあたたかくなった</td><td>カイロの中の鉄粉が、空気中の酸素と結びつくときに熱が出る。正しくは、別の物質に変わる変化で、状態変化ではないよ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>イ　アルコールで手を消毒すると冷たく感じる</b></td><td>手についたアルコールが<b>液体→気体</b>になり、手から熱をうばう。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　豆電球に電気を流すとあたたかくなる</td><td>正しくは、電流のはたらきで熱が出ているよ。状態は何も変わっていない。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>エ　乾湿球湿度計では湿球のほうが低い値</b></td><td>湿球をつつむガーゼの水が<b>液体→気体</b>になり、熱をうばうので、低い値になる。</td></tr>
+  <tr><td class="c ng">×</td><td>オ　冬に鉄棒を触ると冷たく感じる</td><td>正しくは、手から冷たい鉄棒へ熱が移っているだけだよ。状態は何も変わっていない。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　イとオは、どちらも「冷たく感じる」だね。でも、オは<b>何も状態が変わっていない</b>。「蒸発するものがあるか」で見分けよう。「すべて選び」なので、2つとも書いて正解だよ。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　会話文の「地面に水をまくと涼しく感じる」（打ち水）も、イ・エと同じなかま。あせをかくと体が冷えるのも、あせが蒸発するときに熱をうばうからだよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 問4①</span> 室内を冷やすときの冷媒の状態 <span class="type">B・2点｜資料（循環図）</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品は凡例の<b>黒い矢印＝液体・白い矢印＝気体</b>と本文「圧縮機…<b>状態変化はさせないまま</b>」。圧縮機・膨張弁の前後で矢印の色が変わるウ・エを先に消す → 残りは室内機で「液体→気体（熱を吸収）」のほうと決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>水が水蒸気に変わるときと同じように、冷媒も<b>液体から気体</b>に変わるときにまわりから熱を吸収する。気体から液体のときは熱を放出する。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>本文より、圧縮機と膨張弁では状態が変わらない → 入る矢印と出る矢印は同じ色。ウ（圧縮機に白で入り黒で出る）とエ（圧縮機に黒で入り白で出る）は×。</li>
-    <li>室内を冷やすには、室内機で冷媒が部屋のあたたかい空気から熱を吸収する → 室内機に<b>液体で入り、気体で出る</b>。</li>
-    <li>イ: 膨張弁→室内機が黒（液体）、室内機→圧縮機が白（気体）→ ○。アは室内機に白で入り黒で出る＝熱を放出するので、部屋があたたまる → ×。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 問4①</span> 部屋を冷やすときの冷媒の流れの図は？ <span class="type">B・2点｜資料（循環図）</span></h2>
   <div class="ans">答え：イ</div>
+  <h3>図の見る所と、読み取れること</h3>
+  <table><tr><th style="width:36%">見る所</th><th style="width:64%">読み取れること</th></tr>
+  <tr><td>凡例</td><td>黒い矢印＝液体、白い矢印＝気体</td></tr>
+  <tr><td>問題文「状態変化はさせないまま」</td><td>圧縮機と膨張弁では、入る矢印と出る矢印が<b>同じ色</b>のはず</td></tr>
+  <tr><td>室内機（室内の気温を下げる）</td><td>冷媒が部屋の空気から熱を吸収する ＝ <b>液体（黒）で入り、気体（白）で出る</b></td></tr></table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:8%">図</th><th style="width:37%">圧縮機・膨張弁の前後</th><th style="width:48%">室内機の前後</th></tr>
+  <tr><td class="c ng">×</td><td>ア</td><td>どちらも同じ色（圧縮機は黒・黒、膨張弁は白・白）</td><td>白で入り黒で出る。気体→液体で熱を放出する。正しくは、部屋があたたまる流れだよ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>イ</b></td><td>どちらも同じ色（圧縮機は白・白、膨張弁は黒・黒）</td><td><b>黒で入り白で出る</b>。液体→気体で、部屋の空気から熱を吸収する。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ</td><td>圧縮機に白で入り黒で出る。膨張弁も黒で入り白で出る。正しくは、ここで状態は変わらないよ。</td><td>白で入り白で出る。状態が変わらない。</td></tr>
+  <tr><td class="c ng">×</td><td>エ</td><td>圧縮機に黒で入り白で出る。膨張弁も白で入り黒で出る。正しくは、ここで状態は変わらないよ。</td><td>黒で入り黒で出る。状態が変わらない。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　先に、圧縮機と膨張弁の前後で色が変わるウ・エを消そう。残ったアとイは、室内機で「液体→気体（熱を吸収）」になっているほうを選ぶよ。イでは、室外機で気体→液体にもどり、吸収した熱を外へ放出しているね。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 問4②</span> 膨張弁での冷媒の温度とその理由 <span class="type">B・4点（完答）｜記述・熱の移動</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「圧縮機では…<b>温度だけ変化</b>」と「膨張弁では<b>その逆の反応</b>」。圧縮で上がる温度の逆＝膨張で下がる、と書きかえる → Bの「熱が高温のものから低温のものへうつる」につなげれば理由が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>ふつう液体や気体は、圧縮されると温度が上がり、<b>膨張すると温度が下がる</b>。</li>
-    <li>熱は高温のものから低温のものへ移る。冷媒の温度が低いほど、部屋の空気から熱を吸収しやすい。</li>
-  </ul>
-  <h3 class="h-read">✍️ 答案の組み立て</h3>
-  <ol>
-    <li>記号: 膨張弁では冷媒を膨張させる → 温度が<b>下がる</b> → イ。</li>
-    <li>理由の要素1: 膨張弁で冷媒の温度を下げる。</li>
-    <li>理由の要素2: そのことで、室内機で部屋の空気から<b>より効率よく熱を吸収できる</b>。問題文の「より効率よく部屋を冷やす」に答える形で結ぶ。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 問4②</span> 膨張弁で冷媒の温度はどうなる？その理由は？ <span class="type">B・4点（完答）｜記述・熱の移動</span></h2>
   <div class="model">模範解答：記号 イ　説明（例）膨張弁で冷媒の温度を下げることで，室内機においてより効率よく部屋の空気から熱を吸収できるから。</div>
+  <h3>圧縮機と膨張弁は、反対のはたらき</h3>
+  <ul class="pt">
+    <li>圧縮機：冷媒を急に<b>圧縮</b>する → 温度が上がる</li>
+    <li>膨張弁：「その逆の反応」＝冷媒を<b>膨張</b>させる → 温度が<b>下がる</b></li>
+  </ul>
+  <p>ふつう、液体や気体は、圧縮されると温度が上がり、膨張すると温度が下がるよ。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:20%">選択肢</th><th style="width:73%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　上がる</td><td>温度が上がるのは、圧縮する圧縮機のほう。正しくは、膨張弁はその逆で、下がるよ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>イ　下がる</b></td><td>膨張弁では冷媒を膨張させるので、温度が<b>下がる</b>。</td></tr></table>
+  <h3 class="sel">理由に入れる言葉</h3>
+  <table><tr><th style="width:36%">言葉</th><th style="width:64%">なぜ要るか</th></tr>
+  <tr><td>膨張弁で冷媒の温度を下げる</td><td>記号で選んだ「下がる」と、理由をつなぐ。</td></tr>
+  <tr><td>室内機で、部屋の空気から熱を吸収</td><td>部屋が冷えるしくみ。どこで、何から熱をもらうかを書く。</td></tr>
+  <tr><td>より効率よく</td><td>問題文の「より効率よく部屋を冷やす」に答える形にする。</td></tr></table>
+  <div class="memo know"><b class="t">つながる知識</b>　Bさんの言葉のとおり、熱は<b>高温のものから低温のものへ</b>移るよ。冷媒の温度が低いほど、部屋の空気から熱を吸収しやすい。だから、室内機に入る手前の膨張弁で、冷媒を冷たくしておくんだ。</div>
 </section>
 
 <section class="card card-summary">
@@ -213,83 +207,109 @@
   <p>取り方: 知識で決まる<b>3 問1・4 問1〜問3</b>を先に。3 問3は表1の「＋が−に変わる列」で決まるので、知識がなくても解ける。4 問4は<b>1月28日＝カ</b>の位置を先に決めてから、1週間分もどす。</p>
 </section>
 
-<section class="card card-fact">
+<section class="card sg">
   <h2><span class="qid">3 問1</span> 光合成で作られ、ヨウ素液で青紫色になる物質 <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">デンプン。光合成では、光のエネルギーを使って水と二酸化炭素からデンプンなどの養分が作られ、酸素も出る。ヨウ素液はデンプンと反応して青紫色になる。</div>
   <div class="ans">答え：デンプン</div>
+  <p class="def"><b>光合成</b>＝植物が光のエネルギーを使って、水と二酸化炭素からデンプンなどの養分を作るはたらき。このとき酸素も出るよ。</p>
+  <h3>薬品と、それで調べられるもの</h3>
+  <table><tr><th style="width:24%">薬品</th><th style="width:30%">調べられるもの</th><th style="width:46%">色の変わり方</th></tr>
+  <tr class="hit"><td><b>ヨウ素液</b></td><td><b>デンプン</b></td><td>茶色 → <b>青紫色</b></td></tr>
+  <tr><td>石灰水</td><td>二酸化炭素</td><td>とうめい → 白くにごる</td></tr>
+  <tr><td>BTB液</td><td>酸性・中性・アルカリ性</td><td>黄色（酸性）・緑色（中性）・青色（アルカリ性）</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　光合成でできるものは「デンプン」と「酸素」の2つ。問題文の「<b>ヨウ素液で青紫色</b>」で、デンプンのほうだと決まるよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">3 問2</span> 物質Zの作用 <span class="type">A・3点｜まざり型・記述</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【まざり型→素材文】部品は実験Ⅰの「<b>物質Zの量が減少</b>」→枝分かれ増加と、実験Ⅱの「<b>物質Zを投与したときだけ</b>」増えない。2つに丸 → Zはおさえる側と決まる。</div>
-  <h3>📚 前提知識（あれば答え合わせに使う）</h3>
-  <ul><li>「無いと増える」「入れると増えない」がそろえば、その物質は増えるのを<b>止める（起きにくくする）</b>はたらき。</li></ul>
-  <h3 class="h-read">✍️ 答案の組み立て</h3>
-  <ol>
-    <li>実験Ⅰ: 植物体AはZが減り、枝分かれが増えた → Zが足りないと枝分かれが増える。</li>
-    <li>実験Ⅱ: 植物体AにZを入れると枝分かれは増えない（Yを入れても増える） → <b>Zがあれば枝分かれがおさえられる</b>。</li>
-    <li>まとめて「枝分かれを起きにくくする作用」と書く。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">3 問2</span> 物質Z（ストリゴラクトン）は枝分かれをどうする？ <span class="type">A・3点｜まざり型・記述</span></h2>
   <div class="model">模範解答：枝分かれを起きにくくする作用。</div>
+  <h3>実験のどこを見て、何がわかるか</h3>
+  <table><tr><th style="width:17%">実験</th><th style="width:43%">見る所</th><th style="width:40%">読み取れること</th></tr>
+  <tr><td>実験Ⅰ</td><td>植物体Aは、体の中の物質Zが<b>へった</b>。枝分かれの数は<b>増えた</b>。</td><td>Zが足りないと、枝分かれが増える。</td></tr>
+  <tr class="hit"><td>実験Ⅱ</td><td>植物体AにZを入れたときだけ、枝分かれは<b>増えなかった</b>。Yを入れると増えた。</td><td><b>Zがあると、枝分かれがおさえられる。</b>Yにはその力がない。</td></tr>
+  <tr><td>実験Ⅲ（表1）</td><td>植物体A・B・Cのどれも、Zを入れた列は「−」。</td><td>どの植物体でも、Zがあれば枝分かれは増えない。</td></tr></table>
+  <h3 class="sel">答えに入れる言葉</h3>
+  <ul class="pt"><li><b>枝分かれを</b>：何に対する作用かをはっきり書く。</li><li><b>起きにくくする</b>（おさえる）：「無いと増える」「入れると増えない」の2つから決まる向き。</li><li><b>作用。</b>：「作用を簡単に答えなさい」と聞かれているので、文の終わりを「〜作用。」にする。</li></ul>
+  <div class="memo"><b class="t">ここに注意</b>　「枝分かれの回数を制御する物質」と問題文にあるけれど、「制御する」だけでは増やすのか、おさえるのかがわからないね。向きを書こう。「増やす作用」と反対に書かないこと。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　「<b>無いと増える・入れると増えない</b>」がそろったら、その物質は「止める」はたらき。「無いと起きない・入れると起きる」なら「進める」はたらきだよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">3 問3遺伝子ア・問3遺伝子イ・問3遺伝子ウ</span> 図2の矢印と遺伝子A〜C <span class="type">B・2点×3｜資料問題</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】表1の正体「<b>各物質の投与による枝分かれの増減</b>」を1行。植物体ごとに、「＋」から「<b>−</b>」に変わる最初の物質に丸 → その物質から先は作れる＝こわれた矢印の位置が決まる。</div>
-  <h3>📚 前提知識（あれば答え合わせに使う）</h3>
-  <ul><li>投与した物質から先の矢印が全部はたらけばZができ、枝分かれは増えない（−）。途中にこわれた矢印があればZができず、増える（＋）。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <table><tr><th>植物体</th><th>W</th><th>X</th><th>Y</th><th>Z</th><th>こわれた矢印</th></tr>
-  <tr><td>A（遺伝子Aなし）</td><td>＋</td><td>＋</td><td>＋</td><td>−</td><td><b>Y→Z</b>（ウ）</td></tr>
-  <tr><td>B（遺伝子Bなし）</td><td>＋</td><td>−</td><td>−</td><td>−</td><td>W→X（ア）</td></tr>
-  <tr><td>C（遺伝子Cなし）</td><td>＋</td><td>＋</td><td>−</td><td>−</td><td>X→Y（イ）</td></tr></table>
-  <ol>
-    <li>植物体AはW〜Yのどれを入れても＋ → どれを入れてもZが作られない。実験ⅠでYがたまっていたこととも合う → 遺伝子AはY→Z＝遺伝子ウ。</li>
-    <li>植物体BはWだけ＋ → XからY、YからZは作れる → 遺伝子BはW→X＝遺伝子ア。</li>
-    <li>植物体CはWとXが＋、Yから−に変わる → 遺伝子CはX→Y＝遺伝子イ。</li>
-    <li>落としやすい所: 「＋」の数で決めようとすること。見るのは<b>−に変わる位置</b>。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">3 問3遺伝子ア・問3遺伝子イ・問3遺伝子ウ</span> 図2の3つの矢印は、遺伝子A〜Cのどれ？ <span class="type">B・2点×3｜表の読み取り</span></h2>
   <div class="ans">答え：遺伝子ア＝遺伝子B／遺伝子イ＝遺伝子C／遺伝子ウ＝遺伝子A</div>
+  <p class="def"><b>表1の読み方</b>＝入れた物質から先の矢印が全部はたらけば、Zができて枝分かれは増えない（−）。とちゅうにこわれた矢印があると、Zができなくて増える（＋）。</p>
+  <h3>表1で、「＋」から「−」に変わる所を見る</h3>
+  <table><tr><th style="width:26%">植物体</th><th style="width:8%">W</th><th style="width:8%">X</th><th style="width:8%">Y</th><th style="width:8%">Z</th><th style="width:42%">わかること</th></tr>
+  <tr><td>通常種</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td>矢印は全部はたらく。もとからZを作れている。</td></tr>
+  <tr><td>A（遺伝子Aなし）</td><td class="c">＋</td><td class="c">＋</td><td class="c">＋</td><td class="c">−</td><td>Yを入れてもZを作れない → こわれたのは <b>Y→Z</b></td></tr>
+  <tr><td>B（遺伝子Bなし）</td><td class="c">＋</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td>Xを入れればZまで作れる → こわれたのは <b>W→X</b></td></tr>
+  <tr><td>C（遺伝子Cなし）</td><td class="c">＋</td><td class="c">＋</td><td class="c">−</td><td class="c">−</td><td>Yを入れればZを作れる。Xではだめ → こわれたのは <b>X→Y</b></td></tr></table>
+  <h3 class="sel">図2の矢印を1つずつ見ると</h3>
+  <table><tr><th style="width:22%">図2の遺伝子</th><th style="width:16%">答え</th><th style="width:62%">なぜそう決まるか</th></tr>
+  <tr class="hit"><td>ア（W→X）</td><td><b>遺伝子B</b></td><td>植物体Bは、Wだけが＋。XからY、YからZは通常種と同じように作れているよ。作れないのは W→X だけ。</td></tr>
+  <tr class="hit"><td>イ（X→Y）</td><td><b>遺伝子C</b></td><td>植物体Cは、WとXが＋で、Yから−。Y→Z は作れるのに、Xからは進めない。だから X→Y。</td></tr>
+  <tr class="hit"><td>ウ（Y→Z）</td><td><b>遺伝子A</b></td><td>植物体Aは、W・X・Yのどれを入れても＋。最後の Y→Z が止まっている。実験Ⅰで、Zがへって<b>Yが増えた</b>こととも合うね（使われないYがたまる）。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　「＋」の数で決めようとしないこと。見るのは<b>「−」に変わる最初の物質</b>。その物質の<b>1つ手前の矢印</b>がこわれているよ。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">4 問1</span> 惑星のまわりを公転する天体 <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">衛星。自ら光る太陽などが恒星、恒星のまわりを回る地球などが惑星、惑星のまわりを回る月などが衛星。</div>
+<section class="card sg">
+  <h2><span class="qid">4 問1</span> 惑星のまわりを公転する天体の名前 <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：衛星</div>
+  <h3>恒星・惑星・衛星のちがい</h3>
+  <table><tr><th style="width:16%">名前</th><th style="width:50%">どんな天体か</th><th style="width:34%">例</th></tr>
+  <tr><td>恒星</td><td>自分で光を出している天体</td><td>太陽、星座をつくる星</td></tr>
+  <tr><td>惑星</td><td>恒星のまわりを公転している天体。自分では光らない</td><td>地球、金星、火星、木星</td></tr>
+  <tr class="hit"><td><b>衛星</b></td><td><b>惑星のまわり</b>を公転している天体。自分では光らない</td><td><b>月</b>（地球の衛星）</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　「惑星」と書かないこと。何のまわりを回るかで決まるよ。恒星のまわり → 惑星、惑星のまわり → 衛星。月が光って見えるのは、太陽の光をはね返しているからだよ。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">4 問2</span> 2024年1月20日に月に着陸した探査機 <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">SLIM（スリム）。JAXAが軽量化と着陸技術の向上を目的に開発した小型月着陸実証機。2023年9月7日に種子島宇宙センターから打ち上げられた。アルファベットかカタカナで答える。</div>
+<section class="card sg">
+  <h2><span class="qid">4 問2</span> 2024年1月20日に月に着陸した日本の探査機 <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：SLIM（スリム）</div>
+  <p class="def"><b>SLIM（スリム）</b>＝JAXA（宇宙航空研究開発機構）が、探査機を軽くすることと、着陸の技術を高めることを目的に作った小型の月着陸実証機。2023年9月7日に種子島宇宙センターから打ち上げられ、2024年1月20日に月面に着陸したよ。</p>
+  <h3>名前がまぎらわしいもの</h3>
+  <table><tr><th style="width:24%">名前</th><th style="width:76%">何をしたか</th></tr>
+  <tr class="hit"><td><b>SLIM</b></td><td><b>月面に着陸</b>した探査機。月への着陸は日本で初めて。</td></tr>
+  <tr><td>SORA-Q</td><td>SLIMから着陸の直前に分かれた<b>小型ロボット</b>。写真3をとったよ（問4の文に出てくる）。</td></tr>
+  <tr><td>はやぶさ2</td><td>月ではなく、<b>小惑星</b>リュウグウの砂を地球に持ち帰った探査機。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　答え方は「アルファベットもしくはカタカナ」。SLIM か スリム のどちらかで書こう。写真をとった SORA-Q と取りちがえないこと。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">4 問3</span> 月の「海」をつくる岩石 <span class="type">B・2点｜知識問題</span></h2>
-  <div class="fact">玄武岩。月面で暗く見えるところが海で、おもに黒っぽい玄武岩でできている。明るく見える陸は白っぽい斜長岩。</div>
+<section class="card sg">
+  <h2><span class="qid">4 問3</span> 月の「海」をつくっている火成岩 <span class="type">B・2点｜知識問題</span></h2>
   <div class="ans">答え：ウ</div>
+  <h3>火成岩6つの分け方（色とでき方）</h3>
+  <table><tr><th style="width:40%">でき方</th><th style="width:20%">白っぽい</th><th style="width:20%">中間</th><th style="width:20%">黒っぽい</th></tr>
+  <tr class="hit"><td>火山岩（地表や地表近くで<b>急に</b>冷えた）</td><td>流紋岩</td><td>安山岩</td><td><b>玄武岩</b></td></tr>
+  <tr><td>深成岩（地下深くで<b>ゆっくり</b>冷えた）</td><td>花こう岩</td><td>せん緑岩</td><td>はんれい岩</td></tr></table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:24%">岩石</th><th style="width:69%">月の海に合うか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　流紋岩</td><td>火山岩だけれど<b>白っぽい</b>。海は暗く見える所だから合わないよ。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　花こう岩</td><td>白っぽい深成岩。色もでき方も合わないよ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ウ　玄武岩</b></td><td><b>黒っぽい</b>火山岩。月の海は、おもに玄武岩でできているから暗く見えるよ。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　はんれい岩</td><td>黒っぽいけれど、地下深くでゆっくり冷えた深成岩。海の岩石は、正しくは火山岩の玄武岩だよ。</td></tr></table>
+  <div class="memo know"><b class="t">つながる知識</b>　月面で<b>明るく</b>見える所が「陸」、<b>暗く</b>見える所が「海」。陸は白っぽい斜長岩（しゃちょうがん）、海は黒っぽい玄武岩。海といっても水は無いよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">4 問4月の位置・問4月の満ち欠け</span> 1月20日の月の位置と形 <span class="type">C・3点×2｜条件文</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>月面の西側</b>」に向けた太陽光パネルと、「<b>2024年1月28日に最初の復活</b>」。1月28日をカの位置に置き、1月20日は「約1週間前」に直して書く → 2つ前の位置が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>月は約1か月（約4週間）で地球のまわりを1周する。図の8つの位置なら、1週間で<b>2つ分</b>進む。</li>
-    <li>月は右側から満ちて右側から欠ける。新月（H）→A→B→C→D（満月）→E→F→G→Hの順。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>図は地球の自転の向きから、北極側から見たもの。月がカ・キ・クのどれかにあるとき、月面の西側を向いたパネルに太陽光が当たる。</li>
-    <li>はじめて光が当たったのが1月28日 → このとき月はカのあたり。</li>
-    <li>1月20日はその約1週間前。月は図の矢印の向き（エ→オ→カ）に進むので、カから2つもどして<b>エ</b>。</li>
-    <li>アが新月（H）。ア→イ→ウ→エと進むと、形はH→A→B→<b>C</b>（右が大きく光り、左が少し欠けた形）。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">4 問4月の位置・問4月の満ち欠け</span> 1月20日の月はどの位置で、どんな形？ <span class="type">C・3点×2｜月の位置と形</span></h2>
   <div class="ans">答え：月の位置 エ／月の満ち欠け C</div>
-  <div class="tip">コツ：位置の記号は、まず太陽に近いア＝新月、反対側のオ＝満月に印をつけてから数える。</div>
+  <h3>図の8つの位置と、地球から見た形</h3>
+  <table><tr><th style="width:12%">位置</th><th style="width:10%">形</th><th style="width:36%">地球から見ると</th><th style="width:42%">月の地球側に当たる太陽の光</th></tr>
+  <tr><td class="c">ア</td><td class="c">H</td><td>新月（見えない）</td><td>当たらない</td></tr>
+  <tr><td class="c">イ・ウ</td><td class="c">A・B</td><td>右が細く光る → 右半分（上弦）</td><td>右側（月面の<b>東</b>）から当たる → 西向きのパネルは、かげ</td></tr>
+  <tr class="hit"><td class="c"><b>エ</b></td><td class="c"><b>C</b></td><td>右が大きく光り、<b>左が少し欠ける</b></td><td>右側（東）から当たる → パネルは、かげ</td></tr>
+  <tr><td class="c">オ</td><td class="c">D</td><td>満月</td><td>正面から当たる</td></tr>
+  <tr><td class="c">カ・キ・ク</td><td class="c">E・F・G</td><td>右から欠けていく（キが下弦）</td><td>左側（月面の<b>西</b>）から当たる → 西向きのパネルに<b>当たる</b></td></tr></table>
+  <h3 class="sel">考え方の順</h3>
+  <ol class="st">
+    <li>図は、地球の自転の向き（反時計回り）から、北極側から見た図。月もア→イ→ウ→…と反時計回りに進む。太陽に近いア＝新月、反対側のオ＝満月。</li>
+    <li>パネルは月面の西向き。光が当たるのは、月がカ・キ・クにあるとき。<b>はじめて</b>当たった1月28日は、そのうち最初の<b>カ</b>のあたり。</li>
+    <li>月は約1か月（約4週間）で1周する。8つの位置だと、1週間で <span class="eq">8 ÷ 4 ＝ 2つ分</span> 進む。</li>
+    <li>1月20日は1月28日の約1週間前。カから2つもどして<b>エ</b>。</li>
+    <li>エは満月（オ）の1つ手前。形は H→A→B→<b>C</b>→D の順で、<b>C</b>。</li>
+  </ol>
+  <div class="memo"><b class="t">ここに注意</b>　1月28日の位置（カ）をそのまま答えにしないこと。聞かれているのは、着陸した<b>1月20日</b>だよ。位置の記号は、ア＝新月・オ＝満月に印をつけてから数えよう。</div>
+  <div class="memo know"><b class="t">覚え方</b>　月は<b>右側から満ちて、右側から欠ける</b>。満月より前は右が光り（A・B・C）、満月より後は左が光って残る（E・F・G）。</div>
 </section>
 
 <section class="card card-summary">
