@@ -12,205 +12,229 @@
   <p>取り方: 大問1は<b>問1〜問3で作った2本のばねの表</b>を最後まで使い回す。問4（B）は問5と同じ式で出るので、表ができていれば手を付ける。大問2のBは、問2・問4が「すべて」「2つ」と数の指定つきで完答が条件、問5は「食べる側・食べられる側」の両方を書けば形になる。一次通過の目安は全体でおよそ80%。</p>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問1</span> ばねAのもとの長さ <span class="type">A・2点｜ばね・計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は①の「<b>10gと30g</b>」「<b>12cm, 16cm</b>」。差に直して書く（20gで4cm）→ 10gあたりののびが決まり、12cmからのび1回ぶんを引けばもとの長さになる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>ばねの<b>のび</b>はおもりの重さに比例する。全体の長さは比例しない（もとの長さが入っているから）。だから2つの結果の「差」を使う。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>重さの差 30−10＝20g、長さの差 16−12＝4cm。</li>
-    <li>10gあたりののびは 4×10/20＝<b>2cm</b>。</li>
-    <li>10gをつるして12cmなので、もとの長さは 12−2＝10cm。</li>
-    <li>落としやすい所: 12cmを「10gぶんののび」と読んでしまうこと。12cmは全体の長さ。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問1</span> ばねAのもとの長さは何cm？ <span class="type">A・2点｜ばね・計算</span></h2>
   <div class="ans">答え：10cm</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>①：ばねAに10gをつるすと、全体の長さは12cm。</li>
+    <li>①：ばねAに30gをつるすと、全体の長さは16cm。</li>
+    <li>ばねの<b>のび</b>は、おもりの重さに比例する。全体の長さは比例しない（もとの長さが入っているから）。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>2つの結果の差を出す。重さの差は <span class="eq">30 − 10 ＝ 20g</span>、長さの差は <span class="eq">16 − 12 ＝ 4cm</span></li>
+    <li>10gあたりののびを出す。<span class="eq">4 × 10 ÷ 20 ＝ 2cm</span></li>
+    <li>10gで12cmなので、のび1回分を引く。<span class="eq">12 − 2 ＝ 10cm</span></li>
+  </ol>
+  <p class="def"><b>確かめ</b>＝30gのときは 10 ＋ 2 × 3 ＝ 16cm。①と合っているね。</p>
+  <div class="memo"><b class="t">ここに注意</b>　12cmを「10g分ののび」と読まないこと。12cmは<b>全体の長さ</b>（もとの長さ＋のび）だよ。だから、2つの結果の「差」を使ってのびを出そう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問2</span> 直列のときのばねBの長さ <span class="type">A・2点｜ばね・直列</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は③の「<b>直列につなぎ</b>」「<b>全体の長さは37cm</b>」。直列はAにもBにも40gがかかる、と図1の2本のばねの横に40gと書く（図に置く）→ Aの長さが出て、37から引けばBが決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>ばねの重さを考えないとき、直列につないだばねには<b>どちらにも同じ重さ</b>（下のおもりの重さ）がかかる。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>ばねAは40gで 2×40/10＝8cm のびる → 10＋8＝<b>18cm</b>。</li>
-    <li>ばねBの長さは 37−18＝19cm。</li>
-    <li>落としやすい所: 40gをAとBで半分ずつに分けてしまうこと。半分ずつになるのは、問4のように棒のまん中につるして2本でささえるとき。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問2</span> 直列のときのばねBの長さは？ <span class="type">A・2点｜ばね・直列</span></h2>
   <div class="ans">答え：19cm</div>
+  <h3>ばねのつなぎ方と、1本にかかる重さ</h3>
+  <table>
+    <tr><th style="width:36%">つなぎ方</th><th>ばね1本にかかる重さ</th></tr>
+    <tr class="hit"><td><b>直列</b>（たてにつなぐ・図1）</td><td>どちらのばねにも、<b>下のおもりの重さがそのまま</b>かかる（40gずつ）</td></tr>
+    <tr><td>棒のまん中につるして2本で支える（図2）</td><td>おもりの重さが<b>半分ずつ</b>かかる</td></tr>
+    <tr><td>棒のまん中でない所につるす（図3）</td><td>ばねごとにちがう。2本の合計がおもりの重さ</td></tr>
+  </table>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>ばねAは40gで何cmのびるか。<span class="eq">2 × 40 ÷ 10 ＝ 8cm</span></li>
+    <li>ばねAの長さを出す。<span class="eq">10 ＋ 8 ＝ 18cm</span></li>
+    <li>全体の37cmからAを引く。<span class="eq">37 − 18 ＝ 19cm</span></li>
+  </ol>
+  <div class="memo"><b class="t">ここに注意</b>　40gをAとBで20gずつに分けないこと。ばねの重さを考えないとき、直列ではAにもBにも40gがかかるよ。半分ずつになるのは、問4のように棒のまん中につるして2本で支えるとき。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問3</span> おもりの重さと全長のグラフ <span class="type">A・2点｜グラフ選択</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品はグラフの正体「<b>ばねの全長</b>」と「<b>おもりの重さ</b>」。たて軸が全長なので、左はし（0g）＝もとの長さ、かたむき＝10gあたりののび。この2つをA・Bで比べれば1つに決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>全長のグラフは、もとの長さから始まる右上がりの直線。のびやすいばねほど<b>かたむきが大きい</b>。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>ばねBは②よりもとの長さ15cm。40gで19cmなので、10gあたり (19−15)×10/40＝<b>1cm</b> のびる。</li>
-    <li>ここまでを表にする。
-      <table>
-        <tr><th></th><th>もとの長さ</th><th>10gあたりののび</th></tr>
-        <tr><td>ばねA</td><td>10cm</td><td>2cm</td></tr>
-        <tr><td>ばねB</td><td>15cm</td><td>1cm</td></tr>
-      </table>
-    </li>
-    <li>左はしはAが下（10cm＜15cm）→ ア・エにしぼれる。オ・カは左はしが同じ点、イ・ウはAが上から始まるので合わない。</li>
-    <li>かたむきはAが大きいので、<b>下から出たAがBを追いこす</b>グラフ → ア。エはBのほうが急なので合わない。</li>
-    <li>落としやすい所: イはアと線の形が同じで、AとBの名前が逆。線につけた名前まで読む。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問3</span> おもりの重さと全長のグラフはどれ？ <span class="type">A・2点｜グラフ選択</span></h2>
   <div class="ans">答え：ア</div>
+  <p>たて軸は「ばねの<b>全長</b>」。だから、左はし（0g）＝もとの長さ、かたむき＝10gあたりののびだよ。ばねBは②からもとの長さ15cm、問2から40gで19cmなので、10gあたり <span class="eq">(19 − 15) × 10 ÷ 40 ＝ 1cm</span> のびる。</p>
+  <h3>2本のばねをくらべると</h3>
+  <table>
+    <tr><th style="width:18%">ばね</th><th style="width:24%">もとの長さ</th><th style="width:26%">10gあたりののび</th><th>グラフでは</th></tr>
+    <tr><td>ばねA</td><td>10cm</td><td>2cm</td><td>左はしが<b>下</b>、かたむきが<b>大きい</b></td></tr>
+    <tr><td>ばねB</td><td>15cm</td><td>1cm</td><td>左はしが上、かたむきが小さい</td></tr>
+  </table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:6%"></th><th style="width:40%">グラフ</th><th>どうして○か・どこがちがうか</th></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>ア　Aが下から出て、急なかたむきでBを追いこす</b></td><td>左はしはAが下、かたむきはAが大きい。両方合っているよ。</td></tr>
+    <tr><td class="c ng">×</td><td>イ　Bが下から出て、Aを追いこす</td><td>線の交わり方はアとそっくりで、<b>AとBの名前が逆</b>。正しくは下から出る急な線がAだよ。</td></tr>
+    <tr><td class="c ng">×</td><td>ウ　Aが上から出て、Aのほうが急</td><td>左はしが逆。正しくはAのほうが短い（下から出る）ので、線は交わるよ。</td></tr>
+    <tr><td class="c ng">×</td><td>エ　Aが下から出て、Bのほうが急</td><td>左はしは合っているが、かたむきが逆。正しくはAのほうが急だよ。</td></tr>
+    <tr><td class="c ng">×</td><td>オ　同じ点から出て、Aのほうが急</td><td>かたむきは合っているが、左はしが同じ点。正しくはもとの長さが10cmと15cmでちがうよ。</td></tr>
+    <tr><td class="c ng">×</td><td>カ　同じ点から出て、Bのほうが急</td><td>左はしも、かたむきも合わない。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　線の形だけで決めないこと。アとイは形がそっくりなので、<b>線につけた名前</b>（ばねA・ばねB）まで読もう。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　全長のグラフは、もとの長さから始まる右上がりの直線。のびやすいばねほど、かたむきが大きいよ。2本の線が交わる所は「同じ重さで同じ長さになる所」で、問4の答え（50gで20cm）とつながるね。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問4・問5</span> 棒の中央につるしたおもりX <span class="type">B・2点＋A・2点｜ばね・つりあい</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>その中央に</b>」「<b>全体の長さは等しく</b>」。中央→A・Bに同じ重さがかかる、に直して書く。もとの長さの差5cmを10gごとに1cmずつちぢめる、と考えれば1本あたりの重さが決まる。問3の表があれば問4も手を付ける。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>軽い棒の<b>まん中</b>につるしたおもりの重さは、両はしのばねに半分ずつかかる。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>もとの長さの差は 15−10＝5cm。10g増やすごとに、Aは2cm、Bは1cmのびるので、差は 2−1＝<b>1cmずつ</b>ちぢまる。</li>
-    <li>差5cmがなくなるのは 5÷1×10＝50g がそれぞれにかかったとき。</li>
-    <li>問5: おもりXは2本ぶんで 50×2＝<b>100g</b>。</li>
-    <li>問4: 長さは A 10＋2×50/10＝20cm、B 15＋1×50/10＝20cm。2本とも同じになったので合っている。</li>
-    <li>落としやすい所: 問5で50gと答えること。50gはばね1本にかかる重さで、聞かれているのはおもりXの重さ。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問4・問5</span> 棒の中央につるしたときの長さとXの重さ <span class="type">B・2点＋A・2点｜ばね・つりあい</span></h2>
   <div class="ans">答え：問4 20cm　問5 100g</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>ばねA：もとの長さ10cm、10gで2cmのびる（問1）。</li>
+    <li>ばねB：もとの長さ15cm、10gで1cmのびる（問3）。</li>
+    <li>おもりXは軽い棒の<b>中央</b>につるす。だから、AとBには同じ重さ（Xの半分ずつ）がかかる。</li>
+    <li>AとBの<b>全体の長さは等しい</b>（棒が水平）。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>もとの長さの差を出す。<span class="eq">15 − 10 ＝ 5cm</span></li>
+    <li>10gふやすごとに、Aは2cm、Bは1cmのびる。差は <span class="eq">2 − 1 ＝ 1cm</span>　ずつちぢまる。</li>
+    <li>差がなくなるのは、それぞれに <span class="eq">5 ÷ 1 × 10 ＝ 50g</span>　かかったとき。</li>
+    <li>問4：そのときの長さ。Aは <span class="eq">10 ＋ 2 × 50 ÷ 10 ＝ 20cm</span>、Bは <span class="eq">15 ＋ 1 × 50 ÷ 10 ＝ 20cm</span></li>
+    <li>問5：おもりXは2本分。<span class="eq">50 × 2 ＝ 100g</span></li>
+  </ol>
+  <p class="def"><b>確かめ</b>＝AもBも20cmで、同じ長さになったね。問3のグラフ（ア）で2本の線が交わる所が、この「50gで20cm」だよ。</p>
+  <div class="memo"><b class="t">ここに注意</b>　問5で50gと答えないこと。50gは、ばね1本にかかる重さだよ。聞かれているのは、おもりXの重さ。</div>
+  <div class="memo know"><b class="t">ねらい</b>　問4（B）は問5と同じ式から出るよ。2本のばねの「もとの長さ」と「10gあたりののび」の表ができていれば、両方とも取れる問だね。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問6</span> おもりYの重さ <span class="type">A・2点｜ばね・つりあい</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>ともに全体の長さが16cm</b>」と、図2と変わった「<b>棒のある場所に</b>」。16cmをばねごとの重さに直して書く（Aは何g、Bは何g）→ 2つを足せばYの重さになる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>つるす場所がまん中でなければ、2本のばねにかかる重さはちがう。それでも<b>2本にかかる重さの合計＝おもりの重さ</b>は変わらない。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>ばねAが16cmになるのは、①より<b>30g</b>のとき。</li>
-    <li>ばねBは 16−15＝1cm のびているので<b>10g</b>。</li>
-    <li>おもりYは 30＋10＝40g。</li>
-    <li>落としやすい所: 長さが同じだから重さも同じ、と考えること。のびやすさがちがうので、同じ長さでもかかる重さはちがう。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問6</span> おもりYの重さは何g？ <span class="type">A・2点｜ばね・つりあい</span></h2>
   <div class="ans">答え：40g</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>Yは棒の「<b>ある場所</b>」につるした（中央とは書いていない）。</li>
+    <li>ばねAもばねBも、全体の長さは<b>16cm</b>。</li>
+    <li>2本のばねにかかる重さの合計＝おもりYの重さ。つるす場所がどこでも変わらないよ。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>ばねAにかかる重さ。①から、Aが16cmになるのは <span class="eq">30g</span>　のとき。（のびは 16 − 10 ＝ 6cm、6 ÷ 2 × 10 ＝ 30g でも出る）</li>
+    <li>ばねBにかかる重さ。のびは <span class="eq">16 − 15 ＝ 1cm</span>　だから <span class="eq">10g</span></li>
+    <li>2本分を足す。<span class="eq">30 ＋ 10 ＝ 40g</span></li>
+  </ol>
+  <div class="memo"><b class="t">ここに注意</b>　「長さが同じだから、かかる重さも同じ」と考えないこと。のびやすさがちがうので、同じ16cmでも、Aは30g、Bは10gだよ。図2の「中央」と図3の「ある場所」で、式が変わるね。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問7</span> おもりYをつるした位置 <span class="type">A・2点｜てこ・逆比</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>ばねA側から</b>」と棒の「<b>10cm</b>」。問6の30gと10gを棒の両はしに書く（図に置く）→ 重さの比3：1を逆にした1：3で10cmを分ければ、A側からのきょりが決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>棒の両はしでささえるとき、おもりは<b>重さを多く受けもつ側の近く</b>にある。きょりの比は、受けもつ重さの逆比。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>ばねA：ばねB＝30：10＝3：1 の重さを受けもっている。
-      <svg viewBox="0 0 360 170" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
-        <line x1="50" y1="20" x2="50" y2="80" stroke="#222" stroke-width="2"/>
-        <line x1="310" y1="20" x2="310" y2="80" stroke="#222" stroke-width="2"/>
-        <text x="50" y="14" font-size="13" text-anchor="middle" fill="#222">ばねA 30g</text>
-        <text x="310" y="14" font-size="13" text-anchor="middle" fill="#222">ばねB 10g</text>
-        <rect x="50" y="80" width="260" height="6" fill="#dbe9ff" stroke="#222" stroke-width="1.5"/>
-        <line x1="115" y1="86" x2="115" y2="112" stroke="#222" stroke-width="2"/>
-        <circle cx="115" cy="126" r="14" fill="#fff" stroke="#222" stroke-width="2"/>
-        <text x="115" y="131" font-size="13" text-anchor="middle" fill="#222">Y</text>
-        <text x="150" y="131" font-size="13" fill="#222">40g</text>
-        <line x1="50" y1="100" x2="50" y2="160" stroke="#1565c0" stroke-width="1" stroke-dasharray="4 3"/>
-        <line x1="310" y1="100" x2="310" y2="160" stroke="#1565c0" stroke-width="1" stroke-dasharray="4 3"/>
-        <line x1="115" y1="142" x2="115" y2="160" stroke="#1565c0" stroke-width="1" stroke-dasharray="4 3"/>
-        <text x="82" y="160" font-size="13" text-anchor="middle" fill="#d32f2f">① 2.5cm</text>
-        <text x="212" y="160" font-size="13" text-anchor="middle" fill="#d32f2f">③ 7.5cm</text>
-      </svg>
-    </li>
-    <li>きょりの比は逆で（ばねA側）：（ばねB側）＝<b>1：3</b>。</li>
-    <li>ばねA側からは 10×1/(1＋3)＝2.5cm。</li>
-    <li>確かめ: Aのはしを支点にすると、40×2.5＝100、10×10＝100 でつりあう。</li>
-    <li>落としやすい所: 3：1のまま分けて7.5cmとすること。30gを受けもつAの近くにあるはず、と図で確かめる。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問7</span> Yをつるした位置はA側から何cm？ <span class="type">A・2点｜てこ・逆比</span></h2>
   <div class="ans">答え：2.5cm</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>棒の長さは10cm。両はしをばねA・ばねBが支えている。</li>
+    <li>問6から、ばねAは30g、ばねBは10gを受けもっている（Yは40g）。</li>
+    <li>両はしで支えるとき、おもりからのきょりの比は、<b>受けもつ重さの逆比</b>になる。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>受けもつ重さの比。<span class="eq">A：B ＝ 30：10 ＝ 3：1</span></li>
+    <li>きょりの比は逆にする。<span class="eq">（A側）：（B側）＝ 1：3</span></li>
+    <li>10cmを1：3に分ける。<span class="eq">10 × 1 ÷ (1 ＋ 3) ＝ 2.5cm</span></li>
+  </ol>
+  <svg class="fig" viewBox="0 0 220 120" width="62mm">
+    <line x1="30" y1="14" x2="30" y2="50" stroke="#000" stroke-width="1.5"/>
+    <line x1="190" y1="14" x2="190" y2="50" stroke="#000" stroke-width="1.5"/>
+    <text x="30" y="10" font-size="9" text-anchor="middle" fill="#000">ばねA 30g</text>
+    <text x="190" y="10" font-size="9" text-anchor="middle" fill="#000">ばねB 10g</text>
+    <line x1="30" y1="52" x2="190" y2="52" stroke="#000" stroke-width="3"/>
+    <line x1="70" y1="52" x2="70" y2="70" stroke="#000" stroke-width="1.5"/>
+    <circle cx="70" cy="80" r="10" fill="none" stroke="#000" stroke-width="1.5"/>
+    <text x="70" y="83" font-size="9" text-anchor="middle" fill="#000">Y</text>
+    <text x="84" y="83" font-size="9" fill="#000">40g</text>
+    <line x1="30" y1="58" x2="30" y2="108" stroke="#1a6fb5" stroke-width="0.8"/>
+    <line x1="70" y1="92" x2="70" y2="108" stroke="#1a6fb5" stroke-width="0.8"/>
+    <line x1="190" y1="58" x2="190" y2="108" stroke="#1a6fb5" stroke-width="0.8"/>
+    <text x="50" y="106" font-size="9" text-anchor="middle" fill="#d40000">2.5cm</text>
+    <text x="130" y="106" font-size="9" text-anchor="middle" fill="#d40000">7.5cm</text>
+  </svg>
+  <p class="def"><b>確かめ</b>＝Aのはしを支点にすると、Yは 40 × 2.5 ＝ 100、ばねBは 10 × 10 ＝ 100。同じなのでつりあうね。</p>
+  <div class="memo"><b class="t">ここに注意</b>　3：1のまま分けて7.5cmとしないこと。おもりは、<b>重さを多く受けもつ側の近く</b>にあるよ。30gを受けもつAの近くにあるはず、と図で確かめよう。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">2 問1</span> ヒトの学名 <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">ホモ・サピエンス。「知恵あるヒト」という意味の世界共通の名前。空らんは5ます＝「サピエンス」の5字がちょうど入る。</div>
+<section class="card sg">
+  <h2><span class="qid">2 問1</span> ヒトの学名は？ <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：（ホモ・）サピエンス</div>
+  <p class="def"><b>ホモ・サピエンス</b>＝ヒトの学名。「知恵あるヒト」という意味だよ。</p>
+  <h3>学名と和名のちがい</h3>
+  <ul class="pt">
+    <li><b>学名</b>：<b>世界共通</b>の名前。どの国の人にも同じ生物だと伝わる。ヒトの学名は<b>ホモ・サピエンス</b>。</li>
+    <li>和名：日本でだけ使われる名前。「ヒト」は和名だよ。</li>
+  </ul>
+  <div class="memo"><b class="t">ここに注意</b>　空らんは5ますで、「サピエンス」の5字がちょうど入るよ。「ホモ・」は問題に書いてあるので、続きだけを書こう。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">2 問2</span> 霊長類の仲間 <span class="type">B・2点｜知識問題</span></h2>
-  <div class="fact">霊長類＝<b>サルの仲間</b>。ニホンザルのほか、ヒトや類人猿（オランウータン・ゴリラ・チンパンジーなど）が入る。物をつかめる発達した指をもつのが特ちょう。「すべて選び」なので、名前に「サル」が無いオランウータンとゴリラを落とさない。</div>
+<section class="card sg">
+  <h2><span class="qid">2 問2</span> 霊長類の仲間をすべて選ぶ <span class="type">B・2点｜知識問題</span></h2>
   <div class="ans">答え：1・4・6</div>
+  <p class="def"><b>霊長類</b>＝サルの仲間。ニホンザルなどのほか、ヒトや類人猿（オランウータン・ゴリラ・チンパンジーなど）が入る。物をつかめる発達した指を手足にもつのが特ちょうだよ。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:6%"></th><th style="width:28%">動物</th><th>どんな仲間か</th></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>1　オランウータン</b></td><td><b>類人猿</b>。ヒトに近いサルの仲間だよ。</td></tr>
+    <tr><td class="c ng">×</td><td>2　オオカミ</td><td>イヌの仲間。肉を食べるほ乳類。</td></tr>
+    <tr><td class="c ng">×</td><td>3　コアラ</td><td>カンガルーと同じ、おなかのふくろで子を育てる仲間。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>4　ゴリラ</b></td><td><b>類人猿</b>。ヒトに近いサルの仲間だよ。</td></tr>
+    <tr><td class="c ng">×</td><td>5　クジラ</td><td>海でくらすほ乳類。イルカと同じ仲間。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>6　ニホンザル</b></td><td>名前のとおり<b>サル</b>の仲間。</td></tr>
+    <tr><td class="c ng">×</td><td>7　レッサーパンダ</td><td>イヌやネコと同じ、食肉類とよばれる仲間。サルの仲間ではないよ。</td></tr>
+    <tr><td class="c ng">×</td><td>8　モグラ</td><td>土の中でくらすモグラの仲間。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　「<b>すべて</b>選び」なので、1つでも落とすと点にならないよ。名前に「サル」が無いオランウータンとゴリラを落とさないこと。8つとも、ほ乳類ではあるよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 問3</span> はじめて誕生した生物の特ちょう <span class="type">A・2点｜正しくないもの</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】部品は「<b>はじめて誕生した生物</b>」と聞かれ方「<b>正しくないもの</b>」に丸。4つのうち「生物ならどれでも当てはまること」を先に消す → 一部の生物だけがすることが残る。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>生物は、細胞でできていて、子孫を残し、生きるためのエネルギーをつくり出すもの。</li>
-    <li>最初の生物は海で生まれ、海の中の養分を取り入れていたと考えられている。<b>光合成をする生物はそのずっと後</b>（数億〜十数億年後）に現れたといわれる。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>1「子どもを残す」2「体が細胞でできている」は生物そのものの条件 → 正しい。</li>
-    <li>4「水の中で生活」は、海で生まれたので正しい。</li>
-    <li>3「光合成」は<b>後から現れた生物の力</b> → 正しくないのは3。</li>
-    <li>落としやすい所: 「正しくないもの」を選ぶこと。正しいものを選んで1や2を書かない。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 問3</span> はじめて誕生した生物の特ちょう（正しくないもの） <span class="type">A・2点｜正しくないもの</span></h2>
   <div class="ans">答え：3</div>
+  <h3>はじめの生物について考えられていること</h3>
+  <ul class="pt">
+    <li>最初の生物は、<b>海の中</b>で生まれたと考えられている。海の中の養分を体に取り入れて、エネルギーを得ていた。</li>
+    <li>生物は、細胞でできていて、子孫を残し、生きるためのエネルギーをつくり出すもの。これは最初の生物も同じ。</li>
+    <li><b>光合成をする生物</b>は、最初の生物よりもずっと<b>あとから</b>（数億〜十数億年後に）現れたといわれている。</li>
+  </ul>
+  <h3 class="sel">選択肢を1つずつ見ると（まちがっているもの＝×をさがす）</h3>
+  <table>
+    <tr><th style="width:8%"></th><th style="width:40%">選択肢</th><th>なぜか</th></tr>
+    <tr><td class="c ok">○</td><td>1　子どもを残すことができる</td><td>子孫を残すのは、生物ならどれにも当てはまる。</td></tr>
+    <tr><td class="c ok">○</td><td>2　体が細胞でできている</td><td>細胞でできているのも、生物ならどれにも当てはまる。</td></tr>
+    <tr class="hit"><td class="c ng">×</td><td><b>3　光合成をすることができる</b></td><td>正しくは、光合成はあとから現れた生物が身につけた力。<b>これが答え</b>。</td></tr>
+    <tr><td class="c ok">○</td><td>4　水の中で生活することができる</td><td>海で生まれたので正しい。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　聞かれているのは「正しく<b>ない</b>もの」だよ。正しいものを選んで1や2を書かないこと。「生物ならどれでも当てはまること」を先に消すと、一部の生物だけがする光合成が残るね。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 問4</span> テッポウエビとハゼと同じ関係 <span class="type">B・2点｜2つ選ぶ</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】部品は「<b>互いに利益を得て</b>」と「<b>2つ選び</b>」に丸。組み合わせごとに「どちらも得をしているか」だけを確かめる → 片方が食べられる組は消える。食べる・食べられるの組を消して2つ残れば手を付ける。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>ミツバチはレンゲのみつをもらい、レンゲは花粉を運んでもらう。</li>
-    <li>アリはアブラムシが出すあまいしるをもらい、アブラムシは天敵のテントウムシから守ってもらう。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>1 シマウマとライオン、3 ウニとコンブ、5 マッコウクジラとダイオウイカは<b>食べる・食べられる</b>の関係 → 片方は得をしない。</li>
-    <li>2 ムササビとモモンガは、にた暮らしをする動物どうしで、助け合ってはいない。</li>
-    <li>残る 4 と 6 は、<b>どちらも相手から何かをもらっている</b> → テッポウエビとハゼと同じ。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 問4</span> テッポウエビとハゼと同じ関係を2つ選ぶ <span class="type">B・2点｜2つ選ぶ</span></h2>
   <div class="ans">答え：4・6</div>
+  <p class="def"><b>共生</b>＝ちがう種類の生物が関わり合ってくらすこと。ここでは、たがいに利益を得る関係（相利共生）をさすよ。テッポウエビは巣穴をかし、ハゼは見張りをするね。</p>
+  <h3 class="sel">組み合わせを1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:8%"></th><th style="width:32%">組み合わせ</th><th>どんな関係か</th></tr>
+    <tr><td class="c ng">×</td><td>1　シマウマとライオン</td><td>ライオンがシマウマを食べる。食べる・食べられるの関係。</td></tr>
+    <tr><td class="c ng">×</td><td>2　ムササビとモモンガ</td><td>にたくらしをする動物どうし。助け合ってはいない。</td></tr>
+    <tr><td class="c ng">×</td><td>3　ウニとコンブ</td><td>ウニがコンブを食べる。食べる・食べられるの関係。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>4　レンゲとミツバチ</b></td><td>ミツバチは<b>みつ</b>をもらい、レンゲは<b>花粉を運んで</b>もらう。</td></tr>
+    <tr><td class="c ng">×</td><td>5　マッコウクジラとダイオウイカ</td><td>マッコウクジラがダイオウイカを食べる。食べる・食べられるの関係。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>6　アリとアブラムシ</b></td><td>アリは<b>あまいしる</b>をもらい、アブラムシは天敵のテントウムシから<b>守って</b>もらう。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　組み合わせごとに「<b>どちらも</b>得をしているか」だけを確かめよう。片方が食べられる組は、食べられる側が得をしないので消えるよ。「<b>2つ</b>選び」なので、4と6の両方を書いて正解になる。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 問5</span> イワシが減ると起こる変化 <span class="type">B・2点｜記述45字</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】部品は「<b>イワシ以外の生物</b>」「<b>45字以内</b>」に丸。イワシが食べるもの・イワシを食べるものの2つを余白に書く（食べられる側→イワシ→食べる側）→ それぞれの増減を1文にすれば答えになる。図をかければ手を付ける。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>イワシはプランクトンを食べ、マグロなどの大型魚に食べられる。</li>
-    <li>ある生物が減ると、<b>食べられていた側は増え、食べていた側はエサが減って減る</b>。</li>
-  </ul>
-  <h3 class="h-read">✍️ 答案の組み立て</h3>
-  <ol>
-    <li>要素A（食べられる側）: イワシに食べられているプランクトンは<b>増える</b>。</li>
-    <li>要素B（食べる側）: イワシを食べている大型魚は<b>減る</b>。</li>
-    <li>「何が」「増える・減る」を2組ならべる。片方だけでは「イワシ以外の生物」の変化として足りない。字数は45字ぎりぎりなので理由は書かなくてよい。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 問5</span> イワシがへると起こる変化（45字以内） <span class="type">B・2点｜記述45字</span></h2>
   <div class="model">模範解答：イワシに食べられているプランクトンは個体数が増え，イワシを食べている大型魚は個体数が減る。</div>
-  <div class="ans">答え：イワシに食べられているプランクトンは個体数が増え，イワシを食べている大型魚は個体数が減る。</div>
+  <h3>食べる・食べられるのつながり</h3>
+  <table>
+    <tr><th style="width:30%">立場</th><th style="width:26%">生物</th><th style="width:14%">数の変化</th><th>なぜか</th></tr>
+    <tr><td>イワシに食べられる側</td><td>プランクトン</td><td><b>増える</b></td><td>食べられる数がへるから。</td></tr>
+    <tr><td>（人間が大量にとる）</td><td>イワシ</td><td>へる</td><td>—</td></tr>
+    <tr><td>イワシを食べる側</td><td>マグロなどの大型の魚</td><td><b>減る</b></td><td>えさがへるから。</td></tr>
+  </table>
+  <h3>答えに入れる言葉</h3>
+  <ul class="pt">
+    <li>「イワシに食べられている<b>プランクトン</b>は<b>増える</b>」：食べられる側の変化。</li>
+    <li>「イワシを食べている<b>大型魚</b>は<b>減る</b>」：食べる側の変化。</li>
+  </ul>
+  <div class="memo"><b class="t">ここに注意</b>　片方だけでは「イワシ<b>以外</b>の生物」の変化として足りないよ。「何が」「増える・減る」を<b>2組</b>ならべよう。45字いっぱいになるので、理由は書かなくてよい。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　ある生物がへると、<b>食べられていた側は増え、食べていた側はへる</b>。「食べられる側→イワシ→食べる側」と矢印でかくと、すぐ分かるね。</div>
 </section>
 
 <section class="card card-summary">
@@ -233,189 +257,82 @@
   <p>取り方: <b>Aの11問を先に確実に</b>取る。大問3の問1（B）は知っているかどうかだけなので、迷ったら印をつけて先へ進む。大問4の問5（B）は、問3・問4で使った体積の比がそのまま使える。「8.0L中に酸素は1.0L」から残りが水蒸気だと見えたら手を付ける。</p>
 </section>
 
-<section class="card card-fact">
+<section class="card sg">
   <h2><span class="qid">3 問1</span> すばる望遠鏡のある場所 <span class="type">B・2点｜知識問題</span></h2>
-  <div class="fact">ハワイ島。<b>マウナケア山頂</b>にある日本の大型反射望遠鏡。種子島は宇宙センター（ロケットの打ち上げ）、アンデス山脈の近くはアルマ電波望遠鏡と区別する。</div>
   <div class="ans">答え：4</div>
+  <h3 class="sel">選択肢を1つずつ見ると</h3><table><tr><th style="width:6%"></th><th style="width:24%">場所</th><th>そこにあるもの</th></tr><tr><td class="c ng">×</td><td>1　種子島</td><td>種子島宇宙センター。<b>ロケットの打ち上げ</b>をする所だよ。</td></tr><tr><td class="c ng">×</td><td>2　富士山</td><td>日本でいちばん高い山。すばる望遠鏡は日本の国内には無いよ。</td></tr><tr><td class="c ng">×</td><td>3　アンデス山脈</td><td>近くにあるのはアルマ望遠鏡（電波望遠鏡）。</td></tr><tr class="hit"><td class="c ok">○</td><td><b>4　ハワイ島</b></td><td><b>マウナケア山頂</b>に、日本の大型反射望遠鏡「すばる」があるよ。</td></tr><tr><td class="c ng">×</td><td>5　南極大陸</td><td>アメリカがつくった南極点望遠鏡（電波望遠鏡）がある。すばる望遠鏡は無いよ。</td></tr></table><div class="memo know"><b class="t">つながる知識</b>　マウナケアの山頂は、高さが約4000mもある。空気がうすくてかわいていて、天気も安定している。町の明かりも少ないので、星の観測に向いているよ。</div><div class="memo"><b class="t">ここに注意</b>　「日本の望遠鏡」でも、ある場所は<b>外国（アメリカのハワイ）</b>。種子島＝ロケット、ハワイ＝すばる、と分けて覚えよう。</div>
 </section>
 
-<section class="card">
+<section class="card sg">
   <h2><span class="qid">3 問2</span> すばる望遠鏡の鏡の形 <span class="type">A・2点｜選択</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】設問は「どのような鏡か」。部品は手がかりの言葉「<b>鏡の反射を利用して</b>」「<b>光を集めて</b>」に丸 → 反射した光が1点に集まる形＝へこんだ鏡に決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li><b>凹面鏡</b>はおわんのようにへこんだ鏡。反射した光が内側に向かうので1か所に集まる。凸面鏡は光が広がり、平らな鏡は集まらない。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>「光を集めて」に丸をつけ、3つの鏡で反射した光の向きを考える。</li>
-    <li>集まるのは<b>へこんだ鏡</b>だけ → 2。凹面鏡を使った望遠鏡を反射望遠鏡という。</li>
-    <li>落としやすい所: 「レンズのように盛り上がっている」という言葉につられて3を選ぶ。光を集めるのは凸レンズだが、鏡では凹面鏡。</li>
-  </ol>
   <div class="ans">答え：2</div>
+  <h3>鏡の形と、はね返った光</h3><table><tr><th style="width:6%"></th><th style="width:34%">鏡</th><th style="width:24%">はね返った光</th><th>使われている所</th></tr><tr><td class="c ng">×</td><td>1　平らな鏡</td><td>集まらない</td><td>ふつうの鏡。</td></tr><tr class="hit"><td class="c ok">○</td><td><b>2　へこんだ鏡（凹面鏡）</b></td><td><b>内側へ向かい、1か所に集まる</b></td><td>反射望遠鏡、かい中電灯の反射板。</td></tr><tr><td class="c ng">×</td><td>3　盛り上がっている鏡（凸面鏡）</td><td>外側へ広がる</td><td>道路のカーブミラー（広いはんいが映る）。</td></tr></table><p>問題文に「鏡の反射を利用して…<b>光を集めて</b>観測」とあるね。光を集められるのは、おわんのようにへこんだ凹面鏡だけだよ。</p><div class="memo"><b class="t">ここに注意</b>　「レンズのように盛り上がっている」につられないこと。光を集めるのは、<b>レンズなら凸レンズ、鏡なら凹面鏡</b>。凸と凹が逆になるよ。</div><div class="memo know"><b class="t">つながる知識</b>　凹面鏡で光を集める望遠鏡を<b>反射望遠鏡</b>、凸レンズで集める望遠鏡を屈折望遠鏡というよ。</div>
 </section>
 
-<section class="card">
+<section class="card sg">
   <h2><span class="qid">3 問3</span> 遠くの銀河で昔の宇宙が分かる理由 <span class="type">A・2点｜選択</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】部品は「<b>約130億光年</b>」と「<b>昔の宇宙のようす</b>」に丸。光年を「光が1年かかって進む距離」と直して書く → 届くのに時間がかかる話＝光の進む速さに決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>光は1秒間に約30万km進む。とても速いが、速さには限りがある。<b>1光年＝光が1年かかって進む距離</b>。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>130億光年はなれた銀河の光は、届くまでに約130億年かかる。</li>
-    <li>いま見えているのは<b>約130億年前に出た光</b> → 昔のようすが分かる。</li>
-    <li>理由のもとは「光が進むのに時間がかかる」こと → 2「星が出す光の進む速さ」。</li>
-    <li>落としやすい所: 遠い＝暗いと考えて3や5を選ぶ。聞かれているのは「昔が分かる理由」で、明るさの話ではない。</li>
-  </ol>
   <div class="ans">答え：2</div>
+  <p class="def"><b>1光年</b>＝光が1年かかって進むきょり。光は1秒間に約30万km進む。とても速いけれど、速さには限りがあるよ。</p><h3>考え方の流れ</h3><ul class="pt"><li>約130億光年はなれた銀河の光は、地球にとどくまでに<b>約130億年</b>かかる。</li><li>今見えているのは、約130億年前に出た光 → <b>約130億年前のすがた</b>を見ていることになる。</li><li>もとになっているのは「光が進むのに時間がかかる」こと → <b>2　光の進む速さ</b>。</li></ul><h3 class="sel">選択肢を1つずつ見ると</h3><table><tr><th style="width:6%"></th><th style="width:32%">選択肢</th><th>どうして○か・どこがちがうか</th></tr><tr><td class="c ng">×</td><td>1　光の色</td><td>色で分かるのは星の表面の温度など。「昔」とはつながらないよ。</td></tr><tr class="hit"><td class="c ok">○</td><td><b>2　光の進む速さ</b></td><td>速さに限りがあるから、遠い星ほど昔の光を見ることになるよ。</td></tr><tr><td class="c ng">×</td><td>3　光の明るさ</td><td>遠いと暗く見えるが、「昔が分かる」理由ではないよ。</td></tr><tr><td class="c ng">×</td><td>4　光の広がり方</td><td>遠いと暗く見える理由のほう。</td></tr><tr><td class="c ng">×</td><td>5　光の弱まり方</td><td>これも明るさの話だよ。</td></tr></table><div class="memo"><b class="t">ここに注意</b>　「遠い＝暗い」と考えて3・4・5を選ばないこと。聞かれているのは<b>「昔のようすが分かる」理由</b>だよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">3 問4</span> 公転周期がもっとも短い系外惑星のグラフ <span class="type">A・2点｜グラフ選択</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品は「<b>恒星の前を通過するとき</b>」と「<b>もっとも短い</b>」に丸。通過＝光がさえぎられる＝点線より下にへこむ、と直して書く → へこみの間かくがいちばんせまいグラフに決まる。</div>
-  <h3>📚 前提知識（あれば答え合わせに使う）</h3>
-  <ul>
-    <li>系外惑星は自分で光を出さない。恒星の前に来ると恒星の光の一部をかくすので、恒星は少し暗く見える。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>グラフの正体を1行: たて軸＝恒星の明るさ、横軸＝時間（6つとも同じ）、点線＝通過していないときの明るさ。</li>
-    <li>通過すると暗くなる → 点線より<b>下にへこむ</b> 1・2・3 が残る。上にふくらむ 4・5・6 は消える。</li>
-    <li>1周するたびに1回へこむ。公転周期が短いほど、<b>へこみからへこみまでの間かくが短い</b>。</li>
-    <li>同じ横軸の中で、1は1回、3は間があいて3回、2は間がつまって3回 → 2。知識がなくても問題文とグラフで決まる。</li>
-    <li>落としやすい所: へこみの回数だけで比べる。2と3はどちらも3回なので、間かくを見て決める。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">3 問4</span> 公転周期がもっとも短い惑星のグラフ <span class="type">A・2点｜グラフ選択</span></h2>
   <div class="ans">答え：2</div>
+  <h3>グラフの読み取り方</h3><table><tr><th style="width:30%">見る所</th><th>読み取れること</th></tr><tr><td>たてじくと点線</td><td>たてじくは恒星の明るさ。点線は、惑星が前を通っていないときの明るさ。</td></tr><tr><td>線が上と下のどちらへ動くか</td><td>惑星は自分で光らない。前を通ると恒星の光の一部をかくすので、恒星は<b>暗くなる</b> → 点線より<b>下にへこむ</b>。</td></tr><tr><td>へこみとへこみの間</td><td>1周するたびに1回へこむ。間が<b>せまいほど、公転周期が短い</b>。横じくは6つとも同じ時間だよ。</td></tr></table><h3 class="sel">グラフを1つずつ見ると</h3><table><tr><th style="width:6%"></th><th style="width:36%">グラフ</th><th>どうして○か・どこがちがうか</th></tr><tr><td class="c ng">×</td><td>1　下にへこむ・1回だけ</td><td>向きは合っている。でも、同じ時間の中で1回しか通らないので、周期は長いよ。</td></tr><tr class="hit"><td class="c ok">○</td><td><b>2　下にへこむ・3回・間がせまい</b></td><td>暗くなっていて、へこみの間が<b>いちばんせまい</b>。周期がいちばん短いね。</td></tr><tr><td class="c ng">×</td><td>3　下にへこむ・3回・間が広い</td><td>回数は2と同じ3回。でも、間が2より広いので、周期は2より長いよ。</td></tr><tr><td class="c ng">×</td><td>4　上にふくらむ・1回だけ</td><td>明るくなっている。惑星が光をかくすと暗くなるので、向きが逆。</td></tr><tr><td class="c ng">×</td><td>5　上にふくらむ・3回・間がせまい</td><td>間は2と同じだが、明るくなっているので向きが逆。</td></tr><tr><td class="c ng">×</td><td>6　上にふくらむ・3回・間が広い</td><td>明るくなっているので向きが逆。</td></tr></table><div class="memo"><b class="t">ここに注意</b>　へこみの<b>回数だけ</b>でくらべないこと。2と3はどちらも3回だよ。へこみからへこみまでの間を見て決めよう。</div><div class="memo know"><b class="t">つながる知識</b>　月が太陽の前に来て太陽をかくす日食と、同じしくみだよ。知らなくても、問題文の「恒星の前を通過する」「自ら光を出さない」から、暗くなると分かるね。</div>
 </section>
 
-<section class="card">
+<section class="card sg">
   <h2><span class="qid">3 問5</span> 公転周期と惑星の表 <span class="type">A・2点｜表の読み取り</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品は表の正体「<b>太陽系の8つの惑星の 太陽との距離・直径・質量・公転周期</b>」を1行と、聞かれ方「<b>正しく述べているもの</b>」。公転周期の列と同じ順に増え続ける列をさがす → 距離の列に決まる。</div>
-  <h3>📚 前提知識（あれば答え合わせに使う）</h3>
-  <ul>
-    <li>太陽から遠い惑星ほど、1周する道のりが長くなるので公転周期も長い。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>公転周期の列は、上から 0.24 → 164.77 と<b>下に行くほど長い</b>。ほかの3列をこの順で見る。</li>
-    <li>距離の列: 0.39 → 0.72 → 1.00 → … → 30.11 と<b>増え続ける</b> → 「公転周期が長いほど恒星からはなれている」＝6が○。3は逆なので×。</li>
-    <li>直径の列: 火星 6792 で一度小さくなり、木星 142984 が最大で、そのあとは小さくなる → 1・4は×。</li>
-    <li>質量の列: 火星 0.11 で一度軽くなり、木星 317.83 が最大 → 2・5は×。表だけで6つ全部に○×がつく。</li>
-    <li>落としやすい所: 選択肢の「短いほど」「長いほど」の向きを読みちがえる。3と6は向きだけがちがう。</li>
-  </ol>
   <div class="ans">答え：6</div>
+  <h3>表の読み取り方</h3><table><tr><th style="width:26%">見る列</th><th style="width:44%">上から下への変わり方</th><th>読み取れること</th></tr><tr><td>公転周期</td><td>0.24 → 0.62 → … → 164.77</td><td>下の惑星ほど<b>長い</b>。ほかの列をこの順で見るよ。</td></tr><tr class="hit"><td>太陽とのきょり</td><td>0.39 → 0.72 → 1.00 → … → 30.11</td><td><b>ずっとふえ続ける</b>。公転周期と同じ変わり方だね。</td></tr><tr><td>直径</td><td>火星 6792 で一度小さくなる。最大は木星 142984</td><td>公転周期の順にはならんでいない。</td></tr><tr><td>質量（重さ）</td><td>火星 0.11 で一度軽くなる。最大は木星 317.83</td><td>公転周期の順にはならんでいない。</td></tr></table><h3 class="sel">選択肢を1つずつ見ると</h3><table><tr><th style="width:6%"></th><th style="width:46%">選択肢</th><th>表とくらべると</th></tr><tr><td class="c ng">×</td><td>1　短いほど直径は大きい</td><td>いちばん短い水星は、直径がいちばん小さい。</td></tr><tr><td class="c ng">×</td><td>2　短いほど軽い</td><td>地球より周期の長い火星のほうが、地球より軽い。順になっていない。</td></tr><tr><td class="c ng">×</td><td>3　短いほど恒星からはなれている</td><td>短い水星がいちばん近い。6と向きが逆だよ。</td></tr><tr><td class="c ng">×</td><td>4　長いほど直径は大きい</td><td>いちばん長い海王星より、木星のほうが大きい。</td></tr><tr><td class="c ng">×</td><td>5　長いほど軽い</td><td>周期の長い木星や土星は、周期の短い地球よりずっと重い。</td></tr><tr class="hit"><td class="c ok">○</td><td><b>6　長いほど恒星からはなれている</b></td><td>きょりの列は、公転周期と同じ順でふえ続ける。</td></tr></table><div class="memo"><b class="t">ここに注意</b>　3と6は「短いほど」「長いほど」の向きだけがちがう。向きを読みまちがえないよう、言葉に線を引こう。</div><div class="memo know"><b class="t">つながる知識</b>　<b>恒星</b>は自分で光る星。太陽系では太陽のことだよ。遠い惑星ほど、1周する道のりが長いので、公転周期も長くなるんだ。</div>
 </section>
 
-<section class="card">
+<section class="card sg">
   <h2><span class="qid">4 問1</span> 気体Aの名前 <span class="type">A・2点｜語句（漢字）</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>気体Aだけが生じます</b>」と「<b>すべて気体として存在する条件</b>」に丸。水素＋酸素でできるのは水、その気体のすがた → 水蒸気に決まる。「漢字で」にも丸。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>水素が燃える＝水素と酸素が結びついて<b>水</b>ができる。水が気体になったものが水蒸気。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>水素と酸素が反応してできるものは水。</li>
-    <li>問題は「気体A」と呼んでいるので、液体の水ではなく<b>水蒸気</b>と書く。</li>
-    <li>落としやすい所: 「水」と書く。「気体」「漢字で」の2つの丸を、書く直前に見直す。</li>
-  </ol>
   <div class="ans">答え：水蒸気</div>
+  <p class="def"><b>水素が燃える</b>＝水素と酸素が結びついて、<b>水</b>ができること。できるのは水だけだよ。</p><h3>水の3つのすがた</h3><table><tr><th style="width:22%">すがた</th><th style="width:22%">名前</th><th>ようす</th></tr><tr><td>固体</td><td>氷</td><td>かたまっていて、形が変わらない。</td></tr><tr><td>液体</td><td>水</td><td>目に見える。湯気も、小さな水のつぶ（液体）だよ。</td></tr><tr class="hit"><td><b>気体</b></td><td><b>水蒸気</b></td><td>目に見えない。問題文は「気体A」「すべて気体として存在する条件」と言っているので、これを書く。</td></tr></table><div class="memo"><b class="t">ここに注意</b>　「水」と書かないこと。聞かれているのは<b>気体</b>の名前だよ。「漢字で」とあるので、「水じょう気」とも書かない。「蒸」の字を練習しておこう。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">4 問2①</span> 空気より重い気体 <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">酸素だけ → イ。酸素は空気の約1.1倍の重さで、<b>空気よりやや重い</b>。水素は空気の約0.07倍で、最も軽い気体。</div>
+<section class="card sg">
+  <h2><span class="qid">4 問2①</span> 空気より重い気体はどちら？ <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：イ</div>
+  <h3>気体の重さ（同じ体積の空気とくらべる）</h3><table><tr><th style="width:8%"></th><th style="width:34%">気体</th><th>空気とくらべた重さ</th></tr><tr><td class="c ng">×</td><td>水素</td><td>空気の約0.07倍。<b>いちばん軽い</b>気体だよ。</td></tr><tr class="hit"><td class="c ok">○</td><td><b>酸素</b></td><td>空気の約1.1倍。空気より<b>少しだけ重い</b>。</td></tr><tr><td></td><td>（くらべる）二酸化炭素</td><td>空気の約1.5倍。酸素よりもっと重い。</td></tr></table><ul class="pt"><li>あてはまるのは酸素だけ → <b>イ</b>（酸素のみ）。</li><li>記号の決まり：ア＝水素だけ　イ＝酸素だけ　ウ＝両方　エ＝どちらもちがう。</li></ul><div class="memo know"><b class="t">つながる知識</b>　空気は、ちっ素が約8割、酸素が約2割。酸素はちっ素より少し重いので、空気全体とくらべても少し重くなるよ。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">4 問2②</span> 燃える気体 <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">水素だけ → ア。水素は火をつけると水素自身が燃える。酸素は<b>ほかのものが燃えるのを助ける</b>だけで、酸素自身は燃えない。「燃える」と「燃やすのを助ける」を分けて覚える。</div>
+<section class="card sg">
+  <h2><span class="qid">4 問2②</span> 燃える気体はどちら？ <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：ア</div>
+  <h3>「燃える」と「燃えるのを助ける」</h3><table><tr><th style="width:8%"></th><th style="width:28%">気体</th><th style="width:30%">性質</th><th>火を近づけると</th></tr><tr class="hit"><td class="c ok">○</td><td><b>水素</b></td><td><b>自分が燃える</b></td><td>ポンと音を出して燃え、水ができる。</td></tr><tr><td class="c ng">×</td><td>酸素</td><td>ほかのものが燃えるのを<b>助ける</b></td><td>火のついた線香が、ほのおを上げて燃える。酸素そのものは燃えないよ。</td></tr><tr><td></td><td>（くらべる）二酸化炭素</td><td>燃えない。助けもしない</td><td>火が消える。</td></tr></table><p>あてはまるのは水素だけ → <b>ア</b>（水素のみ）。</p><div class="memo"><b class="t">ここに注意</b>　「酸素＝燃える」と思ってウにしないこと。酸素は燃やす手伝いをするだけで、<b>酸素だけでは燃えない</b>よ。「燃える」と「燃えるのを助ける」を分けて覚えよう。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">4 問2③</span> 酸性雨の原因となる気体 <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">どちらもあてはまらない → エ。酸性雨の原因は、工場のけむりや自動車の排気ガスにふくまれる<b>イオウ酸化物・ちっ素酸化物</b>が雨つぶに溶けこむこと。水素も酸素も原因ではない。</div>
+<section class="card sg">
+  <h2><span class="qid">4 問2③</span> 酸性雨の原因となる気体？ <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：エ</div>
+  <p class="def"><b>酸性雨</b>＝工場のけむりや自動車の排気ガスにふくまれる<b>イオウ酸化物・ちっ素酸化物</b>などが雨つぶに溶けこんで、酸性の強い雨になったもの。</p><ul class="pt"><li>水素 → 原因では<b>ない</b>。水にほとんど溶けず、燃えても水になるだけ。</li><li>酸素 → 原因では<b>ない</b>。空気に約2割ふくまれる気体で、水にほとんど溶けない。</li><li>どちらもあてはまらない → <b>エ</b>。</li></ul><div class="memo know"><b class="t">つながる知識</b>　イオウ酸化物・ちっ素酸化物は、石油や石炭を燃やしたときに出るよ。酸性雨は、森の木をからしたり、湖の魚をへらしたり、コンクリートや銅像をとかしたりする。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">4 問2④</span> 水によく溶ける気体 <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">どちらもあてはまらない → エ。水素も酸素も<b>水にほとんど溶けない</b>ので、どちらも水上置換で集められる。「両方あてはまる」のウと取りちがえやすいので、ア〜エの決まりを見直してから書く。</div>
+<section class="card sg">
+  <h2><span class="qid">4 問2④</span> 水によく溶ける気体？ <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：エ</div>
+  <h3>気体の水への溶け方</h3><table><tr><th style="width:8%"></th><th style="width:40%">気体</th><th>水への溶け方</th></tr><tr><td class="c ng">×</td><td>水素</td><td><b>ほとんど溶けない</b></td></tr><tr><td class="c ng">×</td><td>酸素</td><td><b>ほとんど溶けない</b></td></tr><tr><td></td><td>（くらべる）二酸化炭素</td><td>少し溶ける（炭酸水になる）</td></tr><tr><td></td><td>（くらべる）アンモニア・塩化水素</td><td>とてもよく溶ける</td></tr></table><p>どちらもあてはまらない → <b>エ</b>。</p><div class="memo"><b class="t">ここに注意</b>　水素と酸素は性質が同じなので、「両方あてはまる」のウにしやすいよ。同じなのは「<b>溶けない</b>」ほう。ア〜エの決まりを見直してから書こう。</div><div class="memo know"><b class="t">つながる知識</b>　水に溶けにくいから、水素も酸素も<b>水上置換</b>（水と置きかえる集め方）で集められるよ。</div>
 </section>
 
-<section class="card">
+<section class="card sg">
   <h2><span class="qid">4 問3</span> 水素3.0Lと酸素2.0Lで残る気体 <span class="type">A・2点｜計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【まざり型→条件文】部品は「<b>水素4.0Lと酸素2.0L</b>」が「<b>過不足なく反応</b>」。水素2：酸素1→水蒸気2 に直して表の横に書く → 水素3.0Lに必要な酸素が出て、余る気体と量が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>過不足なく＝どちらも余らない。表の「4.0・2.0・残り4.0」の列から、<b>水素4.0L＋酸素2.0L→水蒸気4.0L</b>。この割合はいつも同じ。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>余白に式を書く: 反応する酸素＝水素の半分。</li>
-    <li>水素3.0Lと反応する酸素は 2.0×3.0/4.0＝<b>1.5L</b>。</li>
-    <li>酸素は2.0Lあるので、2.0−1.5＝<b>0.5L</b> 余る。水素は全部使われる。</li>
-    <li>検算: 水蒸気3.0L＋酸素0.5L＝3.5L。表の「残った気体3.5」と合う。</li>
-    <li>落としやすい所: 水素のほうが体積が多いので水素が余ると考える。多いか少ないかではなく、2：1と比べて決める。</li>
-  </ol>
   <div class="ans">答え：酸素，0.5L</div>
+  <h3>わかっていること</h3><ul class="pt"><li>水素4.0Lと酸素2.0Lが<b>過不足なく</b>（どちらもあまらずに）反応して、気体A（水蒸気）だけが4.0L残った。</li><li>だから、体積の比は <b>水素：酸素：水蒸気 ＝ 2：1：2</b>。この比はいつも同じだよ。</li><li>入れたのは、水素3.0Lと酸素2.0L。</li></ul><h3 class="sel">式と考え方の順</h3><ol class="st"><li>水素3.0Lと反応する酸素を出す（水素の半分）。<span class="eq">2.0 × 3.0 ÷ 4.0 ＝ 1.5L</span></li><li>酸素は2.0Lあるので、あまる。<span class="eq">2.0 − 1.5 ＝ 0.5L</span></li><li>水素3.0Lは全部使われる。だから、気体A以外で残るのは<b>酸素 0.5L</b>。</li></ol><p class="def"><b>確かめ</b>＝水蒸気 3.0L ＋ 酸素 0.5L ＝ 3.5L。表の「残った気体 3.5」と合うね。</p><div class="memo"><b class="t">ここに注意</b>　水素のほうが体積が多いから水素があまる、と考えないこと。多い・少ないではなく、<b>2：1 とくらべて</b>決めるよ。水素3.0Lには酸素が1.5Lしか要らないので、あまるのは酸素。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">4 問4</span> 表のXの値 <span class="type">A・2点｜計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【まざり型→条件文】部品は表の右はしの列「<b>水素5.0・酸素2.0</b>」と「<b>残った気体</b>」に丸。残った気体＝水蒸気＋余った気体、と直して書く → 酸素2.0Lが使い切られ、水素の余りを足せば決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>「残った気体」には、できた<b>水蒸気も入る</b>（すべて気体として存在する条件）。余った気体だけではない。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>酸素2.0Lと反応する水素は4.0L。水蒸気が4.0Lできる。</li>
-    <li>水素は 5.0−4.0＝<b>1.0L</b> 余る。</li>
-    <li>X＝4.0＋1.0＝<b>5.0</b>。</li>
-    <li>落としやすい所: 表が3.0→3.5→4.0と0.5ずつ増えているので4.5と書く。4.0の列で酸素を使い切るので、そこから先は水素が1.0増えるごとに1.0増える。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">4 問4</span> 表のX（残った気体の体積） <span class="type">A・2点｜計算</span></h2>
   <div class="ans">答え：5.0</div>
+  <p class="def"><b>反応の体積の比</b>＝水素 4.0L と酸素 2.0L がちょうど反応して、気体Aだけが 4.0L 残った。だから 水素：酸素：気体A ＝ 2：1：2。</p><h3>表の4つの列を整理すると</h3><table><tr><th style="width:14%">水素</th><th style="width:14%">酸素</th><th style="width:26%">反応する水素・酸素</th><th style="width:16%">できる気体A</th><th style="width:16%">あまる気体</th><th>残った気体</th></tr><tr><td>2.0L</td><td>2.0L</td><td>水素2.0・酸素1.0</td><td>2.0L</td><td>酸素 1.0L</td><td>3.0L</td></tr><tr><td>3.0L</td><td>2.0L</td><td>水素3.0・酸素1.5</td><td>3.0L</td><td>酸素 0.5L</td><td>3.5L</td></tr><tr><td>4.0L</td><td>2.0L</td><td>水素4.0・酸素2.0</td><td>4.0L</td><td>なし</td><td>4.0L</td></tr><tr class="hit"><td><b>5.0L</b></td><td>2.0L</td><td>水素4.0・酸素2.0</td><td>4.0L</td><td><b>水素 1.0L</b></td><td><b>4.0 ＋ 1.0 ＝ 5.0L</b></td></tr></table><div class="memo"><b class="t">ここに注意</b>　「残った気体」には、あまった気体だけでなく、<b>できた気体A（水蒸気）も入る</b>よ。また、3.0 → 3.5 → 4.0 と 0.5 ずつふえているからといって、4.5 としないこと。水素4.0Lで酸素を使い切るので、そこから先は、ふやした水素がそのまま残る。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">4 問5</span> 2回燃やしたときの最初の水素と酸素 <span class="type">B・2点｜計算・逆算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【まざり型→条件文】部品は「<b>8.0L中に酸素は1.0L</b>」と「<b>さらに酸素3.0Lを加えて</b>」に丸。酸素が余った＝水素は全部水蒸気になった、と直して書く → 8.0−1.0＝7.0Lが水蒸気で、最初の水素が決まる。ここが見えたら手を付ける。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>水素2：酸素1→水蒸気2 なので、<b>できた水蒸気の体積＝使われた水素の体積</b>。使われた酸素はその半分。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>最後から逆にたどる。最後の8.0Lのうち酸素が1.0L → 水蒸気は 8.0−1.0＝<b>7.0L</b>。</li>
-    <li>水蒸気7.0L＝使われた水素7.0L。水素は残っていないので、最初の水素は7.0L。</li>
-    <li>水蒸気7.0Lに必要な酸素は 2.0×7.0/4.0＝3.5L。</li>
-    <li>加えた酸素3.0Lのうち1.0Lが余った → 2回目に使われた酸素は 3.0−1.0＝2.0L。</li>
-    <li>最初の酸素は 3.5−2.0＝<b>1.5L</b>。
-      <table>
-        <tr><th>場面</th><th>水素</th><th>酸素</th><th>水蒸気</th><th>合計</th></tr>
-        <tr><td>最初</td><td>7.0</td><td>1.5</td><td>0</td><td>—</td></tr>
-        <tr><td>1回目のあと</td><td>4.0</td><td>0</td><td>3.0</td><td><b>7.0</b></td></tr>
-        <tr><td>酸素3.0を加える</td><td>4.0</td><td>3.0</td><td>3.0</td><td>—</td></tr>
-        <tr><td>2回目のあと</td><td>0</td><td>1.0</td><td>7.0</td><td><b>8.0</b></td></tr>
-      </table>
-      検算: 1回目のあとが7.0L、2回目のあとが8.0Lで、問題文と合う。
-    </li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">4 問5</span> 2回燃やす前の水素と酸素 <span class="type">B・2点｜計算・逆算</span></h2>
   <div class="ans">答え：水素…7.0L・酸素…1.5L</div>
+  <h3>わかっていること</h3><ul class="pt"><li>体積の比は 水素：酸素：水蒸気 ＝ 2：1：2。だから、<b>できた水蒸気の体積 ＝ 使われた水素の体積</b>。使われた酸素はその半分。</li><li>1回目のあと、残った気体は7.0L。そこに酸素3.0Lを加えてもう1回燃やすと、8.0Lになった。</li><li>最後の8.0Lの中に、<b>酸素が1.0L</b>残っていた。酸素があまった → 水素は全部使われた。</li></ul><h3 class="sel">式と考え方の順（最後から逆にたどる）</h3><ol class="st"><li>最後の水蒸気を出す。<span class="eq">8.0 − 1.0 ＝ 7.0L</span></li><li>水蒸気7.0L ＝ 使われた水素7.0L。水素は残っていないので、最初の水素は <b>7.0L</b>。</li><li>水蒸気7.0Lを作るのに要る酸素（2回分の合計）。<span class="eq">2.0 × 7.0 ÷ 4.0 ＝ 3.5L</span></li><li>2回目に使われた酸素。<span class="eq">3.0 − 1.0 ＝ 2.0L</span></li><li>最初に入れた酸素。<span class="eq">3.5 − 2.0 ＝ 1.5L</span></li></ol><h3>確かめ（場面ごとの体積・単位はL）</h3><table><tr><th style="width:32%">場面</th><th style="width:15%">水素</th><th style="width:15%">酸素</th><th style="width:17%">水蒸気</th><th>合計</th></tr><tr><td>最初</td><td>7.0</td><td>1.5</td><td>0</td><td>—</td></tr><tr><td>1回目のあと</td><td>4.0</td><td>0</td><td>3.0</td><td><b>7.0</b></td></tr><tr><td>酸素3.0を加える</td><td>4.0</td><td>3.0</td><td>3.0</td><td>—</td></tr><tr><td>2回目のあと</td><td>0</td><td>1.0</td><td>7.0</td><td><b>8.0</b></td></tr></table><div class="memo know"><b class="t">ねらい</b>　「8.0L中に酸素は1.0L」から、<b>残りの7.0Lは全部水蒸気</b>だと気づけば解けるよ。1回目のあとが7.0L、2回目のあとが8.0Lになり、問題文と合うね。</div>
 </section>
 
 <section class="card card-summary">
