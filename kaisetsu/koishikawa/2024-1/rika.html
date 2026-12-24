@@ -10,194 +10,228 @@
   <p>大問1は計算が6問続くが、使う式は<b>どれも問題文に書いてある</b>。式を余白に写してから数を入れれば、知らない知識はいらない。大問2は、結果を読み比べて「もやもや＝密度のちがう液が混ざるとき」と気づけば問3〜問5がつながる。</p>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問1</span> コップの底面積 <span class="type">A・2点｜体積の計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>最大で300cm³</b>」と「<b>高さが10cm</b>」。円柱の体積＝底面積×高さ、に直して書く → 300÷10で底面積が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>円柱の体積＝底面積×高さ。底面積がわからないときは「体積÷高さ」で戻せる。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>底面積を□cm²とすると、□×10＝300。</li>
-    <li>□＝300÷10＝<b>30</b>（cm²）。単位はcm²（面積）で答える。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問1</span> 円柱のコップの底面積は？ <span class="type">A・2点｜体積の計算</span></h2>
   <div class="ans">答え：30cm²</div>
-</section>
-
-<section class="card">
-  <h2><span class="qid">1 問2</span> 1円玉の密度 <span class="type">A・2点｜密度の計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>直径は2cm</b>」と「<b>小数第2位を四捨五入</b>」に丸。直径は÷2で半径1cmに直して書く → 底面積×厚み＝体積、1g÷体積で密度が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>密度＝1cm³あたりの質量＝質量÷体積（問題文の※にある決まり）。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>半径は2÷2＝1cm。底面積は1×1×3.14＝3.14cm²。</li>
-    <li>体積は3.14×0.12＝<b>0.3768</b>cm³。</li>
-    <li>1÷0.3768＝2.65…。小数第2位を四捨五入して2.7g。</li>
-  </ol>
-  <div class="ans">答え：2.7g</div>
-</section>
-
-<section class="card">
-  <h2><span class="qid">1 問3</span> 1円玉が沈んだ深さ <span class="type">B・2点｜力のつり合い</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>重さ（質量×10）</b>」と、表面張力の力「<b>7とします</b>」。1円玉に下向き10・上向き7の矢印を図に置く → 残り3が浮力と決まり、押しのけた体積が出る。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>浮いて止まっている物体は、下向きの力＝上向きの力の合計。ここでは「重さ＝浮力＋表面張力の力」と問題文に書いてある。</li>
-    <li>浮力＝（水の密度）×（押しのけた水の体積）×10。これも問題文の式をそのまま使う。</li>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>コップは円柱の形。水は最大で <b>300cm³</b> 入る。</li>
+    <li>そのとき、底から水面までの高さは <b>10cm</b>。</li>
+    <li>円柱の体積 ＝ 底面積 × 高さ。</li>
   </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>1円玉の重さは1×10＝10。表面張力の力が7なので、浮力は10−7＝<b>3</b>。
-      <svg viewBox="0 0 320 170" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
-        <rect x="20" y="70" width="280" height="90" fill="#dbe9ff" stroke="none"/>
-        <line x1="20" y1="70" x2="300" y2="70" stroke="#222" stroke-width="2"/>
-        <rect x="120" y="62" width="80" height="14" fill="#fff" stroke="#222" stroke-width="2"/>
-        <text x="160" y="56" font-size="13" text-anchor="middle" fill="#222">1円玉</text>
-        <line x1="160" y1="76" x2="160" y2="140" stroke="#222" stroke-width="2.5"/>
-        <polygon points="153,132 167,132 160,146" fill="#222"/>
-        <text x="172" y="128" font-size="14" fill="#222">重さ 10</text>
-        <line x1="130" y1="62" x2="130" y2="22" stroke="#1565c0" stroke-width="2.5"/>
-        <polygon points="123,30 137,30 130,16" fill="#1565c0"/>
-        <text x="118" y="36" font-size="13" text-anchor="end" fill="#1565c0">表面張力 7</text>
-        <line x1="190" y1="62" x2="190" y2="22" stroke="#d32f2f" stroke-width="2.5"/>
-        <polygon points="183,30 197,30 190,16" fill="#d32f2f"/>
-        <text x="202" y="36" font-size="13" fill="#d32f2f">浮力 3</text>
-        <text x="28" y="150" font-size="12" fill="#222">水</text>
-      </svg>
-    </li>
-    <li>押しのけた水の体積を□cm³とすると、1×□×10＝3 → □＝0.3cm³。</li>
-    <li>沈んだ深さ＝体積÷底面積＝0.3÷3.14＝0.0955…cm。mmに直すと×10で0.95…mm → 小数第2位を四捨五入して<b>1.0mm</b>。</li>
-    <li>落としやすい所: 答えの単位はmm。cmのまま「0.1」と書かないこと、問2の2.7はこの計算では使わないこと。</li>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>底面積を□cm²として、体積の式に入れる。<span class="eq">□ × 10 ＝ 300cm³</span></li>
+    <li>体積を高さでわって、底面積にもどす。<span class="eq">300 ÷ 10 ＝ 30cm²</span></li>
   </ol>
+  <div class="memo"><b class="t">ここに注意</b>　聞かれているのは面積だから、単位は <b>cm²</b>。半径を出す必要はないよ（3.14も使わない）。</div>
+</section>
+
+<section class="card sg">
+  <h2><span class="qid">1 問2</span> 1円玉の1cm³あたりの質量（密度） <span class="type">A・2点｜密度の計算</span></h2>
+  <div class="ans">答え：2.7g</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>1円玉は円柱。底面の<b>直径</b>が2cm → 半径は 2 ÷ 2 ＝ 1cm。厚みは 0.12cm。</li>
+    <li>質量は 1g。</li>
+    <li>密度 ＝ 1cm³あたりの質量 ＝ 質量 ÷ 体積（問題文の※）。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>底面積を出す。<span class="eq">1 × 1 × 3.14 ＝ 3.14cm²</span></li>
+    <li>体積を出す。<span class="eq">3.14 × 0.12 ＝ 0.3768cm³</span></li>
+    <li>質量を体積でわる。<span class="eq">1 ÷ 0.3768 ＝ 2.65…g</span></li>
+    <li>小数第2位を四捨五入する。<span class="eq">2.65… → 2.7g</span></li>
+  </ol>
+  <div class="memo"><b class="t">ここに注意</b>　2cmは<b>直径</b>だよ。2 × 2 × 3.14 としないこと。わり算の向きも「質量 ÷ 体積」。体積 ÷ 質量にすると 0.4 になってしまう。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　水の密度は 1cm³あたり1g。1円玉は 2.7g で水より<b>大きい</b>から、本当なら沈むはずだね。それでも浮くのは、表面張力が持ち上げているから（問3）。会話の下線部Cの「水より密度が小さい」は、計算すると合っていないよ。</div>
+</section>
+
+<section class="card sg">
+  <h2><span class="qid">1 問3</span> 浮いた1円玉が沈んだ深さは何mm？ <span class="type">B・2点｜力のつり合い</span></h2>
   <div class="ans">答え：1.0mm</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>1円玉の重さ ＝ 質量 × 10 ＝ 1 × 10 ＝ <b>10</b>（下向き）。</li>
+    <li>表面張力が持ち上げる力は <b>7</b>（上向き）。</li>
+    <li>重さ ＝ 浮力 ＋ 表面張力の力。浮力 ＝ 水の密度 × 押しのけた水の体積 × 10（どちらも問題文の式）。</li>
+    <li>1円玉の底面積は 3.14cm²（問2で出した）。水の密度は 1。</li>
+  </ul>
+  <svg class="fig" viewBox="0 0 220 120" width="62mm">
+    <line x1="10" y1="62" x2="210" y2="62" stroke="#1a6fb5" stroke-width="1.5"/>
+    <text x="14" y="112" font-size="11" fill="#1a6fb5">水</text>
+    <rect x="75" y="54" width="70" height="14" fill="#fff" stroke="#000" stroke-width="1.5"/>
+    <text x="110" y="65" font-size="9" text-anchor="middle" fill="#000">1円玉</text>
+    <line x1="110" y1="68" x2="110" y2="104" stroke="#000" stroke-width="2"/>
+    <polygon points="105,100 115,100 110,110" fill="#000"/>
+    <text x="118" y="100" font-size="11" fill="#000">重さ 10</text>
+    <line x1="88" y1="54" x2="88" y2="22" stroke="#1a6fb5" stroke-width="2"/>
+    <polygon points="83,26 93,26 88,16" fill="#1a6fb5"/>
+    <text x="80" y="30" font-size="11" text-anchor="end" fill="#1a6fb5">表面張力 7</text>
+    <line x1="132" y1="54" x2="132" y2="22" stroke="#d40000" stroke-width="2"/>
+    <polygon points="127,26 137,26 132,16" fill="#d40000"/>
+    <text x="140" y="30" font-size="11" fill="#d40000">浮力 3</text>
+  </svg>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>浮力を出す。<span class="eq">10 − 7 ＝ 3</span></li>
+    <li>押しのけた水の体積を□cm³として、浮力の式に入れる。<span class="eq">1 × □ × 10 ＝ 3</span>　→　<span class="eq">□ ＝ 0.3cm³</span></li>
+    <li>沈んだ深さ ＝ 体積 ÷ 底面積。<span class="eq">0.3 ÷ 3.14 ＝ 0.0955…cm</span></li>
+    <li>mmに直す（×10）。<span class="eq">0.0955… × 10 ＝ 0.955…mm</span></li>
+    <li>小数第2位を四捨五入する。<span class="eq">0.955… → 1.0mm</span></li>
+  </ol>
+  <div class="memo"><b class="t">ここに注意</b>　答えの単位は <b>mm</b>。cmのまま「0.1」と書かないこと。「1」ではなく「1.0」と小数第1位まで書くよ。問2の 2.7 は、この計算では使わない（重さは質量1gから出す）。</div>
+  <p class="def"><b>確かめ</b>＝1円玉の厚みは 0.12cm ＝ 1.2mm。沈んだ深さ 1.0mm はそれより小さいから、1円玉の上の面は水面より上にあるね。</p>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問4</span> 1円玉と同じ形の水がちょうど水面まで沈む理由 <span class="type">B・3点｜記述（40字程度）</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>問3の結果を参考にして</b>」と「<b>40字程度</b>」。問3と同じく下向き＝重さ、上向き＝浮力の2本を図に置く → 水の重さと浮力が同じ大きさになる位置で止まる、と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>浮力＝（水の密度1）×（沈んだ部分の体積）×10。全部沈むと、沈んだ体積＝その水の体積になる。</li></ul>
-  <h3 class="h-read">✍️ 答案の組み立て</h3>
-  <ol>
-    <li>要素A（下向き）: 1円玉と同じ形状の水の重さ＝1×（1円玉の体積）×10。</li>
-    <li>要素B（上向き）: 水面の高さまで沈むと、浮力も1×（1円玉の体積）×10。</li>
-    <li>要素C（結論）: AとBが<b>つりあう</b>から、そこで止まる。答案は「重さ」と「浮力」の2語を入れて「つりあうから」で結ぶ。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問4</span> 1円玉の形の水が水面まで沈むわけ <span class="type">B・3点｜記述（40字程度）</span></h2>
   <div class="model">模範解答：1円玉と同じ形状の水の重さと，その水が受ける浮力の大きさがつりあうから。</div>
+  <h3>1円玉と、同じ形の水をくらべる（体積はどちらも 0.3768cm³）</h3>
+  <table>
+    <tr><th style="width:26%"></th><th style="width:37%">1円玉</th><th style="width:37%">1円玉と同じ形の水</th></tr>
+    <tr><td>重さ（質量×10）</td><td>1 × 10 ＝ 10</td><td>1 × 0.3768 × 10 ＝ 3.768</td></tr>
+    <tr><td>全部沈んだときの浮力</td><td>1 × 0.3768 × 10 ＝ 3.768</td><td>1 × 0.3768 × 10 ＝ 3.768</td></tr>
+    <tr class="hit"><td>どうなるか</td><td>浮力だけでは足りない。表面張力の 7 に助けてもらって浮く</td><td>重さと浮力が<b>同じ</b>。ちょうど水面の高さで<b>つりあう</b></td></tr>
+  </table>
+  <h3 class="sel">答えに入れる言葉</h3>
+  <table>
+    <tr><th style="width:36%">入れる言葉</th><th style="width:64%">なぜ要るか</th></tr>
+    <tr><td>1円玉と同じ形状の水の<b>重さ</b></td><td>下向きの力。水の密度 × 体積 × 10 で決まるよ。</td></tr>
+    <tr><td>その水が受ける<b>浮力</b></td><td>上向きの力。水面の高さまで沈むと、押しのけた水の体積 ＝ 自分の体積になるから、重さと同じ式になる。</td></tr>
+    <tr><td><b>つりあう</b>から</td><td>理由を聞かれているので、2つの力が同じ大きさで止まることを言って「〜から」で結ぶ。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　「水だから沈む」「密度が同じだから」だけでは足りないよ。問3と同じように、<b>重さ</b>と<b>浮力</b>の2つの力をくらべて書こう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問5</span> 宇宙で球になった水の半径 <span class="type">A・2点｜体積の計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>半径3cm，高さ4cm</b>」と球の体積の式「<b>×4÷3</b>」。水の形が変わっても体積は同じ、と1行に直して書く → 円柱の体積＝球の体積の式で半径が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>形が変わっても、水の量（体積）は変わらない。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>コップの水の体積は3×3×3.14×4＝<b>36×3.14</b>cm³。3.14はかけ算せずに残しておく。</li>
-    <li>球の半径を□cmとすると、□×□×□×3.14×4÷3＝36×3.14。</li>
-    <li>□×□×□＝36÷4×3＝27。27＝3×3×3なので□＝3cm。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問5</span> コップの水が球になったときの半径 <span class="type">A・2点｜体積の計算</span></h2>
   <div class="ans">答え：3cm</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>コップは半径3cm・高さ4cmの円柱。水はいっぱいまで入っている。</li>
+    <li>形が球に変わっても、水の<b>体積は変わらない</b>。</li>
+    <li>球の体積 ＝ 半径 × 半径 × 半径 × 3.14 × 4 ÷ 3（問題文の式）。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>コップの水の体積を出す。3.14はかけずに残す。<span class="eq">3 × 3 × 3.14 × 4 ＝ 36 × 3.14cm³</span></li>
+    <li>球の半径を□cmとして、体積が同じという式を作る。<span class="eq">□ × □ × □ × 3.14 × 4 ÷ 3 ＝ 36 × 3.14</span></li>
+    <li>両方の 3.14 を消して、□を3回かけた数を出す。<span class="eq">36 ÷ 4 × 3 ＝ 27</span></li>
+    <li>3回かけて27になる数をさがす。<span class="eq">3 × 3 × 3 ＝ 27</span>　→　<span class="eq">□ ＝ 3cm</span></li>
+  </ol>
+  <div class="memo"><b class="t">ここに注意</b>　27を3でわって「9cm」としないこと。□×□×□＝27 は「同じ数を<b>3回かけて</b>27」という意味だよ。</div>
+  <div class="memo know"><b class="t">覚え方</b>　3.14は最後まで計算しないで残そう。式の両がわにあるので消えて、計算が軽くなるよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問6</span> 球とコップの水の表面積の比 <span class="type">B・2点｜表面積の計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>コップに入っていたときの水の表面積</b>」と「<b>小数第3位を四捨五入</b>」。コップの水は上の面・底の面・側面の3つに分けて図に置く → 3つの合計と球の表面積の比で決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>円柱の表面積＝円2つ＋側面。側面は広げると長方形で、横＝円周（直径×3.14）、縦＝高さ。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>球の表面積は半径3cm（問5）なので3×3×3.14×4＝<b>36×3.14</b>cm²。</li>
-    <li>コップの水の表面積は、円2つ3×3×3.14×2と、側面3×2×3.14×4の合計＝42×3.14cm²。
-      <svg viewBox="0 0 320 190" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
-        <path d="M70,40 L70,150 A60,16 0 0 0 190,150 L190,40" fill="#dbe9ff" stroke="#222" stroke-width="2"/>
-        <ellipse cx="130" cy="40" rx="60" ry="16" fill="#ffe0b2" stroke="#222" stroke-width="2"/>
-        <path d="M70,150 A60,16 0 0 1 190,150" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5,4"/>
-        <line x1="130" y1="40" x2="190" y2="40" stroke="#222" stroke-width="1.5"/>
-        <text x="150" y="35" font-size="12" fill="#222">3cm</text>
-        <text x="198" y="100" font-size="12" fill="#222">4cm</text>
-        <text x="200" y="36" font-size="12" fill="#222">上の面 3×3×3.14</text>
-        <text x="200" y="166" font-size="12" fill="#222">底の面 3×3×3.14</text>
-        <text x="86" y="108" font-size="12" fill="#222">側面</text>
-        <text x="72" y="124" font-size="11" fill="#222">6×3.14×4</text>
-        <text x="20" y="186" font-size="12" fill="#d32f2f">合計 18×3.14＋24×3.14＝42×3.14</text>
-      </svg>
-    </li>
-    <li>（36×3.14）÷（42×3.14）＝36÷42＝0.857…。小数第3位を四捨五入して<b>0.86倍</b>。</li>
-    <li>落としやすい所: 上の面だけ（空気にふれている面だけ）で比べない。この問題はコップにふれている底と側面も水の表面に数える。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問6</span> 球の表面積はコップの水の何倍？ <span class="type">B・2点｜表面積の計算</span></h2>
   <div class="ans">答え：0.86倍</div>
+  <h3>2つの形の水の表面積（3.14は残す）</h3>
+  <table>
+    <tr><th style="width:24%">水の形</th><th style="width:22%">面</th><th style="width:54%">面積</th></tr>
+    <tr><td rowspan="3">コップの中（円柱）<br>半径3cm・高さ4cm</td><td>上の面</td><td>3 × 3 × 3.14 ＝ 9 × 3.14cm²</td></tr>
+    <tr><td>底の面</td><td>3 × 3 × 3.14 ＝ 9 × 3.14cm²</td></tr>
+    <tr><td>側面</td><td>円周 × 高さ ＝ 3 × 2 × 3.14 × 4 ＝ 24 × 3.14cm²</td></tr>
+    <tr class="hit"><td>球（半径3cm＝問5）</td><td>全体</td><td>3 × 3 × 3.14 × 4 ＝ <b>36 × 3.14cm²</b></td></tr>
+  </table>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>コップの水の表面積を合計する。<span class="eq">9 × 3.14 ＋ 9 × 3.14 ＋ 24 × 3.14 ＝ 42 × 3.14cm²</span></li>
+    <li>球 ÷ コップ。3.14は消える。<span class="eq">（36 × 3.14）÷（42 × 3.14）＝ 36 ÷ 42 ＝ 0.857…</span></li>
+    <li>小数第3位を四捨五入する。<span class="eq">0.857… → 0.86倍</span></li>
+  </ol>
+  <div class="memo"><b class="t">ここに注意</b>　空気にふれている上の面だけでくらべないこと。この問では、コップにふれている<b>底と側面も</b>水の表面に数えるよ。わる向きは「球 ÷ コップ」。逆にすると 1.17 になってしまう。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　同じ体積の形の中で、表面積がいちばん小さいのは球。下線部Gの「水面の面積が一番小さくなる形」のとおり、答えは1より小さくなったね。</div>
 </section>
 
-<section class="card card-fact">
+<section class="card sg">
   <h2><span class="qid">2 問1</span> 顕微鏡で見た食塩と片栗粉の粒 <span class="type">A・2点（完答）｜知識問題</span></h2>
-  <div class="fact">食塩の粒は立方体のような形、片栗粉の粒は白くて丸みを帯びた形。市販のものでは食塩の粒の方が片栗粉より大きいので、エ・オはどちらも合わない。「すべて選び」でも当てはまるのはアの1つだけ。</div>
   <div class="ans">答え：ア</div>
+  <h3>食塩と片栗粉の粒のちがい</h3>
+  <table>
+    <tr><th style="width:20%"></th><th style="width:40%">食塩</th><th style="width:40%">片栗粉（主な成分はでんぷん）</th></tr>
+    <tr><td>粒の形</td><td><b>立方体</b>のような形（結晶）</td><td>白くて<b>丸み</b>を帯びた形</td></tr>
+    <tr><td>粒の大きさ</td><td>大きい</td><td>食塩より小さい</td></tr>
+    <tr><td>水に入れると</td><td>とける</td><td>とけない（ろ紙の上に残る）</td></tr>
+  </table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:7%"></th><th style="width:43%">選択肢</th><th style="width:50%">なぜ○か・どこがちがうか</th></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>ア　食塩は立方体の粒、片栗粉は白く丸みを帯びた粒</b></td><td>2つとも、粒の形のとおりだよ。</td></tr>
+    <tr><td class="c ng">×</td><td>イ　食塩も片栗粉も立方体</td><td>片栗粉は立方体ではない。正しくは丸みを帯びた形。</td></tr>
+    <tr><td class="c ng">×</td><td>ウ　食塩も片栗粉も丸みをおびた形</td><td>食塩は丸くない。正しくは立方体のような形。</td></tr>
+    <tr><td class="c ng">×</td><td>エ　食塩よりも片栗粉の粒の方が大きいものが多い</td><td>大小が逆。正しくは、食塩の粒の方が大きい。</td></tr>
+    <tr><td class="c ng">×</td><td>オ　粒の大きさは同じくらい</td><td>同じではない。正しくは、食塩の粒の方が大きい。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　「すべて選び」と書いてあっても、当てはまるのが1つだけのこともあるよ。全部の選択肢を確かめて、アだけを書こう（完答）。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 問2</span> ろ紙を通って水にとけ出したもの <span class="type">A・2点｜実験の読み取り</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品は【結果1−3】の「<b>もやもやしたもの</b>」と【結果1−4】の「<b>褐色が薄まるだけ</b>」。結果ごとに「何かとけ出した」「でんぷんは無い」と1行で書く → 残るのは食塩と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>ヨウ素液はでんぷんがあると青紫色になる。片栗粉の主な成分はでんぷん。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>結果1−3のもやもや → ろ液には食塩か片栗粉か、その両方がとけ出した。</li>
-    <li>結果1−4でヨウ素液の色が変わらない → ろ液に<b>でんぷん（片栗粉）は無い</b>。</li>
-    <li>水とヨウ素液のほかにとけていたのは食塩。ろ紙の上に残った片栗粉が、結果1−5で青紫色になったこととも合う。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 問2</span> ろ紙を通って水に出てきたものは？ <span class="type">A・2点｜実験の読み取り</span></h2>
   <div class="ans">答え：食塩</div>
+  <h3>結果のどこを見て、何がわかるか</h3>
+  <table>
+    <tr><th style="width:42%">見る所</th><th style="width:58%">読み取れること</th></tr>
+    <tr><td>結果1−2　かわいたままでは何も落ちてこない</td><td>食塩も片栗粉も、粒のままではろ紙を通らない。</td></tr>
+    <tr><td>結果1−3　水にひたすと、無色のもやもやが出る</td><td>水に何かが<b>とけ出した</b>。食塩か片栗粉か、その両方。</td></tr>
+    <tr class="hit"><td>結果1−4　ビーカーの水にヨウ素液 → 褐色がうすまるだけ</td><td>水の中に<b>でんぷん（片栗粉）は無い</b>。残るのは<b>食塩</b>。</td></tr>
+    <tr><td>結果1−5　ろ紙にヨウ素液 → 青紫色</td><td>片栗粉はろ紙の上に残っている。</td></tr>
+  </table>
+  <div class="memo know"><b class="t">つながる知識</b>　ヨウ素液は、でんぷんがあると<b>青紫色</b>になる。片栗粉の主な成分はでんぷん。食塩は水にとけると粒が見えないほど小さくなってろ紙を通り、片栗粉は水にとけないのでろ紙に残るよ（ろ過と同じ）。</div>
+  <div class="memo"><b class="t">ここに注意</b>　ヨウ素液の色が変わらなかったから「何もなし」としないこと。もやもやが出たのだから、何かはとけている。ヨウ素液でわかるのは「でんぷんが無い」ことだけだよ。</div>
 </section>
 
-<section class="card">
+<section class="card sg">
   <h2><span class="qid">2 問3</span> もやもやが出なかったビーカーの中身 <span class="type">A・2点｜実験の読み取り</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>2つは10gの食塩</b>」に丸＝食塩水Aと食塩水Bは同じもの、と直して書く → 同じ液どうしを足しても変化は出ない、と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>もやもやは、ちがう液どうしが混ざるときに見える（水を加えたグループで、水どうしだけ変化が出なかったことと同じ考え方）。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>どちらも100mLの水に10gの食塩 → 食塩水Aと食塩水Bは<b>同じもの</b>。</li>
-    <li>食塩水Bを、水・砂糖水・食塩水Aに加える。中身がちがう水と砂糖水ではもやもやが出て、同じ食塩水Aだけ出ない。</li>
-  </ol>
   <div class="ans">答え：食塩水A</div>
+  <p>食塩水Aも食塩水Bも、100mLの水に食塩10g。2つは<b>同じこさの同じ液</b>だよ。</p>
+  <h3 class="sel">食塩水Bを加えた3つのビーカー</h3>
+  <table>
+    <tr><th style="width:7%"></th><th style="width:25%">もとの中身</th><th style="width:68%">食塩水Bを加えると</th></tr>
+    <tr><td class="c ng">×</td><td>水</td><td>水と食塩水。ちがう液どうしだから、もやもやが<b>出る</b>。</td></tr>
+    <tr><td class="c ng">×</td><td>砂糖水</td><td>とけているものがちがう液どうしだから、もやもやが<b>出る</b>。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>食塩水A</b></td><td>食塩水Bと同じ液どうし。まぜても変化が無いから、もやもやが<b>出ない</b>。</td></tr>
+  </table>
+  <div class="memo know"><b class="t">つながる知識</b>　水を加えたグループも同じ考え方だよ。砂糖水・食塩水Aではもやもやが出て、水に水を加えたビーカーだけ出ない。どちらのグループも「3つのうち2つ」になるね。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 問4</span> 実験2までで分かること <span class="type">B・4点｜記述</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品は【結果2−2】の「<b>液の表面付近</b>」と「<b>液の底の方</b>」。5％はうすく軽い、15％はこく重い、と直して書く → もやもやは密度のちがう液が混ざるときに出る、と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>同じ体積なら、こい食塩水ほど重い（密度が大きい）。重い液は下へ、軽い液は上へ動く。</li></ul>
-  <h3 class="h-read">✍️ 答案の組み立て</h3>
-  <ol>
-    <li>要素A（実験2−1）: とけているものがちがう液を加えると、もやもやが出る。</li>
-    <li>要素B（実験2−2）: こさがちがう食塩水を加えても出る。こい（重い）ものは底、うすい（軽い）ものは表面付近。</li>
-    <li>要素C（まとめ）: AとBに共通するのは「<b>密度のちがう</b>ものどうしを混ぜた」こと。答案はこの言葉を入れて、「もやもやしたものが見えること」で結ぶ。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 問4</span> 実験2までで分かることは？ <span class="type">B・4点｜記述</span></h2>
   <div class="model">模範解答：密度のちがうものどうしを混ぜたときにもやもやしたものが見えること。</div>
-  <div class="tip">コツ：もやもやが見えるのは、光の曲がり方（屈折）が液の密度によってちがうから（声教の解説）。</div>
+  <h3>実験ごとに、何と何をまぜたか</h3>
+  <table>
+    <tr><th style="width:17%">実験</th><th style="width:38%">まぜたもの</th><th style="width:45%">結果</th></tr>
+    <tr><td>2−1</td><td>とけているものがちがう液（水・砂糖水・食塩水）</td><td>もやもやが出る。同じ液どうしは出ない。</td></tr>
+    <tr><td>2−2</td><td>食塩水Bに、うすい5％の食塩水</td><td>うすい液は軽い → <b>表面付近</b>にもやもや</td></tr>
+    <tr><td>2−2</td><td>食塩水Bに、こい15％の食塩水</td><td>こい液は重い → <b>底の方</b>にもやもや</td></tr>
+  </table>
+  <h3 class="sel">答えに入れる言葉</h3>
+  <table>
+    <tr><th style="width:36%">入れる言葉</th><th style="width:64%">なぜ要るか</th></tr>
+    <tr><td><b>密度</b>のちがうものどうし</td><td>2−1（とけているものがちがう）と2−2（こさがちがう）の両方に当てはまる言葉だから。</td></tr>
+    <tr><td>混ぜたとき</td><td>もやもやは、2つの液がまざり合うところで見えるから。</td></tr>
+    <tr><td>もやもやしたものが見えること</td><td>「わかること」を聞かれているので、「〜こと」で結ぶ。</td></tr>
+  </table>
+  <div class="memo know"><b class="t">つながる知識</b>　同じ体積なら、こい食塩水ほど重い（密度が大きい）。重い液は下へ、軽い液は上へ動くよ。もやもやが見えるのは、光の曲がり方（屈折）が液の密度によってちがうからだよ。</div>
+  <div class="memo"><b class="t">ここに注意</b>　「食塩水を入れるともやもやが出る」のように、1つの実験の結果だけを書かないこと。2−1と2−2に<b>共通すること</b>を1つの言葉（密度）でまとめよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 問5</span> 実験2と異なる現象 <span class="type">B・2点｜原因の見分け</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】設問の部品は「<b>【実験2】とは異なる現象</b>」。ア〜オそれぞれに「密度の差でもやもや」かどうかを3語で書く → 一つだけ原因がちがうものが決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>あたためられた空気はぼう張して軽くなり、冷やされた水は重くなる。どちらも周りとの密度の差ができる。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>ア 紅茶が水にとけ出す、イ・エ あたためられた空気が軽くなる、ウ 氷で冷えた水が重くなる → どれも<b>密度の差</b>でもやもやが見える。</li>
-    <li>オは、急に圧力が下がって気体のアルコールが液体に変わり、ボトルの中が白くくもる現象 → 密度の差とは原因がちがう。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 問5</span> もやもやと原因がちがう現象はどれ？ <span class="type">B・2点｜原因の見分け</span></h2>
   <div class="ans">答え：オ</div>
+  <p class="def"><b>実験2の現象</b>＝密度のちがうものどうしがまざるときに、もやもやが見える（問4）。液体だけでなく、空気でも同じことが起こるよ。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:7%"></th><th style="width:36%">選択肢</th><th style="width:57%">何が起きているか</th></tr>
+    <tr><td class="c ng">×</td><td>ア　水にティーバッグを浸す</td><td>紅茶がとけ出したこい液と、まわりの水で密度がちがう。実験2と同じ。</td></tr>
+    <tr><td class="c ng">×</td><td>イ　夏の昼間にアスファルトの上の景色を見る</td><td>あたためられた空気はぼう張して軽くなる。まわりの空気と密度がちがう。実験2と同じ。</td></tr>
+    <tr><td class="c ng">×</td><td>ウ　氷を入れたグラスに水を入れる</td><td>氷に冷やされた部分の水は密度が大きくなる。まわりの水と密度がちがう。実験2と同じ。</td></tr>
+    <tr><td class="c ng">×</td><td>エ　たき火を通して向こう側を見る</td><td>イと同じ。火であたためられた空気が軽くなる。実験2と同じ。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>オ　アルコールを噴霧したペットボトルをひねって、一気に手を放す</b></td><td>急に圧力が下がり、<b>気体のアルコールが液体に変わって</b>白くくもる。密度の差ではなく、<b>状態の変化</b>だよ。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　選ぶのは実験2と「<b>異なる</b>」現象。同じものを選ばないように、ア〜オの1つずつに「密度の差かどうか」を書きこんでから決めよう。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　イやエのゆらゆらは「かげろう」とよばれるよ。オは雲のでき方と同じしくみ（空気がぼう張して温度が下がり、気体が小さな液体のつぶになる）。実験のもやもやは<b>無色でゆらゆら</b>、オは<b>白いくもり</b>という見え方のちがいもあるね。</div>
 </section>
 
 <section class="card card-summary">
@@ -217,126 +251,143 @@
   <tr><td>4</td><td>台風（発生数の表・断面図・南半球のサイクロン）</td><td>2+2+2+3+3＝12点</td><td>表は「平均」の行、問2〜4は本文の「上昇気流」と「時計回り」</td></tr></table>
   <p>どちらも、知識より<b>問題文と資料に書いてあること</b>から決まる問が多い。記述は、問題文の言葉をそのまま答えに使うと短くまとまる。</p>
 </section>
-
-<section class="card card-fact">
-  <h2><span class="qid">3 問1</span> アカミミガメ・アメリカザリガニと同じなかま <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">アカミミガメはは虫類なので、同じは虫類のヤモリ・ヘビ。アメリカザリガニは足にふしがある節足動物なので、ムカデ・バッタ・オキアミ。両方そろうのはア。カエルは両生類、ドジョウは魚類、ミミズは節足動物でない（環形動物）。</div>
+<section class="card sg">
+  <h2><span class="qid">3 問1</span> カメ・ザリガニと同じなかまの組み合わせ <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：ア</div>
+  <h3>出てくる動物のなかま分け</h3>
+  <table><tr><th style="width:30%">なかま</th><th style="width:30%">この問の動物</th><th style="width:40%">特ちょう</th></tr>
+  <tr class="hit"><td><b>は虫類</b></td><td><b>アカミミガメ</b>・ヤモリ・ヘビ</td><td>背骨がある。体はうろこやこうら。肺で呼吸し、陸にからのある卵をうむ。</td></tr>
+  <tr><td>両生類</td><td>カエル</td><td>背骨がある。子はえら、親は肺と皮ふで呼吸する。</td></tr>
+  <tr><td>魚類</td><td>ドジョウ</td><td>背骨がある。一生えらで呼吸する。</td></tr>
+  <tr class="hit"><td><b>節足動物</b></td><td><b>アメリカザリガニ</b>・ムカデ・バッタ・オキアミ</td><td>背骨がない。体がかたいからでおおわれ、<b>足にふしがある</b>。</td></tr>
+  <tr><td>環形動物</td><td>ミミズ</td><td>背骨がない。ふしのある足がなく、体はやわらかい輪がつながった形。</td></tr></table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:31%">組み合わせ</th><th style="width:62%">なぜ○か・どこがちがうか</th></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ア　ヤモリ・ムカデ</b></td><td>ヤモリはは虫類、ムカデは節足動物。<b>両方そろう</b>よ。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　カエル・バッタ</td><td>バッタは節足動物で合うけれど、カエルは両生類。正しくは、は虫類のヤモリやヘビ。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　ヘビ・ミミズ</td><td>ヘビはは虫類で合うけれど、ミミズは足が無い環形動物。正しくは、足にふしのあるムカデ・バッタ・オキアミ。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　ドジョウ・オキアミ</td><td>オキアミは節足動物で合うけれど、ドジョウは魚類。正しくは、は虫類のヤモリやヘビ。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　組み合わせの問は、<b>左と右の両方</b>が合っていないと×だよ。名前がにている<b>ヤモリ（は虫類）</b>と<b>イモリ（両生類）</b>も入れかえないようにしよう。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">3 問2</span> 特定外来生物に指定されている生物 <span class="type">B・3点（完答）｜知識問題</span></h2>
-  <div class="fact">ウシガエル（アメリカ・カナダ原産）とアライグマ（北アメリカ原産）。セイヨウタンポポは外来種だが特定外来生物ではない（生態系被害防止外来種リストにのっている）。「すべて選び」なので2つとも書いて得点。</div>
+<section class="card sg">
+  <h2><span class="qid">3 問2</span> 特定外来生物はどれ？ <span class="type">B・3点（完答）｜知識問題</span></h2>
   <div class="ans">答え：う）・く）</div>
+  <p class="def"><b>特定外来生物</b>＝外国から来た生物（外来種）のうち、日本の生態系などへの害が大きいので、法律で輸入・売り買い・野外に放すことなどが原則禁止されている生物。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:27%">生物</th><th style="width:66%">どんな生物か</th></tr>
+  <tr><td class="c ng">×</td><td>あ）キタキツネ</td><td>北海道にもとからすむ動物（在来種）。</td></tr>
+  <tr><td class="c ng">×</td><td>い）セイヨウタンポポ</td><td>ヨーロッパ原産の外来種。でも特定外来生物には<b>指定されていない</b>よ（生態系被害防止外来種リストにはのっている）。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>う）ウシガエル</b></td><td>アメリカ・カナダ原産。食用として持ちこまれた大きなカエルで、<b>特定外来生物</b>。</td></tr>
+  <tr><td class="c ng">×</td><td>え）キンギョ</td><td>フナのなかまを人が改良した観賞用の魚。指定されていない。</td></tr>
+  <tr><td class="c ng">×</td><td>お）メダカ</td><td>日本にもとからいる魚（在来種）。数が減って絶めつが心配されている側だよ。</td></tr>
+  <tr><td class="c ng">×</td><td>か）オニヤンマ</td><td>日本にもとからいるトンボ（在来種）。</td></tr>
+  <tr><td class="c ng">×</td><td>き）アブラゼミ</td><td>日本にもとからいるセミ（在来種）。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>く）アライグマ</b></td><td>北アメリカ原産。<b>特定外来生物</b>で、農作物を食べたり、もとからいる動物を食べたりする害がある。</td></tr>
+  <tr><td class="c ng">×</td><td>け）ハクビシン</td><td>外国から来たと考えられている動物。でも特定外来生物には指定されていない。</td></tr>
+  <tr><td class="c ng">×</td><td>こ）エゾリス</td><td>北海道にもとからすむリス（在来種）。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　「外来種」と「特定外来生物」は同じではないよ。セイヨウタンポポは外来種として有名だけれど、指定はされていない。「<b>すべて選び</b>」なので、2つとも書いて得点になるよ。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　よく出る特定外来生物は、ウシガエル・アライグマ・オオクチバス（ブラックバス）・ブルーギル・カミツキガメ・ヒアリ・マングース。会話文のアカミミガメとアメリカザリガニは、2023年に「条件付特定外来生物」になった。飼い続けることはできるけれど、売ることや野外に放すことは禁止だよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">3 問3</span> ヤゴやメダカにとっての水生植物 <span class="type">A・3点｜記述</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】部品は「<b>水生植物を食べている</b>」と「<b>ヤゴやメダカ類が減少</b>」の2つに丸。ザリガニがヤゴを直接食べた話ではない → 植物が無くなると困る理由＝<b>かくれ場所</b>と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>水草のしげみは、小さな生き物が天敵から身をかくしたり、生活や産卵をしたりする場所になる。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>問題文の流れは「ザリガニが植物を食べる → 植物が減る → ヤゴ・メダカが減る」。</li>
-    <li>植物が減るとヤゴ・メダカが減るのは、<b>天敵に見つかって食べられやすくなる</b>から。だから水生植物の役割は「天敵から身をかくす場所」。</li>
-    <li>答えは役割を聞かれているので「〜場所になる。」の形で1文にする。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">3 問3</span> ヤゴやメダカにとっての水生植物の役割 <span class="type">A・3点｜記述</span></h2>
   <div class="ans">答え：天敵から身をかくす場所になる。</div>
+  <h3>問題文に書いてある流れ</h3>
+  <ul class="pt"><li>アメリカザリガニが<b>水生植物を食べる</b> → 水生植物が減る</li><li>水生植物が減る → <b>ヤゴやメダカ類が減る</b></li><li>ザリガニがヤゴやメダカを直接食べた、とは書いていない。だから「水生植物が無くなると、なぜヤゴやメダカが困るか」を答えるよ。</li></ul>
+  <h3>水草のしげみの役割</h3>
+  <ul class="pt"><li><b>天敵から身をかくす場所</b>（無くなると、見つかって食べられやすくなる）</li><li>生活する場所</li><li>産卵する場所（メダカは水草に卵をうみつける）</li></ul>
+  <div class="memo"><b class="t">ここに注意</b>　「役割」を聞かれているので、文の終わりは「<b>〜場所になる。</b>」の形にしよう。「ザリガニに食べられるから」は、問題文の流れ（植物を食べる）と合わないよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">3 問4 動物・理由</span> どちらから先に駆除するか <span class="type">A/B・2点＋3点｜記述</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】部品は「<b>アメリカザリガニを捕食する</b>」。「バス → ザリガニを食べる」と矢印で余白に書く（3語で書く）→ バスを先に消すと、ザリガニを食べる者がいなくなると決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>食べる・食べられるの関係では、食べる側がいなくなると、食べられる側の数は増える。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>ブラックバスから先に駆除すると、ザリガニは<b>捕食されなくなって増え</b>、そのあとの駆除が大変になる。</li>
-    <li>ザリガニから先に駆除すると、バスはエサをとりにくくなって数が減り、駆除しやすくなる。</li>
-    <li>だから先はアメリカザリガニ。理由は「バスを先に駆除すると、ザリガニが増える」の向きで書く。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">3 問4 動物・理由</span> ザリガニとバス、どちらを先に駆除する？ <span class="type">A/B・2点＋3点｜記述</span></h2>
   <div class="ans">答え：動物 アメリカザリガニ／理由 ブラックバスを先に駆除してしまうと，ブラックバスに捕食されなくなったアメリカザリガニが増えてしまうから。</div>
+  <p class="def"><b>問題文の関係</b>＝ブラックバス（食べる側）が、アメリカザリガニ（食べられる側）を捕食する。食べる側がいなくなると、食べられる側は増えるよ。</p>
+  <h3>先に駆除する順でくらべると</h3>
+  <table><tr><th style="width:24%">先に駆除</th><th style="width:46%">残ったほうはどうなるか</th><th style="width:30%">そのあとの駆除</th></tr>
+  <tr><td>ブラックバス</td><td>ザリガニを食べる者がいなくなる → ザリガニが<b>増える</b>（水生植物もさらに食べられる）</td><td>大変になる</td></tr>
+  <tr class="hit"><td><b>アメリカザリガニ</b></td><td>バスはエサをとりにくくなる → バスの数が<b>減る</b></td><td>しやすくなる</td></tr></table>
+  <h3 class="sel">理由に入れる言葉</h3>
+  <table><tr><th style="width:38%">入れる言葉</th><th style="width:62%">なぜ要るか</th></tr>
+  <tr><td>ブラックバスを先に駆除すると</td><td>逆の順にしたときに困ることを言うため</td></tr>
+  <tr><td>捕食されなくなった</td><td>ザリガニが増えるわけ（問題文の「捕食する」を使う）</td></tr>
+  <tr><td>アメリカザリガニが増えてしまう</td><td>困る結果</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　「ザリガニのほうが害が大きいから」のような感想では点にならないよ。問題文に書いてある「<b>バスがザリガニを捕食する</b>」という関係を使って書こう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">4 問1(1つ目)・問1(2つ目)</span> 表から読みとる台風の特徴 <span class="type">A・2点×2｜資料問題・記述</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】正体は「<b>2010年から2022年</b>」の各月の発生数。13年分を1つずつ見ずに、いちばん下の「<b>平均</b>」の行だけを見る → 大きい月と小さい月で2つの特徴が決まる。</div>
-  <h3>📚 前提知識（あれば答え合わせに使う）</h3>
-  <ul><li>台風は熱帯の海であたためられた湿った空気から生まれるので、海水温の高い夏〜秋に多い。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>平均の行で大きいのは<b>8月5.2・9月5.1</b>。夏に多い。</li>
-    <li>小さいのは2月1.0、1月と12月の1.2。冬に少ない。</li>
-    <li>「二つ述べ」なので、多い方と少ない方を別の文にする。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">4 問1(1つ目)・問1(2つ目)</span> 表から読み取る台風の特ちょう2つ <span class="type">A・2点×2｜表の読み取り・記述</span></h2>
   <div class="ans">答え：夏の台風発生数が多い。／冬の台風発生数が少ない。</div>
+  <p>13年分を1年ずつ見ないで、いちばん下の「<b>平均</b>」の行を横に見るよ。</p>
+  <h3>表のどこを見るか</h3>
+  <table><tr><th style="width:36%">見る所（平均の行）</th><th style="width:64%">読み取れること</th></tr>
+  <tr class="hit"><td>8月 5.2・9月 5.1</td><td>いちばん大きい。<b>夏（から秋のはじめ）に発生が多い</b>。</td></tr>
+  <tr><td>7月 3.9・10月 3.6</td><td>その前後の月も多め。</td></tr>
+  <tr class="hit"><td>2月 1.0・1月 1.2・12月 1.2</td><td>いちばん小さい。<b>冬に発生が少ない</b>。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　「二つ述べなさい」なので、多いほうと少ないほうを<b>別の文</b>にして書こう。「表から読み取り」とあるので、知っていること（進路など）ではなく、表の数字から言えることを書くよ。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　台風は、熱帯の海であたためられた湿った空気の上昇気流から生まれる（本文）。だから海水の温度が高い夏から秋に多いんだね。</div>
 </section>
 
-<section class="card">
+<section class="card sg">
   <h2><span class="qid">4 問2</span> 台風の説明で誤っているもの <span class="type">A・2点｜誤っているもの</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】聞かれ方「<b>誤っているもの</b>」に線。イの「<b>その中心では猛烈な嵐</b>」に丸 → 台風の中心＝目なので、ここが誤り。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>台風の中心は<b>台風の目</b>。まわりにくらべて風が弱く、晴れていることも多い。強い風雨はそのまわりの雲の壁（問3の文のアイウォール）。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>イの前半「上昇気流を発達させることで勢力を増す」は正しい。切れるのは後半の「中心では猛烈な嵐」。</li>
-    <li>ア（貿易風・偏西風で進む）、ウ（気団の勢力で進路が変わる）、エ（地球の自転の影響）は、台風の進路の説明として正しい。</li>
-  </ol>
   <div class="ans">答え：イ</div>
+  <h3>台風の中心とそのまわり</h3>
+  <ul class="pt"><li><b>中心（台風の目）</b> → まわりにくらべて<b>風が弱く</b>、雲が少なくて晴れていることも多い。</li><li>目のまわり（アイウォール） → 背の高い積乱雲のかべ。いちばん強い風と雨。</li></ul>
+  <h3 class="sel">選択肢を1つずつ見ると（×の文が答え）</h3>
+  <table><tr><th style="width:7%"></th><th style="width:40%">文</th><th style="width:53%">正しいか・どこがちがうか</th></tr>
+  <tr><td class="c ok">○</td><td>ア　貿易風に乗って北上し、偏西風に乗って東北方向へ</td><td>正しい。南の海では貿易風（東風）に流されて西よりに北上し、日本の近くで偏西風（西風）に流されて東よりに向きを変えるよ。</td></tr>
+  <tr class="hit"><td class="c ng">×</td><td><b>イ　上昇気流を発達させて勢力を増すので、その中心では猛烈な嵐</b></td><td>前半は正しい。<b>後半が誤り</b>。中心は台風の目で、風は弱い。正しくは「中心の<b>まわり</b>で猛烈な嵐」。</td></tr>
+  <tr><td class="c ok">○</td><td>ウ　日本付近の気団の勢力で進路が変わる</td><td>正しい。台風は太平洋高気圧（小笠原気団）のふちにそって進む。高気圧の張り出し方で進路が変わるよ。</td></tr>
+  <tr><td class="c ok">○</td><td>エ　地球の自転の影響も受けて進路が曲がる</td><td>正しい。うずの向きも進路も、地球の自転の影響を受けるよ。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　「<b>誤っているもの</b>」を選ぶ問だよ。イのように、前半が正しくて後半だけちがう文がねらわれる。文の終わりまで読んで決めよう。</div>
 </section>
 
-<section class="card">
+<section class="card sg">
   <h2><span class="qid">4 問3</span> 台風の断面図に風の流れをかく <span class="type">B・3点｜作図</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【まざり型→素材文】本文の部品「<b>上昇気流</b>」と問3の「<b>らせん状</b>」に丸。図2の上に「下から吹きこむ → 雲の中を上る → 上で外へ」の3本を置く。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>台風（低気圧）には、地表付近でまわりから中心へ風が<b>ふきこむ</b>。北半球では上空から見て反時計回り。</li>
-    <li>ふきこんだ空気は上昇して積乱雲をつくり、上空で外へ流れ出す。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>① 地表付近に、外側から中心へ向かう矢印をかく。外側の積乱雲の中にも、下から上への矢印。</li>
-    <li>② 中心のまわりでは、風がアイウォール（雲の壁）にそって<b>らせん状に上昇</b>する。うずを巻きながら上へ向かう線をかく。
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210" style="max-width:360px;width:100%;height:auto;display:block" role="img" aria-label="台風の断面と風の流れ">
-<defs><marker id="q4_3_ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d32f2f"/></marker></defs>
-<path d="M40,48 H150 V170 H118 V66 H40 Z" fill="#dbe9ff" stroke="#222" stroke-width="1.5"/>
-<path d="M320,48 H210 V170 H242 V66 H320 Z" fill="#dbe9ff" stroke="#222" stroke-width="1.5"/>
-<rect x="66" y="112" width="44" height="58" rx="10" fill="#fff" stroke="#222" stroke-width="1.2"/>
-<rect x="250" y="112" width="44" height="58" rx="10" fill="#fff" stroke="#222" stroke-width="1.2"/>
-<line x1="10" y1="184" x2="350" y2="184" stroke="#222" stroke-width="1.5"/>
-<text x="318" y="200" font-size="11" fill="#222">地表</text>
-<path d="M20,178 Q90,182 150,176" fill="none" stroke="#d32f2f" stroke-width="2" marker-end="url(#q4_3_ar)"/>
-<path d="M340,178 Q270,182 210,176" fill="none" stroke="#d32f2f" stroke-width="2" marker-end="url(#q4_3_ar)"/>
-<path d="M88,166 V122" stroke="#d32f2f" stroke-width="2" marker-end="url(#q4_3_ar)"/>
-<path d="M272,166 V122" stroke="#d32f2f" stroke-width="2" marker-end="url(#q4_3_ar)"/>
-<ellipse cx="180" cy="160" rx="16" ry="4" fill="none" stroke="#d32f2f" stroke-width="1.6"/><ellipse cx="180" cy="140" rx="16" ry="4" fill="none" stroke="#d32f2f" stroke-width="1.6"/><ellipse cx="180" cy="120" rx="16" ry="4" fill="none" stroke="#d32f2f" stroke-width="1.6"/><ellipse cx="180" cy="100" rx="16" ry="4" fill="none" stroke="#d32f2f" stroke-width="1.6"/><ellipse cx="180" cy="80" rx="16" ry="4" fill="none" stroke="#d32f2f" stroke-width="1.6"/><ellipse cx="180" cy="60" rx="16" ry="4" fill="none" stroke="#d32f2f" stroke-width="1.6"/><path d="M180,56 V32" stroke="#d32f2f" stroke-width="2" marker-end="url(#q4_3_ar)"/>
-<path d="M150,30 Q100,20 40,26" fill="none" stroke="#d32f2f" stroke-width="2" marker-end="url(#q4_3_ar)"/>
-<path d="M210,30 Q260,20 320,26" fill="none" stroke="#d32f2f" stroke-width="2" marker-end="url(#q4_3_ar)"/>
-<text x="180" y="14" font-size="12" fill="#d32f2f" text-anchor="middle">③</text><text x="220" y="104" font-size="12" fill="#d32f2f">②</text><text x="20" y="200" font-size="12" fill="#d32f2f">①</text><text x="330" y="168" font-size="12" fill="#d32f2f">①</text>
-</svg></li>
-    <li>③ 上空まで上った空気は、雲の上で外へ向かってふき出す。この①→②→③が一つながりになっていれば、風の流れが表せる。</li>
-  </ol>
   <div class="ans">答え：右の図（地表付近で中心へふきこみ，雲の壁にそってらせん状に上昇し，上空で外へふき出す矢印）</div>
-  <div class="tip">コツ：声教の解説では、中心付近は空気が少なくなるので上空から空気が流れこみ（下降気流）、雲のほとんどない「目」ができると説明している。</div>
+  <h3>台風の風の流れ（下から上へ）</h3>
+  <ul class="pt"><li>地表付近：まわりから中心へ向かって風が<b>ふきこむ</b>（台風は低気圧。北半球では上空から見て反時計回り）</li><li>中心のまわり：アイウォール（雲のかべ）にそって、うずを巻きながら<b>らせん状に上昇</b>する（本文の「上昇気流」）</li><li>上空：上りきった空気が、雲の上で<b>外へふき出す</b></li></ul>
+  <h3 class="sel">かき方の順</h3>
+  <ol class="st"><li>地表のすぐ上に、左右の外側から中心へ向かう矢印をかく。外側の積乱雲の中にも、下から上への矢印をかく。</li><li>中心の2つの雲のかべの間に、うずを巻きながら上へ向かう線（らせん）をかき、先を上向きの矢印にする。</li><li>雲のいちばん上に、中心から左右の外側へ向かう矢印をかく。</li></ol>
+  <svg class="fig" viewBox="0 0 240 160" width="62mm">
+    <path d="M30,34 H105 V122 H85 V48 H30 Z" fill="none" stroke="#000" stroke-width="1.2"/>
+    <path d="M210,34 H135 V122 H155 V48 H210 Z" fill="none" stroke="#000" stroke-width="1.2"/>
+    <rect x="42" y="82" width="36" height="40" rx="8" fill="none" stroke="#000" stroke-width="1"/>
+    <rect x="162" y="82" width="36" height="40" rx="8" fill="none" stroke="#000" stroke-width="1"/>
+    <line x1="10" y1="146" x2="230" y2="146" stroke="#000" stroke-width="1.2"/>
+    <text x="212" y="158" font-size="9" fill="#000">地表</text>
+    <path d="M22,136 Q60,140 96,132" fill="none" stroke="#d40000" stroke-width="1.6"/>
+    <polygon points="100,131 91,129 93,137" fill="#d40000"/>
+    <path d="M218,136 Q180,140 144,132" fill="none" stroke="#d40000" stroke-width="1.6"/>
+    <polygon points="140,131 149,129 147,137" fill="#d40000"/>
+    <line x1="60" y1="118" x2="60" y2="94" stroke="#d40000" stroke-width="1.6"/>
+    <polygon points="60,88 56,96 64,96" fill="#d40000"/>
+    <line x1="180" y1="118" x2="180" y2="94" stroke="#d40000" stroke-width="1.6"/>
+    <polygon points="180,88 176,96 184,96" fill="#d40000"/>
+    <polyline points="109,120 131,112 109,104 131,96 109,88 131,80 109,72 131,64 109,56 124,46" fill="none" stroke="#d40000" stroke-width="1.6"/>
+    <polygon points="128,40 119,44 126,50" fill="#d40000"/>
+    <path d="M100,26 Q70,18 42,22" fill="none" stroke="#d40000" stroke-width="1.6"/>
+    <polygon points="36,23 45,18 45,27" fill="#d40000"/>
+    <path d="M140,26 Q170,18 198,22" fill="none" stroke="#d40000" stroke-width="1.6"/>
+    <polygon points="204,23 195,18 195,27" fill="#d40000"/>
+    <text x="14" y="130" font-size="9" fill="#d40000">ふきこむ</text>
+    <text x="106" y="141" font-size="9" fill="#d40000">らせん</text>
+    <text x="92" y="12" font-size="9" fill="#d40000">外へふき出す</text>
+  </svg>
+  <div class="memo"><b class="t">ここに注意</b>　矢印の向きは「<b>下でふきこむ → まわりながら上る → 上でふき出す</b>」のひとつながり。下向きの矢印を雲の中にかかないようにしよう。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　風がうずを巻いて上るとき、中心付近は空気が少なくなる。そこへ上空から空気が流れこむ（下降気流）ので、中心には雲のほとんどない「目」ができるよ。</div>
 </section>
 
-<section class="card">
+<section class="card sg">
   <h2><span class="qid">4 問4</span> サイクロンが時計回りのわけ <span class="type">A・3点｜記述</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】部品は場所「<b>ニュージーランド近海</b>」とうずの向き「<b>時計回り</b>」に丸。ニュージーランドは南半球 → 北半球の台風と向きが逆になる理由は「南半球だから」と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>地球の自転の影響で、低気圧には北半球では上空から見て反時計回り、<b>南半球では時計回り</b>に風がふきこむ。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>図1の台風第7号は日本付近＝北半球で、反時計回り。</li>
-    <li>図3のガブリエルはニュージーランド近海＝南半球なので、うずの向きが逆の時計回りになる。</li>
-    <li>「簡潔に」なので、場所の理由だけを1文で書く。</li>
-  </ol>
   <div class="ans">答え：図3のサイクロンは南半球に位置しているから。</div>
+  <h3>低気圧にふきこむ風の向き（上空から見て）</h3>
+  <table><tr><th style="width:20%">場所</th><th style="width:28%">うずの向き</th><th style="width:52%">この問の例</th></tr>
+  <tr><td>北半球</td><td>反時計回り</td><td>図1の台風第7号（日本付近）</td></tr>
+  <tr class="hit"><td><b>南半球</b></td><td><b>時計回り</b></td><td>図3のサイクロン「ガブリエル」（<b>ニュージーランド近海</b>）</td></tr></table>
+  <p>うずの向きが北と南で逆になるのは、地球の自転の影響だよ。ニュージーランドはオーストラリアの南東にある、南半球の国だね。</p>
+  <div class="memo"><b class="t">ここに注意</b>　「サイクロンだから」「名前がちがうから」では理由にならないよ。問題文の「ニュージーランド近海」から<b>南半球</b>と気づこう。「簡潔に」なので、場所の理由を1文で書けば十分。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　台風・ハリケーン・サイクロンは、どれも発達した熱帯低気圧。できた場所で呼び名が変わるよ（台風は北太平洋の西部）。</div>
 </section>
 </div>
