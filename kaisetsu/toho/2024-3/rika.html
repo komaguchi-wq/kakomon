@@ -8,229 +8,258 @@
   <tr><td>2</td><td>塩酸と鉄（気体Aの体積・重さ）</td><td>5+5+5</td><td>表1で気体が2.24Lで止まる所＝塩酸100mLの限界</td></tr>
   <tr><td>3</td><td>BTB液で調べる呼吸と光合成</td><td>5+5+5</td><td>青＝二酸化炭素が減った／黄＝増えた／緑＝変わらない</td></tr>
   <tr><td>4</td><td>動く車のサイレンと反射音</td><td>5+5+5</td><td>音を「空気中にならんだ長さ」に直して考える</td></tr></table>
-  <p>30分で4大問・10問。大問2・3は表を読めば決まる問題が多い。<b>大問1〜3を先に確実に</b>取り、大問4は(1)の反射から順に進める。(2)(3)は音を「空気中にならんだ長さ」に直すのが入口で、(3)は最後に回数を表で数える。</p>
+  <p>30分で4大問・10問。大問2・3は表を読めば決まる問題が多い。<b>大問1〜3を先に確実に</b>取り、大問4は(1)の反射から順に進める。(2)(3)は音を「空気中にならんだ長さ」に直すのが入口で、(3)は最後に、5分の中に1回分が何回入るかを数える。</p>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1</span> 北極星の高度と地球の半径 <span class="type">A・5点｜天体・計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>35.4°</b>」「<b>36.3°</b>」と「真北に100km」。差の0.9°を「中心角0.9°のおうぎ形の弧が100km」に直して書く → 地球1周の長さが出て、半径が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>北極星の高度は、その場所の<b>緯度</b>と同じ（北極点で90°、赤道で0°）。</li>
-    <li>だから真北に進んで高度が何度上がったかは、地球の中心から見た角度（中心角）が何度ちがうかと同じ。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>高度の差：36.3−35.4＝<b>0.9°</b>。地球の中心から見て、A地点とB地点は0.9°はなれている。
-      <svg viewBox="0 0 360 230" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
-        <path d="M 220 200 A 160 160 0 0 0 60 40" fill="none" stroke="#222" stroke-width="2"/>
-        <circle id="q1_O" cx="60" cy="200" r="3" fill="#222"/>
-        <text x="40" y="218" font-size="14" fill="#222">中心</text>
-        <line x1="60" y1="200" x2="194" y2="113" stroke="#222" stroke-width="1.5"/>
-        <line x1="60" y1="200" x2="216" y2="164" stroke="#222" stroke-width="1.5"/>
-        <path d="M 216 164 A 160 160 0 0 0 194 113" fill="none" stroke="#d32f2f" stroke-width="4"/>
-        <text x="222" y="170" font-size="14" fill="#222">A</text>
-        <text x="196" y="106" font-size="14" fill="#222">B</text>
-        <text x="228" y="135" font-size="14" fill="#d32f2f">100km</text>
-        <path d="M 100 191 A 41 41 0 0 0 94 178" fill="none" stroke="#1565c0" stroke-width="1.5"/>
-        <text x="104" y="180" font-size="13" fill="#1565c0">0.9°</text>
-        <text x="20" y="20" font-size="12" fill="#555">（角は大きくかいてある）</text>
-      </svg>
-    </li>
-    <li>中心角0.9°で弧が100kmなので、1周（360°）は 100×(360÷0.9)＝100×400＝<b>40000km</b>。</li>
-    <li>円周＝半径×2×3.14 なので、半径＝40000÷6.28＝6369.4…km。いちばん近いのは6400km。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1</span> 北極星の高度から地球の半径を出す <span class="type">A・5点｜天体・計算</span></h2>
   <div class="ans">答え：3</div>
-  <div class="tip">コツ：6369kmは6400kmとの差が31km、6200kmとの差が169km。選択肢は200kmきざみなので、近いほうの6400kmに決まる。</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>北極星の高度は、A地点で 35.4°、真北に 100km はなれたB地点で 36.3°。</li>
+    <li>北極星の高度は、その場所の<b>緯度</b>と同じ（北極点で 90°＝真上、赤道で 0°＝地平線上）。</li>
+    <li>だから、真北に進んで高度が上がった分は、地球の中心から見たA地点とB地点の角度（中心角）と同じだよ。</li>
+  </ul>
+  <svg class="fig" viewBox="0 0 300 200" width="62mm">
+    <path d="M 220 190 A 160 160 0 0 0 60 30" fill="none" stroke="#000" stroke-width="2"/>
+    <circle cx="60" cy="190" r="3" fill="#000"/>
+    <text x="28" y="198" font-size="13" fill="#000">中心</text>
+    <line x1="60" y1="190" x2="194" y2="103" stroke="#000" stroke-width="1.5"/>
+    <line x1="60" y1="190" x2="216" y2="154" stroke="#000" stroke-width="1.5"/>
+    <path d="M 216 154 A 160 160 0 0 0 194 103" fill="none" stroke="#d40000" stroke-width="4"/>
+    <text x="222" y="160" font-size="14" fill="#000">A</text>
+    <text x="198" y="98" font-size="14" fill="#000">B</text>
+    <text x="226" y="128" font-size="14" fill="#d40000">100km</text>
+    <text x="122" y="168" font-size="13" fill="#1a6fb5">0.9°</text>
+    <text x="70" y="16" font-size="11" fill="#000">（角は大きくかいてある）</text>
+  </svg>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>高度の差（＝中心角）を出す。<span class="eq">36.3 − 35.4 ＝ 0.9°</span></li>
+    <li>360°は 0.9°の何倍かを出す。<span class="eq">360 ÷ 0.9 ＝ 400倍</span></li>
+    <li>地球1周の長さを出す。<span class="eq">100 × 400 ＝ 40000km</span></li>
+    <li>円周 ＝ 半径 × 2 × 3.14 だから、半径を出す。<span class="eq">40000 ÷ 6.28 ＝ 6369.4…km</span></li>
+    <li>選択肢の中で、6369km にいちばん近いものを選ぶ。</li>
+  </ol>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:7%"></th><th style="width:28%">選択肢</th><th style="width:65%">計算で出た 6369km とくらべると</th></tr>
+    <tr><td class="c ng">×</td><td>1　6000km</td><td>369km 小さい</td></tr>
+    <tr><td class="c ng">×</td><td>2　6200km</td><td>169km 小さい（2番目に近い）</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>3　6400km</b></td><td>31km 大きいだけ。<b>いちばん近い</b></td></tr>
+    <tr><td class="c ng">×</td><td>4　6600km</td><td>231km 大きい</td></tr>
+    <tr><td class="c ng">×</td><td>5　6800km</td><td>431km 大きい</td></tr>
+    <tr><td class="c ng">×</td><td>6　7000km</td><td>631km 大きい</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　40000 ÷ 3.14 で止めると直径（約12739km）になってしまうので、<b>2 × 3.14 ＝ 6.28 でわる</b>こと。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　「地球1周は約4万km」「半径は約6400km」は、覚えておくと答えの確かめに使える数字だよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 (1)</span> 鉄・ガラス・アルミニウムの性質 <span class="type">A・5点｜正しい文をすべて選ぶ</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】ア〜ウを1文ずつ○×。部品は「<b>ガラス片がとける</b>」と「<b>アルミニウム</b>」に丸。気体A＝水素と先に決めておけば、ウはすぐ決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>金属は電気を流す。鉄もアルミニウムも金属。</li>
-    <li>塩酸に鉄・アルミニウム・亜鉛を入れると<b>水素</b>が出る。ガラスは塩酸にとけない（ガラスの容器に塩酸を入れて使う）。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>ア：鉄は金属なので電気を流す → ○。</li>
-    <li>イ：ガラスは塩酸にとけない。とけるなら試験管で塩酸を使えない → ×。</li>
-    <li>ウ：アルミニウムも塩酸にとけて水素（気体A）を出す → ○。正しいのはアとウ。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 (1)</span> 鉄・ガラス・アルミニウムの正しい文は？ <span class="type">A・5点｜正しい文をすべて選ぶ</span></h2>
   <div class="ans">答え：5</div>
+  <h3>塩酸に入れたとき</h3>
+  <table>
+    <tr><th style="width:34%">入れるもの</th><th style="width:22%">とける？</th><th style="width:44%">出る気体</th></tr>
+    <tr class="hit"><td>鉄・アルミニウム・亜鉛</td><td>とける</td><td><b>水素</b>（この問題の気体A）</td></tr>
+    <tr><td>銅</td><td>とけない</td><td>出ない</td></tr>
+    <tr><td>ガラス</td><td>とけない</td><td>出ない</td></tr>
+  </table>
+  <h3 class="sel">ア〜ウを1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:7%"></th><th style="width:40%">文</th><th style="width:53%">なぜ○か・どこがちがうか</th></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>ア　鉄は電気を流すことができる</b></td><td>鉄は金属。金属はどれも電気を流すよ。</td></tr>
+    <tr><td class="c ng">×</td><td>イ　塩酸にガラス片を加えると、ガラス片がとける</td><td>ガラスは塩酸にとけない。正しくは「とけずにそのまま残る」。とけるなら、ガラスの試験管やビーカーで塩酸を使えないね。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>ウ　鉄のかわりにアルミニウムを塩酸に加えても、気体Aが発生する</b></td><td>アルミニウムも塩酸にとけて、鉄のときと同じ水素を出すよ。</td></tr>
+  </table>
+  <p>正しいのはアとウ。「ア，ウ」の番号は <b>5</b> だよ。</p>
+  <div class="memo"><b class="t">ここに注意</b>　答えるのはア〜ウの記号ではなく、1〜8の<b>番号</b>。○×をつけ終わったら、組み合わせの番号を選び直そう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 (2)</span> 塩酸170mLに鉄10g <span class="type">A・5点｜過不足の計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】表1の気体が「<b>2.24</b>」で止まる所に線。塩酸100mLで出る限界は2.24L → 「塩酸170mL」を限界2.24×1.7に直して書く。鉄10gでは塩酸が先に足りなくなる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>2つのものが反応するとき、どちらか少ないほうがなくなった所で気体は出なくなる（過不足）。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>表1：鉄1gで0.4L。100mLの限界2.24Lになる鉄は 2.24÷0.4＝<b>5.6g</b>。</li>
-    <li>塩酸170mLなら、限界の気体は 2.24×1.7＝3.808L、必要な鉄は 5.6×1.7＝9.52g。</li>
-    <li>鉄は10gあり、9.52gより多い → 塩酸が全部使われて、出る気体は<b>3.808L</b>。小数第二位を四捨五入して3.8L。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 (2)</span> 塩酸170mLに鉄10gで出る気体の体積 <span class="type">A・5点｜過不足の計算</span></h2>
   <div class="ans">答え：3.8L</div>
-  <div class="tip">コツ：鉄10g×0.4＝4Lとしない。どちらが先になくなるかを、必要な鉄9.52gと比べて確かめてから計算する。</div>
+  <h3>わかっていること（表1・塩酸100mL）</h3>
+  <ul class="pt">
+    <li>鉄が1g増えるごとに、気体Aは 0.4L ずつ増える（1g→0.4L、5g→2L）。</li>
+    <li>鉄を6g、7gにしても、気体Aは <b>2.24L</b> で止まる。＝塩酸100mLで出せる気体は 2.24L まで。</li>
+    <li>2つのものが反応するとき、先になくなったほうで気体の量が決まるよ（過不足）。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>塩酸100mLとちょうど反応する鉄を出す。<span class="eq">2.24 ÷ 0.4 ＝ 5.6g</span></li>
+    <li>塩酸170mLは100mLの 1.7倍。ちょうど反応する鉄を出す。<span class="eq">5.6 × 1.7 ＝ 9.52g</span></li>
+    <li>鉄は 10g あって、9.52g より多い。→ 鉄があまり、<b>塩酸が先になくなる</b>。</li>
+    <li>塩酸170mLで出せる気体を出す。<span class="eq">2.24 × 1.7 ＝ 3.808L</span></li>
+    <li>小数第二位を四捨五入して <b>3.8L</b>。</li>
+  </ol>
+  <div class="memo"><b class="t">ここに注意</b>　<span class="eq">10 × 0.4 ＝ 4L</span> としないこと。鉄10gが全部とけるには塩酸が足りないよ。どちらが先になくなるかを、ちょうどの鉄 9.52g とくらべてから計算しよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 (3)</span> 燃やしてできたBの重さから鉄を出す <span class="type">A・5点｜比の計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>1gの気体Aをすべて燃やすと，9gのB</b>」と「<b>693mg</b>」。Bは気体Aの9倍 → 693÷9で気体Aの重さに直して書く。あとは表1の重さの行を使う。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>水素を燃やすと水ができる（Bは水）。燃やす前後の重さの比は、問題文の「1g→9g」をそのまま使う。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>気体Aの重さ：693÷9＝<b>77mg</b>。</li>
-    <li>表1：鉄1gで気体A 35mg。77÷35＝<b>2.2</b> → 鉄2.2g。</li>
-    <li>確かめ：2.2gは限界の5.6gより少ないので、「完全にとかした」という条件と合う。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 (3)</span> Bの重さ693mgから加えた鉄の重さを出す <span class="type">A・5点｜比の計算</span></h2>
   <div class="ans">答え：2.2g</div>
-  <div class="tip">コツ：表1は体積〔L〕と重さ〔mg〕の2行がある。この問は重さで来ているので、重さの行（35mg）を使う。</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>気体A（水素）を燃やすとBになる。水素が燃えてできるのは水だから、Bは水。</li>
+    <li>気体A 1g を全部燃やすと、Bが 9g できる。＝Bの重さは気体Aの <b>9倍</b>。</li>
+    <li>できたBは 693mg。</li>
+    <li>表1の重さの行：鉄1gで、気体Aは <b>35mg</b>。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>Bの重さから、気体Aの重さにもどす。<span class="eq">693 ÷ 9 ＝ 77mg</span></li>
+    <li>気体A 77mg を出す鉄の重さを出す。<span class="eq">77 ÷ 35 ＝ 2.2g</span></li>
+  </ol>
+  <p class="def"><b>確かめ</b>＝鉄 2.2g は、塩酸100mLとちょうど反応する 5.6g より少ない。だから全部とける。問題文の「完全にとかし」と合うね。</p>
+  <div class="memo"><b class="t">ここに注意</b>　表1には体積〔L〕の行と重さ〔mg〕の行があるよ。この問は重さ（mg）で聞いているので、<b>重さの行（35mg）</b>を使おう。0.4 でわらないこと。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">3 (1)</span> BTB液を緑にした息の成分 <span class="type">A・5点｜知識・選択</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】部品は「<b>青色</b>」から「<b>緑色に変化</b>」に丸。BTB液はアルカリ性で青、中性で緑 → 水にとけて酸性を示す気体が入ったと決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>BTB液：酸性＝黄、中性＝緑、アルカリ性＝青。</li>
-    <li>息にふくまれる気体のうち、水にとけて酸性（炭酸水）になるのは<b>二酸化炭素</b>。酸素では色は変わらない（表1で酸素をふきこんだI・Jは緑のまま）。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>青→緑は、アルカリ性が弱まって中性に近づいた変化。酸性のものが加わった。</li>
-    <li>息の中で水にとけて酸性を示すのは二酸化炭素。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">3 (1)</span> BTB液を青から緑にした息の中の気体 <span class="type">A・5点｜知識・選択</span></h2>
   <div class="ans">答え：3</div>
+  <h3>BTB水よう液の色</h3>
+  <table>
+    <tr><th style="width:22%">色</th><th style="width:26%">液の性質</th><th style="width:52%">この実験では（緑から始めたとき）</th></tr>
+    <tr><td>黄</td><td>酸性</td><td>二酸化炭素が増えた</td></tr>
+    <tr><td>緑</td><td>中性</td><td>二酸化炭素の量は変わらない</td></tr>
+    <tr><td>青</td><td>アルカリ性</td><td>二酸化炭素が減った</td></tr>
+  </table>
+  <p>青→緑は、アルカリ性から中性に変わったということ。水にとけて<b>酸性</b>になるものが入ったんだね。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:7%"></th><th style="width:23%">気体</th><th style="width:70%">水にとけると</th></tr>
+    <tr><td class="c ng">×</td><td>1　窒素</td><td>息にも空気にもいちばん多い気体。でも水にほとんどとけず、液の性質を変えないよ。</td></tr>
+    <tr><td class="c ng">×</td><td>2　酸素</td><td>水に少ししかとけず、とけても中性のまま。表1で酸素をふきこんだI・Jは緑のままだね。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>3　二酸化炭素</b></td><td>水にとけると<b>炭酸水（酸性）</b>になる。息には、空気よりずっと多くふくまれているよ。</td></tr>
+    <tr><td class="c ng">×</td><td>4　水素</td><td>水にほとんどとけず、液の性質を変えない。息にもほとんどふくまれていないよ。</td></tr>
+  </table>
+  <div class="memo know"><b class="t">覚え方</b>　BTB液は、酸性から順に「黄・緑・青」。水にとけて酸性になる気体の代表は二酸化炭素、アルカリ性になる気体の代表はアンモニアだよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">3 (2)</span> メダカだけ・明るい所の色（ア） <span class="type">A・5点｜表の読み取り・選択</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】容器Cの列に線。部品は「<b>メダカ</b>」だけで「<b>明</b>」。メダカは光合成をしないので、明るくても暗い容器Dと同じになる → Dの色をそのまま写す。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>動物は明るくても暗くても呼吸だけをして、二酸化炭素を出す。光合成をするのは植物だけ。</li>
-    <li>緑の液に二酸化炭素が増えると酸性になって<b>黄</b>、減るとアルカリ性になって青。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>何も入れないG・Hは明暗どちらも緑。光だけでは色は変わらない。</li>
-    <li>メダカだけのDは黄＝呼吸で二酸化炭素が増えた。Cも同じくメダカの呼吸だけなので、<b>黄</b>。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">3 (2)</span> メダカだけ・明るい所の容器Cの色 <span class="type">A・5点｜表の読み取り・選択</span></h2>
   <div class="ans">答え：3</div>
+  <h3>表1のどこを見るか</h3>
+  <table>
+    <tr><th style="width:30%">見る容器</th><th style="width:20%">色</th><th style="width:50%">読み取れること</th></tr>
+    <tr><td>G（何もなし・明）とH（何もなし・暗）</td><td>緑・緑</td><td>光を当てるだけでは、色は変わらない。</td></tr>
+    <tr><td>D（メダカ・暗）</td><td>黄</td><td>メダカの呼吸で二酸化炭素が増えた。</td></tr>
+    <tr class="hit"><td>C（メダカ・明）</td><td><b>黄</b></td><td>メダカは光合成をしない。明るくても<b>呼吸だけ</b>だから、Dと同じ。</td></tr>
+  </table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:7%"></th><th style="width:15%">色</th><th style="width:78%">その色になるのは</th></tr>
+    <tr><td class="c ng">×</td><td>1　青</td><td>二酸化炭素が減ったとき。水草が光合成をしたA・Eの色だよ。容器Cには水草がないね。</td></tr>
+    <tr><td class="c ng">×</td><td>2　緑</td><td>二酸化炭素の量が変わらないとき。生き物のいないG〜Jの色だよ。Cではメダカが呼吸をしている。</td></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>3　黄</b></td><td>二酸化炭素が増えたとき。メダカは呼吸で二酸化炭素を出すだけだよ。</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　「明るい＝光合成＝青」と決めないこと。光合成をするのは<b>植物だけ</b>。動物は、明るくても暗くても呼吸だけをしているよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">3 (3)</span> 容器Eの二酸化炭素の出入り <span class="type">A・5点｜表の読み取り・選択</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】容器Eの色「<b>青</b>」に丸。青＝二酸化炭素が最初より減った → 「出した量の合計＜とり入れた量」と直して書く。出す側にはメダカと水草の呼吸の両方が入る。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>植物は明るい所で光合成（二酸化炭素をとり入れる）と呼吸（二酸化炭素を出す）を同時にしている。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>Eで二酸化炭素を出すのは、メダカの呼吸と<b>水草の呼吸</b>。とり入れるのは水草の光合成だけ。</li>
-    <li>結果は青＝全体で二酸化炭素が減った → 出した量（メダカ＋水草）＜水草がとり入れた量。</li>
-    <li>2は水草の呼吸が抜けている。3の「＝」なら緑のまま、4の「＞」なら黄になる。合うのは1。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">3 (3)</span> 容器Eで出した二酸化炭素ととり入れた量の関係 <span class="type">A・5点｜表の読み取り・選択</span></h2>
   <div class="ans">答え：1</div>
-  <div class="tip">コツ：「＝なら緑、＞なら黄、＜なら青」と、3つの記号を色に置きかえると選択肢がすぐ切れる。</div>
+  <h3>容器E（水草＋メダカ・明るい所）での二酸化炭素の出入り</h3>
+  <table>
+    <tr><th style="width:24%">生き物</th><th style="width:26%">はたらき</th><th style="width:50%">二酸化炭素</th></tr>
+    <tr><td>メダカ</td><td>呼吸</td><td>出す</td></tr>
+    <tr><td>水草</td><td>呼吸</td><td>出す（明るい所でも、呼吸はずっとしている）</td></tr>
+    <tr><td>水草</td><td>光合成</td><td>とり入れる</td></tr>
+  </table>
+  <p>Eの色は<b>青</b>。二酸化炭素が、はじめ（緑）より減ったということだね。だから「出した量の合計 ＜ とり入れた量」。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table>
+    <tr><th style="width:7%"></th><th style="width:45%">式</th><th style="width:48%">なぜ○か・どこがちがうか</th></tr>
+    <tr class="hit"><td class="c ok">○</td><td><b>1　メダカが出した量＋水草が出した量 ＜ 水草がとり入れた量</b></td><td>出す側が2つともそろっていて、「＜」＝二酸化炭素が減る＝青と合うよ。</td></tr>
+    <tr><td class="c ng">×</td><td>2　メダカが出した量 ＝ 水草がとり入れた量</td><td>水草の呼吸（水草が出した量）がぬけている。しかも「＝」。正しくは水草が出した量も足して「＜」。</td></tr>
+    <tr><td class="c ng">×</td><td>3　メダカが出した量＋水草が出した量 ＝ 水草がとり入れた量</td><td>「＝」なら二酸化炭素は変わらず、緑のままのはず。正しくは「＜」。</td></tr>
+    <tr><td class="c ng">×</td><td>4　メダカが出した量＋水草が出した量 ＞ 水草がとり入れた量</td><td>「＞」なら二酸化炭素が増えて、黄になるはず。正しくは「＜」。</td></tr>
+  </table>
+  <div class="memo know"><b class="t">覚え方</b>　記号を色に置きかえよう。「出した量 ＜ とり入れた量」なら青、「＝」なら緑、「＞」なら黄だよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">4 (1)</span> 走りながら聞く反射音 <span class="type">A・5点｜音の速さ・計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>秒速10m</b>」で南へ（ビルから遠ざかる）と「<b>3秒後</b>」。3秒で音が進んだ340×3＝1020mを、行き（ビルまで）＋帰り（ビルから3秒後の車まで）に直して図に置く。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>反射音は「車→ビル→車」と往復する。ただし車が動くので、帰りの道のりは行きより長くなる。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>鳴らし始めたときのビルとの距離を□mとする。3秒で車は南へ10×3＝<b>30m</b>進むので、聞いたときの距離は□＋30m。
-      <svg viewBox="0 0 360 150" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
-        <rect x="10" y="30" width="30" height="80" fill="none" stroke="#222" stroke-width="2"/>
-        <text x="13" y="24" font-size="13" fill="#222">ビルC</text>
-        <line x1="10" y1="110" x2="350" y2="110" stroke="#222" stroke-width="1.5"/>
-        <text x="4" y="128" font-size="12" fill="#222">北</text>
-        <text x="335" y="128" font-size="12" fill="#222">南</text>
-        <rect x="236" y="98" width="20" height="12" fill="#222"/>
-        <text x="222" y="92" font-size="12" fill="#222">0秒</text>
-        <rect x="296" y="98" width="20" height="12" fill="#d32f2f"/>
-        <text x="290" y="92" font-size="12" fill="#d32f2f">3秒後</text>
-        <line x1="236" y1="60" x2="44" y2="60" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5 3"/>
-        <polygon points="44,60 52,56 52,64" fill="#1565c0"/>
-        <text x="110" y="54" font-size="12" fill="#1565c0">行き □m</text>
-        <line x1="40" y1="76" x2="296" y2="76" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5 3"/>
-        <polygon points="296,76 288,72 288,80" fill="#1565c0"/>
-        <text x="110" y="92" font-size="12" fill="#1565c0">帰り □＋30m</text>
-        <line x1="246" y1="138" x2="306" y2="138" stroke="#d32f2f" stroke-width="1.5"/>
-        <text x="258" y="134" font-size="12" fill="#d32f2f">30m</text>
-      </svg>
-    </li>
-    <li>音が3秒で進んだ道のり：340×3＝1020m。これが行き＋帰り。</li>
-    <li>□＋(□＋30)＝1020 → □×2＝990 → □＝<b>495m</b>。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">4 (1)</span> 走る車で聞いた反射音からビルまでのきょりを出す <span class="type">A・5点｜音の速さ・計算</span></h2>
   <div class="ans">答え：495m</div>
-  <div class="tip">コツ：1020÷2＝510mとしない。車が遠ざかった30mぶん、帰りのほうが長い。</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>音の速さは秒速 340m。車Aは南向き（ビルCから遠ざかる向き）に秒速 10m。</li>
+    <li>鳴らし始めてから <b>3秒後</b>に、ビルCからの反射音を聞いた。</li>
+    <li>反射音は「車→ビル→車」と進む。車が動くので、帰りは行きより長いよ。</li>
+  </ul>
+  <svg class="fig" viewBox="0 0 360 140" width="62mm">
+    <rect x="10" y="24" width="30" height="80" fill="none" stroke="#000" stroke-width="2"/>
+    <text x="8" y="18" font-size="13" fill="#000">ビルC</text>
+    <line x1="10" y1="104" x2="350" y2="104" stroke="#000" stroke-width="1.5"/>
+    <text x="4" y="122" font-size="12" fill="#000">北</text>
+    <text x="335" y="122" font-size="12" fill="#000">南</text>
+    <rect x="236" y="92" width="20" height="12" fill="#000"/>
+    <text x="226" y="122" font-size="12" fill="#000">0秒</text>
+    <rect x="296" y="92" width="20" height="12" fill="#d40000"/>
+    <text x="286" y="122" font-size="12" fill="#d40000">3秒後</text>
+    <line x1="236" y1="54" x2="44" y2="54" stroke="#1a6fb5" stroke-width="1.5"/>
+    <polygon points="44,54 52,50 52,58" fill="#1a6fb5"/>
+    <text x="100" y="48" font-size="12" fill="#1a6fb5">行き □m</text>
+    <line x1="40" y1="72" x2="296" y2="72" stroke="#1a6fb5" stroke-width="1.5"/>
+    <polygon points="296,72 288,68 288,76" fill="#1a6fb5"/>
+    <text x="100" y="88" font-size="12" fill="#1a6fb5">帰り □＋30m</text>
+  </svg>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>3秒で車が進むきょりを出す。<span class="eq">10 × 3 ＝ 30m</span></li>
+    <li>3秒で音が進むきょり（行き＋帰り）を出す。<span class="eq">340 × 3 ＝ 1020m</span></li>
+    <li>鳴らし始めたときのきょりを□mとすると、行きは□m、帰りは□＋30m。<span class="eq">□ ＋ □ ＋ 30 ＝ 1020</span></li>
+    <li>□を出す。<span class="eq">(1020 − 30) ÷ 2 ＝ 495m</span></li>
+  </ol>
+  <div class="memo"><b class="t">ここに注意</b>　<span class="eq">1020 ÷ 2 ＝ 510m</span> としないこと。車が遠ざかった 30m の分だけ、帰りのほうが長いよ。聞かれているのは「鳴らし始めたとき」のきょりなので、短いほうの□が答え。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">4 (2)</span> 遠ざかる車のサイレンの無音時間 <span class="type">B・5点｜音の速さ・計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>17秒間の無音</b>」と「<b>南向きに秒速10m</b>」（邦夫くんから遠ざかる）。無音の17秒を「空気中にならんだ無音の長さ」に直して書く → 長さ÷340が聞こえる無音の時間。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>音は鳴った場所から秒速340mで進む。音源が動いても音の速さは変わらないが、鳴り始めと鳴り終わりの場所がずれる。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>サイレンが止まった音（無音の先頭）は、17秒で北へ 340×17＝5780m 進む。その間に車は南へ 10×17＝170m 進んで、次のサイレンを鳴らし始める。</li>
-    <li>無音の先頭と次のサイレンの鳴り始めの間の長さ＝5780＋170＝<b>5950m</b>。この列が秒速340mで邦夫くんの所を通りすぎる。</li>
-    <li>聞こえる無音の時間＝5950÷340＝<b>17.5秒</b>（割り切れる）。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">4 (2)</span> 遠ざかる車のサイレンで聞こえる無音の時間 <span class="type">B・5点｜音の速さ・計算</span></h2>
   <div class="ans">答え：17.5秒</div>
-  <div class="tip">コツ：「車の速さ10mの分だけ時間がのびる」と考え、170÷340＝0.5秒を17秒に足してもよい。</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>サイレン3秒・無音17秒のくり返し。音の速さは秒速 340m。</li>
+    <li>車Aは南向きに秒速 10m。邦夫くんはD地点に止まった車Bにいる。＝車Aは邦夫くんから<b>遠ざかる</b>。</li>
+    <li>音を出すものが動いても、音の速さは変わらない。ただし、鳴り終わりと次の鳴り始めの<b>場所</b>がずれるよ。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>サイレンの終わりの音は、無音の17秒の間に北へ進む。<span class="eq">340 × 17 ＝ 5780m</span></li>
+    <li>その17秒の間に、車Aは南へ進む。<span class="eq">10 × 17 ＝ 170m</span></li>
+    <li>次のサイレンが鳴り始めたとき、前の終わりの音とのあいだ（空気中にならんだ無音の長さ）を出す。<span class="eq">5780 ＋ 170 ＝ 5950m</span></li>
+    <li>この無音の列が、秒速 340m で邦夫くんを通りすぎる。<span class="eq">5950 ÷ 340 ＝ 17.5秒</span>（わり切れる）</li>
+  </ol>
+  <p class="def"><b>確かめ</b>＝次のサイレンは、前より 170m 遠い所から出る。その分だけとどくのがおくれるので、<span class="eq">170 ÷ 340 ＝ 0.5秒</span>。17 ＋ 0.5 ＝ 17.5秒。</p>
+  <div class="memo know"><b class="t">つながる知識</b>　音を出すものが遠ざかると、聞こえる時間は長くなる。近づくと短くなるよ。この問は遠ざかるので、17秒より長い答えになるはずだね。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">4 (3)</span> 遠ざかりながら5分間に聞くサイレンの回数 <span class="type">B・5点｜音の速さ・周期</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>北向きに秒速20m</b>」と「<b>最初のサイレン音を聞き終わった瞬間から</b>」。音が車Bに追いつく速さは340−20＝320mと直して書く → 聞こえる無音・サイレンの長さが決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>音源（車A）は止まっているので、空気中のならび方は鳴らしたとおり：サイレン 340×3＝1020m、無音 340×17＝5780m。</li>
-    <li>聞く人が音と同じ向きに逃げると、音は（音の速さ−人の速さ）で近づいてくる。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>邦夫くんに聞こえる時間：無音＝5780÷320＝<b>18.0625秒</b>、サイレン＝1020÷320＝3.1875秒。1回分（無音＋サイレン）は合わせて<b>21.25秒</b>。</li>
-    <li>計り始めは最初のサイレンが終わった瞬間なので、まず無音18.0625秒のあとに、計り始めて1回目のサイレンが始まる。そこから21.25秒ごとに次のサイレンが始まる。
-      <table><tr><th>何回目（計り始めてから）</th><th>始まる時刻</th><th>終わる時刻</th></tr>
-      <tr><td>1回目</td><td>18.0625秒</td><td>21.25秒</td></tr>
-      <tr><td>2回目</td><td>39.3125秒</td><td>42.5秒</td></tr>
-      <tr><td>…（21.25秒ずつ）</td><td>…</td><td>…</td></tr>
-      <tr><td>14回目</td><td><b>294.3125秒</b></td><td>297.5秒</td></tr>
-      <tr><td>15回目</td><td>315.5625秒</td><td>5分（300秒）より後</td></tr></table>
-      終わりの条件：始まる時刻が300秒をこえたら数えない。</li>
-    <li>(300−18.0625)÷21.25＝13.2… → 1回目のあとに13回 → 1＋13＝<b>14回</b>。14回目は297.5秒に終わるので、5分以内に最後まで聞こえる。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">4 (3)</span> 遠ざかる車Bで5分間に聞こえるサイレンの回数 <span class="type">B・5点｜音の速さ・周期</span></h2>
   <div class="ans">答え：14回</div>
-  <div class="tip">コツ：鳴らすのは20秒ごとでも、聞く側では21.25秒ごとになる。300÷20＝15回としない。</div>
+  <h3>わかっていること</h3>
+  <ul class="pt">
+    <li>車Aは止まっている。だから空気中の音のならびは、鳴らしたとおり。サイレン <span class="eq">340 × 3 ＝ 1020m</span>、無音 <span class="eq">340 × 17 ＝ 5780m</span>。</li>
+    <li>邦夫くん（車B）は北向きに秒速 20m。音と同じ向きににげるので、音が追いつく速さは <span class="eq">340 − 20 ＝ 秒速320m</span>。</li>
+    <li>計り始めは「最初のサイレンを聞き終わった瞬間」。計る時間は5分＝300秒。</li>
+  </ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st">
+    <li>聞こえる無音の時間を出す。<span class="eq">5780 ÷ 320 ＝ 18.0625秒</span></li>
+    <li>聞こえるサイレンの時間を出す。<span class="eq">1020 ÷ 320 ＝ 3.1875秒</span></li>
+    <li>1回分（無音＋サイレン）の時間を出す。<span class="eq">18.0625 ＋ 3.1875 ＝ 21.25秒</span></li>
+    <li>計り始めは無音から。1回分が 21.25秒なので、300秒に何回入るかを出す。<span class="eq">300 ÷ 21.25 ＝ 14.1…</span>　→　<b>14回</b>（14回分で 297.5秒。残りの 2.5秒は無音の間）</li>
+  </ol>
+  <h3>時刻で確かめる（計り始めを0秒とする）</h3>
+  <table>
+    <tr><th style="width:30%">何回目</th><th style="width:35%">始まる時刻</th><th style="width:35%">終わる時刻</th></tr>
+    <tr><td>1回目</td><td>18.0625秒</td><td>21.25秒</td></tr>
+    <tr><td>2回目</td><td>39.3125秒</td><td>42.5秒</td></tr>
+    <tr class="hit"><td><b>14回目</b></td><td>294.3125秒</td><td>297.5秒（300秒より前）</td></tr>
+    <tr><td>15回目</td><td>315.5625秒</td><td>300秒より後なので数えない</td></tr>
+  </table>
+  <div class="memo"><b class="t">ここに注意</b>　鳴らすのは20秒ごとでも、にげながら聞くと 21.25秒ごとになるよ。<span class="eq">300 ÷ 20 ＝ 15回</span> としないこと。</div>
 </section>
 
 <section class="card card-summary">
