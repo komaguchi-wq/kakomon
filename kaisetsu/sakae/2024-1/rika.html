@@ -10,218 +10,250 @@
   <p>取り方：<b>大問1は問2〜問5が同じてこの式1本</b>（内側の重さ×5＝外側の重さ×10）。図を一度描けば、問6（糸の長さ）まで続けて取れる。問7（B）は「2階で人が降りた後」のかごだけの場面で式を立てられたら手を付ける。大問2のB（問4・問5・問7）は、選択肢を「温度・圧力・濃さのどれの話か」で切っていくと時間がかからない。</p>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問1</span> 定滑車で静止させる手の力 <span class="type">A・2点｜定滑車</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>重さ100gのおもり</b>」と、手で引く側の「<b>50gのおもり</b>」。定滑車は左右の下向きの力が同じと図に書く → 50gに足りない分を手が引くと決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>天井に固定した定滑車は、力の向きを変えるだけ。左右の糸を下に引く力が等しいときにつり合う。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>左側：100g。右側：50gのおもり＋手の力。</li>
-    <li>100＝50＋手 → 手＝<b>50g</b> → イ。</li>
-    <li>落としやすい所：右側のおもり50gを足し忘れて100gとしない。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問1</span> 定滑車を止める手の力は何g？ <span class="type">A・2点｜定滑車</span></h2>
   <div class="ans">答え：イ</div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>天井に固定した滑車（定滑車）は、力の向きを変えるだけ。<b>左右の糸を下に引く力が同じ</b>ときに止まるよ。</li><li>左の糸：100gのおもり。</li><li>右の糸：50gのおもり＋手で下に引く力。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>左右の下向きの力を同じにする。<span class="eq">100 ＝ 50 ＋ 手の力</span></li><li>手の力を出す。<span class="eq">100 － 50 ＝ 50g</span>　→　<b>イ</b></li></ol>
+<h3 class="sel">選択肢をくらべると</h3>
+<table><tr><th style="width:7%"></th><th style="width:20%">手の力</th><th style="width:73%">式に入れると（左は100g）</th></tr>
+<tr><td class="c ng">×</td><td>ア　25g</td><td>右は 50 ＋ 25 ＝ 75g。左の100gより25g小さい。100gのおもりが下がる。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>イ　50g</b></td><td>右は 50 ＋ 50 ＝ <b>100g</b>。左の100gと同じで、止まる。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　75g</td><td>右は 50 ＋ 75 ＝ 125g。左より25g大きい。右が下がる。</td></tr>
+<tr><td class="c ng">×</td><td>エ　100g</td><td>右は 50 ＋ 100 ＝ 150g。左より50g大きい。右が下がる。</td></tr>
+<tr><td class="c ng">×</td><td>オ　125g</td><td>右は 50 ＋ 125 ＝ 175g。左より75g大きい。右が下がる。</td></tr>
+<tr><td class="c ng">×</td><td>カ　150g</td><td>右は 50 ＋ 150 ＝ 200g。左より100g大きい。右が下がる。</td></tr>
+</table>
+<div class="memo"><b class="t">ここに注意</b>　100gにしないこと。手といっしょに、右の50gのおもりも糸を下に引いているよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問2</span> 輪軸につるしたおもりX <span class="type">A・2点｜輪軸</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>直径20cmと10cm</b>」。半径10cmと5cmに直して、支点から左5cm・右10cmのてこを描く → 50gが内側、Xが外側なのでXは50gより軽いと決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>輪軸は、中心を支点にしたてこと同じ。うでの長さは<b>半径</b>（直径の半分）。重さ×半径が左右で等しいとつり合う。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>図3を見ると、50gは内側の輪（半径5cm）の左、Xは外側の輪（半径10cm）の右にかかっている。
-      <svg viewBox="0 0 360 150" style="max-width:360px;width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg">
-        <line x1="60" y1="40" x2="300" y2="40" stroke="#222" stroke-width="3"/>
-        <polygon points="140,40 130,58 150,58" fill="#222"/>
-        <text x="140" y="74" font-size="13" text-anchor="middle" fill="#222">支点（中心）</text>
-        <line x1="60" y1="40" x2="60" y2="95" stroke="#222" stroke-width="2"/>
-        <rect x="40" y="95" width="40" height="30" fill="#dbe9ff" stroke="#222"/>
-        <text x="60" y="115" font-size="13" text-anchor="middle" fill="#222">50g</text>
-        <line x1="300" y1="40" x2="300" y2="95" stroke="#222" stroke-width="2"/>
-        <rect x="280" y="95" width="40" height="30" fill="#ffe0b2" stroke="#d32f2f"/>
-        <text x="300" y="115" font-size="13" text-anchor="middle" fill="#d32f2f">X</text>
-        <text x="100" y="30" font-size="13" text-anchor="middle" fill="#1565c0">5cm</text>
-        <text x="220" y="30" font-size="13" text-anchor="middle" fill="#1565c0">10cm</text>
-        <line x1="60" y1="20" x2="140" y2="20" stroke="#1565c0" stroke-dasharray="4 3"/>
-        <line x1="140" y1="20" x2="300" y2="20" stroke="#1565c0" stroke-dasharray="4 3"/>
-        <line x1="60" y1="14" x2="60" y2="26" stroke="#1565c0"/><line x1="140" y1="14" x2="140" y2="26" stroke="#1565c0"/><line x1="300" y1="14" x2="300" y2="26" stroke="#1565c0"/>
-      </svg>
-    </li>
-    <li>50×5＝X×10 → X＝<b>25g</b> → ア。</li>
-    <li>落としやすい所：直径20cm・10cmをそのままうでの長さに使っても比は同じ2：1だが、どちらの輪にどのおもりがかかっているかを取り違えると100gになる。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問2</span> 輪軸につるしたおもりXの重さ <span class="type">A・2点｜輪軸</span></h2>
   <div class="ans">答え：ア</div>
+<p class="def"><b>輪軸</b>＝中心を支点にした<b>てこ</b>と同じ。うでの長さは<b>半径</b>（直径の半分）。「重さ × 半径」が左右で同じになると止まるよ。</p>
+<h3>わかっていること</h3>
+<ul class="pt"><li>輪軸Aは直径20cmと10cm　→　半径は<b>10cm（外側）と5cm（内側）</b>。</li><li>図3で、50gのおもりは<b>内側</b>の輪（左）、おもりXは<b>外側</b>の輪（右）の糸についている。</li></ul>
+<svg class="fig" viewBox="0 0 220 110" width="62mm"><line x1="30" y1="35" x2="190" y2="35" stroke="#000" stroke-width="2"/><polygon points="83,35 76,48 90,48" fill="#000"/><text x="83" y="60" font-size="9" text-anchor="middle" fill="#000">支点（中心）</text><line x1="30" y1="35" x2="30" y2="72" stroke="#000"/><rect x="16" y="72" width="28" height="20" fill="none" stroke="#000"/><text x="30" y="86" font-size="9" text-anchor="middle" fill="#000">50g</text><line x1="190" y1="35" x2="190" y2="72" stroke="#000"/><rect x="176" y="72" width="28" height="20" fill="none" stroke="#d40000"/><text x="190" y="86" font-size="9" text-anchor="middle" fill="#d40000">X</text><text x="56" y="26" font-size="9" text-anchor="middle" fill="#1a6fb5">5cm</text><text x="137" y="26" font-size="9" text-anchor="middle" fill="#1a6fb5">10cm</text></svg>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>内側（50g）の回すはたらき。<span class="eq">50 × 5 ＝ 250</span></li><li>外側（X）も同じにする。<span class="eq">X × 10 ＝ 250</span>　→　<span class="eq">X ＝ 250 ÷ 10 ＝ 25g</span>　→　<b>ア</b></li></ol>
+<h3 class="sel">選択肢をくらべると</h3>
+<table><tr><th style="width:7%"></th><th style="width:20%">Xの重さ</th><th style="width:73%">式に入れると（内側は 50 × 5 ＝ 250）</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ア　25g</b></td><td>25 × 10 ＝ <b>250</b>。内側の250と同じで、止まる。</td></tr>
+<tr><td class="c ng">×</td><td>イ　50g</td><td>50 × 10 ＝ 500。内側の250より大きい。Xが下がる。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　75g</td><td>75 × 10 ＝ 750。内側の250より大きい。Xが下がる。</td></tr>
+<tr><td class="c ng">×</td><td>エ　100g</td><td>100 × 10 ＝ 1000。内側の250より大きい。Xが下がる。</td></tr>
+<tr><td class="c ng">×</td><td>オ　125g</td><td>125 × 10 ＝ 1250。内側の250より大きい。Xが下がる。</td></tr>
+<tr><td class="c ng">×</td><td>カ　150g</td><td>150 × 10 ＝ 1500。内側の250より大きい。Xが下がる。</td></tr>
+</table>
+<div class="memo"><b class="t">ここに注意</b>　直径20cm・10cmのまま使っても比は同じ2：1だよ。こわいのは、<b>どちらの輪にどのおもりがついているか</b>の取りちがえ。図の糸を上までたどって確かめよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問3</span> 200gのおもりYと手の力 <span class="type">A・2点｜輪軸</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>おもりY 200g</b>」が内側、外側に「<b>50gのおもり</b>」と手。外側は「50g＋手」とまとめて書く → 問2と同じ式で手の力が決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>同じ側の糸にかかる下向きの力は足してよい（おもり＋手の力）。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>内側（半径5cm）：200×5＝1000。</li>
-    <li>外側（半径10cm）：（50＋手）×10＝1000 → 50＋手＝100 → 手＝<b>50g</b> → ア。</li>
-    <li>落としやすい所：100gで止めてイを選ばない。100gは「50gのおもり＋手」の合計。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問3</span> 200gのおもりYを止める手の力 <span class="type">A・2点｜輪軸</span></h2>
   <div class="ans">答え：ア</div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>図4で、おもりY（200g）は<b>内側</b>の輪（半径5cm）。</li><li>50gのおもりと手は、<b>外側</b>の輪（半径10cm）の同じ糸。同じ糸を下に引く力は、<b>たしてよい</b>よ。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>内側の回すはたらき。<span class="eq">200 × 5 ＝ 1000</span></li><li>外側の糸を引く力の合計。<span class="eq">1000 ÷ 10 ＝ 100g</span></li><li>そのうち50gはおもりの分。手の力は <span class="eq">100 － 50 ＝ 50g</span>　→　<b>ア</b></li></ol>
+<h3 class="sel">選択肢をくらべると</h3>
+<table><tr><th style="width:7%"></th><th style="width:20%">手の力</th><th style="width:73%">式に入れると（内側は 200 × 5 ＝ 1000）</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ア　50g</b></td><td>（50 ＋ 50）× 10 ＝ <b>1000</b>。内側の1000と同じで、止まる。</td></tr>
+<tr><td class="c ng">×</td><td>イ　100g</td><td>（50 ＋ 100）× 10 ＝ 1500。内側の1000より大きい。50gの側が下がる。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　150g</td><td>（50 ＋ 150）× 10 ＝ 2000。内側の1000より大きい。50gの側が下がる。</td></tr>
+<tr><td class="c ng">×</td><td>エ　350g</td><td>（50 ＋ 350）× 10 ＝ 4000。内側の1000より大きい。50gの側が下がる。</td></tr>
+<tr><td class="c ng">×</td><td>オ　400g</td><td>（50 ＋ 400）× 10 ＝ 4500。内側の1000より大きい。50gの側が下がる。</td></tr>
+<tr><td class="c ng">×</td><td>カ　450g</td><td>（50 ＋ 450）× 10 ＝ 5000。内側の1000より大きい。50gの側が下がる。</td></tr>
+</table>
+<div class="memo"><b class="t">ここに注意</b>　式で出た100gは、まだ答えではないよ。「何の力を聞かれているか」を、ひき算の前にもう一度見よう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問4</span> 50gが下に動き出したときのおもりZ <span class="type">A・2点｜輪軸</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>手で糸を引くことなく</b>」「<b>50gのおもりが下に動き出しました</b>」。つり合うZを先に出し、外側が勝ったと書く → Zはその値より軽いと決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>重さ×半径の大きい側が下がる。つり合う重さを出してから「大きい・小さい」を決める。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>つり合うときのZ：Z×5＝50×10 → Z＝<b>100g</b>。</li>
-    <li>50gの側（外側）が下がった → 内側のZ×5が500より小さい → Zは100gより軽い → ア。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問4</span> 50gが下がったときのZの重さ <span class="type">A・2点｜輪軸</span></h2>
   <div class="ans">答え：ア</div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>おもりZは<b>内側</b>（半径5cm）、50gのおもりは<b>外側</b>（半径10cm）。手は引いていない。</li><li>「重さ × 半径」が<b>大きい側が下がる</b>。50gが下がった　→　外側のほうが大きい。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>先に、ちょうどつり合うZを出す。<span class="eq">Z × 5 ＝ 50 × 10</span>　→　<span class="eq">Z ＝ 500 ÷ 5 ＝ 100g</span></li><li>外側（50 × 10 ＝ 500）が勝ったので、Z × 5 は500より小さい。　→　Zは<b>100gより軽い</b></li></ol>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:7%"></th><th style="width:36%">選択肢</th><th style="width:57%">Zがその重さだと</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ア　100gよりも軽い</b></td><td>内側のはたらきが500より小さい。外側の50gが下がる。</td></tr>
+<tr><td class="c ng">×</td><td>イ　100gである</td><td>ちょうどつり合って、<b>動かない</b>。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　100gより重く200gより軽い</td><td>内側のはたらきが500より大きい。Zが下がり、50gは<b>上がる</b>。</td></tr>
+<tr><td class="c ng">×</td><td>エ　200gよりも重い</td><td>ウと同じで、Zが下がる。200gのYでも、手で引かないとYの側に回転していたね。</td></tr>
+</table>
+<div class="memo know"><b class="t">つながる知識</b>　「動き出した」という問は、<b>つり合う重さを先に出して</b>から、どちらが勝ったかで「重い・軽い」を決めるよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問5</span> かごを持ち上げる巻き取り機の力 <span class="type">A・2点｜輪軸の利用</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>重さ1000gのかご</b>」＋「<b>600gの荷物</b>」と、「<b>ウエイトの重さを500g</b>」。図6でかごは内側、ウエイトと巻き取り機は外側と書く → 1600×5＝（500＋巻き取り機）×10と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>「ゆっくり持ち上げる」＝かごにはたらく力がつり合ったまま動く。つり合いの式をそのまま使ってよい。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>内側：かご＋荷物＝1000＋600＝1600g。外側：ウエイト500g＋巻き取り機の力□g（どちらも外側の糸を下に引く）。</li>
-    <li>1600×5＝（500＋□）×10 → 500＋□＝800 → □＝<b>300g</b> → ア。</li>
-    <li>落としやすい所：800gでイを選ばない。800gはウエイトとの合計。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問5</span> 巻き取り機が糸を引く力 <span class="type">A・2点｜輪軸の利用</span></h2>
   <div class="ans">答え：ア</div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>図6で、かごは<b>内側</b>の輪（半径5cm）。重さは、かご1000g＋荷物600g。</li><li>ウエイト（500g）と巻き取り機は、<b>外側</b>の輪（半径10cm）の同じ糸。どちらも糸を下に引く。</li><li>「ゆっくり持ち上げる」＝力がつり合ったまま動く。つり合いの式がそのまま使えるよ。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>内側にかかる重さ。<span class="eq">1000 ＋ 600 ＝ 1600g</span></li><li>内側の回すはたらき。<span class="eq">1600 × 5 ＝ 8000</span></li><li>外側の糸を引く力の合計。<span class="eq">8000 ÷ 10 ＝ 800g</span></li><li>そのうち500gはウエイトの分。巻き取り機は <span class="eq">800 － 500 ＝ 300g</span>　→　<b>ア</b></li></ol>
+<h3 class="sel">選択肢をくらべると</h3>
+<table><tr><th style="width:7%"></th><th style="width:25%">選択肢</th><th style="width:68%">その数になる考え方</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ア　300g</b></td><td>外側に要る800gから、ウエイトの500gをひいた残り。</td></tr>
+<tr><td class="c ng">×</td><td>イ　800g</td><td>「ウエイト＋巻き取り機」の合計で止まっている。正しくは、ここから500gをひく。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　1100g</td><td>1600 － 500。半径を考えていない。正しくは、外側は半分の800gですむ。</td></tr>
+<tr><td class="c ng">×</td><td>エ　2700g</td><td>輪を取りちがえている（1600 × 10 ÷ 5 ＝ 3200、3200 － 500）。正しくは、かごが内側。</td></tr>
+</table>
+<div class="memo"><b class="t">ここに注意</b>　荷物の600gをたし忘れないこと。問3と同じ形で、「外側の合計 → おもりの分をひく」の2段で出すよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問6</span> 巻き取る糸の長さ <span class="type">A・2点｜輪軸の動き</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>200cm持ち上げる</b>」と、かごが内側の輪にかかっていること。内側と外側は同じ角度だけ回ると書く → 糸の動く長さは半径の比1：2で、外側は2倍と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>輪軸は内側も外側もいっしょに回る。同じだけ回ったとき、糸の動く長さは半径に比例する。力が半分ですむ側は、糸を2倍引く。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>内側（半径5cm）の糸が200cm巻き上がる＝かごが200cm上がる。</li>
-    <li>外側（半径10cm）の糸は200×2＝<b>400cm</b>動く。この糸を巻き取るのが巻き取り機 → エ。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問6</span> 巻き取る糸の長さは何cm？ <span class="type">A・2点｜輪軸の動き</span></h2>
   <div class="ans">答え：エ</div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>輪軸は、内側の輪も外側の輪も<b>いっしょに同じ角度だけ回る</b>。</li><li>同じ角度だけ回ったとき、糸の動く長さは<b>半径に比例</b>する。内側：外側 ＝ 5：10 ＝ 1：2。</li><li>かごは内側の糸。かごを200cm上げる　→　内側の糸が200cm動く。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>外側の糸が動く長さ。<span class="eq">200 × 2 ＝ 400cm</span></li><li>外側の糸の先を巻き取るのが巻き取り機。巻き取る長さも <b>400cm</b>　→　<b>エ</b></li></ol>
+<h3 class="sel">選択肢をくらべると</h3>
+<table><tr><th style="width:7%"></th><th style="width:25%">選択肢</th><th style="width:68%">その数になる考え方</th></tr>
+<tr><td class="c ng">×</td><td>ア　100cm</td><td>半分にしている（逆）。正しくは、半径の大きい外側のほうが長く動く。</td></tr>
+<tr><td class="c ng">×</td><td>イ　200cm</td><td>かごと同じ長さにしている。同じになるのは定滑車のとき。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　300cm</td><td>つり合いの式からも、半径の比からも出てこない数。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>エ　400cm</b></td><td>外側の半径は内側の2倍。糸の動きも<b>2倍</b>。</td></tr>
+</table>
+<div class="memo know"><b class="t">つながる知識</b>　外側を引くと、力は半分ですむ（1600g → 800g）。そのかわり、糸は<b>2倍</b>引く。「力で得をした分、長さで損をする」と覚えよう。巻き取り機の直径20cmは、この問では使わないよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">1 問7</span> エレベーターのウエイトの重さ <span class="type">B・2点｜輪軸の利用</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>2階で人が降りたとき</b>」と「<b>ある値を超えていると</b>」静止できない。巻き取り機は糸を引くだけと書いておく → 空のかご360kgとつり合うウエイトが上限と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>巻き取り機は糸を下に引くことしかできない（押し上げられない）。ウエイトだけで外側が重すぎると、どう調整しても止められない。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>人を乗せて動くとき：内側（360＋60）×5＝2100 → 外側は合わせて210kg必要。巻き取り機の力＝210－ウエイト。<b>ウエイトが重いほど巻き取り機は楽</b>。</li>
-    <li>2階で人が降りた後（空のかご）：360×5＝ウエイト×10 → ウエイト＝180kgで巻き取り機の力0。180kgを超えるとかごが上へ引かれ、止められない。</li>
-    <li>だから180kgより少しだけ軽いのがよい → 選択肢でいちばん近いのは<b>179kg</b> → イ。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">1 問7</span> ウエイトは何kgがよい？ <span class="type">B・2点｜輪軸の利用</span></h2>
   <div class="ans">答え：イ</div>
-  <div class="tip">コツ：209kgは人を乗せたときの力をほぼ0にする値だが、空のかごでは180kgを超えて止められない。「いちばん軽いかご」の場面で上限を決めてから選ぶ。</div>
+<h3>2つの場面で、外側の糸に要る力</h3>
+<table><tr><th style="width:30%">場面</th><th style="width:30%">内側にかかる重さ</th><th style="width:40%">外側の糸に要る力（内側の半分）</th></tr>
+<tr><td>人を乗せて動く（上りも下りも）</td><td>360 ＋ 60 ＝ 420kg</td><td>420 × 5 ÷ 10 ＝ 210kg</td></tr>
+<tr class="hit"><td>2階で人が降りた後（空のかご）</td><td>360kg</td><td>360 × 5 ÷ 10 ＝ <b>180kg</b></td></tr></table>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>巻き取り機の力 ＝ 外側に要る力 － ウエイト。<b>ウエイトが重いほど、巻き取り機は楽</b>になる。</li><li>でも、巻き取り機は糸を<b>引くことしかできない</b>（おし上げられない）。ウエイトが180kgをこえると、空のかごが上に引かれて止められない。</li><li>だから、180kgより少しだけ軽いものがよい。　→　<b>179kg</b>（イ）</li></ol>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:7%"></th><th style="width:20%">選択肢</th><th style="width:73%">そのウエイトにすると</th></tr>
+<tr><td class="c ng">×</td><td>ア　59kg</td><td>止められるけれど、巻き取り機の力は 210 － 59 ＝ 151kg。大きすぎる。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>イ　179kg</b></td><td>空のかごでも 180 － 179 ＝ 1kg で引いて止められる。人を乗せたときは 210 － 179 ＝ <b>31kg</b>。止められる中でいちばん小さい。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　209kg</td><td>人を乗せたときは 1kg ですむ。でも180kgをこえているので、空のかごを止められない。</td></tr>
+<tr><td class="c ng">×</td><td>エ　359kg</td><td>かごの360kgに近い数（半径を考えていない）。180kgを大きくこえて、空のかごを止められない。</td></tr>
+<tr><td class="c ng">×</td><td>オ　419kg</td><td>かご＋人の420kgに近い数（半径を考えていない）。これも180kgを大きくこえて、止められない。</td></tr>
+</table>
+<div class="memo"><b class="t">ここに注意</b>　209kgにとびつかないこと。問題文の「2階で人が降りたとき…静止させることができなくなります」が、<b>上のかぎり</b>を決める合図だよ。いちばん軽い場面（空のかご）で式を立てよう。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">2 問1</span> 液体が気体になること <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">蒸発。凝縮＝気体→液体、融解＝固体→液体、凝固＝液体→固体、昇華＝固体→気体（気体→固体も昇華）。矢印の向きと名前を図1の三角形で結びつけて覚える。</div>
+<section class="card sg">
+  <h2><span class="qid">2 問1</span> 液体が気体になることの名前 <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：ア</div>
+<h3 class="sel">選択肢を1つずつ見ると（状態変化の名前）</h3>
+<table><tr><th style="width:7%"></th><th style="width:20%">名前</th><th style="width:28%">変化の向き</th><th style="width:45%">身近な例</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ア　蒸発</b></td><td><b>液体 → 気体</b></td><td>洗たく物がかわく</td></tr>
+<tr><td class="c ng">×</td><td>イ　凝縮</td><td>気体 → 液体</td><td>冷たいコップの外側に水てきがつく</td></tr>
+<tr><td class="c ng">×</td><td>ウ　融解</td><td>固体 → 液体</td><td>氷がとけて水になる</td></tr>
+<tr><td class="c ng">×</td><td>エ　凝固</td><td>液体 → 固体</td><td>水がこおって氷になる</td></tr>
+<tr><td class="c ng">×</td><td>オ　昇華</td><td>固体 → 気体（気体 → 固体も）</td><td>ドライアイスが小さくなっていく</td></tr></table>
+<div class="memo know"><b class="t">覚え方</b>　図1の三角形の矢印6本に、名前を書きこんで覚えよう。「凝」のつく2つ（凝縮・凝固）は、どちらも<b>粒が集まる向き</b>（気体→液体、液体→固体）だよ。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">2 問2</span> 液体が気体になるときの重さと体積 <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">状態が変わっても粒の数は変わらないので重さは変わらない。気体になると粒の間が大きく広がるので体積は大きくなる。重さ「変わらない」・体積「大きくなる」の組み合わせ。</div>
+<section class="card sg">
+  <h2><span class="qid">2 問2</span> 気体になるときの重さと体積 <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：エ</div>
+<ul class="pt"><li><b>重さ</b>：状態が変わっても、粒の数は変わらない。　→　<b>変わらない</b></li><li><b>体積</b>：気体になると、粒と粒の間が大きく広がる。　→　<b>大きくなる</b></li></ul>
+<h3 class="sel">組み合わせを1つずつ見ると</h3>
+<table><tr><th style="width:7%"></th><th style="width:31%">重さ・体積</th><th style="width:62%">どこがちがうか</th></tr>
+<tr><td class="c ng">×</td><td>ア　重くなる・大きくなる</td><td>重さがちがう。正しくは重さは変わらない。</td></tr>
+<tr><td class="c ng">×</td><td>イ　重くなる・変わらない</td><td>重さも体積もちがう。正しくは重さは変わらない、体積は大きくなる。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　重くなる・小さくなる</td><td>重さも体積もちがう。正しくは重さは変わらない、体積は大きくなる。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>エ　変わらない・大きくなる</b></td><td>重さも体積も合っている。</td></tr>
+<tr><td class="c ng">×</td><td>オ　変わらない・変わらない</td><td>体積がちがう。正しくは体積は大きくなる。</td></tr>
+<tr><td class="c ng">×</td><td>カ　変わらない・小さくなる</td><td>体積がちがう。正しくは体積は大きくなる。</td></tr>
+<tr><td class="c ng">×</td><td>キ　軽くなる・大きくなる</td><td>重さがちがう。正しくは重さは変わらない。</td></tr>
+<tr><td class="c ng">×</td><td>ク　軽くなる・変わらない</td><td>重さも体積もちがう。正しくは重さは変わらない、体積は大きくなる。</td></tr>
+<tr><td class="c ng">×</td><td>ケ　軽くなる・小さくなる</td><td>重さも体積もちがう。正しくは重さは変わらない、体積は大きくなる。</td></tr>
+</table>
+<div class="memo"><b class="t">ここに注意</b>　気体は目に見えないので「軽くなった」と思いやすいね。にげないように閉じこめて量れば、重さは同じだよ。</div>
+<div class="memo know"><b class="t">つながる知識</b>　水が水蒸気になると、体積は約1700倍になるよ。重さが同じで体積が大きいから、同じ体積あたりの重さは、気体のほうがずっと軽い。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 問3</span> 三態についてまちがっているもの <span class="type">A・2点｜正誤選択</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】設問の「<b>まちがっているもの</b>」に丸。ウの「<b>沸点に達しない限り</b>」に丸 → 沸点より低くても起こる蒸発を思い出せば、ウが誤りと決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>沸騰は沸点で液体の中からも気体になること。蒸発は沸点より低い温度でも表面から気体になること（洗たく物がかわく）。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>ア：氷は水より同じ体積あたり軽い → 浮く。○。イ：ドライアイスは常温で気体になり体積がふくらむ → 密閉容器は破裂のおそれ。○。</li>
-    <li>エ：ロウはふつうの物質と同じく、固体になると体積が小さくなる（水が例外）。○。</li>
-    <li>ウ：<b>沸点に達しなくても蒸発</b>する → ×。これが答え。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 問3</span> 三態の文でまちがっているもの <span class="type">A・2点｜正誤選択</span></h2>
   <div class="ans">答え：ウ</div>
+<h3>蒸発と沸騰のちがい</h3>
+<table><tr><th style="width:16%"></th><th style="width:42%">起こる温度</th><th style="width:42%">気体になる場所</th></tr>
+<tr class="hit"><td><b>蒸発</b></td><td><b>沸点より低くても</b>起こる</td><td>液体の表面から</td></tr>
+<tr><td>沸騰</td><td>沸点になったとき</td><td>液体の中からも（泡が出る）</td></tr></table>
+<h3 class="sel">選択肢を1つずつ見ると（まちがっているもの＝×をさがす）</h3>
+<table><tr><th style="width:7%"></th><th style="width:36%">選択肢</th><th style="width:57%">なぜ○か・どこがちがうか</th></tr>
+<tr><td class="c ok">○</td><td>ア　氷は同じ体積あたり水より軽いので、水に浮く</td><td>水は、こおると体積が大きくなる。重さは同じなので、同じ体積あたりでは氷のほうが軽い。</td></tr>
+<tr><td class="c ok">○</td><td>イ　ドライアイスを密閉して常温で置くと破裂の恐れ</td><td>ドライアイスは、固体からすぐ気体（二酸化炭素）になる。体積がとても大きくなって、容器を中からおすよ。</td></tr>
+<tr class="hit"><td class="c ng">×</td><td><b>ウ　液体は沸点に達しない限り、気体に変化しない</b></td><td>沸点より低くても、表面から<b>蒸発</b>する。正しくは「沸点に達しなくても気体になる」。</td></tr>
+<tr><td class="c ok">○</td><td>エ　ロウは液体から固体になると体積が小さくなる</td><td>ふつうの物質は、固体になると体積が小さくなる。大きくなる水のほうが例外だよ。</td></tr>
+</table>
+<div class="memo"><b class="t">ここに注意</b>　「〜しない限り」「〜ことはない」のように言い切る文は、例外がないかを考えよう。水たまりや洗たく物は、100℃にならなくてもかわくね。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 問4</span> 液体窒素にドライアイスを入れたときの泡と白い煙 <span class="type">B・2点｜状態変化の温度</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>−80℃のドライアイス</b>」と「<b>液体窒素の沸点は−196℃</b>」。温度を数直線に並べて書く → 温められるのは窒素の方なので、泡は窒素と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>気体は目に見えない。白い煙に見えるのは、空気中の水蒸気が冷やされてできた細かい氷や水のつぶ。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>−80℃のドライアイスは、−196℃の液体窒素より<b>ずっと温かい</b>。液体窒素がドライアイスに温められて沸騰する → ①の大きな泡は窒素。ドライアイスはむしろ冷やされる側。</li>
-    <li>②の白い煙：見えている時点で気体ではない。液面付近の冷たい空気で、空気中の<b>水蒸気が冷やされた水（氷）のつぶ</b> → 水。</li>
-    <li>①窒素・②水の組み合わせ → オ。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 問4</span> 液体窒素の泡と白い煙の正体 <span class="type">B・2点｜状態変化の温度</span></h2>
   <div class="ans">答え：オ</div>
+<h3>温度の高い順にならべると</h3>
+<table><tr><th style="width:30%">もの</th><th style="width:22%">温度</th><th style="width:48%">この実験での役</th></tr>
+<tr><td>実験室の空気</td><td>いちばん高い</td><td>水蒸気をふくんでいる</td></tr>
+<tr><td>ドライアイス</td><td>－80℃</td><td>液体窒素より<b>ずっと温かい</b>　→　温める側</td></tr>
+<tr class="hit"><td>液体窒素</td><td>－196℃（沸点）</td><td>温められて<b>沸騰する</b>側</td></tr></table>
+<h3 class="sel">①・②の候補を1つずつ見ると</h3>
+<table><tr><th style="width:7%"></th><th style="width:25%">候補</th><th style="width:68%">なぜ○か・どこがちがうか</th></tr>
+<tr><td class="c ng">×</td><td>①　二酸化炭素</td><td>ドライアイスは、－196℃の液体の中では冷やされる側。気体にはならないよ。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>①　窒素</b></td><td>液体窒素が、温かいドライアイスに温められて沸騰した。泡は<b>気体の窒素</b>。</td></tr>
+<tr><td class="c ng">×</td><td>②　二酸化炭素・窒素</td><td>どちらも気体のときは<b>目に見えない</b>。白く見えるはずがない。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>②　水</b></td><td>空気中の水蒸気が、液面の近くで冷やされてできた<b>氷や水の小さな粒</b>。</td></tr></table>
+<p>①窒素・②水の組み合わせは <b>オ</b>。</p>
+<div class="memo"><b class="t">ここに注意</b>　「ドライアイス＝二酸化炭素の気体が出る」と決めつけないこと。－80℃は冷たく見えても、－196℃とくらべると116℃も高い。<b>どちらが温められる側か</b>を、数字でくらべよう。</div>
+<div class="memo know"><b class="t">つながる知識</b>　ドライアイスを水に入れたときの白い煙も、二酸化炭素ではなく<b>水や氷の粒</b>。湯気が白く見えるのと同じで、「白く見えるものは気体ではない」と覚えよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 問5</span> 圧力で沸点・融点が変わって起きる現象 <span class="type">B・2点｜正誤選択（すべて）</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】設問の「<b>沸点や融点が変化したことで</b>」「<b>すべて</b>」に丸。各選択肢を「圧力が変わったか」「沸点・融点が変わったか」の2つで○×する → 両方○のものだけ残る。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>気圧が低いと沸点は下がる（標高の高い山では100℃より低い温度で沸騰する）。氷は強く押されると、0℃より低い温度でもとけやすくなる。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>ア：標高が高い→気圧が低い→<b>沸点が下がる</b>→低い温度で沸騰して米に芯が残る。○。ウ：刃の下の氷は大きな圧力を受け、融点が下がってとけやすくなる。○。</li>
-    <li>イ：袋がふくらむのは外の気圧が下がったからで、沸点・融点の話ではない。×。</li>
-    <li>エ：水は100℃以上にならず、紙が燃える温度まで上がらないから。×。オ：油で空気とふれなくなり蒸発しないだけ。×。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 問5</span> 圧力で沸点・融点が変わる現象 <span class="type">B・2点｜正誤選択（すべて）</span></h2>
   <div class="ans">答え：ア・ウ</div>
+<h3>圧力と、沸点・融点</h3>
+<table><tr><th style="width:36%">場面</th><th style="width:24%">圧力</th><th style="width:40%">変わるもの</th></tr>
+<tr><td>圧力鍋の中</td><td>高い</td><td>水の沸点が<b>上がる</b>（120℃近く）</td></tr>
+<tr class="hit"><td>標高の高い所</td><td>気圧が低い</td><td>水の沸点が<b>下がる</b>（100℃より低い温度で沸騰）</td></tr>
+<tr class="hit"><td>スケート靴の刃の下の氷</td><td>高い</td><td>氷の融点が<b>下がる</b>（0℃より低くてもとける）</td></tr></table>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:7%"></th><th style="width:36%">選択肢</th><th style="width:57%">なぜ○か・どこがちがうか</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ア　標高の高い所で土鍋で米を炊くと芯が残る</b></td><td>気圧が低い → 沸点が下がる → 低い温度で沸騰して、それ以上温度が上がらない。</td></tr>
+<tr><td class="c ng">×</td><td>イ　標高の高い所でスナック菓子の袋が膨らむ</td><td>外の気圧が下がって、中の空気が袋をおし広げただけ。沸点・融点の話ではないよ。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ウ　スケート靴の刃の下の氷がとけやすくなる</b></td><td>細い刃に体重がかかって、氷が大きな圧力を受ける → 融点が下がる。</td></tr>
+<tr><td class="c ng">×</td><td>エ　紙の鍋で水を熱しても紙が燃えない</td><td>水があるあいだは100℃より上がらない。紙が燃え始める温度より低いままだから。圧力は変えていない。</td></tr>
+<tr><td class="c ng">×</td><td>オ　水面を食用油でおおうと水蒸気になるのを防げる</td><td>油で水面が空気とふれなくなり、蒸発できないだけ。圧力は変えていない。</td></tr>
+</table>
+<div class="memo"><b class="t">ここに注意</b>　「すべて選び」の問は、1つずつ「<b>圧力が変わったか</b>」「<b>沸点・融点が変わったか</b>」の2つを確かめよう。イは圧力は変わっているけれど、沸点・融点は関係ない。両方そろうのはアとウだけだよ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">2 問6</span> アルコール水を加熱したときのグラフ <span class="type">A・2点｜グラフの選択</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品は「<b>エタノールの沸点は78℃</b>」と、水の沸点100℃。グラフの正体は「アルコール水の温度・時間」。78℃あたりでゆるやかになり、最後は100℃で平らになるものを選ぶ。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>混ざった液体は、純粋な液体のようにぴたりと温度が止まらない。沸点の低いエタノールが多く出る間は78℃付近でゆるやかに上がり、エタノールが減ると水の100℃に近づく。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>ア：最後が78℃で止まり、100℃まで上がらない → ×。イ：一定温度で止まりっぱなし。純粋な液体の形 → ×。</li>
-    <li>エ：ゆるやかな所が80℃の目もりよりはっきり上にあり、78℃と合わない → ×。</li>
-    <li>ウ：<b>78℃付近でゆるやか</b>になり、そのあと100℃で平ら → ○。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">2 問6</span> アルコール水を熱したグラフ <span class="type">A・2点｜グラフの選択</span></h2>
   <div class="ans">答え：ウ</div>
+<ul class="pt"><li>純粋な液体（水だけ・エタノールだけ）：沸点で温度が<b>ぴたりと止まり</b>、平らになる。</li><li>まざった液体（アルコール水）：沸点の低い<b>エタノールが先に多く出る</b>。その間は78℃の近くで<b>ゆるやかに上がる</b>。エタノールがへると、水の沸点100℃で平らになる。</li></ul>
+<h3 class="sel">グラフを1つずつ見ると</h3>
+<table><tr><th style="width:7%"></th><th style="width:38%">グラフの形</th><th style="width:55%">なぜ○か・どこがちがうか</th></tr>
+<tr><td class="c ng">×</td><td>ア　60℃あたりで一度ゆるやか。最後は80℃の線のすぐ下で平ら</td><td>水がのこっているのに、100℃まで上がっていない。ゆるやかになる温度も78℃と合わない。</td></tr>
+<tr><td class="c ng">×</td><td>イ　80℃と90℃の間で平らのまま</td><td>1つの温度で止まるのは、純粋な液体の形。温度も78℃・100℃のどちらでもない。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ウ　80℃の線のすぐ下でゆるやか。最後は100℃で平ら</b></td><td><b>78℃の近く</b>でゆるやかになり、そのあと水の沸点<b>100℃</b>で平らになる。</td></tr>
+<tr><td class="c ng">×</td><td>エ　80℃と90℃の間でゆるやか。最後は100℃で平ら</td><td>ゆるやかになる所が80℃の線よりはっきり上。78℃と合わない。</td></tr></table>
+<div class="memo know"><b class="t">つながる知識</b>　ゆるやかな所で出てきた気体を冷やすと、<b>エタノールを多くふくむ液体</b>が試験管に集まる。沸点のちがいで分けるこの方法が<b>蒸留</b>だよ。フラスコに沸騰石を入れるのは、急に沸騰してふき出すのを防ぐため。</div>
 </section>
 
-<section class="card">
+<section class="card sg">
   <h2><span class="qid">2 問7</span> 食塩水の凍り方と関連しない現象 <span class="type">B・2点｜正誤選択（すべて）</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品は図3の「<b>食塩水は−0.5℃</b>」で凍り始めることと、設問の「<b>まちがっているもの</b>」。結果を「溶けているものがあると凍る温度が下がる・濃いほど下がる」と1行で書く → それで説明できない選択肢を選ぶ。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>水は4℃のとき同じ体積あたりいちばん重い。だから冷えた湖では0℃に近い水が上に集まり、表面から凍る。これは溶けているものとは関係ない。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>ア：海水は塩が溶けている → 0℃より低くないと凍らない → 結果と関連する（正しい）。</li>
-    <li>ウ：濃いところほど低い温度でとける → 凍らせたスポーツドリンクは濃い部分から先にとけ出す → 関連する（正しい）。</li>
-    <li>イ：<b>4℃で水がいちばん重い</b>ことの話 → 関連しない。エ：酸素と窒素の<b>沸点のちがい</b>で分ける話 → 関連しない。イとエが答え。</li>
-  </ol>
   <div class="ans">答え：イ・エ</div>
+<h3>図3の実験からわかること</h3>
+<ul class="pt"><li>水は0℃、食塩水は－0.5℃で凍り始めた。　→　ものが溶けていると、<b>凍り始める温度が下がる</b>。</li><li>食塩水は、凍りながら温度が下がり続けた。　→　先に水の部分が凍って、のこりの食塩水が<b>濃くなる</b>。濃いほど、凍る温度はもっと下がる。</li></ul>
+<h3 class="sel">選択肢を1つずつ見ると（まちがっているもの＝×をさがす）</h3>
+<table><tr><th style="width:7%"></th><th style="width:36%">選択肢</th><th style="width:57%">実験と関連するか</th></tr>
+<tr><td class="c ok">○</td><td>ア　海水は水より凍りにくい</td><td>海水には食塩などが溶けている。0℃より低くならないと凍らない。実験と同じしくみ。</td></tr>
+<tr class="hit"><td class="c ng">×</td><td><b>イ　湖の水は表面から凍り始める</b></td><td>水は<b>約4℃のとき、同じ体積あたりいちばん重い</b>。それより冷たい水は軽くて上に集まるから。溶けているものとは関係ない。</td></tr>
+<tr><td class="c ok">○</td><td>ウ　凍らせたスポーツドリンクのとけ始めは味が濃い</td><td>濃い所ほど低い温度でとける。だから<b>濃い部分が先にとけ出す</b>。実験と同じしくみ。</td></tr>
+<tr class="hit"><td class="c ng">×</td><td><b>エ　空気を液体にして、温度の差で窒素を取り出す</b></td><td>酸素と窒素の<b>沸点のちがい</b>で分ける話（問6の蒸留と同じ考え方）。溶けて凍る温度が下がる話ではない。</td></tr>
+</table>
+<div class="memo"><b class="t">ここに注意</b>　イもエも、文の中身は<b>正しい事実</b>だよ。聞かれているのは「この実験の結果と関連するか」。事実として正しいかどうかで選ぶと、答えが1つも見つからなくなるよ。「すべて選び」なので、2つとも書こう。</div>
 </section>
 
 <section class="card card-summary">
@@ -243,140 +275,188 @@
   <p>取り方：<b>知識の問1〜4（大問3）と大問4の問1・問2・問4を先に確実に</b>。大問3の問5・問7は長い文章でも、表とグラフ・本文の行動を1つずつ拾えば決まるので、時間が残れば手を付ける。</p>
 </section>
 
-<section class="card card-fact">
+<section class="card sg">
   <h2><span class="qid">3 問1</span> 昆虫の説明でまちがっているもの <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">ウ。昆虫のはねは、多くの場合、胸から<b>2対4枚</b>生えている（東京学参の解説）。「3対」なのはあし（6本）のほう。ア（頭・胸・腹）、イ（あし3対6本が胸から）、エ（バッタ・カマキリは卵、ハチ・アリ・テントウムシは成虫で冬越し）は正しい。</div>
   <div class="ans">答え：ウ</div>
+  <h3>昆虫のからだのつくり</h3>
+  <table><tr><th style="width:22%">つくり</th><th style="width:28%">数</th><th style="width:50%">どこにあるか</th></tr>
+  <tr><td>からだ</td><td>頭・胸・腹の3つ</td><td>頭に目・口・しょっ角がある</td></tr>
+  <tr><td>あし</td><td>3対6本</td><td>ぜんぶ<b>胸</b>から</td></tr>
+  <tr class="hit"><td>はね</td><td><b>2対4枚</b>（多くの場合）</td><td>ぜんぶ<b>胸</b>から</td></tr></table>
+  <h3 class="sel">選択肢を1つずつ見ると（まちがっているもの＝×をさがす）</h3>
+  <table><tr><th style="width:7%"></th><th style="width:38%">選択肢</th><th style="width:55%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ok">○</td><td>ア　からだは頭・胸・腹の3つ</td><td>昆虫の決まりだよ。クモは頭胸部と腹の2つなので昆虫ではないよ。</td></tr>
+  <tr><td class="c ok">○</td><td>イ　3対6本のあしが胸から</td><td>あしは6本とも胸についているよ。</td></tr>
+  <tr class="hit"><td class="c ng">×</td><td><b>ウ　多くの場合、3対6枚のはねが胸から</b></td><td>「3対6枚」がちがう。正しくは<b>2対4枚</b>だよ。3対なのはあしのほう。</td></tr>
+  <tr><td class="c ok">○</td><td>エ　バッタ・カマキリは卵で、ハチ・アリ・テントウムシは成虫で冬越し</td><td>バッタは土の中、カマキリはあわのようなかたまりの中の卵で冬をこすよ。テントウムシは成虫が落ち葉の下などに集まってこすよ。</td></tr></table>
+  <div class="memo know"><b class="t">つながる知識</b>　「多くの場合」と書いてあるのは、はねが2枚のなかま（ハエ・カ・アブ）や、はねのないもの（はたらきアリ）もいるからだよ。冬越しは、幼虫＝カブトムシ・セミ、さなぎ＝アゲハチョウ・モンシロチョウもいっしょに覚えよう。</div>
 </section>
 
-<section class="card card-fact">
+<section class="card sg">
   <h2><span class="qid">3 問2</span> 幼虫と成虫で食べるものが同じ昆虫 <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">イ。テントウムシは<b>幼虫も成虫もアブラムシ</b>を食べる（東京学参の解説）。ほかは幼虫と成虫で食べ物が変わる。カブトムシは幼虫が腐葉土・成虫が樹液、アゲハチョウは幼虫がミカンなどの葉・成虫が花のみつ、モンシロチョウは幼虫がキャベツなどの葉・成虫が花のみつ。</div>
   <div class="ans">答え：イ</div>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:21%">昆虫</th><th style="width:36%">幼虫が食べるもの</th><th style="width:36%">成虫が食べるもの</th></tr>
+  <tr><td class="c ng">×</td><td>ア　カブトムシ</td><td>腐葉土（くさった落ち葉）</td><td>木のしる（樹液）</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>イ　テントウムシ</b></td><td><b>アブラムシ</b></td><td><b>アブラムシ</b></td></tr>
+  <tr><td class="c ng">×</td><td>ウ　カ</td><td>水の中の小さな生き物や、くさった葉のくず（幼虫はボウフラ）</td><td>花のみつや草のしる（メスは卵を産むために血もすう）</td></tr>
+  <tr><td class="c ng">×</td><td>エ　アゲハチョウ</td><td>ミカン・サンショウなどの葉</td><td>花のみつ</td></tr>
+  <tr><td class="c ng">×</td><td>オ　モンシロチョウ</td><td>キャベツ・アブラナなどの葉</td><td>花のみつ</td></tr></table>
+  <div class="memo know"><b class="t">覚え方</b>　さなぎになる昆虫（完全変態）は、幼虫と成虫でからだの形も食べ物も変わるものが多いよ。テントウムシ（ナナホシテントウなど）は完全変態なのに<b>食べ物が同じ</b>なので、よく問われるよ。さなぎにならないバッタ・カマキリ・セミも、幼虫と成虫で同じものを食べるよ。</div>
 </section>
 
-<section class="card card-fact">
+<section class="card sg">
   <h2><span class="qid">3 問3</span> セミの口の形 <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">イ。セミは木の汁を吸うので、<b>まっすぐな針のような「さして吸う口」</b>（東京学参の解説）。ウのくるりと巻いた口はチョウ・ガの「吸う口」、エの左右に開くあごはバッタなどの「かむ口」。</div>
   <div class="ans">答え：イ</div>
+  <p>昆虫の口は、食べ物に合った形をしているよ。セミは木のみきにさして、木のしるをすうね。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:33%">図の口の形</th><th style="width:60%">どんな口か・どの昆虫か</th></tr>
+  <tr><td class="c ng">×</td><td>ア　先がブラシのように広がった短い口</td><td><b>なめる口</b>。ハエのなかま。えさの表面をなめ取るよ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>イ　まっすぐな針のような口</b></td><td><b>さしてすう口</b>。セミのほか、カメムシ・アブラムシ・カも同じ形だよ。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　くるりとまいた長い管</td><td><b>すう口</b>。チョウ・ガ。花のみつをすうときだけのばすよ。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　左右に開く大きなあご</td><td><b>かむ口</b>。バッタ・カマキリ・トンボなど。葉やえものをかみ切るよ。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　イとウはどちらも「すう」口だよ。かたい木のみきに<b>さす</b>から、セミはまっすぐでかたい針の形。まいた管（ウ）では、みきにささらないね。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">3 問4</span> アゲハチョウの幼虫の胸 <span class="type">A・2点｜図の読み取り</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品は聞かれ方「<b>胸の部分</b>」。4つの図で、からだの前のほうの<b>先がとがった3対のあし</b>に丸をつける → そのあしがついた節を塗った図を選ぶ。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>昆虫のあし（6本）は胸から出る。幼虫も同じで、胸には先のとがった<b>3対のあし（胸脚）</b>がある。後ろの丸い短いあしは腹についた「いぼ足（腹脚）」。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>東京学参の解説どおり、胸＝<b>3対のあしのようなつくりがついている部分</b>。</li>
-    <li>ウは左はしの、とがったあし3対がある部分を塗っている。ア・イはそれより後ろの部分だけ、エはとがったあしの部分から後ろの部分まで広く塗っている。</li>
-    <li>落としやすい所：目のような模様のある大きくふくらんだ所を頭と思いこまない。あしの形で決める。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">3 問4</span> アゲハチョウの幼虫の胸はどこ？ <span class="type">A・2点｜図の読み取り</span></h2>
   <div class="ans">答え：ウ</div>
+  <h3>幼虫の2種類のあし</h3>
+  <table><tr><th style="width:24%">あし</th><th style="width:30%">形・数</th><th style="width:46%">ついている所</th></tr>
+  <tr class="hit"><td>胸のあし（胸脚）</td><td>先がとがっている・<b>3対</b></td><td><b>胸</b>（からだの前のほう）。成虫の6本のあしになる</td></tr>
+  <tr><td>いぼ足（腹脚）</td><td>丸くて短い</td><td>腹（からだの後ろのほう）。成虫になるとなくなる</td></tr></table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:40%">ぬってある所</th><th style="width:53%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　目玉もようのすぐ後ろの、せまい所</td><td>とがったあしより後ろの所。ここは腹だよ。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　目玉もようの後ろから、いぼ足のある所まで</td><td>ここも腹だよ。とがったあしの所がぬられていない。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ウ　頭のすぐ後ろから、目玉もようの所まで</b></td><td><b>とがったあし3対</b>がついている所だけをぬっているね。ここが胸だよ。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　頭のすぐ後ろから、いぼ足のある所まで</td><td>胸に加えて、その後ろの腹までぬっている。広すぎるよ。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　目玉のようなもようのある、大きくふくらんだ所を「頭」と思いこまないこと。あれはもようで、本当の頭は前のはしの小さな所だよ。胸は<b>あしの形</b>で決めよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">3 問5</span> シロオビアゲハの擬態型と非擬態型 <span class="type">B・2点｜実験の考察</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【まざり型→資料問題】(あ)は表の「<b>交尾した個体数</b>」、(い)は図1・図2の「<b>④シロオビアゲハを食べた</b>」の点を見る。どちらも非擬態型が多い → (う)は両方の長所・短所を比べて決める。手を付ける目安は、表とグラフの数が読めたら。</div>
-  <h3>📚 前提知識（あれば答え合わせに使う）</h3>
-  <ul><li>生き残りやすさ（食べられにくい）と、子を残しやすさ（交尾しやすい）は別の力。片方だけ有利なら、もう一方の型も消えずに残ることがある。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>(あ) 表: 交尾した個体数は擬態型1匹・非擬態型10匹。求愛された回数も12回と82回。観察個体数がちがう（14匹と24匹）ので割って確かめても、1÷14は約0.07、10÷24は約0.42 → <b>非擬態型</b>のほうが交尾しやすい。</li>
-    <li>(い) グラフ: ②〜④の点は、擬態型（図1）が4羽→1羽→0羽、非擬態型（図2）が6羽→6羽→5羽。7羽中5羽に食べられた<b>非擬態型</b>のほうがねらわれやすい。</li>
-    <li>(う) 非擬態型は食べられやすいが子孫を残しやすく、擬態型は食べられにくいが交尾しにくい。どちらかだけになるとは言えないので「<b>擬態型も非擬態型も生き残る</b>」（東京学参の解説）。</li>
-    <li>(あ)非擬態型・(い)非擬態型・(う)両方生き残る の組み合わせはシ。</li>
-  </ol>
+<section class="card sg">
+  <h2><span class="qid">3 問5</span> 擬態型と非擬態型の有利・不利 <span class="type">B・2点｜実験の考察</span></h2>
   <div class="ans">答え：シ</div>
+  <h3>実験の結果から読み取れること</h3>
+  <table><tr><th style="width:9%">空らん</th><th style="width:27%">見る所</th><th style="width:44%">読み取れること</th><th style="width:20%">入る言葉</th></tr>
+  <tr><td>(あ)</td><td>実験2の表「交尾した個体数」</td><td>擬態型は14匹のうち1匹、非擬態型は24匹のうち10匹。求愛された回数も12回と82回。</td><td><b>非擬態型</b></td></tr>
+  <tr><td>(い)</td><td>実験1の図1・図2の②〜④</td><td>擬態型を見た鳥は 4羽→1羽→0羽。非擬態型を見た鳥は 6羽→6羽→5羽。7羽のうち5羽が食べた。</td><td><b>非擬態型</b></td></tr></table>
+  <h3 class="sel">(う)の3つの文を見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:33%">(う)に入る文</th><th style="width:60%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>擬態型のみの集団に変化していく（ア〜エ）</td><td>擬態型は食べられにくいけれど、交尾しにくい。子を残しにくいので、擬態型だけにはならないよ。</td></tr>
+  <tr><td class="c ng">×</td><td>非擬態型のみの集団に変化していく（オ〜ク）</td><td>非擬態型は子を残しやすいけれど、鳥に食べられやすい。非擬態型だけにもならないよ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>擬態型も非擬態型も生き残る（ケ〜シ）</b></td><td>どちらにも有利な点と不利な点が1つずつある。だから、<b>どちらも消えずに残る</b>よ。</td></tr></table>
+  <p>(あ)非擬態型・(い)非擬態型・(う)どちらも生き残る の組み合わせは、ケ〜シのうちの<b>シ</b>だよ。</p>
+  <div class="memo"><b class="t">ここに注意</b>　実験2は、観察した数が14匹と24匹でちがうよ。割合でくらべても、<span class="eq">1 ÷ 14 ＝ 約0.07</span>、<span class="eq">10 ÷ 24 ＝ 約0.42</span> で、非擬態型のほうが交尾しやすいね。(あ)と(い)が同じ言葉になっても、あわてて変えないこと。</div>
+  <div class="memo know"><b class="t">つながる知識</b>　「生き残りやすさ（食べられにくい）」と「子の残しやすさ（交尾しやすい）」は別の力だよ。片方ずつ有利なら、2つの型がいっしょに残るんだ。</div>
 </section>
 
-<section class="card">
+<section class="card sg">
   <h2><span class="qid">3 問6</span> 擬態型が増えた理由 <span class="type">A・2点｜理由の選択</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】部品は本文の「<b>毒をもっているベニモンアゲハは</b>…<b>鳥に捕食されにくい</b>」に丸。図3で擬態型の割合が右上がり → 増えた理由は「襲われにくさ」と決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>擬態の効果は、本文の最初にあるとおり「天敵に食べられないようにする」こと。エサや卵の数を増やすはたらきではない。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>ベニモンアゲハが来ると、鳥はその模様を「毒がある」と覚えて避ける。似た模様の<b>擬態型も天敵に襲われにくく</b>なり、生き残って子を残しやすい（東京学参の解説）。</li>
-    <li>ア（エサの量）・イ（縄張り）・ウ（卵の数）は、本文にも図3にも手がかりがない。</li>
-    <li>落としやすい所：「増えた」から卵の数（ウ）に飛びつかない。擬態が変えるのは食べられる数のほう。</li>
-  </ol>
   <div class="ans">答え：エ</div>
+  <ul class="pt"><li>本文：毒をもつベニモンアゲハは、<b>鳥に食べられにくい</b>。</li><li>鳥は「赤いもよう＝毒がある」と覚えてさける → もようの似た<b>擬態型もおそわれにくい</b> → 生き残って子を残す → 図3のように擬態型の割合が上がる。</li></ul>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:36%">選択肢</th><th style="width:57%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　1個体あたりのエサの量が増える</td><td>もようが似ても、食べる花のみつの量は変わらないよ。本文にも図3にも手がかりがない。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　縄張りが広がる</td><td>縄張りの話は本文に出てこないよ。擬態は、すむ場所を広げるはたらきではない。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　1個体あたりが産む卵の数が増える</td><td>卵の数は変わらないよ。正しくは、産まれたあと<b>食べられずに残る数</b>が増える。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>エ　天敵からおそわれにくくなる</b></td><td>本文の最初にある擬態の効果「天敵に食べられないようにする」そのものだよ。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　「増えた」と聞いて卵の数（ウ）に飛びつかないこと。擬態が変えるのは、<b>食べられる数</b>のほうだよ。モデルになる毒のあるチョウがいない所では、鳥が赤いもようをさけないので、擬態しても得をしないんだ。</div>
 </section>
 
-<section class="card">
+<section class="card sg">
   <h2><span class="qid">3 問7</span> アリがハチを攻撃しない理由 <span class="type">B・2点｜本文からの推理</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【素材文】部品はハチの行動「<b>触角でアリの頭部に触れ、自分の触角をなめ</b>」「<b>自分の体をなめ始めます</b>」に丸。アリのにおいを自分の体にぬっている → 仲間と思わせる、と決まる。</div>
-  <h3>📚 前提知識（あれば答え合わせに使う）</h3>
-  <ul><li>アリは体のにおい（体の表面の成分）で、仲間かどうかを見分けている。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>触角でアリの頭部にふれてなめる → ハチの口にアリの頭部の成分がつく。そのあと自分の体をなめる → その成分を<b>自分の体にぬりつける</b>。</li>
-    <li>だからアリには、ハチが<b>アリのなかま</b>と認識される（東京学参の解説）。答えはウ。</li>
-    <li>イは「アブラムシと認識」だが、ハチがぬったのはアリの頭部の成分なので合わない。ア・エは、そのあとアリがエサまで与えていることと合わない。</li>
-  </ol>
   <div class="ans">答え：ウ</div>
+  <h3>ハチがしたことを順に追うと</h3>
+  <ol class="st"><li>動かなくなったアリの頭部に、しょっ角でふれる → しょっ角にアリの頭部の成分がつく。</li><li>自分のしょっ角をなめる → その成分が口にうつる。</li><li>自分の体をなめる → アリの成分を<b>自分の体にぬりつける</b>。これを30分ほどくり返す。</li><li>アリには、ハチが<b>同じ仲間のアリ</b>に感じられる → 攻撃せず、エサまであたえる。</li></ol>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:38%">選択肢</th><th style="width:55%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　にげられないハチはいつでも攻撃できると認識した</td><td>後回しにしているだけなら、自分のエサをあたえて世話をすることはないよ。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　ハチをアブラムシと認識した</td><td>ハチが体にぬったのは<b>アリ</b>の頭部の成分だよ。アブラムシにはふれていない。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ウ　ハチを同じ仲間のアリと認識した</b></td><td>アリの成分を体じゅうにぬったから。エサをあたえるのも、仲間どうしですることだね。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　アブラムシを守るリスクのほうが大きくなったと認識した</td><td>ハチは羽を落としてにげられないので、むしろ追いはらいやすい。エサをあたえることとも合わないよ。</td></tr></table>
+  <div class="memo know"><b class="t">つながる知識</b>　アリは、体の表面のにおい（成分）で仲間かどうかを見分けているよ。知らなくても、「アリの頭部にふれる → なめる → 自分の体をなめる」という本文の行動を順に追えば決まるよ。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">4 問1</span> カルデラとは <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">カ。大量のマグマがふき出した噴火のあと、<b>中央部が落ちこんでできたくぼ地</b>（東京学参の解説）。ほかの選択肢は、アが火山砕屑丘、イが三角州、ウが溶岩台地、エが溶岩ドーム、オが扇状地、キが海岸段丘の説明。</div>
+<section class="card sg">
+  <h2><span class="qid">4 問1</span> カルデラとはどんな地形？ <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：カ</div>
+  <p class="def"><b>カルデラ</b>＝大きな噴火で地下のマグマが大量にふき出したあと、火山の中央部が落ちこんでできた大きなくぼ地。</p>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:46%">選択肢</th><th style="width:47%">何の説明か</th></tr>
+  <tr><td class="c ng">×</td><td>ア　火山灰などの噴出物が周囲に積もってできたくぼ地</td><td>火口のまわりに噴出物が積もった丘（火さい丘）。積もってできたもので、落ちこんだのではないよ。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　土砂が積もってできた三角形の低地</td><td><b>三角州</b>。川が海や湖に出る所にできるよ。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　流れ出た溶岩が固まってできた平らな台地</td><td><b>溶岩台地</b>。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　ねばりけの大きな溶岩からなる、急な斜面の丘</td><td><b>溶岩ドーム</b>。昭和新山など。</td></tr>
+  <tr><td class="c ng">×</td><td>オ　れきや土砂が積もってできた扇形のくぼ地</td><td>扇形で、れきや土砂が積もるのは<b>扇状地</b>。川が山から平地に出る所にできるよ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>カ　噴火後に中央部が落ちこんでできたくぼ地</b></td><td><b>カルデラ</b>。「落ちこんで」が決め手だよ。</td></tr>
+  <tr><td class="c ng">×</td><td>キ　がけのある海岸沿いの階段状の地形</td><td><b>海岸段丘</b>。土地が持ち上がってできるよ。</td></tr></table>
+  <div class="memo know"><b class="t">つながる知識</b>　カルデラに水がたまるとカルデラ湖になるよ（洞爺湖・十和田湖など）。阿蘇は、カルデラの中に町や田畑があるよ。「くぼ地」と書いてあるア・オ・カのうち、<b>でき方が「落ちこむ」</b>のはカだけ。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">4 問2</span> 阿蘇山と同じ形（成層火山）の組み合わせ <span class="type">A・2点｜知識問題</span></h2>
-  <div class="fact">ウ。阿蘇山はCの<b>成層火山</b>。選択肢の中では浅間山・桜島・富士山・三原山が成層火山、有珠山・雲仙普賢岳・昭和新山がBの溶岩ドーム、マウナロア・キラウエアがAのたて状火山（東京学参の解説）。3つとも成層火山なのは<b>浅間山・桜島・富士山</b>だけ。</div>
+<section class="card sg">
+  <h2><span class="qid">4 問2</span> 成層火山だけの組み合わせ <span class="type">A・2点｜知識問題</span></h2>
   <div class="ans">答え：ウ</div>
+  <h3>火山の3つの形</h3>
+  <table><tr><th style="width:19%">形</th><th style="width:19%">マグマのねばりけ</th><th style="width:27%">山の形</th><th style="width:35%">選択肢の中の山</th></tr>
+  <tr><td>A　たて状火山</td><td>弱い</td><td>平たく広がる</td><td>マウナロア・キラウエア（ハワイ）</td></tr>
+  <tr><td>B　溶岩ドーム</td><td>強い</td><td>おわんをふせた形にもり上がる</td><td>有珠山・雲仙普賢岳・昭和新山</td></tr>
+  <tr class="hit"><td>C　成層火山</td><td>中くらい</td><td>円すい形。溶岩と火山灰が重なる</td><td><b>浅間山・桜島・富士山</b>・三原山（問題文の阿蘇山もこの形）</td></tr></table>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:45%">組み合わせ</th><th style="width:48%">それぞれの形</th></tr>
+  <tr><td class="c ng">×</td><td>ア　有珠山・雲仙普賢岳・昭和新山</td><td>B・B・B。3つとも溶岩ドーム。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　浅間山・昭和新山・マウナロア</td><td>C・B・A。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ウ　浅間山・桜島・富士山</b></td><td><b>C・C・C</b>。3つとも成層火山。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　有珠山・桜島・富士山</td><td>B・C・C。有珠山がちがう。</td></tr>
+  <tr><td class="c ng">×</td><td>オ　浅間山・雲仙普賢岳・三原山</td><td>C・B・C。雲仙普賢岳がちがう。</td></tr>
+  <tr><td class="c ng">×</td><td>カ　有珠山・昭和新山・三原山</td><td>B・B・C。</td></tr>
+  <tr><td class="c ng">×</td><td>キ　キラウエア・マウナロア・三原山</td><td>A・A・C。</td></tr>
+  <tr><td class="c ng">×</td><td>ク　雲仙普賢岳・桜島・マウナロア</td><td>B・C・A。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　伊豆大島の三原山は、ねばりけの弱い溶岩を出すけれど、溶岩や火山灰が重なってできた<b>成層火山</b>に入るよ。三原山でまよっても、オ・カ・キはほかの山で×と決まるね。まず<b>富士山・浅間山・桜島＝成層火山</b>、<b>昭和新山・有珠山・雲仙普賢岳＝溶岩ドーム</b>をおさえて決めよう。</div>
 </section>
 
-<section class="card">
+<section class="card sg">
   <h2><span class="qid">4 問3</span> 5500万年前のプレートの向き <span class="type">B・2点｜図の読み取り</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>5500万年前</b>」と「<b>ホットスポットは</b>…<b>動かない</b>」。5500万年前は6000万年前と2000万年前の間＝ななめの列に印をつける（図に置く）→ その列で古い島がある向きがプレートの向き。</div>
-  <h3>📚 前提知識（あれば答え合わせに使う）</h3>
-  <ul><li>島はホットスポットの真上でできて、プレートに乗って運ばれる。だから<b>古い島ほど、プレートが動いた向きの先</b>にある（本文のハワイ諸島も、古い島が北西）。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>図2の6000万年前の島から2000万年前の島までが、ななめ（2400km）の列。5500万年前にできた島は、この列の上にある。
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 230" style="max-width:360px;width:100%;height:auto;display:block" font-family="sans-serif" font-size="12">
-      <defs><marker id="q4_3_ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#d32f2f"/></marker></defs>
-      <g fill="#fff" stroke="#222" stroke-width="1.5">
-      <circle cx="120" cy="40" r="7"/><circle cx="160" cy="40" r="7"/><circle cx="200" cy="40" r="7"/><circle cx="240" cy="40" r="7"/>
-      <circle cx="150" cy="75" r="7"/><circle cx="180" cy="110" r="7"/><circle cx="215" cy="145" r="7"/>
-      <circle cx="215" cy="180" r="7"/><circle cx="215" cy="212" r="7"/><circle cx="215" cy="212" r="3" fill="#222"/></g>
-      <text x="40" y="44" fill="#222">6000万年前</text><text x="252" y="44" fill="#222">1億年前</text>
-      <text x="228" y="149" fill="#222">2000万年前</text><text x="228" y="216" fill="#222">現在</text>
-      <line x1="178" y1="165" x2="100" y2="72" stroke="#d32f2f" stroke-width="3" marker-end="url(#q4_3_ar)"/>
-      <text x="10" y="150" fill="#d32f2f" font-weight="bold">古い島は北西</text>
-      <text x="10" y="167" fill="#d32f2f" font-weight="bold">＝プレートは北西へ</text>
-      <text x="300" y="25" fill="#222">北↑</text>
-      </svg>
-    </li>
-    <li>列の中で古い6000万年前の島が北西、新しい島が南東。古い島が運ばれた先＝<b>北西</b>がプレートの向き（東京学参の解説）。</li>
-    <li>確かめ：同じ考えで、2000万年前から現在は古い島が北にあるので北向き。向きは「古い島がどちらにあるか」で決まる。新しい島の向き（南東）を答えないように。</li>
-  </ol>
   <div class="ans">答え：ク</div>
+  <p>島はいつもホットスポット（動かない）の真上でできて、プレートに乗って運ばれるよ。だから、<b>古い島がある向き＝プレートが動いた向き</b>だよ。本文のハワイ諸島も、北西の島ほど古いね。</p>
+  <h3>図2の3つの列</h3>
+  <table><tr><th style="width:36%">できた時期</th><th style="width:34%">列の向き・古い島のある側</th><th style="width:30%">プレートの向き</th></tr>
+  <tr><td>1億年前〜6000万年前</td><td>東西の列。古い島が東</td><td>東</td></tr>
+  <tr class="hit"><td>6000万年前〜2000万年前（<b>5500万年前はここ</b>）</td><td>ななめの列。古い島が<b>北西</b></td><td><b>北西</b></td></tr>
+  <tr><td>2000万年前〜現在</td><td>南北の列。古い島が北</td><td>北</td></tr></table>
+  <svg class="fig" viewBox="0 0 300 200" width="70mm">
+    <circle cx="110" cy="30" r="6" fill="none" stroke="#000"/><circle cx="145" cy="30" r="6" fill="none" stroke="#000"/><circle cx="180" cy="30" r="6" fill="none" stroke="#000"/><circle cx="215" cy="30" r="6" fill="none" stroke="#000"/>
+    <circle cx="137" cy="62" r="6" fill="none" stroke="#000"/><circle cx="164" cy="94" r="6" fill="none" stroke="#000"/><circle cx="192" cy="126" r="6" fill="none" stroke="#000"/>
+    <circle cx="192" cy="156" r="6" fill="none" stroke="#000"/><circle cx="192" cy="186" r="6" fill="none" stroke="#000"/><circle cx="192" cy="186" r="3" fill="#000"/>
+    <text x="38" y="34" font-size="11" fill="#000">6000万年前</text><text x="226" y="34" font-size="11" fill="#000">1億年前</text>
+    <text x="204" y="130" font-size="11" fill="#000">2000万年前</text><text x="204" y="190" font-size="11" fill="#000">現在</text>
+    <text x="270" y="16" font-size="11" fill="#000">北↑</text>
+    <line x1="160" y1="140" x2="98" y2="66" stroke="#d40000" stroke-width="3"/><polygon points="90,56 107,64 96,73" fill="#d40000"/>
+    <text x="8" y="120" font-size="11" fill="#d40000">古い島は北西</text><text x="8" y="135" font-size="11" fill="#d40000">＝プレートは北西へ</text>
+  </svg>
+  <h3 class="sel">選択肢を1つずつ見ると</h3>
+  <table><tr><th style="width:7%"></th><th style="width:28%">選択肢</th><th style="width:65%">なぜ○か・どこがちがうか</th></tr>
+  <tr><td class="c ng">×</td><td>ア　北</td><td>2000万年前から現在までの向きだよ。5500万年前ではない。</td></tr>
+  <tr><td class="c ng">×</td><td>イ　北東</td><td>図2に、古い島がこの向きにある列はないよ。</td></tr>
+  <tr><td class="c ng">×</td><td>ウ　東</td><td>1億年前から6000万年前までの向きだよ。</td></tr>
+  <tr><td class="c ng">×</td><td>エ　南東</td><td>ななめの列で、新しい島がある向きだよ。プレートの向きとは<b>反対</b>。</td></tr>
+  <tr><td class="c ng">×</td><td>オ　南</td><td>2000万年前から現在までの列で、新しい島がある向き。時期も向きもちがうよ。</td></tr>
+  <tr><td class="c ng">×</td><td>カ　南西</td><td>図2に、古い島がこの向きにある列はないよ。</td></tr>
+  <tr><td class="c ng">×</td><td>キ　西</td><td>1億年前から6000万年前までの列で、新しい島がある向き。時期も向きもちがうよ。</td></tr>
+  <tr class="hit"><td class="c ok">○</td><td><b>ク　北西</b></td><td>ななめの列で、古い6000万年前の島が北西にあるから。</td></tr></table>
+  <div class="memo"><b class="t">ここに注意</b>　まず「5500万年前」が、6000万年前と2000万年前の間＝ななめの列だと決めること。そのうえで、新しい島の向き（南東）を答えないようにしよう。</div>
 </section>
 
-<section class="card">
+<section class="card sg">
   <h2><span class="qid">4 問4</span> プレートが1年に動く長さ <span class="type">A・2点｜単位の計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は図2の「<b>1200 km</b>」と問題文の「<b>1年あたり平均何cm</b>」。kmをcmに直して書く → ÷2000万年 の割り算1本で決まる。</div>
-  <h3>📚 前提知識</h3>
-  <ul><li>1km＝1000m、1m＝100cm。だから<b>1km＝10万cm</b>。</li></ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>2000万年前の島から現在の島までは1200km。2000万年間に1200km動いた。</li>
-    <li>1200km＝1200000m＝120万m＝<b>12000万cm</b>（東京学参の解説）。</li>
-    <li>12000万cm÷2000万年＝<b>6cm</b>。「万」どうしで割ると、120000000÷20000000を書かずにすむ。</li>
-    <li>落としやすい所：1kmを1000cmとして0.06と答えないこと。km→m（×1000）→cm（×100）の2段で直す。</li>
-  </ol>
   <div class="ans">答え：6(cm)</div>
+  <h3>わかっていること</h3>
+  <ul class="pt"><li>図2：2000万年前の島から現在の島までは <b>1200km</b>。</li><li>ホットスポットは動かない → この1200kmは、2000万年の間にプレートが動いた長さ。</li><li>聞かれているのは「1年あたり平均何<b>cm</b>」。</li></ul>
+  <h3 class="sel">式と考え方の順</h3>
+  <ol class="st"><li>kmをmに直す。<span class="eq">1200 × 1000 ＝ 1200000m（120万m）</span></li><li>mをcmに直す。<span class="eq">120万 × 100 ＝ 12000万cm</span></li><li>年数で割る。<span class="eq">12000万cm ÷ 2000万年 ＝ 6cm</span></li></ol>
+  <p class="def"><b>確かめ</b>＝1年に6cmなら、2000万年で <span class="eq">6 × 2000万 ＝ 12000万cm ＝ 1200km</span>。図2と合うね。</p>
+  <div class="memo"><b class="t">ここに注意</b>　1kmを1000cmとして 0.06 と答えないこと。km → m（×1000）→ cm（×100）の2段で、<b>1km＝10万cm</b>だよ。</div>
+  <div class="memo know"><b class="t">覚え方</b>　「万」どうしで割ると、120000000 ÷ 20000000 を書かずにすむよ。プレートの速さは1年に数cm。つめがのびるくらいの速さと覚えると、けたのまちがいに気づけるよ。</div>
 </section>
 
 <section class="card card-summary">
