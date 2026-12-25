@@ -5579,7 +5579,14 @@
        "2 問13": "永久"
       }
      },
-     "kaisetsu": "kaisetsu/sakae/2025-1/shakai.html"
+     "kaisetsu": "kaisetsu/sakae/2025-1/shakai.html",
+     "solvedPages": [
+      {
+       "full": "2025-1/shakai/solved_2026-12-25_01.jpg",
+       "small": "2025-1/shakai/solved_2026-12-25_01_small.jpg",
+       "date": "2026-12-25"
+      }
+     ]
     },
     {
      "id": "rika",
@@ -5816,7 +5823,14 @@
        "4 問4": "(1)…61%・(2)…イ"
       }
      },
-     "kaisetsu": "kaisetsu/sakae/2025-1/rika.html"
+     "kaisetsu": "kaisetsu/sakae/2025-1/rika.html",
+     "solvedPages": [
+      {
+       "full": "2025-1/rika/solved_2026-12-25_01.jpg",
+       "small": "2025-1/rika/solved_2026-12-25_01_small.jpg",
+       "date": "2026-12-25"
+      }
+     ]
     },
     {
      "id": "kokugo",
