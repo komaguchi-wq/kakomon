@@ -775,6 +775,7 @@ table.grade-table { border-collapse: collapse; width: 100%; }
   :is(.kaisetsu-print,#sg) .tj { font-size:9.5pt; line-height:1.5; }
   :is(.kaisetsu-print,#sg) .tj .ans { font-size:10.5pt; padding:1mm 3mm; margin:1mm 0 2mm; }
   :is(.kaisetsu-print,#sg) .tj .leg { font-size:8pt; }
+  :is(.kaisetsu-print,#sg) .tj :is(.memo,.ans) { break-inside:avoid; -webkit-column-break-inside:avoid; }   /* ★2026-12-27 「ここがカギ」の箱が段の変わり目で切れないように */
   :is(.kaisetsu-print,#sg) .tj .st { gap:3mm; padding:1mm 0; grid-template-columns:min(var(--fw,70mm),48%) 1fr; }
   :is(.kaisetsu-print,#sg) .tj .sn { width:5.4mm; height:5.4mm; font-size:9pt; margin:.3mm 1.5mm 0 0; }
   :is(.kaisetsu-print,#sg) .tj .st .eq { margin:1mm 0 0 6.9mm; padding:.6mm 2mm; }
