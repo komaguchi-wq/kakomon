@@ -722,6 +722,16 @@ table.grade-table { border-collapse: collapse; width: 100%; }
 :is(.kaisetsu,#sg) .sg ol.st li::marker { color:#0b8a3e; font-weight:700; }
 :is(.kaisetsu,#sg) .sg .eq { display:inline-block; font-weight:700; background:#eef6ff; border-radius:4px; padding:0 6px; margin-left:4px; }
 :is(.kaisetsu,#sg) .sg svg.fig { display:block; margin:6px 0 4px 12px; width:min(95%,420px); height:auto; }
+/* 図つき（2026-12-26・過去問の図つき解説 zk.py。形は総仕上げ問題の app.py KSTYLE と同じ） */
+:is(.kaisetsu,#sg) .sg .kz { margin:8px 0 6px; }
+:is(.kaisetsu,#sg) .sg .kz img { display:block; width:100%; height:auto; border:1px solid #777; }
+:is(.kaisetsu,#sg) .sg .kz.w70 { width:70%; } :is(.kaisetsu,#sg) .sg .kz.w50 { width:50%; } :is(.kaisetsu,#sg) .sg .kz.w40 { width:40%; }
+:is(.kaisetsu,#sg) .sg .kz .cap { font-size:13px; color:#333; margin:2px 0 0; }
+:is(.kaisetsu,#sg) .sg .kzrow { display:flex; gap:14px; align-items:flex-start; }
+:is(.kaisetsu,#sg) .sg .kzrow > .kz { flex:none; margin-top:0; } :is(.kaisetsu,#sg) .sg .kzrow > .kt { flex:1; min-width:0; }
+:is(.kaisetsu,#sg) .sg ol.kn { list-style:none; padding-left:0; counter-reset:kn; margin:4px 0; }
+:is(.kaisetsu,#sg) .sg ol.kn li { counter-increment:kn; position:relative; padding-left:30px; margin:4px 0; }
+:is(.kaisetsu,#sg) .sg ol.kn li::before { content:counter(kn); position:absolute; left:0; top:2px; width:22px; height:22px; border-radius:50%; background:#d0021b; color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
 @media print {
   :is(.kaisetsu-print,#sg) .sg { font-size:9.5pt; line-height:1.5; }
   :is(.kaisetsu-print,#sg) .sg h3 { margin:2.5mm 0 1mm; padding:0 0 0 2mm; }
@@ -731,6 +741,43 @@ table.grade-table { border-collapse: collapse; width: 100%; }
   /* 表の見出しの行だけが段・ページの下に取り残されないように（2026-12-24・pt2.py で 6/116 → 0 を確認） */
   :is(.kaisetsu-print,#sg) .sg tr:first-child { break-after:avoid; page-break-after:avoid; -webkit-column-break-after:avoid; }
   :is(.kaisetsu-print,#sg) .sg th, :is(.kaisetsu-print,#sg) .sg td { padding:.7mm 1.3mm; }
+  :is(.kaisetsu-print,#sg) .sg .kz { margin:1.5mm 0 1mm; break-inside:avoid; -webkit-column-break-inside:avoid; }
+  :is(.kaisetsu-print,#sg) .sg .kz .cap { font-size:8pt; }
+  :is(.kaisetsu-print,#sg) .sg .kzrow { gap:3mm; break-inside:avoid; -webkit-column-break-inside:avoid; }
+  :is(.kaisetsu-print,#sg) .sg ol.kn li { padding-left:6.5mm; margin:.8mm 0; }
+  :is(.kaisetsu-print,#sg) .sg ol.kn li::before { width:4.6mm; height:4.6mm; font-size:8pt; top:.3mm; }
+}
+
+/* 算数の解説「手順の図つき」（.card.tj・2026-12-26〜 過去問。形は算数の総仕上げ問題 scripts/soshiage_sansu/tejun.py と同じ：答え → ここがカギ → 手順（左＝図／右＝番号・文・式））
+   書き方の正 = scripts/kaisetsu/kakomon/BRIEF_tj_kaku.md。部品 = scripts/kaisetsu/kakomon/tjk.py */
+:is(.kaisetsu,#sg) .tj { font-size:16px; line-height:1.7; }
+:is(.kaisetsu,#sg) .tj b { font-weight:800; color:inherit; background:none; padding:0; }
+:is(.kaisetsu,#sg) .tj .ans { background:#e3f0ff !important; border:1.5px solid #1a6fb5; border-radius:8px; padding:6px 12px; margin:4px 0 8px; font-size:1.06em; font-weight:700; }
+:is(.kaisetsu,#sg) .tj .memo { margin:6px 0; border-radius:8px; padding:5px 12px; font-size:.95em; background:#ffecec; border:1px solid #e05a5a; border-left:6px solid #e60012; }
+:is(.kaisetsu,#sg) .tj .memo b.t { color:#d40000; }
+:is(.kaisetsu,#sg) .tj .memo.know { background:#efeaff; border-color:#6b4fc4; }
+:is(.kaisetsu,#sg) .tj .memo.know b.t { color:#4a2fa8; }
+:is(.kaisetsu,#sg) .tj .leg { font-size:13px; color:#444; margin:4px 0 6px; }
+:is(.kaisetsu,#sg) .tj .leg b { color:#e60012; }
+:is(.kaisetsu,#sg) .tj .st { display:grid; grid-template-columns:var(--fw,70mm) 1fr; gap:14px; align-items:center; border-top:1px solid #bbb; padding:6px 0; break-inside:avoid; -webkit-column-break-inside:avoid; }
+:is(.kaisetsu,#sg) .tj .st .fg { display:flex; justify-content:center; min-width:0; }
+:is(.kaisetsu,#sg) .tj .st .fg svg { max-width:100%; height:auto; }
+:is(.kaisetsu,#sg) .tj .st .tx { display:flex; align-items:flex-start; }
+:is(.kaisetsu,#sg) .tj .sn { display:inline-flex; align-items:center; justify-content:center; width:24px; height:24px; border-radius:50%; background:#d0021b; color:#fff; font-weight:700; font-size:15px; margin:2px 6px 0 0; flex:none; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+:is(.kaisetsu,#sg) .tj .st .eq { display:block; margin:5px 0 0 30px; background:#eef6ff; border-radius:5px; padding:3px 10px; font-weight:700; line-height:1.7; }
+:is(.kaisetsu,#sg) .tj .fr { white-space:nowrap; display:inline-block; }
+:is(.kaisetsu,#sg) .tj .fr sup, :is(.kaisetsu,#sg) .tj .fr sub { font-size:.75em; }
+:is(.kaisetsu,#sg) .tj table.tb { border-collapse:collapse; font-size:.86em; margin:0 auto; width:auto; }
+:is(.kaisetsu,#sg) .tj table.tb td, :is(.kaisetsu,#sg) .tj table.tb th { border:1px solid #555; padding:2px 7px; text-align:center; background:#fff; }
+:is(.kaisetsu,#sg) .tj table.tb th { background:#eee; color:#000; }
+:is(.kaisetsu,#sg) .tj table.tb .new { color:#e60012; font-weight:700; background:#fff0f0; }
+@media print {
+  :is(.kaisetsu-print,#sg) .tj { font-size:9.5pt; line-height:1.5; }
+  :is(.kaisetsu-print,#sg) .tj .ans { font-size:10.5pt; padding:1mm 3mm; margin:1mm 0 2mm; }
+  :is(.kaisetsu-print,#sg) .tj .leg { font-size:8pt; }
+  :is(.kaisetsu-print,#sg) .tj .st { gap:3mm; padding:1mm 0; grid-template-columns:min(var(--fw,70mm),48%) 1fr; }
+  :is(.kaisetsu-print,#sg) .tj .sn { width:5.4mm; height:5.4mm; font-size:9pt; margin:.3mm 1.5mm 0 0; }
+  :is(.kaisetsu-print,#sg) .tj .st .eq { margin:1mm 0 0 6.9mm; padding:.6mm 2mm; }
 }
 
 /* kaisetsu-css:end */

@@ -841,7 +841,7 @@ function addSolvedPrintButtons(g) {
 // 問題／解答解説／解説 の3タブ。上部の「対象問題」モードバー（★2026-09-24 他アプリと同じ 正答率50%未満／50%未満＆未解答／
 // 66%未満／未解答 ＋ 過去問固有の 最新の回で×／A帯で×）で対象の問題を決め、○×表の行と解説カードを赤で示す。
 // 右上の印刷は「対象だけ」「全体」を選べる（kaisetsu_filter.js・他アプリと共通）。
-const KAISETSU_V = 1;   // 断片を全面差し替えしたら+1
+const KAISETSU_V = 2;   // 断片を全面差し替えしたら+1
 // 対象問題モード。キー below50/below50u/below67/unanswered は他アプリと同じ（memory accuracy-filter-thresholds.md）＝リネーム禁止
 const TARGET_MODES = [
   ['all', '全ての問題'],
