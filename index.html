@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
   <title>過去問</title>
-  <link rel="stylesheet" href="style.css?v=25">
+  <link rel="stylesheet" href="style.css?v=26">
 </head>
 <body>
   <header id="app-header">
@@ -41,6 +41,8 @@
     <h2 id="detail-title" class="screen-title"></h2>
     <!-- ★2026-12-24 全教科まとめて印刷（先に作ったPDFを開く） -->
     <div id="matome-group" class="matome-group" hidden></div>
+    <!-- ★2026-12-26 入試結果（学校公表の合格最低点・平均点など） -->
+    <div id="results-box" class="results-box" hidden></div>
     <div class="detail-bar">
       <div id="subject-tabs" class="subject-tabs"></div>
       <div class="tabs">
@@ -91,7 +93,7 @@
   <div id="print-container"></div>
 
   <script src="kaisetsu_filter.js?v=2"></script>
-  <script src="app.js?v=53"></script>
+  <script src="app.js?v=54"></script>
   <script src="https://www.youtube.com/iframe_api"></script>
 </body>
 </html>

@@ -17,7 +17,7 @@ const $ = (sel) => document.querySelector(sel);
 
 // 画像repoのベースURL（ローカル開発時は隣のディレクトリを参照）
 // 有名中など大きい学校は試験（=学校）単位のimgBaseで画像repoを分割できる
-const IMG_V = 14; // 画像を全差し替えしたら+1（キャッシュ破棄用）
+const IMG_V = 15; // 画像を全差し替えしたら+1（キャッシュ破棄用）
 function imgBase(school, exam) {
   const local = ['localhost', '127.0.0.1'].includes(location.hostname);
   if (exam && exam.imgBaseProd) return local ? exam.imgBaseLocal : exam.imgBaseProd;
@@ -36,6 +36,8 @@ async function init() {
     state.schools.forEach((s, i) => { state.schoolCache[s.id] = datas[i]; });
     // ★2026-12-02 本番形式のA3冊子PDF（別repo）。無くてもアプリは動く
     try { state.booklets = await fetch('data/booklets.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : {}); } catch (e) { state.booklets = {}; }
+    // ★2026-12-26 入試結果（学校公表の合格最低点・平均点など）。無くてもアプリは動く。作る道具 = scripts/kakomon/results/build_results.py
+    try { state.results = await fetch('data/results.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : {}); } catch (e) { state.results = {}; }
     loadMatome();     // ★2026-12-24 全教科まとめPDF（別repo）の対応表。待たない＝無くてもアプリは動く
     renderHome();
     openFromHash();   // #school/exam/subject で直接その教科を開く（正誤提案の案内URL用）
@@ -241,7 +243,7 @@ function renderSchool() {
       html += `
         <div class="exam-card" data-school="${s.id}" data-id="${ex.id}">
           <div class="exam-name">${ex.label}</div>
-          <div class="exam-sub">${ex.roundNote ? ex.roundNote + '／' : ''}${subs}</div>${unitBarBlock(examBarStats(s.id, ex))}
+          <div class="exam-sub">${ex.roundNote ? ex.roundNote + '／' : ''}${subs}</div>${resultsCardLine(s.id, ex.id)}${unitBarBlock(examBarStats(s.id, ex))}
         </div>`;
     }
     html += '</div></div>';
@@ -273,6 +275,7 @@ function openExam(examId) {
   $('#detail-title').textContent = `${schoolLabel} ${state.exam.label}${state.exam.roundNote ? '（' + state.exam.roundNote + '）' : ''}`;
   renderSubjectTabs();
   renderMatomeButtons();
+  renderResults();
   syncViewTabs();
   showScreen('detail');
   renderDetail();
@@ -319,6 +322,85 @@ function renderMatomeButtons() {
   g.hidden = false;
 }
 
+// ★2026-12-26 入試結果（学校が公表した数字だけ）。data/results.json = { schools: { 学校id: { sources, note, exams: { 回id: {total, subjects, n, variants, note, src} } } } }
+const RES_COLS = [['max', '満点'], ['jukenAvg', '受験者平均'], ['gokakuAvg', '合格者平均'], ['gokakuMin', '合格者最低点'], ['gokakuMax', '合格者最高点'], ['jukenMax', '受験者最高点'], ['anyMax', '最高点'], ['jukenMin', '受験者最低点']];
+const RES_SUBJ = { sansu: '算数', kokugo: '国語', rika: '理科', shakai: '社会' };
+const RES_N = [['boshu', '募集'], ['shigan', '志願者'], ['juken', '受験者'], ['gokaku1', '1次合格'], ['juken2', '2次受験'], ['gokaku', '合格者'], ['bairitsu', '実質倍率']];
+function resultsOf(schoolId, examId) {
+  const sc = state.results && state.results.schools && state.results.schools[schoolId];
+  return sc ? { school: sc, r: (sc.exams || {})[examId] || null } : null;
+}
+function resultsCardLine(schoolId, examId) {
+  const o = resultsOf(schoolId, examId);
+  const txt = o && o.r && resMinText(o.r);
+  return txt ? `<div class="exam-res">${txt}</div>` : '';
+}
+// 合格最低点の1行（全体に無く、男女別・コース別だけにある学校はそれを並べる）
+function resMinText(r) {
+  const t = r.total || {};
+  if (t.gokakuMin != null) return `合格最低点 <b>${t.gokakuMin}</b>${t.max ? ' / ' + t.max : ''}点`;
+  const vs = (r.variants || []).filter((v) => v.total && v.total.gokakuMin != null);
+  if (!vs.length) return '';
+  const mx = vs[0].total.max || t.max;
+  const same = vs.every((v) => (v.total.max || t.max) === mx);
+  return '合格最低点 ' + vs.map((v) => `${v.label} <b>${v.total.gokakuMin}</b>${!same && v.total.max ? '/' + v.total.max : ''}`).join('・') + (same && mx ? ` / ${mx}点` : '点');
+}
+function resTableHTML(blk, curSub) {
+  const rows = [];
+  if (blk.total && Object.keys(blk.total).length) rows.push(['total', '合計', blk.total]);
+  const subs = blk.subjects || {};
+  const order = ['sansu', 'kokugo', 'rika', 'shakai'].filter((k) => subs[k]).concat(Object.keys(subs).filter((k) => !RES_SUBJ[k]));
+  for (const k of order) rows.push([k, subs[k].name || RES_SUBJ[k] || k.replace(/^([a-z]+)(\d+)$/, (m, a, n) => (RES_SUBJ[a] || a) + n), subs[k]]);
+  const cols = RES_COLS.filter(([k]) => k !== 'max' && rows.some((r) => r[2][k] != null));
+  if (!cols.length) return '';
+  const cell = (d, k) => {
+    if (d[k] == null) return '<td class="res-none">—</td>';
+    const pct = (d.max && typeof d[k] === 'number') ? `<span class="res-pct">${Math.round(d[k] / d.max * 100)}%</span>` : '';
+    return `<td>${d[k]}${pct}</td>`;
+  };
+  return `<table class="res-table"><thead><tr><th></th><th>満点</th>${cols.map(([, l]) => `<th>${l}</th>`).join('')}</tr></thead><tbody>${
+    rows.map(([k, name, d]) => `<tr class="${k === 'total' ? 'res-total' : ''}${k === curSub ? ' res-cur' : ''}"><th>${name}</th><td>${d.max != null ? d.max : '—'}</td>${cols.map(([c]) => cell(d, c)).join('')}</tr>`).join('')
+  }</tbody></table>`;
+}
+function resNHTML(n) {
+  if (!n) return '';
+  const parts = RES_N.filter(([k]) => n[k] != null).map(([k, l]) => `${l} <b>${n[k]}</b>${k === 'bairitsu' ? '倍' : '人'}`);
+  return parts.length ? `<div class="res-n">${parts.join('　')}</div>` : '';
+}
+function renderResults() {
+  const box = $('#results-box');
+  if (!box) return;
+  box.hidden = true; box.innerHTML = '';
+  if (!state.school || !state.exam) return;
+  const o = resultsOf(state.school.id, state.exam.id);
+  if (!o || (!o.r && !o.school.note)) return;
+  const r = o.r || {};
+  const cur = state.subject && state.subject.id;
+  const t = r.total || {};
+  const head = [];
+  if (r.label) head.push(r.label);
+  const minTxt = resMinText(r);
+  if (minTxt) head.push(minTxt);
+  if (t.gokakuAvg != null) head.push(`合格者平均 <b>${t.gokakuAvg}</b>点`);
+  else if (t.jukenAvg != null) head.push(`受験者平均 <b>${t.jukenAvg}</b>点`);
+  let body = resTableHTML(r, cur) + resNHTML(r.n);
+  for (const v of r.variants || []) {
+    const tb = resTableHTML(v, cur) + resNHTML(v.n);
+    if (tb) body += `<div class="res-variant">${v.label || ''}</div>${tb}`;
+  }
+  const subMin = [r].concat(r.variants || []).some((b) => Object.values(b.subjects || {}).some((d) => d.gokakuMin != null));
+  const notes = [(subMin && !/合格者最低点|最低点は合格者の中/.test(r.note || '')) ? '教科別の「合格者最低点」は、合格した人の中でその教科がいちばん低かった点です（その点で受かるという意味ではありません）。' : '', r.note, (r.unpublished && r.unpublished.length) ? '公表なし：' + r.unpublished.join('・') : '', o.school.note].filter(Boolean);
+  if (notes.length) body += `<div class="res-note">${notes.join('<br>')}</div>`;
+  const src = r.src || (o.school.sources && o.school.sources[0] && o.school.sources[0].url) || '';
+  const known = (o.school.sources || []).find((x) => x.url === src);
+  const srcLabel = r.srcLabel || (known && known.label) || (/web\.archive\.org/.test(src) ? '学校公式ページ（保存版）' : (r.src ? '学校公式の発表' : ((o.school.sources && o.school.sources[0] && o.school.sources[0].label) || '学校公表')));
+  body += `<div class="res-src">出どころ：${/^https?:/.test(src) ? `<a href="${src}" target="_blank" rel="noopener">${srcLabel}</a>` : (r.srcLabel || src || srcLabel)}</div>`;
+  const open = sessionStorage.getItem('kakomon-results-open') === '1';
+  box.innerHTML = `<details class="results-details"${open ? ' open' : ''}><summary>📊 入試結果（学校公表）${head.length ? '　' + head.join('　') : '　得点は公表なし'}</summary>${body}</details>`;
+  box.querySelector('details').addEventListener('toggle', (e) => sessionStorage.setItem('kakomon-results-open', e.target.open ? '1' : '0'));
+  box.hidden = false;
+}
+
 function renderSubjectTabs() {
   $('#subject-tabs').innerHTML = state.exam.subjects.map((s) => `
     <button class="subject-tab ${s.id === state.subject.id ? 'on-' + s.id : ''}" data-id="${s.id}">${s.name}</button>
@@ -327,6 +409,7 @@ function renderSubjectTabs() {
     b.addEventListener('click', () => {
       state.subject = state.exam.subjects.find((s) => s.id === b.dataset.id);
       renderSubjectTabs();
+      renderResults();
       renderDetail();
     }));
 }

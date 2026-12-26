@@ -137,6 +137,27 @@ html, body {
 .matome-group { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: -6px 0 12px; }
 .matome-group[hidden] { display: none; }
 .matome-label { font-size: 13px; font-weight: 700; color: #555; }
+/* ★2026-12-26 入試結果（学校公表） */
+.exam-res { font-size: 12px; color: #8a4b08; margin-top: 3px; }
+.exam-res b { font-size: 14px; }
+.results-box { margin: 0 0 12px; }
+.results-box[hidden] { display: none; }
+.results-details { background: #fffaf0; border: 1px solid #f0d9a8; border-radius: 8px; padding: 6px 10px; }
+.results-details summary { cursor: pointer; font-size: 13px; font-weight: 700; color: #7a4a00; line-height: 1.9; }
+.results-details summary b { font-size: 16px; color: #c0392b; }
+.res-table { border-collapse: collapse; margin: 8px 0 6px; font-size: 14px; background: #fff; }
+.res-table th, .res-table td { border: 1px solid #e3d5b8; padding: 5px 10px; text-align: center; white-space: nowrap; }
+.res-table thead th { background: #fbefd5; font-size: 12px; }
+.res-table tbody th { background: #fdf6e6; }
+.res-table tr.res-total td, .res-table tr.res-total th { font-weight: 700; }
+.res-table tr.res-cur td, .res-table tr.res-cur th { background: #fff3c4; }
+.res-pct { display: block; font-size: 10px; color: var(--muted); font-weight: 400; }
+.res-none { color: #bbb; }
+.res-n { font-size: 12px; color: #555; margin: 4px 0; }
+.res-variant { font-size: 12px; font-weight: 700; color: #7a4a00; margin-top: 8px; }
+.res-note { font-size: 12px; color: #555; margin: 4px 0; line-height: 1.7; }
+.res-src { font-size: 11px; color: var(--muted); }
+.results-details { overflow-x: auto; }
 
 /* ---- ページ画像 ---- */
 .page-stack { display: flex; flex-direction: column; gap: 18px; align-items: center; }
