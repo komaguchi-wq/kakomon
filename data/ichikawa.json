@@ -3121,7 +3121,21 @@
        "5(3)": "15個"
       }
      },
-     "kaisetsu": "kaisetsu/ichikawa/2025-1/sansu.html"
+     "kaisetsu": "kaisetsu/ichikawa/2025-1/sansu.html",
+     "solvedPages": [
+      {
+       "full": "2025-1/sansu/solved_2026-12-26_01.jpg",
+       "small": "2025-1/sansu/solved_2026-12-26_01_small.jpg",
+       "date": "2026-12-26",
+       "note": "市川 2025 第1回 算数 解答用紙 No.1・No.2（評点62/100・氏名らん白塗り）"
+      },
+      {
+       "full": "2025-1/sansu/solved_2026-12-26_02.jpg",
+       "small": "2025-1/sansu/solved_2026-12-26_02_small.jpg",
+       "date": "2026-12-26",
+       "note": "市川 2025 第1回 算数 解答用紙 No.1・No.2（評点62/100・氏名らん白塗り）"
+      }
+     ]
     },
     {
      "id": "shakai",
@@ -3392,7 +3406,15 @@
        "gokakusha": null
       }
      },
-     "kaisetsu": "kaisetsu/ichikawa/2025-1/shakai.html"
+     "kaisetsu": "kaisetsu/ichikawa/2025-1/shakai.html",
+     "solvedPages": [
+      {
+       "full": "2025-1/shakai/solved_2026-12-26_01.jpg",
+       "small": "2025-1/shakai/solved_2026-12-26_01_small.jpg",
+       "date": "2026-12-26",
+       "note": "市川 2025 第1回 社会 解答用紙（評点68/100・氏名らん白塗り・裏白除去）"
+      }
+     ]
     },
     {
      "id": "rika",
@@ -3645,7 +3667,15 @@
        "gokakusha": null
       }
      },
-     "kaisetsu": "kaisetsu/ichikawa/2025-1/rika.html"
+     "kaisetsu": "kaisetsu/ichikawa/2025-1/rika.html",
+     "solvedPages": [
+      {
+       "full": "2025-1/rika/solved_2026-12-26_01.jpg",
+       "small": "2025-1/rika/solved_2026-12-26_01_small.jpg",
+       "date": "2026-12-26",
+       "note": "市川 2025 第1回 理科 解答用紙（評点70/100・氏名らん白塗り・裏白除去）"
+      }
+     ]
     },
     {
      "id": "kokugo",
@@ -3852,7 +3882,21 @@
        "gokakusha": null
       }
      },
-     "kaisetsu": "kaisetsu/ichikawa/2025-1/kokugo.html"
+     "kaisetsu": "kaisetsu/ichikawa/2025-1/kokugo.html",
+     "solvedPages": [
+      {
+       "full": "2025-1/kokugo/solved_2026-12-26_01.jpg",
+       "small": "2025-1/kokugo/solved_2026-12-26_01_small.jpg",
+       "date": "2026-12-26",
+       "note": "市川 2025 第1回 国語 解答用紙 No.1・No.2（評点80/100・氏名らん白塗り）"
+      },
+      {
+       "full": "2025-1/kokugo/solved_2026-12-26_02.jpg",
+       "small": "2025-1/kokugo/solved_2026-12-26_02_small.jpg",
+       "date": "2026-12-26",
+       "note": "市川 2025 第1回 国語 解答用紙 No.1・No.2（評点80/100・氏名らん白塗り）"
+      }
+     ]
     }
    ]
   },
