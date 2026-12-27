@@ -6596,7 +6596,15 @@
        "gokakusha": 70.4
       }
      },
-     "kaisetsu": "kaisetsu/hiroo/2024-2/sansu.html"
+     "kaisetsu": "kaisetsu/hiroo/2024-2/sansu.html",
+     "solvedPages": [
+      {
+       "full": "2024-2/sansu/solved_2026-12-27_01.jpg",
+       "small": "2024-2/sansu/solved_2026-12-27_01_small.jpg",
+       "date": "2026-12-27",
+       "note": "広尾 2024 第2回 算数 解答用紙（評点70/100・氏名らん白塗り）"
+      }
+     ]
     },
     {
      "id": "shakai",
@@ -6862,7 +6870,15 @@
        "gokakusha": 26.6
       }
      },
-     "kaisetsu": "kaisetsu/hiroo/2024-2/shakai.html"
+     "kaisetsu": "kaisetsu/hiroo/2024-2/shakai.html",
+     "solvedPages": [
+      {
+       "full": "2024-2/shakai/solved_2026-12-27_01.jpg",
+       "small": "2024-2/shakai/solved_2026-12-27_01_small.jpg",
+       "date": "2026-12-27",
+       "note": "広尾 2024 第2回 社会 解答用紙（評点23/50・氏名らん白塗り）"
+      }
+     ]
     },
     {
      "id": "rika",
@@ -7104,6 +7120,12 @@
        "full": "2024-2/rika/solved_2026-10-20_01.jpg",
        "small": "2024-2/rika/solved_2026-10-20_01_small.jpg",
        "date": "2026-10-20"
+      },
+      {
+       "full": "2024-2/rika/solved_2026-12-27_01.jpg",
+       "small": "2024-2/rika/solved_2026-12-27_01_small.jpg",
+       "date": "2026-12-27",
+       "note": "広尾 2024 第2回 理科 解答用紙 2回目（評点39/50・氏名らん白塗り）"
       }
      ]
     },
@@ -7375,7 +7397,15 @@
        "gokakusha": 62.1
       }
      },
-     "kaisetsu": "kaisetsu/hiroo/2024-2/kokugo.html"
+     "kaisetsu": "kaisetsu/hiroo/2024-2/kokugo.html",
+     "solvedPages": [
+      {
+       "full": "2024-2/kokugo/solved_2026-12-27_01.jpg",
+       "small": "2024-2/kokugo/solved_2026-12-27_01_small.jpg",
+       "date": "2026-12-27",
+       "note": "広尾 2024 第2回 国語 解答用紙（評点74/100・氏名らん白塗り）"
+      }
+     ]
     }
    ]
   },
