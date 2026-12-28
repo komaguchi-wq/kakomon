@@ -243,7 +243,15 @@
        "6(3)": "11倍"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2026-1/sansu.html"
+     "kaisetsu": "kaisetsu/sfc/2026-1/sansu.html",
+     "solvedPages": [
+      {
+       "full": "2026-1/sansu/solved_2026-12-28_01.jpg",
+       "small": "2026-1/sansu/solved_2026-12-28_01_small.jpg",
+       "date": "2026-12-28",
+       "note": "慶應湘南藤沢 2026 算数 解答用紙（評点49/100・氏名らん白塗り・裏白除去）"
+      }
+     ]
     },
     {
      "id": "shakai",
@@ -566,7 +574,15 @@
        "7 問6": "3"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2026-1/shakai.html"
+     "kaisetsu": "kaisetsu/sfc/2026-1/shakai.html",
+     "solvedPages": [
+      {
+       "full": "2026-1/shakai/solved_2026-12-28_01.jpg",
+       "small": "2026-1/shakai/solved_2026-12-28_01_small.jpg",
+       "date": "2026-12-28",
+       "note": "慶應湘南藤沢 2026 社会 解答用紙（評点35/50・氏名らん白塗り・裏白除去）"
+      }
+     ]
     },
     {
      "id": "rika",
@@ -811,7 +827,15 @@
        "4(7)": "0.03g"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2026-1/rika.html"
+     "kaisetsu": "kaisetsu/sfc/2026-1/rika.html",
+     "solvedPages": [
+      {
+       "full": "2026-1/rika/solved_2026-12-28_01.jpg",
+       "small": "2026-1/rika/solved_2026-12-28_01_small.jpg",
+       "date": "2026-12-28",
+       "note": "慶應湘南藤沢 2026 理科 解答用紙（評点37/50・氏名らん白塗り・裏白除去）"
+      }
+     ]
     },
     {
      "id": "kokugo",
@@ -1136,7 +1160,15 @@
        "四": "本格的な登山に比べて低山の山歩きは危険が少なく，大がかりな準備や訓練も不要なので，素人には心身ともにハードルが低い。また，自然環境の厳しい高山と異なり，新緑や紅葉といった景色はやさしく，ふもとの飲食店，土産物店，温泉などに寄る楽しみがあり，老若男女を問わず幅広い層を受けいれる要素が多いからだと思う。"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2026-1/kokugo.html"
+     "kaisetsu": "kaisetsu/sfc/2026-1/kokugo.html",
+     "solvedPages": [
+      {
+       "full": "2026-1/kokugo/solved_2026-12-28_01.jpg",
+       "small": "2026-1/kokugo/solved_2026-12-28_01_small.jpg",
+       "date": "2026-12-28",
+       "note": "慶應湘南藤沢 2026 国語 解答用紙（評点82/100・氏名らん白塗り・裏白除去）"
+      }
+     ]
     }
    ]
   },

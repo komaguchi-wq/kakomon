@@ -4803,7 +4803,15 @@
        "gokakusha": 54.9
       }
      },
-     "kaisetsu": "kaisetsu/shibumaku/2024-1/sansu.html"
+     "kaisetsu": "kaisetsu/shibumaku/2024-1/sansu.html",
+     "solvedPages": [
+      {
+       "full": "2024-1/sansu/solved_2026-12-28_01.jpg",
+       "small": "2024-1/sansu/solved_2026-12-28_01_small.jpg",
+       "date": "2026-12-28",
+       "note": "渋幕 2024 第1次 算数 解答用紙（評点50/100・氏名らん白塗り・裏白除去）"
+      }
+     ]
     },
     {
      "id": "shakai",
