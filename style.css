@@ -158,6 +158,28 @@ html, body {
 .res-note { font-size: 12px; color: #555; margin: 4px 0; line-height: 1.7; }
 .res-src { font-size: 11px; color: var(--muted); }
 .results-details { overflow-x: auto; }
+/* ★2026-12-28 今年の受験形式（当日の時間割） */
+.jikan-details { background: #f3f8ff; border-color: #bcd3f0; }
+.jikan-details summary { color: #1d4f8f; }
+.jikan-details summary b { color: #1d4f8f; }
+.jk-round { margin: 8px 0 10px; }
+.jk-others { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.jk-head { font-size: 14px; color: #1d4f8f; }
+.jk-head b { font-size: 15px; }
+.jk-badge { display: inline-block; margin-left: 8px; padding: 0 8px; border-radius: 10px; background: #1d4f8f; color: #fff; font-size: 11px; line-height: 1.7; }
+.jk-sum { font-size: 12px; color: #555; margin: 2px 0 4px; }
+.jk-table { border-collapse: collapse; font-size: 14px; background: #fff; }
+.jk-table th, .jk-table td { border: 1px solid #c9d8ec; padding: 4px 10px; text-align: center; white-space: nowrap; }
+.jk-table thead th { background: #e3eefb; font-size: 12px; }
+.jk-table td.jk-time { font-variant-numeric: tabular-nums; text-align: left; }
+.jk-table tr.jk-sub th { background: #eef5ff; font-size: 15px; }
+.jk-table tr.jk-sub td { font-weight: 700; }
+.jk-table tr.jk-cur th, .jk-table tr.jk-cur td { background: #fff3c4; }
+.jk-table tr.jk-rest td { background: #f6f6f6; color: #666; font-size: 12px; padding: 2px 10px; }
+.jk-table tr.jk-rest td b { color: #c0392b; font-size: 13px; }
+.jk-table tr.jk-etc td { color: #555; font-size: 12px; text-align: left; white-space: normal; }
+.jk-table tr.jk-etc td.jk-time { white-space: nowrap; }
+.jk-sm { font-size: 11px; color: #777; }
 
 /* ---- ページ画像 ---- */
 .page-stack { display: flex; flex-direction: column; gap: 18px; align-items: center; }

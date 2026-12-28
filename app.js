@@ -38,6 +38,8 @@ async function init() {
     try { state.booklets = await fetch('data/booklets.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : {}); } catch (e) { state.booklets = {}; }
     // ★2026-12-26 入試結果（学校公表の合格最低点・平均点など）。無くてもアプリは動く。作る道具 = scripts/kakomon/results/build_results.py
     try { state.results = await fetch('data/results.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : {}); } catch (e) { state.results = {}; }
+    // ★2026-12-28 今年の受験形式（当日の時間割）。無くてもアプリは動く。作る道具 = scripts/kakomon/jikan/build_jikan.py
+    try { state.jikan = await fetch('data/jikan.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : {}); } catch (e) { state.jikan = {}; }
     loadMatome();     // ★2026-12-24 全教科まとめPDF（別repo）の対応表。待たない＝無くてもアプリは動く
     renderHome();
     openFromHash();   // #school/exam/subject で直接その教科を開く（正誤提案の案内URL用）
@@ -72,7 +74,7 @@ function openFromHash() {
   openExam(examId);
   if (subjectId) {
     const sub = state.exam.subjects.find((s) => s.id === subjectId);
-    if (sub) { state.subject = sub; renderSubjectTabs(); renderDetail(); }
+    if (sub) { state.subject = sub; renderSubjectTabs(); renderResults(); renderJikan(); renderDetail(); }
   }
 }
 
@@ -276,6 +278,7 @@ function openExam(examId) {
   renderSubjectTabs();
   renderMatomeButtons();
   renderResults();
+  renderJikan();
   syncViewTabs();
   showScreen('detail');
   renderDetail();
@@ -401,6 +404,49 @@ function renderResults() {
   box.hidden = false;
 }
 
+// ★2026-12-28 今年の受験形式（当日の時間割）。data/jikan.json = { year, checked, schools: { 学校id: { src, srcLabel, rounds: [{label, match, date, place, rows, note, first, last, testMin, order, maxTotal}] } } }
+//   rows の k = sub（教科）/ rest（休み時間・昼休み）/ etc（集合など）。match = 回id の末尾（"-1" など）
+function jikanTableHTML(r, curName) {
+  const rows = r.rows.map((x) => {
+    const time = x.s ? `${x.s}${x.e ? '〜' + x.e : ''}` : '';
+    if (x.k === 'sub') {
+      const cur = curName && x.t.split('・').includes(curName);
+      return `<tr class="jk-sub${cur ? ' jk-cur' : ''}"><td class="jk-time">${time}</td><th>${x.t}</th><td>${x.min}分</td><td>${x.max != null ? x.max + '点' : '—'}</td></tr>`;
+    }
+    if (x.k === 'rest') return `<tr class="jk-rest"><td class="jk-time">${time}</td><td colspan="3">${x.t} <b>${x.min}分</b></td></tr>`;
+    return `<tr class="jk-etc"><td class="jk-time">${time}</td><td colspan="3">${x.t}${x.note ? `<span class="jk-sm">（${x.note}）</span>` : ''}</td></tr>`;
+  }).join('');
+  return `<table class="jk-table"><thead><tr><th>時間</th><th>内容</th><th>試験時間</th><th>配点</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+function jikanRoundHTML(r, curName, isCur) {
+  const sum = `${r.order.join(' → ')}　試験 計${r.testMin}分${r.maxTotal ? '・' + r.maxTotal + '点満点' : ''}`;
+  return `<div class="jk-round${isCur ? ' jk-round-cur' : ''}"><div class="jk-head"><b>${r.label}</b>　${r.date}${isCur ? '<span class="jk-badge">この回</span>' : ''}</div>`
+    + `<div class="jk-sum">${sum}${r.place ? '　会場：' + r.place : ''}</div>${jikanTableHTML(r, curName)}${r.note ? `<div class="res-note">${r.note}</div>` : ''}</div>`;
+}
+function renderJikan() {
+  const box = $('#jikan-box');
+  if (!box) return;
+  box.hidden = true; box.innerHTML = '';
+  if (!state.school || !state.exam) return;
+  const sc = state.jikan && state.jikan.schools && state.jikan.schools[state.school.id];
+  if (!sc || !sc.rounds || !sc.rounds.length) return;
+  const suf = state.exam.id.slice(4);
+  const cur = sc.rounds.find((r) => (r.match || []).includes(suf));
+  const curName = state.subject && state.subject.name;
+  const y = state.jikan.year;
+  const head = cur ? `${cur.label} ${cur.date}　<b>${cur.first}</b> ${cur.order[0]} 開始 → <b>${cur.last}</b> 終了` : sc.rounds.map((r) => r.label).join('・');
+  let body = '';
+  if (cur) body += jikanRoundHTML(cur, curName, true);
+  const rest = sc.rounds.filter((r) => r !== cur);
+  if (rest.length) body += `${cur ? '<div class="res-variant">ほかの回</div>' : ''}<div class="jk-others">${rest.map((r) => jikanRoundHTML(r, curName, false)).join('')}</div>`;
+  body += `<div class="res-note">${y}年度（今年受ける入試）の募集要項の時間割です。開いている過去問の年度とは、時間・配点・教科の順がちがうことがあります。${cur ? '' : 'この回にあたる入試は' + y + '年度の要項にありません。'}</div>`;
+  body += `<div class="res-src">出どころ：<a href="${sc.src}" target="_blank" rel="noopener">${sc.srcLabel}</a>${state.jikan.checked ? '（' + state.jikan.checked + ' 確認）' : ''}</div>`;
+  const open = sessionStorage.getItem('kakomon-jikan-open') === '1';
+  box.innerHTML = `<details class="results-details jikan-details"${open ? ' open' : ''}><summary>🕘 ${y}年度の受験形式（当日の時間割）　${head}</summary>${body}</details>`;
+  box.querySelector('details').addEventListener('toggle', (e) => sessionStorage.setItem('kakomon-jikan-open', e.target.open ? '1' : '0'));
+  box.hidden = false;
+}
+
 function renderSubjectTabs() {
   $('#subject-tabs').innerHTML = state.exam.subjects.map((s) => `
     <button class="subject-tab ${s.id === state.subject.id ? 'on-' + s.id : ''}" data-id="${s.id}">${s.name}</button>
@@ -410,6 +456,7 @@ function renderSubjectTabs() {
       state.subject = state.exam.subjects.find((s) => s.id === b.dataset.id);
       renderSubjectTabs();
       renderResults();
+      renderJikan();
       renderDetail();
     }));
 }
