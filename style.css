@@ -411,12 +411,14 @@ table.grade-table { border-collapse: collapse; width: 100%; }
   /* ★2026-12-24 印刷ダイアログの余白を「なし／最小／既定」のどれにしても1画像=1枚に収める。
      以前は物理mm固定（横 348×241・縦 241×348＝B4の余白8mmぴったり）で、既定の余白だと丸めで白紙が1枚はさまり、
      A4 や余白なしでもはみ出した。面を「幅100%＋縦横比固定の箱」にして画像を contain で収める（下の .a4 と同じ方式）。
-     横 1000/680: 余白 0〜10mm の A4横・B4横に収まる ／ 縦 1000/1400: 余白 0mm から収まる（紙は 1.414） */
+     横 1000/680: 余白 0〜10mm の A4横・B4横に収まる ／ 縦 1000/1400: 余白 0mm から収まる（紙は 1.414）
+     ★2026-12-29 横 680→660・縦 1400→1370: 余白「最小」＋「ヘッダーとフッター」ありだと Chrome は上下だけ約5mm 足す
+     （左右3mm・上下8mm＝A4 縦 204×281 比1.377／A4 横 291×194 比0.666）ので、それでも1枚に収まる比にした */
   /* B4横 2面付け: 2ページはJSがcanvasで1枚のB4横画像に事前合成済み（iPad対策） */
   .print-page.duo, .print-page.solo { text-align: center; overflow: hidden; break-inside: avoid; page-break-inside: avoid; }
-  .print-page.duo { aspect-ratio: 1000 / 680; }
+  .print-page.duo { aspect-ratio: 1000 / 660; }
   /* B4縦 1面（解答用紙のB5→B4拡大） */
-  .print-page.solo { aspect-ratio: 1000 / 1400; }
+  .print-page.solo { aspect-ratio: 1000 / 1370; }
   .print-page.duo img, .print-page.solo img {
     display: block;
     width: 100%; height: 100%;
@@ -430,7 +432,7 @@ table.grade-table { border-collapse: collapse; width: 100%; }
      画像を contain で収める。箱の幅は用紙の印刷幅に追随するので A4/B4 どちらでも紙いっぱいになる（国語・理社v2 と同じ方式）
      ★2026-12-24 1.435 は余白なし（紙 1.414）ではみ出したので 1.400 に下げた */
   .print-page.a4 { text-align: center; }
-  .print-page.a4:not(.a4-html) { aspect-ratio: 1000 / 1400; overflow: hidden; break-inside: avoid; page-break-inside: avoid; }
+  .print-page.a4:not(.a4-html) { aspect-ratio: 1000 / 1370; overflow: hidden; break-inside: avoid; page-break-inside: avoid; }
   .print-page.a4 img {
     display: block;
     width: 100%; height: 100%;
