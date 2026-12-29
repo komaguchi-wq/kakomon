@@ -5338,7 +5338,15 @@
        "5(3)": "219番目"
       }
      },
-     "kaisetsu": "kaisetsu/sakae/2025-1/sansu.html"
+     "kaisetsu": "kaisetsu/sakae/2025-1/sansu.html",
+     "solvedPages": [
+      {
+       "full": "2025-1/sansu/solved_2026-12-29_01.jpg",
+       "small": "2025-1/sansu/solved_2026-12-29_01_small.jpg",
+       "date": "2026-12-29",
+       "note": "栄東 2025 A日程 1月10日 算数 解答用紙（75/100・氏名白塗り・裏白除去）"
+      }
+     ]
     },
     {
      "id": "shakai",
@@ -6140,7 +6148,15 @@
        "四 問10": "おばさんは，イズミ・リラだ。"
       }
      },
-     "kaisetsu": "kaisetsu/sakae/2025-1/kokugo.html"
+     "kaisetsu": "kaisetsu/sakae/2025-1/kokugo.html",
+     "solvedPages": [
+      {
+       "full": "2025-1/kokugo/solved_2026-12-29_01.jpg",
+       "small": "2025-1/kokugo/solved_2026-12-29_01_small.jpg",
+       "date": "2026-12-29",
+       "note": "栄東 2025 A日程 1月10日 国語 解答用紙（65/100・氏名白塗り・裏白除去）"
+      }
+     ]
     }
    ]
   },

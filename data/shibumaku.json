@@ -5395,7 +5395,21 @@
        "gokakusha": 38.0
       }
      },
-     "kaisetsu": "kaisetsu/shibumaku/2024-1/rika.html"
+     "kaisetsu": "kaisetsu/shibumaku/2024-1/rika.html",
+     "solvedPages": [
+      {
+       "full": "2024-1/rika/solved_2026-12-29_01.jpg",
+       "small": "2024-1/rika/solved_2026-12-29_01_small.jpg",
+       "date": "2026-12-29",
+       "note": "渋幕 2024 第1次 理科 解答用紙 No.1・No.2（評点32/75・氏名らん白塗り）"
+      },
+      {
+       "full": "2024-1/rika/solved_2026-12-29_02.jpg",
+       "small": "2024-1/rika/solved_2026-12-29_02_small.jpg",
+       "date": "2026-12-29",
+       "note": "渋幕 2024 第1次 理科 解答用紙 No.1・No.2（評点32/75・氏名らん白塗り）"
+      }
+     ]
     },
     {
      "id": "kokugo",
