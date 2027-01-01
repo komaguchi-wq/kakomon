@@ -555,13 +555,16 @@ function renderAnswerSummary() {
       if (vids) meta += vids.map((id, i) => ytLink(id, `🎥解説${vids.length > 1 ? i + 1 : ''}`,
         `${sub.name} ${q} の解説${vids.length > 1 ? `（${i + 1}）` : ''}`)).join('');
       const ansText = String(n.answers[q] ?? '');
+      // ★2027-01-01 記述に2つの版を並べる: nanido.answersFable[q] があれば、上=声の教育社版／下=Fable版
+      const fb = n.answersFable && n.answersFable[q];
       // 長い記述は1行幅に広げて左寄せ（狭い縦長セルを避ける）
       const wide = ansText.length > 22 ? ' wide' : '';
       body += `<div class="ans-cell${wide}">
         <div class="ans-head"><span class="ans-sub">${subLabel}</span>
           ${cls ? `<span class="lv lv-${cls.toLowerCase()}">${cls}</span>` : ''}
           ${pts != null ? `<span class="ans-pts">${pts}点</span>` : ''}</div>
-        <div class="ans-val">${fracHTML(ansText)}</div>
+        <div class="ans-val">${fb ? '<span class="ans-src">声の教育社版</span>' : ''}${fracHTML(ansText)}</div>
+        ${fb ? `<div class="ans-val ans-val2"><span class="ans-src">Fable版</span>${fracHTML(String(fb))}</div>` : ''}
         ${meta ? `<div class="ans-meta">${meta}</div>` : ''}
       </div>`;
     }

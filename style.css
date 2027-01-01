@@ -295,6 +295,9 @@ table.grade-table { border-collapse: collapse; width: 100%; }
 .ans-points { font-size: 12px; margin-top: 10px; line-height: 2; color: #333; }
 .ans-cell.wide { flex: 1 1 100%; }
 .ans-cell.wide .ans-val { font-size: 15px; font-weight: 600; text-align: left; line-height: 1.6; padding: 4px 2px 2px; }
+/* ★2027-01-01 記述の2つの版（声の教育社版／Fable版） */
+.ans-src { display: block; font-size: 11px; font-weight: 700; color: #55606f; line-height: 1.4; }
+.ans-val2 { border-top: 1px dashed #c5ccd6; margin-top: 4px; }
 
 /* ---- 難易度マップ A/B/C（2026-09-12）---- */
 /* A=全部正解したい / B=3〜4割取りたい / C=捨ててよい。
