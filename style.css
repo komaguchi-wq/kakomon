@@ -814,3 +814,10 @@ table.grade-table { border-collapse: collapse; width: 100%; }
 .redo-cell { white-space: nowrap; font-weight: 700; text-align: center; }
 .redo-o { color: #e60012; margin: 0 2px; }
 .redo-x { color: #1a4fb5; margin: 0 2px; }
+
+/* 記述カード「幹から答えへ」（k5lib.miki・2027-01-02） */
+:is(.kaisetsu,#k5) .k5 .mk .see b{font-size:1.18em;line-height:1.7}:is(.kaisetsu,#k5) .k5 .mk .rw{grid-template-columns:6.2em 1fr;align-items:start}:is(.kaisetsu,#k5) .k5 .mk .rw>em{font-size:.84em;line-height:1.5}
+:is(.kaisetsu,#k5) .k5 .mk .rw:first-child>em{background:var(--hot);color:#fff}:is(.kaisetsu,#k5) .k5 .mk .rw>div{font-weight:700;line-height:1.75}:is(.kaisetsu,#k5) .k5 .mk .rw:last-of-type>div{border-bottom:2.5px solid var(--c)}
+:is(.kaisetsu,#k5) .k5 .mk .cut{text-align:left;color:#1e2430}:is(.kaisetsu,#k5) .k5 .mk .wr{margin-top:.4em}:is(.kaisetsu,#k5) .k5 .mk>.more{font-size:.9em;line-height:1.65;margin-top:.5em}
+:is(.kaisetsu,#k5) .k5 .mk>.hint{border-radius:.7em!important;margin:0 0 .5em!important}:is(.kaisetsu,#k5) .k5 .mk .stp:nth-of-type(5){--c:var(--hot)}
+:is(.kaisetsu,#k5) .k5 .mk .cut b{border:0;padding:0;margin:0 .25em;color:var(--hot)}
