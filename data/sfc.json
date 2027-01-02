@@ -3495,7 +3495,14 @@
        "6(3)": "435回"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2023-1/sansu.html"
+     "kaisetsu": "kaisetsu/sfc/2023-1/sansu.html",
+     "solvedPages": [
+      {
+       "full": "2023-1/sansu/solved_2027-01-02_01.jpg",
+       "small": "2023-1/sansu/solved_2027-01-02_01_small.jpg",
+       "date": "2027-01-02"
+      }
+     ]
     },
     {
      "id": "shakai",
@@ -5632,7 +5639,14 @@
        "四": "決勝で勝つことを第一目標とし，第5戦は相手チームをリサーチする試合という方針で臨む。選手には「第5戦は，アメリカチームの弱点，強み，プレイのくせを見定め，日本チームの弱点，強み，悪いくせを明確にする試合だ。その情報をもとに決勝での戦い方を組み立てれば，優勝につながる」と伝える。"
       }
      },
-     "kaisetsu": "kaisetsu/sfc/2022-1/kokugo.html"
+     "kaisetsu": "kaisetsu/sfc/2022-1/kokugo.html",
+     "solvedPages": [
+      {
+       "full": "2022-1/kokugo/solved_2027-01-01_01.jpg",
+       "small": "2022-1/kokugo/solved_2027-01-01_01_small.jpg",
+       "date": "2027-01-01"
+      }
+     ]
     }
    ]
   },
